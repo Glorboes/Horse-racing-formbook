@@ -97,10 +97,10 @@
       "marketRank": 1,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.3673,
-      "pPlace": 0.801,
+      "pWin": 0.2292,
+      "pPlace": 0.605,
       "pMarket": 0.2416,
-      "edge": 0.2513
+      "edge": -0.0248
     },
     {
       "name": "MALIBU BLITZ",
@@ -191,10 +191,10 @@
       "marketRank": 7,
       "rank": 2,
       "marketDisagree": true,
-      "pWin": 0.075,
-      "pPlace": 0.2728,
+      "pWin": 0.084,
+      "pPlace": 0.2758,
       "pMarket": 0.0325,
-      "edge": 0.0851
+      "edge": 0.1029
     },
     {
       "name": "CLIFFSCAPE",
@@ -281,10 +281,10 @@
       "marketRank": 4,
       "rank": 3,
       "marketDisagree": false,
-      "pWin": 0.0963,
-      "pPlace": 0.34,
+      "pWin": 0.1058,
+      "pPlace": 0.3377,
       "pMarket": 0.0769,
-      "edge": 0.0388
+      "edge": 0.0578
     },
     {
       "name": "ALL IS GREEN",
@@ -360,10 +360,10 @@
       "marketRank": 6,
       "rank": 4,
       "marketDisagree": false,
-      "pWin": 0.0771,
-      "pPlace": 0.2796,
+      "pWin": 0.0919,
+      "pPlace": 0.2989,
       "pMarket": 0.0564,
-      "edge": 0.0415
+      "edge": 0.0711
     },
     {
       "name": "MISS WILLIAM",
@@ -454,10 +454,10 @@
       "marketRank": 8,
       "rank": 5,
       "marketDisagree": true,
-      "pWin": 0.047,
-      "pPlace": 0.1767,
+      "pWin": 0.0709,
+      "pPlace": 0.2368,
       "pMarket": 0.0325,
-      "edge": 0.0289
+      "edge": 0.0768
     },
     {
       "name": "GIRL LIKE US",
@@ -534,10 +534,10 @@
       "marketRank": 2,
       "rank": 6,
       "marketDisagree": true,
-      "pWin": 0.1468,
-      "pPlace": 0.4798,
+      "pWin": 0.1726,
+      "pPlace": 0.4998,
       "pMarket": 0.2416,
-      "edge": -0.1897
+      "edge": -0.1381
     },
     {
       "name": "MY ONLY WEAKNESS",
@@ -616,10 +616,10 @@
       "marketRank": 3,
       "rank": 7,
       "marketDisagree": true,
-      "pWin": 0.1421,
-      "pPlace": 0.4681,
+      "pWin": 0.1693,
+      "pPlace": 0.4928,
       "pMarket": 0.2416,
-      "edge": -0.1991
+      "edge": -0.1447
     },
     {
       "name": "WYZE DECLARATION",
@@ -710,10 +710,10 @@
       "marketRank": 5,
       "rank": 8,
       "marketDisagree": true,
-      "pWin": 0.0485,
-      "pPlace": 0.1821,
+      "pWin": 0.0763,
+      "pPlace": 0.2531,
       "pMarket": 0.0769,
-      "edge": -0.0568
+      "edge": -0.0011
     }
   ],
   "comparison": [
@@ -1041,5 +1041,6 @@
     }
   ],
   "strongest": "BLUE LAGOON",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

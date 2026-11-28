@@ -86,10 +86,10 @@
       "marketRank": 1,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.2994,
-      "pPlace": 0.7079,
+      "pWin": 0.1929,
+      "pPlace": 0.5242,
       "pMarket": 0.2063,
-      "edge": 0.1863
+      "edge": -0.0268
     },
     {
       "name": "GOTTHETIGER",
@@ -172,10 +172,10 @@
       "marketRank": 4,
       "rank": 2,
       "marketDisagree": false,
-      "pWin": 0.1259,
-      "pPlace": 0.3979,
+      "pWin": 0.1286,
+      "pPlace": 0.3847,
       "pMarket": 0.1375,
-      "edge": -0.0231
+      "edge": -0.0178
     },
     {
       "name": "HARTREE",
@@ -250,10 +250,10 @@
       "marketRank": 6,
       "rank": 3,
       "marketDisagree": true,
-      "pWin": 0.1002,
-      "pPlace": 0.3283,
+      "pWin": 0.1047,
+      "pPlace": 0.3236,
       "pMarket": 0.0917,
-      "edge": 0.0171
+      "edge": 0.0261
     },
     {
       "name": "ANGLE OF ATTACK",
@@ -332,10 +332,10 @@
       "marketRank": 8,
       "rank": 4,
       "marketDisagree": true,
-      "pWin": 0.0605,
-      "pPlace": 0.2086,
+      "pWin": 0.0688,
+      "pPlace": 0.2224,
       "pMarket": 0.0243,
-      "edge": 0.0725
+      "edge": 0.089
     },
     {
       "name": "RAFE’S ORACLE",
@@ -413,10 +413,10 @@
       "marketRank": 5,
       "rank": 5,
       "marketDisagree": false,
-      "pWin": 0.114,
-      "pPlace": 0.3665,
+      "pWin": 0.1242,
+      "pPlace": 0.3738,
       "pMarket": 0.1375,
-      "edge": -0.0469
+      "edge": -0.0267
     },
     {
       "name": "SPIRIT OF GABZ",
@@ -491,10 +491,10 @@
       "marketRank": 2,
       "rank": 6,
       "marketDisagree": true,
-      "pWin": 0.1202,
-      "pPlace": 0.383,
+      "pWin": 0.1347,
+      "pPlace": 0.3995,
       "pMarket": 0.165,
-      "edge": -0.0896
+      "edge": -0.0606
     },
     {
       "name": "DEAR DOC",
@@ -577,10 +577,10 @@
       "marketRank": 7,
       "rank": 7,
       "marketDisagree": false,
-      "pWin": 0.0491,
-      "pPlace": 0.1715,
+      "pWin": 0.0698,
+      "pPlace": 0.2253,
       "pMarket": 0.0485,
-      "edge": 0.0012
+      "edge": 0.0425
     },
     {
       "name": "SNOWBLADE",
@@ -662,10 +662,10 @@
       "marketRank": 3,
       "rank": 8,
       "marketDisagree": true,
-      "pWin": 0.1009,
-      "pPlace": 0.3303,
+      "pWin": 0.1237,
+      "pPlace": 0.3727,
       "pMarket": 0.165,
-      "edge": -0.1282
+      "edge": -0.0825
     },
     {
       "name": "EHHFIFTEENKJOE",
@@ -743,10 +743,10 @@
       "marketRank": 9,
       "rank": 9,
       "marketDisagree": false,
-      "pWin": 0.0296,
-      "pPlace": 0.1058,
+      "pWin": 0.0527,
+      "pPlace": 0.1736,
       "pMarket": 0.0243,
-      "edge": 0.0108
+      "edge": 0.0569
     }
   ],
   "comparison": [
@@ -1114,5 +1114,6 @@
     }
   ],
   "strongest": "DEAR DOC",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

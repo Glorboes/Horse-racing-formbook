@@ -1,444 +1,481 @@
 {
-  "settled": 234,
+  "settled": 383,
   "scratched": 2,
-  "topPickWins": 64,
-  "topPickPlaces": 124,
-  "winPct": 27.4,
-  "placePct": 53,
+  "topPickWins": 95,
+  "topPickPlaces": 200,
+  "winPct": 24.8,
+  "placePct": 52.2,
   "history": [
     {
-      "id": "2026-02-28-kenilworth-r2",
-      "date": "2026-02-28",
-      "track": "Kenilworth",
-      "race": 2,
-      "won": true,
+      "id": "2026-10-28-durbanville-r3",
+      "date": "2026-10-28",
+      "track": "Durbanville",
+      "race": 3,
+      "won": false,
       "placed": true
     },
     {
-      "id": "2026-02-28-kenilworth-r3",
-      "date": "2026-02-28",
-      "track": "Kenilworth",
-      "race": 3,
-      "won": false,
-      "placed": false
-    },
-    {
-      "id": "2026-02-28-kenilworth-r4",
-      "date": "2026-02-28",
-      "track": "Kenilworth",
+      "id": "2026-10-28-durbanville-r4",
+      "date": "2026-10-28",
+      "track": "Durbanville",
       "race": 4,
       "won": false,
       "placed": false
     },
     {
-      "id": "2026-02-28-kenilworth-r5",
-      "date": "2026-02-28",
-      "track": "Kenilworth",
+      "id": "2026-10-28-durbanville-r5",
+      "date": "2026-10-28",
+      "track": "Durbanville",
       "race": 5,
       "won": true,
       "placed": true
     },
     {
-      "id": "2026-02-28-kenilworth-r6",
-      "date": "2026-02-28",
-      "track": "Kenilworth",
+      "id": "2026-10-28-durbanville-r6",
+      "date": "2026-10-28",
+      "track": "Durbanville",
       "race": 6,
+      "won": false,
+      "placed": false
+    },
+    {
+      "id": "2026-10-28-durbanville-r7",
+      "date": "2026-10-28",
+      "track": "Durbanville",
+      "race": 7,
+      "won": false,
+      "placed": false
+    },
+    {
+      "id": "2026-10-28-durbanville-r8",
+      "date": "2026-10-28",
+      "track": "Durbanville",
+      "race": 8,
+      "won": false,
+      "placed": false
+    },
+    {
+      "id": "2026-11-04-greyville-r1",
+      "date": "2026-11-04",
+      "track": "Greyville",
+      "race": 1,
+      "won": false,
+      "placed": false
+    },
+    {
+      "id": "2026-11-04-greyville-r2",
+      "date": "2026-11-04",
+      "track": "Greyville",
+      "race": 2,
+      "won": false,
+      "placed": false
+    },
+    {
+      "id": "2026-11-04-greyville-r3",
+      "date": "2026-11-04",
+      "track": "Greyville",
+      "race": 3,
+      "won": false,
+      "placed": false
+    },
+    {
+      "id": "2026-11-04-greyville-r4",
+      "date": "2026-11-04",
+      "track": "Greyville",
+      "race": 4,
+      "won": false,
+      "placed": false
+    },
+    {
+      "id": "2026-11-04-greyville-r5",
+      "date": "2026-11-04",
+      "track": "Greyville",
+      "race": 5,
       "won": false,
       "placed": true
     },
     {
-      "id": "2026-02-28-kenilworth-r7",
-      "date": "2026-02-28",
-      "track": "Kenilworth",
-      "race": 7,
+      "id": "2026-11-04-greyville-r6",
+      "date": "2026-11-04",
+      "track": "Greyville",
+      "race": 6,
       "won": true,
       "placed": true
     },
     {
-      "id": "2026-02-28-kenilworth-r8",
-      "date": "2026-02-28",
-      "track": "Kenilworth",
+      "id": "2026-11-04-greyville-r7",
+      "date": "2026-11-04",
+      "track": "Greyville",
+      "race": 7,
+      "won": false,
+      "placed": true
+    },
+    {
+      "id": "2026-11-04-greyville-r8",
+      "date": "2026-11-04",
+      "track": "Greyville",
       "race": 8,
       "won": true,
       "placed": true
     },
     {
-      "id": "2026-02-28-kenilworth-r9",
-      "date": "2026-02-28",
-      "track": "Kenilworth",
+      "id": "2026-11-19-vaal-r1",
+      "date": "2026-11-19",
+      "track": "Vaal",
+      "race": 1,
+      "won": true,
+      "placed": true
+    },
+    {
+      "id": "2026-11-19-vaal-r2",
+      "date": "2026-11-19",
+      "track": "Vaal",
+      "race": 2,
+      "won": false,
+      "placed": true
+    },
+    {
+      "id": "2026-11-19-vaal-r3",
+      "date": "2026-11-19",
+      "track": "Vaal",
+      "race": 3,
+      "won": false,
+      "placed": false
+    },
+    {
+      "id": "2026-11-19-vaal-r4",
+      "date": "2026-11-19",
+      "track": "Vaal",
+      "race": 4,
+      "won": false,
+      "placed": false
+    },
+    {
+      "id": "2026-11-19-vaal-r5",
+      "date": "2026-11-19",
+      "track": "Vaal",
+      "race": 5,
+      "won": false,
+      "placed": true
+    },
+    {
+      "id": "2026-11-19-vaal-r6",
+      "date": "2026-11-19",
+      "track": "Vaal",
+      "race": 6,
+      "won": false,
+      "placed": true
+    },
+    {
+      "id": "2026-11-19-vaal-r7",
+      "date": "2026-11-19",
+      "track": "Vaal",
+      "race": 7,
+      "won": false,
+      "placed": true
+    },
+    {
+      "id": "2026-11-19-vaal-r8",
+      "date": "2026-11-19",
+      "track": "Vaal",
+      "race": 8,
+      "won": false,
+      "placed": false
+    },
+    {
+      "id": "2026-11-19-vaal-r9",
+      "date": "2026-11-19",
+      "track": "Vaal",
       "race": 9,
       "won": false,
-      "placed": false
+      "placed": true
     },
     {
-      "id": "2026-02-28-kenilworth-r10",
-      "date": "2026-02-28",
-      "track": "Kenilworth",
+      "id": "2026-11-19-vaal-r10",
+      "date": "2026-11-19",
+      "track": "Vaal",
       "race": 10,
       "won": false,
-      "placed": true
+      "placed": false
     },
     {
-      "id": "2026-03-04-hollywoodbets-durbanville-r1",
-      "date": "2026-03-04",
-      "track": "Hollywoodbets Durbanville",
+      "id": "2026-11-22-scottsville-r1",
+      "date": "2026-11-22",
+      "track": "Scottsville",
       "race": 1,
-      "won": true,
+      "won": false,
       "placed": true
     },
     {
-      "id": "2026-03-04-hollywoodbets-durbanville-r2",
-      "date": "2026-03-04",
-      "track": "Hollywoodbets Durbanville",
+      "id": "2026-11-22-scottsville-r2",
+      "date": "2026-11-22",
+      "track": "Scottsville",
       "race": 2,
       "won": false,
       "placed": false
     },
     {
-      "id": "2026-03-04-hollywoodbets-durbanville-r3",
-      "date": "2026-03-04",
-      "track": "Hollywoodbets Durbanville",
+      "id": "2026-11-22-scottsville-r3",
+      "date": "2026-11-22",
+      "track": "Scottsville",
       "race": 3,
       "won": false,
       "placed": true
     },
     {
-      "id": "2026-03-04-hollywoodbets-durbanville-r4",
-      "date": "2026-03-04",
-      "track": "Hollywoodbets Durbanville",
-      "race": 4,
-      "won": false,
-      "placed": true
-    },
-    {
-      "id": "2026-03-04-hollywoodbets-durbanville-r5",
-      "date": "2026-03-04",
-      "track": "Hollywoodbets Durbanville",
-      "race": 5,
-      "won": false,
-      "placed": true
-    },
-    {
-      "id": "2026-03-04-hollywoodbets-durbanville-r6",
-      "date": "2026-03-04",
-      "track": "Hollywoodbets Durbanville",
-      "race": 6,
-      "won": true,
-      "placed": true
-    },
-    {
-      "id": "2026-03-04-hollywoodbets-durbanville-r7",
-      "date": "2026-03-04",
-      "track": "Hollywoodbets Durbanville",
-      "race": 7,
-      "won": false,
-      "placed": false
-    },
-    {
-      "id": "2026-03-04-hollywoodbets-durbanville-r8",
-      "date": "2026-03-04",
-      "track": "Hollywoodbets Durbanville",
-      "race": 8,
-      "won": true,
-      "placed": true
-    },
-    {
-      "id": "2026-03-18-hollywoodbets-durbanville-r1",
-      "date": "2026-03-18",
-      "track": "Hollywoodbets Durbanville",
-      "race": 1,
-      "won": true,
-      "placed": true
-    },
-    {
-      "id": "2026-03-18-hollywoodbets-durbanville-r2",
-      "date": "2026-03-18",
-      "track": "Hollywoodbets Durbanville",
-      "race": 2,
-      "won": false,
-      "placed": false
-    },
-    {
-      "id": "2026-03-18-hollywoodbets-durbanville-r3",
-      "date": "2026-03-18",
-      "track": "Hollywoodbets Durbanville",
-      "race": 3,
-      "won": false,
-      "placed": true
-    },
-    {
-      "id": "2026-03-18-hollywoodbets-durbanville-r4",
-      "date": "2026-03-18",
-      "track": "Hollywoodbets Durbanville",
+      "id": "2026-11-22-scottsville-r4",
+      "date": "2026-11-22",
+      "track": "Scottsville",
       "race": 4,
       "won": false,
       "placed": false
     },
     {
-      "id": "2026-03-18-hollywoodbets-durbanville-r5",
-      "date": "2026-03-18",
-      "track": "Hollywoodbets Durbanville",
+      "id": "2026-11-22-scottsville-r5",
+      "date": "2026-11-22",
+      "track": "Scottsville",
       "race": 5,
       "won": false,
       "placed": false
     },
     {
-      "id": "2026-03-18-hollywoodbets-durbanville-r6",
-      "date": "2026-03-18",
-      "track": "Hollywoodbets Durbanville",
+      "id": "2026-11-22-scottsville-r6",
+      "date": "2026-11-22",
+      "track": "Scottsville",
       "race": 6,
       "won": false,
-      "placed": true
+      "placed": false
     },
     {
-      "id": "2026-03-18-hollywoodbets-durbanville-r7",
-      "date": "2026-03-18",
-      "track": "Hollywoodbets Durbanville",
+      "id": "2026-11-22-scottsville-r7",
+      "date": "2026-11-22",
+      "track": "Scottsville",
       "race": 7,
       "won": false,
       "placed": false
     },
     {
-      "id": "2026-03-18-hollywoodbets-durbanville-r8",
-      "date": "2026-03-18",
-      "track": "Hollywoodbets Durbanville",
+      "id": "2026-11-22-scottsville-r8",
+      "date": "2026-11-22",
+      "track": "Scottsville",
       "race": 8,
       "won": false,
       "placed": true
     },
     {
-      "id": "2026-03-21-hollywoodbets-durbanville-r1",
-      "date": "2026-03-21",
-      "track": "Hollywoodbets Durbanville",
+      "id": "2026-11-25-kenilworth-r1",
+      "date": "2026-11-25",
+      "track": "Kenilworth",
       "race": 1,
-      "won": true,
+      "won": false,
       "placed": true
     },
     {
-      "id": "2026-03-21-hollywoodbets-durbanville-r2",
-      "date": "2026-03-21",
-      "track": "Hollywoodbets Durbanville",
+      "id": "2026-11-25-kenilworth-r2",
+      "date": "2026-11-25",
+      "track": "Kenilworth",
       "race": 2,
       "won": false,
       "placed": false
     },
     {
-      "id": "2026-03-21-hollywoodbets-durbanville-r3",
-      "date": "2026-03-21",
-      "track": "Hollywoodbets Durbanville",
+      "id": "2026-11-25-kenilworth-r3",
+      "date": "2026-11-25",
+      "track": "Kenilworth",
       "race": 3,
       "won": true,
       "placed": true
     },
     {
-      "id": "2026-03-21-hollywoodbets-durbanville-r4",
-      "date": "2026-03-21",
-      "track": "Hollywoodbets Durbanville",
+      "id": "2026-11-25-kenilworth-r4",
+      "date": "2026-11-25",
+      "track": "Kenilworth",
       "race": 4,
+      "won": false,
+      "placed": false
+    },
+    {
+      "id": "2026-11-25-kenilworth-r5",
+      "date": "2026-11-25",
+      "track": "Kenilworth",
+      "race": 5,
       "won": false,
       "placed": true
     },
     {
-      "id": "2026-03-21-hollywoodbets-durbanville-r5",
-      "date": "2026-03-21",
-      "track": "Hollywoodbets Durbanville",
-      "race": 5,
-      "won": true,
-      "placed": true
-    },
-    {
-      "id": "2026-03-21-hollywoodbets-durbanville-r6",
-      "date": "2026-03-21",
-      "track": "Hollywoodbets Durbanville",
+      "id": "2026-11-25-kenilworth-r6",
+      "date": "2026-11-25",
+      "track": "Kenilworth",
       "race": 6,
-      "won": true,
-      "placed": true
+      "won": false,
+      "placed": false
     },
     {
-      "id": "2026-03-21-hollywoodbets-durbanville-r7",
-      "date": "2026-03-21",
-      "track": "Hollywoodbets Durbanville",
+      "id": "2026-11-25-kenilworth-r7",
+      "date": "2026-11-25",
+      "track": "Kenilworth",
       "race": 7,
       "won": false,
       "placed": false
     },
     {
-      "id": "2026-03-21-hollywoodbets-durbanville-r8",
-      "date": "2026-03-21",
-      "track": "Hollywoodbets Durbanville",
+      "id": "2026-11-25-kenilworth-r8",
+      "date": "2026-11-25",
+      "track": "Kenilworth",
       "race": 8,
-      "won": true,
-      "placed": true
-    },
-    {
-      "id": "2026-03-25-hollywoodbets-durbanville-r1",
-      "date": "2026-03-25",
-      "track": "Hollywoodbets Durbanville",
-      "race": 1,
-      "won": false,
-      "placed": true
-    },
-    {
-      "id": "2026-03-25-hollywoodbets-durbanville-r2",
-      "date": "2026-03-25",
-      "track": "Hollywoodbets Durbanville",
-      "race": 2,
-      "won": true,
-      "placed": true
-    },
-    {
-      "id": "2026-03-25-hollywoodbets-durbanville-r3",
-      "date": "2026-03-25",
-      "track": "Hollywoodbets Durbanville",
-      "race": 3,
-      "won": false,
-      "placed": true
-    },
-    {
-      "id": "2026-03-25-hollywoodbets-durbanville-r4",
-      "date": "2026-03-25",
-      "track": "Hollywoodbets Durbanville",
-      "race": 4,
-      "won": false,
-      "placed": true
-    },
-    {
-      "id": "2026-03-25-hollywoodbets-durbanville-r5",
-      "date": "2026-03-25",
-      "track": "Hollywoodbets Durbanville",
-      "race": 5,
       "won": false,
       "placed": false
-    },
-    {
-      "id": "2026-03-25-hollywoodbets-durbanville-r6",
-      "date": "2026-03-25",
-      "track": "Hollywoodbets Durbanville",
-      "race": 6,
-      "won": false,
-      "placed": false
-    },
-    {
-      "id": "2026-03-25-hollywoodbets-durbanville-r7",
-      "date": "2026-03-25",
-      "track": "Hollywoodbets Durbanville",
-      "race": 7,
-      "won": true,
-      "placed": true
     }
   ],
   "calibration": [
     {
       "tier": "40%+",
-      "n": 117,
-      "wins": 32,
-      "expectedPct": 61,
-      "winPct": 27
+      "n": 14,
+      "wins": 4,
+      "expectedPct": 45,
+      "winPct": 29
     },
     {
       "tier": "25–40%",
-      "n": 67,
-      "wins": 22,
-      "expectedPct": 32,
-      "winPct": 33
+      "n": 107,
+      "wins": 34,
+      "expectedPct": 30,
+      "winPct": 32
     },
     {
       "tier": "15–25%",
-      "n": 46,
-      "wins": 10,
-      "expectedPct": 21,
-      "winPct": 22
+      "n": 183,
+      "wins": 42,
+      "expectedPct": 20,
+      "winPct": 23
     },
     {
       "tier": "under 15%",
-      "n": 4,
-      "wins": 0,
+      "n": 79,
+      "wins": 15,
       "expectedPct": 13,
-      "winPct": 0
+      "winPct": 19
+    }
+  ],
+  "probModel": {
+    "temp": 18.26,
+    "fittedRaces": 235,
+    "fittedFrom": "2026-02-04",
+    "fittedTo": "2026-07-25",
+    "since": "2026-07-26"
+  },
+  "calibrationOOS": [
+    {
+      "tier": "40%+",
+      "n": 8,
+      "wins": 2,
+      "expectedPct": 45,
+      "winPct": 25
+    },
+    {
+      "tier": "25–40%",
+      "n": 45,
+      "wins": 11,
+      "expectedPct": 30,
+      "winPct": 24
+    },
+    {
+      "tier": "15–25%",
+      "n": 57,
+      "wins": 10,
+      "expectedPct": 20,
+      "winPct": 18
+    },
+    {
+      "tier": "under 15%",
+      "n": 39,
+      "wins": 8,
+      "expectedPct": 13,
+      "winPct": 21
     }
   ],
   "clv": {
-    "racesWithPrice": 218,
-    "runnersWithPrice": 1929,
-    "pickAvgModelPct": 45,
+    "racesWithPrice": 367,
+    "runnersWithPrice": 3283,
+    "pickAvgModelPct": 22,
     "pickAvgClosePct": 19,
-    "pickWinPct": 25,
-    "beatClosePicks": 199,
-    "beatCloseWinPct": 23,
+    "pickWinPct": 23,
+    "beatClosePicks": 253,
+    "beatCloseWinPct": 17,
     "buckets": [
       {
         "label": "model +10pts",
-        "n": 236,
-        "avgModelPct": 43,
-        "avgClosePct": 14,
-        "winPct": 17
-      },
-      {
-        "label": "model +3–10pts",
-        "n": 265,
-        "avgModelPct": 13,
+        "n": 240,
+        "avgModelPct": 21,
         "avgClosePct": 7,
         "winPct": 5
       },
       {
-        "label": "agree (±3pts)",
-        "n": 620,
-        "avgModelPct": 6,
-        "avgClosePct": 6,
+        "label": "model +3–10pts",
+        "n": 1167,
+        "avgModelPct": 11,
+        "avgClosePct": 5,
         "winPct": 5
       },
       {
+        "label": "agree (±3pts)",
+        "n": 982,
+        "avgModelPct": 9,
+        "avgClosePct": 9,
+        "winPct": 8
+      },
+      {
         "label": "model −3pts+",
-        "n": 808,
-        "avgModelPct": 6,
-        "avgClosePct": 16,
-        "winPct": 17
+        "n": 894,
+        "avgModelPct": 11,
+        "avgClosePct": 23,
+        "winPct": 24
       }
     ]
   },
   "readiness": {
     "green": false,
-    "passed": 3,
+    "passed": 4,
     "total": 5,
-    "n": 218,
+    "n": 367,
     "target": 200,
-    "overallRoi": 7.3,
-    "recentRoi": -39.3,
+    "overallRoi": 7.2,
+    "recentRoi": 11.8,
     "criteria": [
       {
         "key": "sample",
         "label": "Enough races",
         "pass": true,
-        "detail": "218 / 200 priced races logged",
+        "detail": "367 / 200 priced races logged",
         "progress": 1
       },
       {
         "key": "beatclose",
         "label": "Beats the closing line",
-        "pass": true,
-        "detail": "value picks win 11% — market priced them 10%",
-        "progress": 0.55
+        "pass": false,
+        "detail": "value picks win 5% — market priced them 5%",
+        "progress": 0.5
       },
       {
         "key": "calibration",
         "label": "Well calibrated",
-        "pass": false,
-        "detail": "avg gap expected vs actual 12 pts (need ≤ 8)",
-        "progress": 0.4
+        "pass": true,
+        "detail": "avg gap expected vs actual 7 pts (need ≤ 8)",
+        "progress": 0.65
       },
       {
         "key": "oos",
         "label": "Holds out-of-sample",
-        "pass": false,
-        "detail": "last 100 picks: -39.3% at SP",
-        "progress": 0
+        "pass": true,
+        "detail": "last 100 picks: +11.8% at SP",
+        "progress": 0.795
       },
       {
         "key": "margin",
         "label": "Clears the margin (profit at SP)",
         "pass": true,
-        "detail": "flat-stake ROI +7.3% (need ≥ +2%)",
-        "progress": 0.6825
+        "detail": "flat-stake ROI +7.2% (need ≥ +2%)",
+        "progress": 0.6799999999999999
       }
     ]
   }

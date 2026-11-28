@@ -1,0 +1,1498 @@
+{
+  "id": "2026-10-23-fairview-r8",
+  "date": "2026-10-23",
+  "track": "Fairview",
+  "race": 8,
+  "time": "16:15",
+  "distance": 1600,
+  "going": "Standard",
+  "surface": null,
+  "classLabel": "Handicap",
+  "source": "sportinglife",
+  "generated": "2026-11-28T09:02:30.271Z",
+  "settled": false,
+  "marketPriced": false,
+  "backfilled": true,
+  "ranked": [
+    {
+      "name": "Alex Miller",
+      "key": "ALEX MILLER",
+      "draw": 6,
+      "rating": null,
+      "jockey": "Blaine Marx-jacobson",
+      "trainer": "Cliffie Miller",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 77.4,
+      "factors": {
+        "form": 0.9,
+        "rating": 0.5,
+        "distance": 0.935,
+        "going": 0.935,
+        "draw": 0.75,
+        "jockey": 0.49,
+        "trainer": 0.411,
+        "weight": 0.238,
+        "headToHead": 1,
+        "recencyMargin": 0.983
+      },
+      "contrib": {
+        "form": 16.2,
+        "rating": 8,
+        "distance": 9.35,
+        "going": 7.48,
+        "draw": 4.5,
+        "jockey": 1.47,
+        "trainer": 2.06,
+        "weight": 1.43,
+        "headToHead": 12,
+        "recencyMargin": 11.8
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "4-0",
+        "wins": 4,
+        "losses": 0,
+        "meetings": 4,
+        "smallSample": true,
+        "beats": [
+          "Endeared",
+          "Blood Of Eden",
+          "Potenza",
+          "Northern Kitten"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "Beaten only a head into 2nd last start — right there."
+      ],
+      "combo": {
+        "starts": 5,
+        "wins": 0,
+        "places": 3,
+        "winPct": 0,
+        "record": "0-5"
+      },
+      "jockeyRec": {
+        "starts": 32,
+        "wins": 3,
+        "places": 17,
+        "winPct": 9,
+        "placePct": 53,
+        "record": "3-32"
+      },
+      "trainerRec": {
+        "starts": 8,
+        "wins": 0,
+        "places": 5,
+        "winPct": 0,
+        "record": "0-8"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Handicap",
+        "to": "Handicap",
+        "direction": "same"
+      },
+      "reasoning": [
+        "Beaten only a head into 2nd last start — right there.",
+        "Why it can win: strong recent form; suited to this distance; handles the Standard going.",
+        "Against it: stable out of form; carries 60kg.",
+        "Has beaten Endeared, Blood Of Eden, Potenza, Northern Kitten before (H2H 4-0 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "form",
+        "distance",
+        "going"
+      ],
+      "_concerns": [
+        "trainer",
+        "weight"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "suited to this distance",
+        "handles the Standard going"
+      ],
+      "_conReasons": [
+        "stable out of form",
+        "carries 60kg"
+      ],
+      "rank": 1,
+      "pWin": 0.3005,
+      "pPlace": 0.7063,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Potenza",
+      "key": "POTENZA",
+      "draw": 11,
+      "rating": null,
+      "jockey": "Callan Murray",
+      "trainer": "Dean Smith",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 63.8,
+      "factors": {
+        "form": 0.6,
+        "rating": 0.5,
+        "distance": 0.74,
+        "going": 0.74,
+        "draw": 0.5,
+        "jockey": 0.55,
+        "trainer": 0.573,
+        "weight": 0.238,
+        "headToHead": 0.815,
+        "recencyMargin": 0.867
+      },
+      "contrib": {
+        "form": 10.8,
+        "rating": 8,
+        "distance": 7.4,
+        "going": 5.92,
+        "draw": 3,
+        "jockey": 1.65,
+        "trainer": 2.86,
+        "weight": 1.43,
+        "headToHead": 9.78,
+        "recencyMargin": 10.4
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "3-1",
+        "wins": 3,
+        "losses": 1,
+        "meetings": 4,
+        "smallSample": true,
+        "beats": [
+          "Endeared",
+          "Blood Of Eden",
+          "Northern Kitten"
+        ],
+        "losesTo": [
+          "Alex Miller"
+        ]
+      },
+      "recentForm": [
+        "5th of 11 last start."
+      ],
+      "combo": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-1"
+      },
+      "jockeyRec": {
+        "starts": 110,
+        "wins": 14,
+        "places": 39,
+        "winPct": 13,
+        "placePct": 35,
+        "record": "14-110"
+      },
+      "trainerRec": {
+        "starts": 12,
+        "wins": 2,
+        "places": 4,
+        "winPct": 17,
+        "record": "2-12"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Handicap",
+        "to": "Handicap",
+        "direction": "same"
+      },
+      "reasoning": [
+        "5th of 11 last start.",
+        "Why it can win: strong recent form; suited to this distance; acts on the going.",
+        "Against it: drawn wide (11); carries 60kg.",
+        "Has beaten Endeared, Blood Of Eden, Northern Kitten before (H2H 3-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "form",
+        "distance",
+        "going"
+      ],
+      "_concerns": [
+        "draw",
+        "weight"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "suited to this distance",
+        "acts on the going"
+      ],
+      "_conReasons": [
+        "drawn wide (11)",
+        "carries 60kg"
+      ],
+      "rank": 2,
+      "pWin": 0.1427,
+      "pPlace": 0.4378,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Blood Of Eden",
+      "key": "BLOOD OF EDEN",
+      "draw": 4,
+      "rating": null,
+      "jockey": "Charles Ndlovu",
+      "trainer": "Alan Greeff",
+      "weight": 56,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 62.9,
+      "factors": {
+        "form": 0.5,
+        "rating": 0.5,
+        "distance": 0.675,
+        "going": 0.675,
+        "draw": 0.85,
+        "jockey": 0.467,
+        "trainer": 0.721,
+        "weight": 0.619,
+        "headToHead": 0.648,
+        "recencyMargin": 0.804
+      },
+      "contrib": {
+        "form": 9,
+        "rating": 8,
+        "distance": 6.75,
+        "going": 5.4,
+        "draw": 5.1,
+        "jockey": 1.4,
+        "trainer": 3.61,
+        "weight": 3.71,
+        "headToHead": 7.78,
+        "recencyMargin": 9.65
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "2-2",
+        "wins": 2,
+        "losses": 2,
+        "meetings": 4,
+        "smallSample": true,
+        "beats": [
+          "Endeared",
+          "Northern Kitten"
+        ],
+        "losesTo": [
+          "Potenza",
+          "Alex Miller"
+        ]
+      },
+      "recentForm": [
+        "6th of 11 last start."
+      ],
+      "combo": {
+        "starts": 2,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-2"
+      },
+      "jockeyRec": {
+        "starts": 2,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "placePct": 0,
+        "record": "0-2"
+      },
+      "trainerRec": {
+        "starts": 9,
+        "wins": 3,
+        "places": 4,
+        "winPct": 33,
+        "record": "3-9"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Handicap",
+        "to": "Handicap",
+        "direction": "same"
+      },
+      "reasoning": [
+        "6th of 11 last start.",
+        "Why it can win: strong recent form; suited to this distance; acts on the going.",
+        "Has beaten Endeared, Northern Kitten before (H2H 2-2 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "form",
+        "distance",
+        "going"
+      ],
+      "_concerns": [],
+      "_strReasons": [
+        "strong recent form",
+        "suited to this distance",
+        "acts on the going"
+      ],
+      "_conReasons": [],
+      "rank": 3,
+      "pWin": 0.1358,
+      "pPlace": 0.4211,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Chroniclesofnania",
+      "key": "CHRONICLESOFNANIA",
+      "draw": 8,
+      "rating": null,
+      "jockey": "Malesela Katjedi",
+      "trainer": "T Laing",
+      "weight": 52,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 52.8,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.65,
+        "jockey": 0.429,
+        "trainer": 0.729,
+        "weight": 1,
+        "headToHead": 0.575,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 3.9,
+        "jockey": 1.29,
+        "trainer": 3.64,
+        "weight": 6,
+        "headToHead": 6.9,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 21,
+        "wins": 1,
+        "places": 6,
+        "winPct": 5,
+        "placePct": 29,
+        "record": "1-21"
+      },
+      "trainerRec": {
+        "starts": 4,
+        "wins": 2,
+        "places": 2,
+        "winPct": 50,
+        "record": "2-4"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: stable in form (50%); well-in at the weights (52kg).",
+        "Against it: lightly-supported jockey booking; well beaten lately.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "trainer",
+        "weight"
+      ],
+      "_concerns": [
+        "jockey",
+        "recencyMargin"
+      ],
+      "_strReasons": [
+        "stable in form (50%)",
+        "well-in at the weights (52kg)"
+      ],
+      "_conReasons": [
+        "lightly-supported jockey booking",
+        "well beaten lately"
+      ],
+      "rank": 4,
+      "pWin": 0.0781,
+      "pPlace": 0.2623,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Bosnay",
+      "key": "BOSNAY",
+      "draw": 3,
+      "rating": null,
+      "jockey": "Jason Gates",
+      "trainer": "Emmanuel Kaknis",
+      "weight": 56.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 51.4,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.9,
+        "jockey": 0.657,
+        "trainer": 0.522,
+        "weight": 0.571,
+        "headToHead": 0.575,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 5.4,
+        "jockey": 1.97,
+        "trainer": 2.61,
+        "weight": 3.43,
+        "headToHead": 6.9,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 4,
+        "wins": 1,
+        "places": 2,
+        "winPct": 25,
+        "record": "1-4"
+      },
+      "jockeyRec": {
+        "starts": 18,
+        "wins": 4,
+        "places": 9,
+        "winPct": 22,
+        "placePct": 50,
+        "record": "4-18"
+      },
+      "trainerRec": {
+        "starts": 8,
+        "wins": 1,
+        "places": 2,
+        "winPct": 13,
+        "record": "1-8"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: 22%-strike jockey booked; drawn 3 — a handy low draw.",
+        "Against it: well beaten lately; patchy recent form.",
+        "Jockey Jason Gates in form (22% strike).",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "jockey",
+        "draw"
+      ],
+      "_concerns": [
+        "recencyMargin",
+        "form"
+      ],
+      "_strReasons": [
+        "22%-strike jockey booked",
+        "drawn 3 — a handy low draw"
+      ],
+      "_conReasons": [
+        "well beaten lately",
+        "patchy recent form"
+      ],
+      "rank": 5,
+      "pWin": 0.0724,
+      "pPlace": 0.2447,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Fonte",
+      "key": "FONTE",
+      "draw": 2,
+      "rating": null,
+      "jockey": "M Yeni",
+      "trainer": "Juan Nel",
+      "weight": 56,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 51.3,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.95,
+        "jockey": 0.533,
+        "trainer": 0.467,
+        "weight": 0.619,
+        "headToHead": 0.575,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 5.7,
+        "jockey": 1.6,
+        "trainer": 2.33,
+        "weight": 3.71,
+        "headToHead": 6.9,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 119,
+        "wins": 14,
+        "places": 40,
+        "winPct": 12,
+        "placePct": 34,
+        "record": "14-119"
+      },
+      "trainerRec": {
+        "starts": 2,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-2"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: drawn 2 — a handy low draw.",
+        "Against it: well beaten lately; patchy recent form.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "draw"
+      ],
+      "_concerns": [
+        "recencyMargin",
+        "form"
+      ],
+      "_strReasons": [
+        "drawn 2 — a handy low draw"
+      ],
+      "_conReasons": [
+        "well beaten lately",
+        "patchy recent form"
+      ],
+      "rank": 6,
+      "pWin": 0.072,
+      "pPlace": 0.2435,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Dee Dee's Delight",
+      "key": "DEE DEES DELIGHT",
+      "draw": 9,
+      "rating": null,
+      "jockey": "Stallone Naidoo",
+      "trainer": "Dean Smith",
+      "weight": 55.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 49.7,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.6,
+        "jockey": 0.443,
+        "trainer": 0.573,
+        "weight": 0.667,
+        "headToHead": 0.575,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 3.6,
+        "jockey": 1.33,
+        "trainer": 2.86,
+        "weight": 4,
+        "headToHead": 6.9,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-1"
+      },
+      "jockeyRec": {
+        "starts": 4,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "placePct": 0,
+        "record": "0-4"
+      },
+      "trainerRec": {
+        "starts": 12,
+        "wins": 2,
+        "places": 4,
+        "winPct": 17,
+        "record": "2-12"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: carries 55.5kg.",
+        "Against it: well beaten lately; patchy recent form.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "weight"
+      ],
+      "_concerns": [
+        "recencyMargin",
+        "form"
+      ],
+      "_strReasons": [
+        "carries 55.5kg"
+      ],
+      "_conReasons": [
+        "well beaten lately",
+        "patchy recent form"
+      ],
+      "rank": 7,
+      "pWin": 0.0659,
+      "pPlace": 0.2247,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Rock Me Mama",
+      "key": "ROCK ME MAMA",
+      "draw": 10,
+      "rating": null,
+      "jockey": "R Fourie",
+      "trainer": "Alan Greeff",
+      "weight": 58,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 49.4,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.55,
+        "jockey": 0.694,
+        "trainer": 0.721,
+        "weight": 0.429,
+        "headToHead": 0.575,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 3.3,
+        "jockey": 2.08,
+        "trainer": 3.61,
+        "weight": 2.57,
+        "headToHead": 6.9,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 6,
+        "wins": 2,
+        "places": 3,
+        "winPct": 33,
+        "record": "2-6"
+      },
+      "jockeyRec": {
+        "starts": 178,
+        "wins": 36,
+        "places": 96,
+        "winPct": 20,
+        "placePct": 54,
+        "record": "36-178"
+      },
+      "trainerRec": {
+        "starts": 9,
+        "wins": 3,
+        "places": 4,
+        "winPct": 33,
+        "record": "3-9"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: 20%-strike jockey booked; stable in form (33%).",
+        "Against it: well beaten lately; patchy recent form.",
+        "Jockey R Fourie in form (20% strike).",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "jockey",
+        "trainer"
+      ],
+      "_concerns": [
+        "recencyMargin",
+        "form"
+      ],
+      "_strReasons": [
+        "20%-strike jockey booked",
+        "stable in form (33%)"
+      ],
+      "_conReasons": [
+        "well beaten lately",
+        "patchy recent form"
+      ],
+      "rank": 8,
+      "pWin": 0.0649,
+      "pPlace": 0.2213,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Endeared",
+      "key": "ENDEARED",
+      "draw": 1,
+      "rating": null,
+      "jockey": "Kyle Strydom",
+      "trainer": "Jacques Strydom",
+      "weight": 62.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 43,
+      "factors": {
+        "form": 0.2,
+        "rating": 0.5,
+        "distance": 0.48,
+        "going": 0.48,
+        "draw": 1,
+        "jockey": 0.522,
+        "trainer": 0.391,
+        "weight": 0,
+        "headToHead": 0.412,
+        "recencyMargin": 0.55
+      },
+      "contrib": {
+        "form": 3.6,
+        "rating": 8,
+        "distance": 4.8,
+        "going": 3.84,
+        "draw": 6,
+        "jockey": 1.57,
+        "trainer": 1.95,
+        "weight": 0,
+        "headToHead": 4.94,
+        "recencyMargin": 6.6
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "1-3",
+        "wins": 1,
+        "losses": 3,
+        "meetings": 4,
+        "smallSample": true,
+        "beats": [
+          "Northern Kitten"
+        ],
+        "losesTo": [
+          "Blood Of Eden",
+          "Potenza",
+          "Alex Miller"
+        ]
+      },
+      "recentForm": [
+        "9th of 11 last start."
+      ],
+      "combo": {
+        "starts": 2,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-2"
+      },
+      "jockeyRec": {
+        "starts": 17,
+        "wins": 2,
+        "places": 4,
+        "winPct": 12,
+        "placePct": 24,
+        "record": "2-17"
+      },
+      "trainerRec": {
+        "starts": 12,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-12"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Handicap",
+        "to": "Handicap",
+        "direction": "same"
+      },
+      "reasoning": [
+        "9th of 11 last start.",
+        "Why it can win: drawn 1 — a handy low draw.",
+        "Against it: stable out of form; top-weight (62.5kg).",
+        "Has beaten Northern Kitten before (H2H 1-3 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "draw"
+      ],
+      "_concerns": [
+        "trainer",
+        "weight"
+      ],
+      "_strReasons": [
+        "drawn 1 — a handy low draw"
+      ],
+      "_conReasons": [
+        "stable out of form",
+        "top-weight (62.5kg)"
+      ],
+      "rank": 9,
+      "pWin": 0.0457,
+      "pPlace": 0.1595,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Northern Kitten",
+      "key": "NORTHERN KITTEN",
+      "draw": 12,
+      "rating": null,
+      "jockey": "C Maujean",
+      "trainer": "Emmanuel Kaknis",
+      "weight": 54,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 29.7,
+      "factors": {
+        "form": 0.1,
+        "rating": 0.5,
+        "distance": 0.415,
+        "going": 0.415,
+        "draw": 0.45,
+        "jockey": 0.371,
+        "trainer": 0.522,
+        "weight": 0.81,
+        "headToHead": 0,
+        "recencyMargin": 0
+      },
+      "contrib": {
+        "form": 1.8,
+        "rating": 8,
+        "distance": 4.15,
+        "going": 3.32,
+        "draw": 2.7,
+        "jockey": 1.11,
+        "trainer": 2.61,
+        "weight": 4.86,
+        "headToHead": 0,
+        "recencyMargin": 0
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "0-4",
+        "wins": 0,
+        "losses": 4,
+        "meetings": 4,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "Endeared",
+          "Blood Of Eden",
+          "Potenza",
+          "Alex Miller"
+        ]
+      },
+      "recentForm": [
+        "10th of 11 last start."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 18,
+        "wins": 0,
+        "places": 4,
+        "winPct": 0,
+        "placePct": 22,
+        "record": "0-18"
+      },
+      "trainerRec": {
+        "starts": 8,
+        "wins": 1,
+        "places": 2,
+        "winPct": 13,
+        "record": "1-8"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Handicap",
+        "to": "Handicap",
+        "direction": "same"
+      },
+      "reasoning": [
+        "10th of 11 last start.",
+        "Why it can win: carries 54kg.",
+        "Against it: patchy recent form; unproven at this trip.",
+        "Beaten by Endeared, Blood Of Eden, Potenza, Alex Miller in the past (H2H 0-4 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "weight"
+      ],
+      "_concerns": [
+        "form",
+        "distance"
+      ],
+      "_strReasons": [
+        "carries 54kg"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "unproven at this trip"
+      ],
+      "rank": 10,
+      "pWin": 0.022,
+      "pPlace": 0.079,
+      "pMarket": null,
+      "edge": null
+    }
+  ],
+  "comparison": [
+    {
+      "no": null,
+      "name": "Alex Miller",
+      "rank": 1,
+      "score": 77.4,
+      "rating": null,
+      "draw": 6,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Blaine Marx-jacobson",
+      "trainer": "Cliffie Miller",
+      "lastFive": "2",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.9,
+        "rating": 0.5,
+        "distance": 0.935,
+        "going": 0.935,
+        "draw": 0.75,
+        "jockey": 0.49,
+        "trainer": 0.411,
+        "weight": 0.238,
+        "headToHead": 1,
+        "recencyMargin": 0.983
+      }
+    },
+    {
+      "no": null,
+      "name": "Potenza",
+      "rank": 2,
+      "score": 63.8,
+      "rating": null,
+      "draw": 11,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Callan Murray",
+      "trainer": "Dean Smith",
+      "lastFive": "5",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.6,
+        "rating": 0.5,
+        "distance": 0.74,
+        "going": 0.74,
+        "draw": 0.5,
+        "jockey": 0.55,
+        "trainer": 0.573,
+        "weight": 0.238,
+        "headToHead": 0.815,
+        "recencyMargin": 0.867
+      }
+    },
+    {
+      "no": null,
+      "name": "Blood Of Eden",
+      "rank": 3,
+      "score": 62.9,
+      "rating": null,
+      "draw": 4,
+      "weight": 56,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Charles Ndlovu",
+      "trainer": "Alan Greeff",
+      "lastFive": "6",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.5,
+        "rating": 0.5,
+        "distance": 0.675,
+        "going": 0.675,
+        "draw": 0.85,
+        "jockey": 0.467,
+        "trainer": 0.721,
+        "weight": 0.619,
+        "headToHead": 0.648,
+        "recencyMargin": 0.804
+      }
+    },
+    {
+      "no": null,
+      "name": "Chroniclesofnania",
+      "rank": 4,
+      "score": 52.8,
+      "rating": null,
+      "draw": 8,
+      "weight": 52,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Malesela Katjedi",
+      "trainer": "T Laing",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.65,
+        "jockey": 0.429,
+        "trainer": 0.729,
+        "weight": 1,
+        "headToHead": 0.575,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Bosnay",
+      "rank": 5,
+      "score": 51.4,
+      "rating": null,
+      "draw": 3,
+      "weight": 56.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Jason Gates",
+      "trainer": "Emmanuel Kaknis",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.9,
+        "jockey": 0.657,
+        "trainer": 0.522,
+        "weight": 0.571,
+        "headToHead": 0.575,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Fonte",
+      "rank": 6,
+      "score": 51.3,
+      "rating": null,
+      "draw": 2,
+      "weight": 56,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "M Yeni",
+      "trainer": "Juan Nel",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.95,
+        "jockey": 0.533,
+        "trainer": 0.467,
+        "weight": 0.619,
+        "headToHead": 0.575,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Dee Dee's Delight",
+      "rank": 7,
+      "score": 49.7,
+      "rating": null,
+      "draw": 9,
+      "weight": 55.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Stallone Naidoo",
+      "trainer": "Dean Smith",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.6,
+        "jockey": 0.443,
+        "trainer": 0.573,
+        "weight": 0.667,
+        "headToHead": 0.575,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Rock Me Mama",
+      "rank": 8,
+      "score": 49.4,
+      "rating": null,
+      "draw": 10,
+      "weight": 58,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "R Fourie",
+      "trainer": "Alan Greeff",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.55,
+        "jockey": 0.694,
+        "trainer": 0.721,
+        "weight": 0.429,
+        "headToHead": 0.575,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Endeared",
+      "rank": 9,
+      "score": 43,
+      "rating": null,
+      "draw": 1,
+      "weight": 62.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Kyle Strydom",
+      "trainer": "Jacques Strydom",
+      "lastFive": "9",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.2,
+        "rating": 0.5,
+        "distance": 0.48,
+        "going": 0.48,
+        "draw": 1,
+        "jockey": 0.522,
+        "trainer": 0.391,
+        "weight": 0,
+        "headToHead": 0.412,
+        "recencyMargin": 0.55
+      }
+    },
+    {
+      "no": null,
+      "name": "Northern Kitten",
+      "rank": 10,
+      "score": 29.7,
+      "rating": null,
+      "draw": 12,
+      "weight": 54,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "C Maujean",
+      "trainer": "Emmanuel Kaknis",
+      "lastFive": "10",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.1,
+        "rating": 0.5,
+        "distance": 0.415,
+        "going": 0.415,
+        "draw": 0.45,
+        "jockey": 0.371,
+        "trainer": 0.522,
+        "weight": 0.81,
+        "headToHead": 0,
+        "recencyMargin": 0
+      }
+    }
+  ],
+  "headToHead": [
+    {
+      "name": "Alex Miller",
+      "key": "ALEX MILLER",
+      "points": 5.624,
+      "wins": 4,
+      "losses": 0,
+      "meetings": 4,
+      "beats": [
+        "Endeared",
+        "Blood Of Eden",
+        "Potenza",
+        "Northern Kitten"
+      ],
+      "losesTo": [],
+      "record": "4-0",
+      "smallSample": true
+    },
+    {
+      "name": "Potenza",
+      "key": "POTENZA",
+      "points": 3.173,
+      "wins": 3,
+      "losses": 1,
+      "meetings": 4,
+      "beats": [
+        "Endeared",
+        "Blood Of Eden",
+        "Northern Kitten"
+      ],
+      "losesTo": [
+        "Alex Miller"
+      ],
+      "record": "3-1",
+      "smallSample": true
+    },
+    {
+      "name": "Blood Of Eden",
+      "key": "BLOOD OF EDEN",
+      "points": 0.972,
+      "wins": 2,
+      "losses": 2,
+      "meetings": 4,
+      "beats": [
+        "Endeared",
+        "Northern Kitten"
+      ],
+      "losesTo": [
+        "Potenza",
+        "Alex Miller"
+      ],
+      "record": "2-2",
+      "smallSample": true
+    },
+    {
+      "name": "Chroniclesofnania",
+      "key": "CHRONICLESOFNANIA",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Rock Me Mama",
+      "key": "ROCK ME MAMA",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Bosnay",
+      "key": "BOSNAY",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Fonte",
+      "key": "FONTE",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Dee Dee's Delight",
+      "key": "DEE DEES DELIGHT",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Endeared",
+      "key": "ENDEARED",
+      "points": -2.159,
+      "wins": 1,
+      "losses": 3,
+      "meetings": 4,
+      "beats": [
+        "Northern Kitten"
+      ],
+      "losesTo": [
+        "Blood Of Eden",
+        "Potenza",
+        "Alex Miller"
+      ],
+      "record": "1-3",
+      "smallSample": true
+    },
+    {
+      "name": "Northern Kitten",
+      "key": "NORTHERN KITTEN",
+      "points": -7.61,
+      "wins": 0,
+      "losses": 4,
+      "meetings": 4,
+      "beats": [],
+      "losesTo": [
+        "Endeared",
+        "Blood Of Eden",
+        "Potenza",
+        "Alex Miller"
+      ],
+      "record": "0-4",
+      "smallSample": true
+    }
+  ],
+  "strongest": "Alex Miller",
+  "places": 3,
+  "probTemp": 18.26
+}

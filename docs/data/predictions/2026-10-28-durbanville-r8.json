@@ -1,0 +1,1473 @@
+{
+  "id": "2026-10-28-durbanville-r8",
+  "date": "2026-10-28",
+  "track": "Durbanville",
+  "race": 8,
+  "time": "17:15",
+  "distance": 1600,
+  "going": "Good",
+  "surface": null,
+  "classLabel": "Maiden",
+  "source": "sportinglife",
+  "generated": "2026-11-28T09:02:53.769Z",
+  "settled": false,
+  "marketPriced": false,
+  "backfilled": true,
+  "ranked": [
+    {
+      "name": "Supposeyou'veheard",
+      "key": "SUPPOSEYOUVEHEARD",
+      "draw": 7,
+      "rating": 73,
+      "jockey": "K De Melo",
+      "trainer": "Greg Ennion",
+      "weight": 61,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 61.6,
+      "factors": {
+        "form": 0.607,
+        "rating": 1,
+        "distance": 0.4,
+        "going": 0.838,
+        "draw": 0.7,
+        "jockey": 0.697,
+        "trainer": 0.44,
+        "weight": 0.053,
+        "headToHead": 0.5,
+        "recencyMargin": 0.561
+      },
+      "contrib": {
+        "form": 10.93,
+        "rating": 16,
+        "distance": 4,
+        "going": 6.7,
+        "draw": 4.2,
+        "jockey": 2.09,
+        "trainer": 2.2,
+        "weight": 0.32,
+        "headToHead": 6,
+        "recencyMargin": 6.73
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "4th of 13 last start."
+      ],
+      "combo": {
+        "starts": 7,
+        "wins": 1,
+        "places": 3,
+        "winPct": 14,
+        "record": "1-7"
+      },
+      "jockeyRec": {
+        "starts": 131,
+        "wins": 27,
+        "places": 60,
+        "winPct": 21,
+        "placePct": 46,
+        "record": "27-131"
+      },
+      "trainerRec": {
+        "starts": 133,
+        "wins": 9,
+        "places": 37,
+        "winPct": 7,
+        "record": "9-133"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "4th of 13 last start.",
+        "Why it can win: top-rated in the field (MR 73); acts on the going; strong recent form.",
+        "Against it: unproven at this trip; stable out of form.",
+        "Moving in class: Maiden Plate → Maiden since last run.",
+        "Jockey K De Melo in form (21% strike)."
+      ],
+      "_strengths": [
+        "rating",
+        "going",
+        "form"
+      ],
+      "_concerns": [
+        "distance",
+        "trainer"
+      ],
+      "_strReasons": [
+        "top-rated in the field (MR 73)",
+        "acts on the going",
+        "strong recent form"
+      ],
+      "_conReasons": [
+        "unproven at this trip",
+        "stable out of form"
+      ],
+      "rank": 1,
+      "pWin": 0.1936,
+      "pPlace": 0.5194,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Peace Sign",
+      "key": "PEACE SIGN",
+      "draw": 8,
+      "rating": null,
+      "jockey": "Chad Little",
+      "trainer": "Glen Kotzen",
+      "weight": 59.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 57.3,
+      "factors": {
+        "form": 0.625,
+        "rating": 0.5,
+        "distance": 0.756,
+        "going": 0.756,
+        "draw": 0.65,
+        "jockey": 0.393,
+        "trainer": 0.441,
+        "weight": 0.211,
+        "headToHead": 0.5,
+        "recencyMargin": 0.629
+      },
+      "contrib": {
+        "form": 11.25,
+        "rating": 8,
+        "distance": 7.56,
+        "going": 6.05,
+        "draw": 3.9,
+        "jockey": 1.18,
+        "trainer": 2.21,
+        "weight": 1.26,
+        "headToHead": 6,
+        "recencyMargin": 7.55
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "4th of 9 last start."
+      ],
+      "combo": {
+        "starts": 46,
+        "wins": 3,
+        "places": 10,
+        "winPct": 7,
+        "record": "3-46"
+      },
+      "jockeyRec": {
+        "starts": 97,
+        "wins": 4,
+        "places": 16,
+        "winPct": 4,
+        "placePct": 16,
+        "record": "4-97"
+      },
+      "trainerRec": {
+        "starts": 89,
+        "wins": 6,
+        "places": 20,
+        "winPct": 7,
+        "record": "6-89"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "4th of 9 last start.",
+        "Why it can win: strong recent form; suited to this distance; hitting the line hard lately.",
+        "Against it: lightly-supported jockey booking; up in class."
+      ],
+      "_strengths": [
+        "form",
+        "distance",
+        "recencyMargin"
+      ],
+      "_concerns": [
+        "jockey",
+        "rating"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "suited to this distance",
+        "hitting the line hard lately"
+      ],
+      "_conReasons": [
+        "lightly-supported jockey booking",
+        "up in class"
+      ],
+      "rank": 2,
+      "pWin": 0.153,
+      "pPlace": 0.4365,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Loreley's Rock",
+      "key": "LORELEYS ROCK",
+      "draw": 6,
+      "rating": null,
+      "jockey": "Varun Jodhee",
+      "trainer": "Glen Kotzen",
+      "weight": 52,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 51,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.75,
+        "jockey": 0.416,
+        "trainer": 0.441,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 4.5,
+        "jockey": 1.25,
+        "trainer": 2.21,
+        "weight": 6,
+        "headToHead": 6,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 59,
+        "wins": 3,
+        "places": 14,
+        "winPct": 5,
+        "placePct": 24,
+        "record": "3-59"
+      },
+      "trainerRec": {
+        "starts": 89,
+        "wins": 6,
+        "places": 20,
+        "winPct": 7,
+        "record": "6-89"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: well-in at the weights (52kg).",
+        "Against it: up in class; lightly-supported jockey booking.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "weight"
+      ],
+      "_concerns": [
+        "rating",
+        "jockey"
+      ],
+      "_strReasons": [
+        "well-in at the weights (52kg)"
+      ],
+      "_conReasons": [
+        "up in class",
+        "lightly-supported jockey booking"
+      ],
+      "rank": 3,
+      "pWin": 0.1084,
+      "pPlace": 0.3291,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Oh So Onederful",
+      "key": "OH SO ONEDERFUL",
+      "draw": 2,
+      "rating": 68,
+      "jockey": "Sifisokuhle Bungane",
+      "trainer": "Vaughan Marshall",
+      "weight": 59.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 49.8,
+      "factors": {
+        "form": 0.297,
+        "rating": 0.545,
+        "distance": 0.67,
+        "going": 0.58,
+        "draw": 0.95,
+        "jockey": 0.468,
+        "trainer": 0.484,
+        "weight": 0.211,
+        "headToHead": 0.5,
+        "recencyMargin": 0.47
+      },
+      "contrib": {
+        "form": 5.35,
+        "rating": 8.73,
+        "distance": 6.7,
+        "going": 4.64,
+        "draw": 5.7,
+        "jockey": 1.4,
+        "trainer": 2.42,
+        "weight": 1.26,
+        "headToHead": 6,
+        "recencyMargin": 5.64
+      },
+      "knownRuns": 6,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "9th of 12 last start."
+      ],
+      "combo": {
+        "starts": 6,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-6"
+      },
+      "jockeyRec": {
+        "starts": 121,
+        "wins": 10,
+        "places": 33,
+        "winPct": 8,
+        "placePct": 27,
+        "record": "10-121"
+      },
+      "trainerRec": {
+        "starts": 186,
+        "wins": 17,
+        "places": 62,
+        "winPct": 9,
+        "record": "17-186"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Maiden",
+        "direction": "down"
+      },
+      "reasoning": [
+        "9th of 12 last start.",
+        "Why it can win: well-rated (MR 68); suited to this distance; drawn 2 — a handy low draw.",
+        "Against it: lightly-supported jockey booking; carries 59.5kg.",
+        "Dropping in class: Stakes → Maiden since last run."
+      ],
+      "_strengths": [
+        "rating",
+        "distance",
+        "draw"
+      ],
+      "_concerns": [
+        "jockey",
+        "weight"
+      ],
+      "_strReasons": [
+        "well-rated (MR 68)",
+        "suited to this distance",
+        "drawn 2 — a handy low draw"
+      ],
+      "_conReasons": [
+        "lightly-supported jockey booking",
+        "carries 59.5kg"
+      ],
+      "rank": 4,
+      "pWin": 0.1015,
+      "pPlace": 0.3109,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "October Rush",
+      "key": "OCTOBER RUSH",
+      "draw": 5,
+      "rating": null,
+      "jockey": "Craig Zackey",
+      "trainer": "Dean Kannemeyer",
+      "weight": 58.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 47.8,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.8,
+        "jockey": 0.601,
+        "trainer": 0.472,
+        "weight": 0.316,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 4.8,
+        "jockey": 1.8,
+        "trainer": 2.36,
+        "weight": 1.89,
+        "headToHead": 6,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 36,
+        "wins": 3,
+        "places": 11,
+        "winPct": 8,
+        "record": "3-36"
+      },
+      "jockeyRec": {
+        "starts": 216,
+        "wins": 33,
+        "places": 91,
+        "winPct": 15,
+        "placePct": 42,
+        "record": "33-216"
+      },
+      "trainerRec": {
+        "starts": 48,
+        "wins": 4,
+        "places": 13,
+        "winPct": 8,
+        "record": "4-48"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Against it: up in class; questions on the going.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [],
+      "_concerns": [
+        "rating",
+        "going"
+      ],
+      "_strReasons": [],
+      "_conReasons": [
+        "up in class",
+        "questions on the going"
+      ],
+      "rank": 5,
+      "pWin": 0.0909,
+      "pPlace": 0.2825,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Master Of Fortune",
+      "key": "MASTER OF FORTUNE",
+      "draw": 9,
+      "rating": null,
+      "jockey": "A Mgudlwa",
+      "trainer": "Candice Bass",
+      "weight": 58.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 47.2,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.6,
+        "jockey": 0.596,
+        "trainer": 0.613,
+        "weight": 0.316,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 3.6,
+        "jockey": 1.79,
+        "trainer": 3.06,
+        "weight": 1.89,
+        "headToHead": 6,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 7,
+        "wins": 2,
+        "places": 2,
+        "winPct": 29,
+        "record": "2-7"
+      },
+      "jockeyRec": {
+        "starts": 17,
+        "wins": 3,
+        "places": 5,
+        "winPct": 18,
+        "placePct": 29,
+        "record": "3-17"
+      },
+      "trainerRec": {
+        "starts": 233,
+        "wins": 37,
+        "places": 90,
+        "winPct": 16,
+        "record": "37-233"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: stable in form (16%).",
+        "Against it: up in class; questions on the going.",
+        "Jockey A Mgudlwa in form (18% strike).",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "trainer"
+      ],
+      "_concerns": [
+        "rating",
+        "going"
+      ],
+      "_strReasons": [
+        "stable in form (16%)"
+      ],
+      "_conReasons": [
+        "up in class",
+        "questions on the going"
+      ],
+      "rank": 6,
+      "pWin": 0.088,
+      "pPlace": 0.2744,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Edictal Citation",
+      "key": "EDICTAL CITATION",
+      "draw": 3,
+      "rating": null,
+      "jockey": "Mickaelle Michel",
+      "trainer": "Greg Ennion",
+      "weight": 55.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 42.9,
+      "factors": {
+        "form": 0.228,
+        "rating": 0.5,
+        "distance": 0.422,
+        "going": 0.422,
+        "draw": 0.9,
+        "jockey": 0.527,
+        "trainer": 0.44,
+        "weight": 0.632,
+        "headToHead": 0.5,
+        "recencyMargin": 0.209
+      },
+      "contrib": {
+        "form": 4.1,
+        "rating": 8,
+        "distance": 4.22,
+        "going": 3.38,
+        "draw": 5.4,
+        "jockey": 1.58,
+        "trainer": 2.2,
+        "weight": 3.79,
+        "headToHead": 6,
+        "recencyMargin": 2.51
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "9th of 10 last start."
+      ],
+      "combo": {
+        "starts": 2,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-2"
+      },
+      "jockeyRec": {
+        "starts": 34,
+        "wins": 4,
+        "places": 9,
+        "winPct": 12,
+        "placePct": 26,
+        "record": "4-34"
+      },
+      "trainerRec": {
+        "starts": 133,
+        "wins": 9,
+        "places": 37,
+        "winPct": 7,
+        "record": "9-133"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "9th of 10 last start.",
+        "Why it can win: drawn 3 — a handy low draw.",
+        "Against it: questions on the going; patchy recent form.",
+        "Moving in class: Maiden Plate → Maiden since last run."
+      ],
+      "_strengths": [
+        "draw"
+      ],
+      "_concerns": [
+        "going",
+        "form"
+      ],
+      "_strReasons": [
+        "drawn 3 — a handy low draw"
+      ],
+      "_conReasons": [
+        "questions on the going",
+        "patchy recent form"
+      ],
+      "rank": 7,
+      "pWin": 0.0695,
+      "pPlace": 0.2218,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Jack The Nipper",
+      "key": "JACK THE NIPPER",
+      "draw": 10,
+      "rating": null,
+      "jockey": "M Yeni",
+      "trainer": "Andries Steyn",
+      "weight": 54.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 42.2,
+      "factors": {
+        "form": 0.244,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.511,
+        "draw": 0.55,
+        "jockey": 0.521,
+        "trainer": 0.393,
+        "weight": 0.737,
+        "headToHead": 0.5,
+        "recencyMargin": 0.236
+      },
+      "contrib": {
+        "form": 4.39,
+        "rating": 8,
+        "distance": 4,
+        "going": 4.09,
+        "draw": 3.3,
+        "jockey": 1.56,
+        "trainer": 1.97,
+        "weight": 4.42,
+        "headToHead": 6,
+        "recencyMargin": 2.83
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "8th of 10 last start."
+      ],
+      "combo": {
+        "starts": 3,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-3"
+      },
+      "jockeyRec": {
+        "starts": 126,
+        "wins": 14,
+        "places": 43,
+        "winPct": 11,
+        "placePct": 34,
+        "record": "14-126"
+      },
+      "trainerRec": {
+        "starts": 33,
+        "wins": 1,
+        "places": 7,
+        "winPct": 3,
+        "record": "1-33"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "8th of 10 last start.",
+        "Why it can win: carries 54.5kg.",
+        "Against it: drawn wide (10); stable out of form.",
+        "Moving in class: Maiden Plate → Maiden since last run."
+      ],
+      "_strengths": [
+        "weight"
+      ],
+      "_concerns": [
+        "draw",
+        "trainer"
+      ],
+      "_strReasons": [
+        "carries 54.5kg"
+      ],
+      "_conReasons": [
+        "drawn wide (10)",
+        "stable out of form"
+      ],
+      "rank": 8,
+      "pWin": 0.0669,
+      "pPlace": 0.2141,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Gimme More Apache",
+      "key": "GIMME MORE APACHE",
+      "draw": 1,
+      "rating": null,
+      "jockey": "R Fourie",
+      "trainer": "Justin Snaith",
+      "weight": 55,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 41.6,
+      "factors": {
+        "form": 0.162,
+        "rating": 0.5,
+        "distance": 0.35,
+        "going": 0.431,
+        "draw": 1,
+        "jockey": 0.698,
+        "trainer": 0.6,
+        "weight": 0.684,
+        "headToHead": 0.5,
+        "recencyMargin": 0.069
+      },
+      "contrib": {
+        "form": 2.92,
+        "rating": 8,
+        "distance": 3.5,
+        "going": 3.45,
+        "draw": 6,
+        "jockey": 2.09,
+        "trainer": 3,
+        "weight": 4.11,
+        "headToHead": 6,
+        "recencyMargin": 0.83
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "8th of 8 last start."
+      ],
+      "combo": {
+        "starts": 41,
+        "wins": 8,
+        "places": 22,
+        "winPct": 20,
+        "record": "8-41"
+      },
+      "jockeyRec": {
+        "starts": 186,
+        "wins": 38,
+        "places": 102,
+        "winPct": 20,
+        "placePct": 55,
+        "record": "38-186"
+      },
+      "trainerRec": {
+        "starts": 330,
+        "wins": 50,
+        "places": 133,
+        "winPct": 15,
+        "record": "50-330"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "8th of 8 last start.",
+        "Why it can win: drawn 1 — a handy low draw; 20%-strike jockey booked; stable in form (15%).",
+        "Against it: patchy recent form; unproven at this trip.",
+        "Jockey R Fourie in form (20% strike)."
+      ],
+      "_strengths": [
+        "draw",
+        "jockey",
+        "trainer"
+      ],
+      "_concerns": [
+        "form",
+        "distance"
+      ],
+      "_strReasons": [
+        "drawn 1 — a handy low draw",
+        "20%-strike jockey booked",
+        "stable in form (15%)"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "unproven at this trip"
+      ],
+      "rank": 9,
+      "pWin": 0.0648,
+      "pPlace": 0.2077,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "The Muffin Man",
+      "key": "THE MUFFIN MAN",
+      "draw": 4,
+      "rating": 62,
+      "jockey": "Kabelo Matsunyane",
+      "trainer": "James Crawford",
+      "weight": 61.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 41.2,
+      "factors": {
+        "form": 0.424,
+        "rating": 0,
+        "distance": 0.431,
+        "going": 0.783,
+        "draw": 0.85,
+        "jockey": 0.627,
+        "trainer": 0.536,
+        "weight": 0,
+        "headToHead": 0.5,
+        "recencyMargin": 0.474
+      },
+      "contrib": {
+        "form": 7.63,
+        "rating": 0,
+        "distance": 4.31,
+        "going": 6.27,
+        "draw": 5.1,
+        "jockey": 1.88,
+        "trainer": 2.68,
+        "weight": 0,
+        "headToHead": 6,
+        "recencyMargin": 5.69
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "8th of 9 last start."
+      ],
+      "combo": {
+        "starts": 4,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-4"
+      },
+      "jockeyRec": {
+        "starts": 45,
+        "wins": 8,
+        "places": 19,
+        "winPct": 18,
+        "placePct": 42,
+        "record": "8-45"
+      },
+      "trainerRec": {
+        "starts": 151,
+        "wins": 18,
+        "places": 59,
+        "winPct": 12,
+        "record": "18-151"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "8th of 9 last start.",
+        "Why it can win: acts on the going; 18%-strike jockey booked; stable in form (12%).",
+        "Against it: lower-rated (MR 62); top-weight (61.5kg).",
+        "Jockey Kabelo Matsunyane in form (18% strike)."
+      ],
+      "_strengths": [
+        "going",
+        "jockey",
+        "trainer"
+      ],
+      "_concerns": [
+        "rating",
+        "weight"
+      ],
+      "_strReasons": [
+        "acts on the going",
+        "18%-strike jockey booked",
+        "stable in form (12%)"
+      ],
+      "_conReasons": [
+        "lower-rated (MR 62)",
+        "top-weight (61.5kg)"
+      ],
+      "rank": 10,
+      "pWin": 0.0634,
+      "pPlace": 0.2036,
+      "pMarket": null,
+      "edge": null
+    }
+  ],
+  "comparison": [
+    {
+      "no": null,
+      "name": "Supposeyou'veheard",
+      "rank": 1,
+      "score": 61.6,
+      "rating": 73,
+      "draw": 7,
+      "weight": 61,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "K De Melo",
+      "trainer": "Greg Ennion",
+      "lastFive": "48",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.607,
+        "rating": 1,
+        "distance": 0.4,
+        "going": 0.838,
+        "draw": 0.7,
+        "jockey": 0.697,
+        "trainer": 0.44,
+        "weight": 0.053,
+        "headToHead": 0.5,
+        "recencyMargin": 0.561
+      }
+    },
+    {
+      "no": null,
+      "name": "Peace Sign",
+      "rank": 2,
+      "score": 57.3,
+      "rating": null,
+      "draw": 8,
+      "weight": 59.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Chad Little",
+      "trainer": "Glen Kotzen",
+      "lastFive": "4",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.625,
+        "rating": 0.5,
+        "distance": 0.756,
+        "going": 0.756,
+        "draw": 0.65,
+        "jockey": 0.393,
+        "trainer": 0.441,
+        "weight": 0.211,
+        "headToHead": 0.5,
+        "recencyMargin": 0.629
+      }
+    },
+    {
+      "no": null,
+      "name": "Loreley's Rock",
+      "rank": 3,
+      "score": 51,
+      "rating": null,
+      "draw": 6,
+      "weight": 52,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Varun Jodhee",
+      "trainer": "Glen Kotzen",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.75,
+        "jockey": 0.416,
+        "trainer": 0.441,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Oh So Onederful",
+      "rank": 4,
+      "score": 49.8,
+      "rating": 68,
+      "draw": 2,
+      "weight": 59.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Sifisokuhle Bungane",
+      "trainer": "Vaughan Marshall",
+      "lastFive": "991152",
+      "runsKnown": 6,
+      "factors": {
+        "form": 0.297,
+        "rating": 0.545,
+        "distance": 0.67,
+        "going": 0.58,
+        "draw": 0.95,
+        "jockey": 0.468,
+        "trainer": 0.484,
+        "weight": 0.211,
+        "headToHead": 0.5,
+        "recencyMargin": 0.47
+      }
+    },
+    {
+      "no": null,
+      "name": "October Rush",
+      "rank": 5,
+      "score": 47.8,
+      "rating": null,
+      "draw": 5,
+      "weight": 58.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Craig Zackey",
+      "trainer": "Dean Kannemeyer",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.8,
+        "jockey": 0.601,
+        "trainer": 0.472,
+        "weight": 0.316,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Master Of Fortune",
+      "rank": 6,
+      "score": 47.2,
+      "rating": null,
+      "draw": 9,
+      "weight": 58.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "A Mgudlwa",
+      "trainer": "Candice Bass",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.6,
+        "jockey": 0.596,
+        "trainer": 0.613,
+        "weight": 0.316,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Edictal Citation",
+      "rank": 7,
+      "score": 42.9,
+      "rating": null,
+      "draw": 3,
+      "weight": 55.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Mickaelle Michel",
+      "trainer": "Greg Ennion",
+      "lastFive": "996",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.228,
+        "rating": 0.5,
+        "distance": 0.422,
+        "going": 0.422,
+        "draw": 0.9,
+        "jockey": 0.527,
+        "trainer": 0.44,
+        "weight": 0.632,
+        "headToHead": 0.5,
+        "recencyMargin": 0.209
+      }
+    },
+    {
+      "no": null,
+      "name": "Jack The Nipper",
+      "rank": 8,
+      "score": 42.2,
+      "rating": null,
+      "draw": 10,
+      "weight": 54.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "M Yeni",
+      "trainer": "Andries Steyn",
+      "lastFive": "89",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.244,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.511,
+        "draw": 0.55,
+        "jockey": 0.521,
+        "trainer": 0.393,
+        "weight": 0.737,
+        "headToHead": 0.5,
+        "recencyMargin": 0.236
+      }
+    },
+    {
+      "no": null,
+      "name": "Gimme More Apache",
+      "rank": 9,
+      "score": 41.6,
+      "rating": null,
+      "draw": 1,
+      "weight": 55,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "R Fourie",
+      "trainer": "Justin Snaith",
+      "lastFive": "688",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.162,
+        "rating": 0.5,
+        "distance": 0.35,
+        "going": 0.431,
+        "draw": 1,
+        "jockey": 0.698,
+        "trainer": 0.6,
+        "weight": 0.684,
+        "headToHead": 0.5,
+        "recencyMargin": 0.069
+      }
+    },
+    {
+      "no": null,
+      "name": "The Muffin Man",
+      "rank": 10,
+      "score": 41.2,
+      "rating": 62,
+      "draw": 4,
+      "weight": 61.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Kabelo Matsunyane",
+      "trainer": "James Crawford",
+      "lastFive": "8468",
+      "runsKnown": 4,
+      "factors": {
+        "form": 0.424,
+        "rating": 0,
+        "distance": 0.431,
+        "going": 0.783,
+        "draw": 0.85,
+        "jockey": 0.627,
+        "trainer": 0.536,
+        "weight": 0,
+        "headToHead": 0.5,
+        "recencyMargin": 0.474
+      }
+    }
+  ],
+  "headToHead": [
+    {
+      "name": "October Rush",
+      "key": "OCTOBER RUSH",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Gimme More Apache",
+      "key": "GIMME MORE APACHE",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Oh So Onederful",
+      "key": "OH SO ONEDERFUL",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Edictal Citation",
+      "key": "EDICTAL CITATION",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Master Of Fortune",
+      "key": "MASTER OF FORTUNE",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Supposeyou'veheard",
+      "key": "SUPPOSEYOUVEHEARD",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Peace Sign",
+      "key": "PEACE SIGN",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "The Muffin Man",
+      "key": "THE MUFFIN MAN",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Jack The Nipper",
+      "key": "JACK THE NIPPER",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Loreley's Rock",
+      "key": "LORELEYS ROCK",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    }
+  ],
+  "strongest": "October Rush",
+  "places": 3,
+  "probTemp": 18.26
+}

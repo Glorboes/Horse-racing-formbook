@@ -1,0 +1,666 @@
+{
+  "id": "2026-09-30-fairview-r1",
+  "date": "2026-09-30",
+  "track": "Fairview",
+  "race": 1,
+  "time": "11:55",
+  "distance": 1600,
+  "going": "Standard",
+  "surface": null,
+  "classLabel": "Maiden Plate",
+  "source": "sportinglife",
+  "generated": "2026-11-28T09:01:47.166Z",
+  "settled": false,
+  "marketPriced": false,
+  "backfilled": true,
+  "ranked": [
+    {
+      "name": "Seattle Glow",
+      "key": "SEATTLE GLOW",
+      "draw": 2,
+      "rating": null,
+      "jockey": "R Fourie",
+      "trainer": "Alan Greeff",
+      "weight": 57,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 52.5,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.9,
+        "jockey": 0.534,
+        "trainer": 0.482,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 5.4,
+        "jockey": 1.6,
+        "trainer": 2.41,
+        "weight": 6,
+        "headToHead": 6,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-1"
+      },
+      "jockeyRec": {
+        "starts": 173,
+        "wins": 34,
+        "places": 93,
+        "winPct": 20,
+        "placePct": 54,
+        "record": "34-173"
+      },
+      "trainerRec": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-1"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: 20%-strike jockey booked; drawn 2 — a handy low draw; well-in at the weights (57kg).",
+        "Against it: patchy recent form; well beaten lately.",
+        "Jockey R Fourie in form (20% strike).",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "jockey",
+        "draw",
+        "weight"
+      ],
+      "_concerns": [
+        "form",
+        "recencyMargin"
+      ],
+      "_strReasons": [
+        "20%-strike jockey booked",
+        "drawn 2 — a handy low draw",
+        "well-in at the weights (57kg)"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "well beaten lately"
+      ],
+      "rank": 1,
+      "pWin": 0.2763,
+      "pPlace": 0.5263,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Weekend In Aspen",
+      "key": "WEEKEND IN ASPEN",
+      "draw": 4,
+      "rating": null,
+      "jockey": "Craig Zackey",
+      "trainer": "Dean Smith",
+      "weight": 57,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 51.2,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.7,
+        "jockey": 0.492,
+        "trainer": 0.5,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 4.2,
+        "jockey": 1.48,
+        "trainer": 2.5,
+        "weight": 6,
+        "headToHead": 6,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 200,
+        "wins": 32,
+        "places": 85,
+        "winPct": 16,
+        "placePct": 43,
+        "record": "32-200"
+      },
+      "trainerRec": null,
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: well-in at the weights (57kg).",
+        "Against it: patchy recent form; well beaten lately.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "weight"
+      ],
+      "_concerns": [
+        "form",
+        "recencyMargin"
+      ],
+      "_strReasons": [
+        "well-in at the weights (57kg)"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "well beaten lately"
+      ],
+      "rank": 2,
+      "pWin": 0.2574,
+      "pPlace": 0.4992,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Highway Code",
+      "key": "HIGHWAY CODE",
+      "draw": 3,
+      "rating": null,
+      "jockey": "M Yeni",
+      "trainer": "Kelly Mitchley",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 45.2,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.8,
+        "jockey": 0.439,
+        "trainer": 0.454,
+        "weight": 0,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 4.8,
+        "jockey": 1.32,
+        "trainer": 2.27,
+        "weight": 0,
+        "headToHead": 6,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 108,
+        "wins": 12,
+        "places": 35,
+        "winPct": 11,
+        "placePct": 32,
+        "record": "12-108"
+      },
+      "trainerRec": {
+        "starts": 3,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-3"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Against it: top-weight (60kg); patchy recent form.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [],
+      "_concerns": [
+        "weight",
+        "form"
+      ],
+      "_strReasons": [],
+      "_conReasons": [
+        "top-weight (60kg)",
+        "patchy recent form"
+      ],
+      "rank": 3,
+      "pWin": 0.1853,
+      "pPlace": 0.3815,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Digital Warfare",
+      "key": "DIGITAL WARFARE",
+      "draw": 5,
+      "rating": null,
+      "jockey": "C Maujean",
+      "trainer": "Sharon Kotzen",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 44.1,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.6,
+        "jockey": 0.4,
+        "trainer": 0.5,
+        "weight": 0,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 3.6,
+        "jockey": 1.2,
+        "trainer": 2.5,
+        "weight": 0,
+        "headToHead": 6,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 10,
+        "wins": 0,
+        "places": 2,
+        "winPct": 0,
+        "placePct": 20,
+        "record": "0-10"
+      },
+      "trainerRec": null,
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Against it: lightly-supported jockey booking; top-weight (60kg).",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [],
+      "_concerns": [
+        "jockey",
+        "weight"
+      ],
+      "_strReasons": [],
+      "_conReasons": [
+        "lightly-supported jockey booking",
+        "top-weight (60kg)"
+      ],
+      "rank": 4,
+      "pWin": 0.1744,
+      "pPlace": 0.362,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Gimmeagamble",
+      "key": "GIMMEAGAMBLE",
+      "draw": 1,
+      "rating": null,
+      "jockey": "Stallone Naidoo",
+      "trainer": "Kelly Mitchley",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 35.1,
+      "factors": {
+        "form": 0.095,
+        "rating": 0.5,
+        "distance": 0.458,
+        "going": 0.45,
+        "draw": 1,
+        "jockey": 0.5,
+        "trainer": 0.454,
+        "weight": 0,
+        "headToHead": 0.5,
+        "recencyMargin": 0
+      },
+      "contrib": {
+        "form": 1.7,
+        "rating": 8,
+        "distance": 4.58,
+        "going": 3.6,
+        "draw": 6,
+        "jockey": 1.5,
+        "trainer": 2.27,
+        "weight": 0,
+        "headToHead": 6,
+        "recencyMargin": 0
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "6th of 7 last start."
+      ],
+      "combo": null,
+      "jockeyRec": null,
+      "trainerRec": {
+        "starts": 3,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-3"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "6th of 7 last start.",
+        "Why it can win: drawn 1 — a handy low draw; good jockey booking.",
+        "Against it: patchy recent form; top-weight (60kg)."
+      ],
+      "_strengths": [
+        "draw",
+        "jockey"
+      ],
+      "_concerns": [
+        "form",
+        "weight"
+      ],
+      "_strReasons": [
+        "drawn 1 — a handy low draw",
+        "good jockey booking"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "top-weight (60kg)"
+      ],
+      "rank": 5,
+      "pWin": 0.1066,
+      "pPlace": 0.2309,
+      "pMarket": null,
+      "edge": null
+    }
+  ],
+  "comparison": [
+    {
+      "no": null,
+      "name": "Seattle Glow",
+      "rank": 1,
+      "score": 52.5,
+      "rating": null,
+      "draw": 2,
+      "weight": 57,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "R Fourie",
+      "trainer": "Alan Greeff",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.9,
+        "jockey": 0.534,
+        "trainer": 0.482,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Weekend In Aspen",
+      "rank": 2,
+      "score": 51.2,
+      "rating": null,
+      "draw": 4,
+      "weight": 57,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Craig Zackey",
+      "trainer": "Dean Smith",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.7,
+        "jockey": 0.492,
+        "trainer": 0.5,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Highway Code",
+      "rank": 3,
+      "score": 45.2,
+      "rating": null,
+      "draw": 3,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "M Yeni",
+      "trainer": "Kelly Mitchley",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.8,
+        "jockey": 0.439,
+        "trainer": 0.454,
+        "weight": 0,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Digital Warfare",
+      "rank": 4,
+      "score": 44.1,
+      "rating": null,
+      "draw": 5,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "C Maujean",
+      "trainer": "Sharon Kotzen",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.6,
+        "jockey": 0.4,
+        "trainer": 0.5,
+        "weight": 0,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Gimmeagamble",
+      "rank": 5,
+      "score": 35.1,
+      "rating": null,
+      "draw": 1,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Stallone Naidoo",
+      "trainer": "Kelly Mitchley",
+      "lastFive": "876",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.095,
+        "rating": 0.5,
+        "distance": 0.458,
+        "going": 0.45,
+        "draw": 1,
+        "jockey": 0.5,
+        "trainer": 0.454,
+        "weight": 0,
+        "headToHead": 0.5,
+        "recencyMargin": 0
+      }
+    }
+  ],
+  "headToHead": [
+    {
+      "name": "Seattle Glow",
+      "key": "SEATTLE GLOW",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Weekend In Aspen",
+      "key": "WEEKEND IN ASPEN",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Digital Warfare",
+      "key": "DIGITAL WARFARE",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Gimmeagamble",
+      "key": "GIMMEAGAMBLE",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Highway Code",
+      "key": "HIGHWAY CODE",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    }
+  ],
+  "strongest": "Seattle Glow",
+  "places": 2,
+  "probTemp": 18.26
+}

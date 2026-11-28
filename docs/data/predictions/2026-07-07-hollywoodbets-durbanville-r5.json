@@ -79,10 +79,10 @@
       "marketRank": 1,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.2594,
-      "pPlace": 0.6401,
+      "pWin": 0.183,
+      "pPlace": 0.4962,
       "pMarket": 0.2104,
-      "edge": 0.0978
+      "edge": -0.0549
     },
     {
       "name": "MY SUNSHINE",
@@ -158,10 +158,10 @@
       "marketRank": 4,
       "rank": 2,
       "marketDisagree": false,
-      "pWin": 0.1536,
-      "pPlace": 0.4502,
+      "pWin": 0.1261,
+      "pPlace": 0.3715,
       "pMarket": 0.1202,
-      "edge": 0.0667
+      "edge": 0.0117
     },
     {
       "name": "LIFELONG DANCE",
@@ -238,10 +238,10 @@
       "marketRank": 8,
       "rank": 3,
       "marketDisagree": true,
-      "pWin": 0.0848,
-      "pPlace": 0.2736,
+      "pWin": 0.0785,
+      "pPlace": 0.2462,
       "pMarket": 0.0401,
-      "edge": 0.0895
+      "edge": 0.0769
     },
     {
       "name": "EPERNAY",
@@ -311,10 +311,10 @@
       "marketRank": 9,
       "rank": 4,
       "marketDisagree": true,
-      "pWin": 0.0582,
-      "pPlace": 0.1939,
+      "pWin": 0.0669,
+      "pPlace": 0.2127,
       "pMarket": 0.0324,
-      "edge": 0.0516
+      "edge": 0.0691
     },
     {
       "name": "MISTER ED",
@@ -396,10 +396,10 @@
       "marketRank": 10,
       "rank": 5,
       "marketDisagree": true,
-      "pWin": 0.0537,
-      "pPlace": 0.1799,
+      "pWin": 0.0628,
+      "pPlace": 0.2007,
       "pMarket": 0.0248,
-      "edge": 0.0579
+      "edge": 0.0761
     },
     {
       "name": "THE BIG BANG",
@@ -481,10 +481,10 @@
       "marketRank": 3,
       "rank": 6,
       "marketDisagree": true,
-      "pWin": 0.1045,
-      "pPlace": 0.3286,
+      "pWin": 0.1176,
+      "pPlace": 0.3506,
       "pMarket": 0.1403,
-      "edge": -0.0715
+      "edge": -0.0453
     },
     {
       "name": "PURE AS SNOW",
@@ -567,10 +567,10 @@
       "marketRank": 7,
       "rank": 7,
       "marketDisagree": false,
-      "pWin": 0.0605,
-      "pPlace": 0.2012,
+      "pWin": 0.0768,
+      "pPlace": 0.2414,
       "pMarket": 0.0647,
-      "edge": -0.0084
+      "edge": 0.0242
     },
     {
       "name": "MONTESSORI",
@@ -648,10 +648,10 @@
       "marketRank": 6,
       "rank": 8,
       "marketDisagree": false,
-      "pWin": 0.0666,
-      "pPlace": 0.2198,
+      "pWin": 0.0864,
+      "pPlace": 0.2682,
       "pMarket": 0.0935,
-      "edge": -0.0538
+      "edge": -0.0142
     },
     {
       "name": "RACHETTU",
@@ -738,10 +738,10 @@
       "marketRank": 2,
       "rank": 9,
       "marketDisagree": true,
-      "pWin": 0.0968,
-      "pPlace": 0.3075,
+      "pWin": 0.1184,
+      "pPlace": 0.3525,
       "pMarket": 0.1683,
-      "edge": -0.143
+      "edge": -0.1
     },
     {
       "name": "ROYAL CLINTON",
@@ -818,10 +818,10 @@
       "marketRank": 5,
       "rank": 10,
       "marketDisagree": true,
-      "pWin": 0.0618,
-      "pPlace": 0.2052,
+      "pWin": 0.0834,
+      "pPlace": 0.2599,
       "pMarket": 0.1052,
-      "edge": -0.0868
+      "edge": -0.0436
     }
   ],
   "comparison": [
@@ -1229,5 +1229,6 @@
     }
   ],
   "strongest": "MY SUNSHINE",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

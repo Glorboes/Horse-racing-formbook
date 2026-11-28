@@ -86,10 +86,10 @@
       "marketRank": 1,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.2776,
-      "pPlace": 0.6666,
+      "pWin": 0.1869,
+      "pPlace": 0.5057,
       "pMarket": 0.2153,
-      "edge": 0.1246
+      "edge": -0.0568
     },
     {
       "name": "ARKANSAS STATE",
@@ -164,10 +164,10 @@
       "marketRank": 9,
       "rank": 2,
       "marketDisagree": true,
-      "pWin": 0.0897,
-      "pPlace": 0.2889,
+      "pWin": 0.0703,
+      "pPlace": 0.2235,
       "pMarket": 0.016,
-      "edge": 0.1472
+      "edge": 0.1085
     },
     {
       "name": "LADY AMBER",
@@ -237,10 +237,10 @@
       "marketRank": 10,
       "rank": 3,
       "marketDisagree": true,
-      "pWin": 0.0509,
-      "pPlace": 0.172,
+      "pWin": 0.0572,
+      "pPlace": 0.1848,
       "pMarket": 0.0122,
-      "edge": 0.0774
+      "edge": 0.0901
     },
     {
       "name": "ONSSILVERJET",
@@ -317,10 +317,10 @@
       "marketRank": 7,
       "rank": 4,
       "marketDisagree": true,
-      "pWin": 0.0591,
-      "pPlace": 0.1977,
+      "pWin": 0.0663,
+      "pPlace": 0.2118,
       "pMarket": 0.0315,
-      "edge": 0.0552
+      "edge": 0.0697
     },
     {
       "name": "FREQUENT TRAVELLER",
@@ -403,10 +403,10 @@
       "marketRank": 4,
       "rank": 5,
       "marketDisagree": false,
-      "pWin": 0.1061,
-      "pPlace": 0.3346,
+      "pWin": 0.1166,
+      "pPlace": 0.3494,
       "pMarket": 0.1364,
-      "edge": -0.0605
+      "edge": -0.0395
     },
     {
       "name": "QUIET PLACE",
@@ -489,10 +489,10 @@
       "marketRank": 5,
       "rank": 6,
       "marketDisagree": false,
-      "pWin": 0.09,
-      "pPlace": 0.29,
+      "pWin": 0.104,
+      "pPlace": 0.317,
       "pMarket": 0.1169,
-      "edge": -0.0537
+      "edge": -0.0257
     },
     {
       "name": "WHATWILLBEWILLBE",
@@ -578,10 +578,10 @@
       "marketRank": 6,
       "rank": 7,
       "marketDisagree": false,
-      "pWin": 0.0788,
-      "pPlace": 0.2574,
+      "pWin": 0.0948,
+      "pPlace": 0.2923,
       "pMarket": 0.1023,
-      "edge": -0.047
+      "edge": -0.015
     },
     {
       "name": "UNDOUBTED THE BOY",
@@ -659,10 +659,10 @@
       "marketRank": 8,
       "rank": 8,
       "marketDisagree": false,
-      "pWin": 0.037,
-      "pPlace": 0.1271,
+      "pWin": 0.0542,
+      "pPlace": 0.1758,
       "pMarket": 0.0241,
-      "edge": 0.0259
+      "edge": 0.0604
     },
     {
       "name": "SPARKLING SKY",
@@ -741,10 +741,10 @@
       "marketRank": 3,
       "rank": 9,
       "marketDisagree": true,
-      "pWin": 0.1048,
-      "pPlace": 0.3311,
+      "pWin": 0.1229,
+      "pPlace": 0.3651,
       "pMarket": 0.1636,
-      "edge": -0.1176
+      "edge": -0.0815
     },
     {
       "name": "UP IN FLAMES",
@@ -826,10 +826,10 @@
       "marketRank": 2,
       "rank": 10,
       "marketDisagree": true,
-      "pWin": 0.1061,
-      "pPlace": 0.3345,
+      "pWin": 0.1267,
+      "pPlace": 0.3746,
       "pMarket": 0.1818,
-      "edge": -0.1515
+      "edge": -0.1102
     }
   ],
   "comparison": [
@@ -1237,5 +1237,6 @@
     }
   ],
   "strongest": "UP IN FLAMES",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

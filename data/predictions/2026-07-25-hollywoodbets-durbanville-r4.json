@@ -112,10 +112,10 @@
       "marketRank": 1,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.4185,
-      "pPlace": 0.8515,
+      "pWin": 0.2335,
+      "pPlace": 0.6103,
       "pMarket": 0.2142,
-      "edge": 0.4087
+      "edge": 0.0386
     },
     {
       "name": "SPARKLING SKY",
@@ -209,10 +209,10 @@
       "marketRank": 4,
       "rank": 2,
       "marketDisagree": false,
-      "pWin": 0.1253,
-      "pPlace": 0.4456,
+      "pWin": 0.1372,
+      "pPlace": 0.418,
       "pMarket": 0.1249,
-      "edge": 0.0008
+      "edge": 0.0245
     },
     {
       "name": "WIZARDING WORLD",
@@ -291,10 +291,10 @@
       "marketRank": 6,
       "rank": 3,
       "marketDisagree": true,
-      "pWin": 0.0678,
-      "pPlace": 0.2628,
+      "pWin": 0.0908,
+      "pPlace": 0.2949,
       "pMarket": 0.05,
-      "edge": 0.0357
+      "edge": 0.0818
     },
     {
       "name": "ROYAL CELEB",
@@ -389,10 +389,10 @@
       "marketRank": 7,
       "rank": 4,
       "marketDisagree": true,
-      "pWin": 0.0375,
-      "pPlace": 0.151,
+      "pWin": 0.0682,
+      "pPlace": 0.2277,
       "pMarket": 0.0288,
-      "edge": 0.0174
+      "edge": 0.0787
     },
     {
       "name": "ECHO FOXTROT",
@@ -476,10 +476,10 @@
       "marketRank": 2,
       "rank": 5,
       "marketDisagree": true,
-      "pWin": 0.1287,
-      "pPlace": 0.4551,
+      "pWin": 0.1597,
+      "pPlace": 0.4705,
       "pMarket": 0.2142,
-      "edge": -0.1709
+      "edge": -0.1089
     },
     {
       "name": "O’FELLOW",
@@ -569,10 +569,10 @@
       "marketRank": 5,
       "rank": 6,
       "marketDisagree": false,
-      "pWin": 0.0817,
-      "pPlace": 0.3106,
+      "pWin": 0.1131,
+      "pPlace": 0.3565,
       "pMarket": 0.1249,
-      "edge": -0.0864
+      "edge": -0.0237
     },
     {
       "name": "CONDITIONALLY",
@@ -657,10 +657,10 @@
       "marketRank": 8,
       "rank": 7,
       "marketDisagree": false,
-      "pWin": 0.0297,
-      "pPlace": 0.1204,
+      "pWin": 0.0613,
+      "pPlace": 0.2064,
       "pMarket": 0.0288,
-      "edge": 0.0017
+      "edge": 0.065
     },
     {
       "name": "QUIET PLACE",
@@ -764,10 +764,10 @@
       "marketRank": 3,
       "rank": 8,
       "marketDisagree": true,
-      "pWin": 0.1107,
-      "pPlace": 0.4029,
+      "pWin": 0.1362,
+      "pPlace": 0.4156,
       "pMarket": 0.2142,
-      "edge": -0.207
+      "edge": -0.1559
     }
   ],
   "comparison": [
@@ -1099,5 +1099,6 @@
     }
   ],
   "strongest": "UP IN FLAMES",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

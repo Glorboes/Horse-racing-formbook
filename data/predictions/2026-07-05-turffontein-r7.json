@@ -93,10 +93,10 @@
       "marketRank": 1,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.433,
-      "pPlace": 0.8615,
+      "pWin": 0.2897,
+      "pPlace": 0.6986,
       "pMarket": 0.3597,
-      "edge": 0.1467
+      "edge": -0.1399
     },
     {
       "name": "CHRONICLE KING",
@@ -179,10 +179,10 @@
       "marketRank": 3,
       "rank": 2,
       "marketDisagree": false,
-      "pWin": 0.1452,
-      "pPlace": 0.5034,
+      "pWin": 0.1494,
+      "pPlace": 0.4569,
       "pMarket": 0.1569,
-      "edge": -0.0235
+      "edge": -0.0151
     },
     {
       "name": "SURPRISE PARTY",
@@ -266,10 +266,10 @@
       "marketRank": 7,
       "rank": 3,
       "marketDisagree": true,
-      "pWin": 0.0621,
-      "pPlace": 0.2454,
+      "pWin": 0.0791,
+      "pPlace": 0.267,
       "pMarket": 0.0332,
-      "edge": 0.0578
+      "edge": 0.0918
     },
     {
       "name": "WORLD OF ROYALTY",
@@ -353,10 +353,10 @@
       "marketRank": 8,
       "rank": 4,
       "marketDisagree": true,
-      "pWin": 0.0462,
-      "pPlace": 0.1865,
+      "pWin": 0.0648,
+      "pPlace": 0.2228,
       "pMarket": 0.0074,
-      "edge": 0.0777
+      "edge": 0.1149
     },
     {
       "name": "GOT THE FEELING",
@@ -439,10 +439,10 @@
       "marketRank": 5,
       "rank": 5,
       "marketDisagree": false,
-      "pWin": 0.08,
-      "pPlace": 0.3086,
+      "pWin": 0.1037,
+      "pPlace": 0.3389,
       "pMarket": 0.0959,
-      "edge": -0.0318
+      "edge": 0.0155
     },
     {
       "name": "SCARLETT HEART",
@@ -525,10 +525,10 @@
       "marketRank": 6,
       "rank": 6,
       "marketDisagree": false,
-      "pWin": 0.0617,
-      "pPlace": 0.2441,
+      "pWin": 0.0868,
+      "pPlace": 0.2902,
       "pMarket": 0.0664,
-      "edge": -0.0093
+      "edge": 0.0408
     },
     {
       "name": "COPPER EAGLE",
@@ -607,10 +607,10 @@
       "marketRank": 2,
       "rank": 7,
       "marketDisagree": true,
-      "pWin": 0.1089,
-      "pPlace": 0.4022,
+      "pWin": 0.136,
+      "pPlace": 0.4245,
       "pMarket": 0.1726,
-      "edge": -0.1275
+      "edge": -0.0733
     },
     {
       "name": "GOLDEN OPERATOR",
@@ -694,10 +694,10 @@
       "marketRank": 4,
       "rank": 8,
       "marketDisagree": true,
-      "pWin": 0.0628,
-      "pPlace": 0.2481,
+      "pWin": 0.0905,
+      "pPlace": 0.301,
       "pMarket": 0.1079,
-      "edge": -0.0901
+      "edge": -0.0348
     }
   ],
   "comparison": [
@@ -1025,5 +1025,6 @@
     }
   ],
   "strongest": "CHRONICLE KING",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

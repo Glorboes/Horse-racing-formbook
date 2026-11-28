@@ -90,10 +90,10 @@
       "marketRank": 2,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.3907,
-      "pPlace": 0.8601,
+      "pWin": 0.2027,
+      "pPlace": 0.5728,
       "pMarket": 0.1574,
-      "edge": 0.4667
+      "edge": 0.0908
     },
     {
       "name": "LANDMAN",
@@ -186,10 +186,10 @@
       "marketRank": 1,
       "rank": 2,
       "marketDisagree": false,
-      "pWin": 0.3008,
-      "pPlace": 0.7933,
+      "pWin": 0.2986,
+      "pPlace": 0.7125,
       "pMarket": 0.4371,
-      "edge": -0.2726
+      "edge": -0.277
     },
     {
       "name": "DARK FORTUNE",
@@ -268,10 +268,10 @@
       "marketRank": 9,
       "rank": 3,
       "marketDisagree": true,
-      "pWin": 0.0457,
-      "pPlace": 0.2001,
+      "pWin": 0.0685,
+      "pPlace": 0.2368,
       "pMarket": 0.0097,
-      "edge": 0.072
+      "edge": 0.1175
     },
     {
       "name": "WILD STREAK",
@@ -348,10 +348,10 @@
       "marketRank": 7,
       "rank": 4,
       "marketDisagree": true,
-      "pWin": 0.0354,
-      "pPlace": 0.1568,
+      "pWin": 0.0657,
+      "pPlace": 0.2279,
       "pMarket": 0.0303,
-      "edge": 0.0103
+      "edge": 0.0708
     },
     {
       "name": "FOURTH OF JULY",
@@ -434,10 +434,10 @@
       "marketRank": 6,
       "rank": 5,
       "marketDisagree": false,
-      "pWin": 0.0426,
-      "pPlace": 0.187,
+      "pWin": 0.0733,
+      "pPlace": 0.252,
       "pMarket": 0.0525,
-      "edge": -0.0198
+      "edge": 0.0417
     },
     {
       "name": "AUTOCORRECT",
@@ -515,10 +515,10 @@
       "marketRank": 5,
       "rank": 6,
       "marketDisagree": false,
-      "pWin": 0.0443,
-      "pPlace": 0.1943,
+      "pWin": 0.0751,
+      "pPlace": 0.2575,
       "pMarket": 0.0605,
-      "edge": -0.0324
+      "edge": 0.0291
     },
     {
       "name": "MAGIC ROCK",
@@ -594,10 +594,10 @@
       "marketRank": 8,
       "rank": 7,
       "marketDisagree": false,
-      "pWin": 0.0207,
-      "pPlace": 0.093,
+      "pWin": 0.0504,
+      "pPlace": 0.1782,
       "pMarket": 0.0231,
-      "edge": -0.0049
+      "edge": 0.0546
     },
     {
       "name": "SICILY",
@@ -688,10 +688,10 @@
       "marketRank": 4,
       "rank": 8,
       "marketDisagree": true,
-      "pWin": 0.052,
-      "pPlace": 0.2259,
+      "pWin": 0.0755,
+      "pPlace": 0.2589,
       "pMarket": 0.0983,
-      "edge": -0.0928
+      "edge": -0.0457
     },
     {
       "name": "RACHETTU",
@@ -777,10 +777,10 @@
       "marketRank": 3,
       "rank": 9,
       "marketDisagree": true,
-      "pWin": 0.0678,
-      "pPlace": 0.2894,
+      "pWin": 0.0902,
+      "pPlace": 0.3035,
       "pMarket": 0.1311,
-      "edge": -0.1266
+      "edge": -0.0818
     }
   ],
   "comparison": [
@@ -1148,5 +1148,6 @@
     }
   ],
   "strongest": "DARK FORTUNE",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

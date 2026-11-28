@@ -95,10 +95,10 @@
       "marketRank": 3,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.2147,
-      "pPlace": 0.5643,
+      "pWin": 0.1427,
+      "pPlace": 0.4059,
       "pMarket": 0.1328,
-      "edge": 0.1637
+      "edge": 0.0197
     },
     {
       "name": "WORLD OF SECRETS",
@@ -193,10 +193,10 @@
       "marketRank": 6,
       "rank": 2,
       "marketDisagree": true,
-      "pWin": 0.1324,
-      "pPlace": 0.3947,
+      "pWin": 0.1024,
+      "pPlace": 0.3076,
       "pMarket": 0.0725,
-      "edge": 0.1198
+      "edge": 0.0598
     },
     {
       "name": "COUNTRY TIME",
@@ -306,10 +306,10 @@
       "marketRank": 7,
       "rank": 3,
       "marketDisagree": true,
-      "pWin": 0.1218,
-      "pPlace": 0.3685,
+      "pWin": 0.0999,
+      "pPlace": 0.3011,
       "pMarket": 0.0725,
-      "edge": 0.0987
+      "edge": 0.0548
     },
     {
       "name": "PEACE OF MIND",
@@ -420,10 +420,10 @@
       "marketRank": 2,
       "rank": 4,
       "marketDisagree": false,
-      "pWin": 0.1431,
-      "pPlace": 0.4201,
+      "pWin": 0.1374,
+      "pPlace": 0.3938,
       "pMarket": 0.1594,
-      "edge": -0.0326
+      "edge": -0.0441
     },
     {
       "name": "HERITAGE RIDGE",
@@ -535,10 +535,10 @@
       "marketRank": 4,
       "rank": 5,
       "marketDisagree": false,
-      "pWin": 0.0835,
-      "pPlace": 0.2656,
+      "pWin": 0.0966,
+      "pPlace": 0.2926,
       "pMarket": 0.0996,
-      "edge": -0.0323
+      "edge": -0.006
     },
     {
       "name": "BARNEY MCGREW",
@@ -648,10 +648,10 @@
       "marketRank": 5,
       "rank": 6,
       "marketDisagree": false,
-      "pWin": 0.0803,
-      "pPlace": 0.2564,
+      "pWin": 0.0951,
+      "pPlace": 0.2886,
       "pMarket": 0.0996,
-      "edge": -0.0387
+      "edge": -0.009
     },
     {
       "name": "LOVE SHACK",
@@ -756,10 +756,10 @@
       "marketRank": 9,
       "rank": 7,
       "marketDisagree": false,
-      "pWin": 0.031,
-      "pPlace": 0.1047,
+      "pWin": 0.0517,
+      "pPlace": 0.1654,
       "pMarket": 0.0307,
-      "edge": 0.0006
+      "edge": 0.0422
     },
     {
       "name": "LEONISTA",
@@ -847,10 +847,10 @@
       "marketRank": 10,
       "rank": 8,
       "marketDisagree": false,
-      "pWin": 0.024,
-      "pPlace": 0.082,
+      "pWin": 0.0454,
+      "pPlace": 0.1461,
       "pMarket": 0.0307,
-      "edge": -0.0132
+      "edge": 0.0295
     },
     {
       "name": "GRAVITY",
@@ -933,10 +933,10 @@
       "marketRank": 11,
       "rank": 9,
       "marketDisagree": false,
-      "pWin": 0.0235,
-      "pPlace": 0.0801,
+      "pWin": 0.0447,
+      "pPlace": 0.1441,
       "pMarket": 0.0307,
-      "edge": -0.0143
+      "edge": 0.0282
     },
     {
       "name": "DU MAURIER",
@@ -1035,10 +1035,10 @@
       "marketRank": 8,
       "rank": 10,
       "marketDisagree": false,
-      "pWin": 0.044,
-      "pPlace": 0.1467,
+      "pWin": 0.0651,
+      "pPlace": 0.205,
       "pMarket": 0.0725,
-      "edge": -0.0569
+      "edge": -0.0146
     },
     {
       "name": "AXIS POWER",
@@ -1130,10 +1130,10 @@
       "marketRank": 1,
       "rank": 11,
       "marketDisagree": true,
-      "pWin": 0.1019,
-      "pPlace": 0.3168,
+      "pWin": 0.119,
+      "pPlace": 0.3499,
       "pMarket": 0.1992,
-      "edge": -0.1946
+      "edge": -0.1605
     }
   ],
   "comparison": [
@@ -1640,5 +1640,6 @@
     }
   ],
   "strongest": "PEACE OF MIND",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

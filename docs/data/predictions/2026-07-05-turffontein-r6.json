@@ -81,10 +81,10 @@
       "marketRank": 3,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.253,
-      "pPlace": 0.4869,
+      "pWin": 0.2102,
+      "pPlace": 0.412,
       "pMarket": 0.2076,
-      "edge": 0.0908
+      "edge": 0.0051
     },
     {
       "name": "THE EQUATOR",
@@ -158,10 +158,10 @@
       "marketRank": 1,
       "rank": 2,
       "marketDisagree": false,
-      "pWin": 0.2492,
-      "pPlace": 0.4813,
+      "pWin": 0.2205,
+      "pPlace": 0.4284,
       "pMarket": 0.2373,
-      "edge": 0.0239
+      "edge": -0.0337
     },
     {
       "name": "DON’T CRY FOR ME",
@@ -237,10 +237,10 @@
       "marketRank": 2,
       "rank": 3,
       "marketDisagree": false,
-      "pWin": 0.2221,
-      "pPlace": 0.4391,
+      "pWin": 0.2129,
+      "pPlace": 0.4164,
       "pMarket": 0.2373,
-      "edge": -0.0305
+      "edge": -0.0487
     },
     {
       "name": "FIRE ‘N FLAMES",
@@ -304,10 +304,10 @@
       "marketRank": 5,
       "rank": 4,
       "marketDisagree": false,
-      "pWin": 0.119,
-      "pPlace": 0.2531,
+      "pWin": 0.1337,
+      "pPlace": 0.277,
       "pMarket": 0.1038,
-      "edge": 0.0303
+      "edge": 0.0597
     },
     {
       "name": "HAWKBILL",
@@ -390,10 +390,10 @@
       "marketRank": 4,
       "rank": 5,
       "marketDisagree": false,
-      "pWin": 0.1042,
-      "pPlace": 0.2237,
+      "pWin": 0.1353,
+      "pPlace": 0.28,
       "pMarket": 0.1384,
-      "edge": -0.0684
+      "edge": -0.0063
     },
     {
       "name": "WILD INTENT",
@@ -471,10 +471,10 @@
       "marketRank": 6,
       "rank": 6,
       "marketDisagree": false,
-      "pWin": 0.0525,
-      "pPlace": 0.1158,
+      "pWin": 0.0874,
+      "pPlace": 0.1863,
       "pMarket": 0.0755,
-      "edge": -0.0461
+      "edge": 0.0239
     }
   ],
   "comparison": [
@@ -722,5 +722,6 @@
     }
   ],
   "strongest": "THE EQUATOR",
-  "places": 2
+  "places": 2,
+  "probTemp": 18.26
 }

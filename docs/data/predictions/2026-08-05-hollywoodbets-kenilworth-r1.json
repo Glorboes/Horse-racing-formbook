@@ -108,10 +108,10 @@
       "marketRank": 1,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.5945,
-      "pPlace": 0.963,
+      "pWin": 0.3246,
+      "pPlace": 0.7552,
       "pMarket": 0.3022,
-      "edge": 0.5847
+      "edge": 0.0449
     },
     {
       "name": "RUST NEVER SLEEPS",
@@ -213,10 +213,10 @@
       "marketRank": 3,
       "rank": 2,
       "marketDisagree": false,
-      "pWin": 0.0952,
-      "pPlace": 0.4912,
+      "pWin": 0.1379,
+      "pPlace": 0.4475,
       "pMarket": 0.1511,
-      "edge": -0.1118
+      "edge": -0.0264
     },
     {
       "name": "BOLERO",
@@ -306,10 +306,10 @@
       "marketRank": 4,
       "rank": 3,
       "marketDisagree": false,
-      "pWin": 0.0615,
-      "pPlace": 0.3385,
+      "pWin": 0.1034,
+      "pPlace": 0.3529,
       "pMarket": 0.0944,
-      "edge": -0.0658
+      "edge": 0.0179
     },
     {
       "name": "WREATH OF SNOW",
@@ -390,10 +390,10 @@
       "marketRank": 2,
       "rank": 4,
       "marketDisagree": false,
-      "pWin": 0.1586,
-      "pPlace": 0.6822,
+      "pWin": 0.1965,
+      "pPlace": 0.5774,
       "pMarket": 0.3022,
-      "edge": -0.2872
+      "edge": -0.2114
     },
     {
       "name": "CARDINAL KING",
@@ -476,10 +476,10 @@
       "marketRank": 6,
       "rank": 5,
       "marketDisagree": false,
-      "pWin": 0.0174,
-      "pPlace": 0.1024,
+      "pWin": 0.0541,
+      "pPlace": 0.1966,
       "pMarket": 0.0222,
-      "edge": -0.0096
+      "edge": 0.0637
     },
     {
       "name": "WORKINGCLASSHERO",
@@ -567,10 +567,10 @@
       "marketRank": 5,
       "rank": 6,
       "marketDisagree": false,
-      "pWin": 0.0379,
-      "pPlace": 0.2162,
+      "pWin": 0.0698,
+      "pPlace": 0.249,
       "pMarket": 0.0687,
-      "edge": -0.0616
+      "edge": 0.0022
     },
     {
       "name": "WILD STREAK",
@@ -643,10 +643,10 @@
       "marketRank": 7,
       "rank": 7,
       "marketDisagree": false,
-      "pWin": 0.0132,
-      "pPlace": 0.078,
+      "pWin": 0.041,
+      "pPlace": 0.1514,
       "pMarket": 0.0222,
-      "edge": -0.018
+      "edge": 0.0376
     },
     {
       "name": "VISIONARY FLAME",
@@ -726,10 +726,10 @@
       "marketRank": 9,
       "rank": 8,
       "marketDisagree": false,
-      "pWin": 0.0094,
-      "pPlace": 0.0556,
+      "pWin": 0.0367,
+      "pPlace": 0.136,
       "pMarket": 0.0148,
-      "edge": -0.0109
+      "edge": 0.0437
     },
     {
       "name": "IN THE AIR TONIGHT",
@@ -807,10 +807,10 @@
       "marketRank": 8,
       "rank": 9,
       "marketDisagree": false,
-      "pWin": 0.0123,
-      "pPlace": 0.0728,
+      "pWin": 0.0361,
+      "pPlace": 0.1339,
       "pMarket": 0.0222,
-      "edge": -0.0198
+      "edge": 0.0277
     }
   ],
   "comparison": [
@@ -1182,5 +1182,6 @@
     }
   ],
   "strongest": "EL COHETE",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

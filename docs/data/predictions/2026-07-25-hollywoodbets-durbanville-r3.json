@@ -97,10 +97,10 @@
       "marketRank": 5,
       "rank": 1,
       "marketDisagree": true,
-      "pWin": 0.178,
-      "pPlace": 0.5128,
+      "pWin": 0.1217,
+      "pPlace": 0.3712,
       "pMarket": 0.0707,
-      "edge": 0.2146
+      "edge": 0.1021
     },
     {
       "name": "HAVOC",
@@ -200,10 +200,10 @@
       "marketRank": 6,
       "rank": 2,
       "marketDisagree": true,
-      "pWin": 0.141,
-      "pPlace": 0.4299,
+      "pWin": 0.1136,
+      "pPlace": 0.3503,
       "pMarket": 0.0707,
-      "edge": 0.1407
+      "edge": 0.0859
     },
     {
       "name": "THE BIG BANG",
@@ -307,10 +307,10 @@
       "marketRank": 3,
       "rank": 3,
       "marketDisagree": false,
-      "pWin": 0.175,
-      "pPlace": 0.5066,
+      "pWin": 0.1539,
+      "pPlace": 0.4481,
       "pMarket": 0.1555,
-      "edge": 0.039
+      "edge": -0.0032
     },
     {
       "name": "ROYAL INFLUENCER",
@@ -396,10 +396,10 @@
       "marketRank": 1,
       "rank": 4,
       "marketDisagree": true,
-      "pWin": 0.2066,
-      "pPlace": 0.5682,
+      "pWin": 0.2001,
+      "pPlace": 0.5424,
       "pMarket": 0.2592,
-      "edge": -0.1052
+      "edge": -0.1181
     },
     {
       "name": "MADRA RUA",
@@ -476,10 +476,10 @@
       "marketRank": 2,
       "rank": 5,
       "marketDisagree": true,
-      "pWin": 0.1336,
-      "pPlace": 0.4116,
+      "pWin": 0.1523,
+      "pPlace": 0.4445,
       "pMarket": 0.1944,
-      "edge": -0.1216
+      "edge": -0.0841
     },
     {
       "name": "GROOVE MASTER",
@@ -569,10 +569,10 @@
       "marketRank": 7,
       "rank": 6,
       "marketDisagree": false,
-      "pWin": 0.0597,
-      "pPlace": 0.2026,
+      "pWin": 0.0837,
+      "pPlace": 0.2683,
       "pMarket": 0.0707,
-      "edge": -0.0219
+      "edge": 0.026
     },
     {
       "name": "THE MUFFIN MAN",
@@ -657,10 +657,10 @@
       "marketRank": 8,
       "rank": 7,
       "marketDisagree": false,
-      "pWin": 0.0365,
-      "pPlace": 0.1272,
+      "pWin": 0.0627,
+      "pPlace": 0.2061,
       "pMarket": 0.0518,
-      "edge": -0.0306
+      "edge": 0.0217
     },
     {
       "name": "EPERNAY",
@@ -753,10 +753,10 @@
       "marketRank": 9,
       "rank": 8,
       "marketDisagree": false,
-      "pWin": 0.0189,
-      "pPlace": 0.0671,
+      "pWin": 0.0416,
+      "pPlace": 0.14,
       "pMarket": 0.0299,
-      "edge": -0.022
+      "edge": 0.0233
     },
     {
       "name": "MONTESSORI",
@@ -853,10 +853,10 @@
       "marketRank": 4,
       "rank": 9,
       "marketDisagree": true,
-      "pWin": 0.0507,
-      "pPlace": 0.1739,
+      "pWin": 0.0703,
+      "pPlace": 0.2292,
       "pMarket": 0.0972,
-      "edge": -0.0929
+      "edge": -0.0537
     }
   ],
   "comparison": [
@@ -1242,5 +1242,6 @@
     }
   ],
   "strongest": "THE BIG BANG",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

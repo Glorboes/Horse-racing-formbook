@@ -120,10 +120,10 @@
       "marketRank": 2,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.3025,
-      "pPlace": 0.7419,
+      "pWin": 0.1905,
+      "pPlace": 0.5469,
       "pMarket": 0.1637,
-      "edge": 0.2775
+      "edge": 0.0535
     },
     {
       "name": "BABELICIOUS",
@@ -228,10 +228,10 @@
       "marketRank": 7,
       "rank": 2,
       "marketDisagree": true,
-      "pWin": 0.1372,
-      "pPlace": 0.4538,
+      "pWin": 0.1022,
+      "pPlace": 0.3356,
       "pMarket": 0.0241,
-      "edge": 0.2263
+      "edge": 0.1562
     },
     {
       "name": "FOG IN FINLAND",
@@ -314,10 +314,10 @@
       "marketRank": 8,
       "rank": 3,
       "marketDisagree": true,
-      "pWin": 0.0655,
-      "pPlace": 0.239,
+      "pWin": 0.0802,
+      "pPlace": 0.2711,
       "pMarket": 0.0241,
-      "edge": 0.0829
+      "edge": 0.1123
     },
     {
       "name": "BEWARE THE BOMB",
@@ -407,10 +407,10 @@
       "marketRank": 3,
       "rank": 4,
       "marketDisagree": false,
-      "pWin": 0.112,
-      "pPlace": 0.3844,
+      "pWin": 0.1321,
+      "pPlace": 0.4159,
       "pMarket": 0.1365,
-      "edge": -0.0488
+      "edge": -0.0087
     },
     {
       "name": "KAMCHATKA",
@@ -507,10 +507,10 @@
       "marketRank": 6,
       "rank": 5,
       "marketDisagree": false,
-      "pWin": 0.0419,
-      "pPlace": 0.1569,
+      "pWin": 0.0696,
+      "pPlace": 0.2384,
       "pMarket": 0.0315,
-      "edge": 0.0208
+      "edge": 0.0763
     },
     {
       "name": "DOUBLE GRAND SLAM",
@@ -604,10 +604,10 @@
       "marketRank": 1,
       "rank": 6,
       "marketDisagree": true,
-      "pWin": 0.2455,
-      "pPlace": 0.6699,
+      "pWin": 0.2752,
+      "pPlace": 0.6823,
       "pMarket": 0.4548,
-      "edge": -0.4186
+      "edge": -0.3593
     },
     {
       "name": "KEUKENHOF",
@@ -699,10 +699,10 @@
       "marketRank": 4,
       "rank": 7,
       "marketDisagree": true,
-      "pWin": 0.0584,
-      "pPlace": 0.2148,
+      "pWin": 0.0865,
+      "pPlace": 0.29,
       "pMarket": 0.1023,
-      "edge": -0.0879
+      "edge": -0.0317
     },
     {
       "name": "VIVA LA VIDA",
@@ -811,10 +811,10 @@
       "marketRank": 5,
       "rank": 8,
       "marketDisagree": true,
-      "pWin": 0.0369,
-      "pPlace": 0.1392,
+      "pWin": 0.0637,
+      "pPlace": 0.2196,
       "pMarket": 0.063,
-      "edge": -0.0521
+      "edge": 0.0014
     }
   ],
   "comparison": [
@@ -1158,5 +1158,6 @@
     }
   ],
   "strongest": "STORMWATCH",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

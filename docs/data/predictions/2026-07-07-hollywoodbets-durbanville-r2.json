@@ -92,10 +92,10 @@
       "marketRank": 4,
       "rank": 1,
       "marketDisagree": true,
-      "pWin": 0.2001,
-      "pPlace": 0.5726,
+      "pWin": 0.1338,
+      "pPlace": 0.4111,
       "pMarket": 0.1047,
-      "edge": 0.1907
+      "edge": 0.0581
     },
     {
       "name": "VISIONARY FLAME",
@@ -169,10 +169,10 @@
       "marketRank": 3,
       "rank": 2,
       "marketDisagree": false,
-      "pWin": 0.154,
-      "pPlace": 0.476,
+      "pWin": 0.1301,
+      "pPlace": 0.4018,
       "pMarket": 0.1197,
-      "edge": 0.0687
+      "edge": 0.0208
     },
     {
       "name": "MORDECHAI",
@@ -263,10 +263,10 @@
       "marketRank": 1,
       "rank": 3,
       "marketDisagree": false,
-      "pWin": 0.2853,
-      "pPlace": 0.702,
+      "pWin": 0.2749,
+      "pPlace": 0.6703,
       "pMarket": 0.4189,
-      "edge": -0.2672
+      "edge": -0.2881
     },
     {
       "name": "EDICTAL CITATION",
@@ -350,10 +350,10 @@
       "marketRank": 7,
       "rank": 4,
       "marketDisagree": true,
-      "pWin": 0.063,
-      "pPlace": 0.2207,
+      "pWin": 0.0742,
+      "pPlace": 0.2472,
       "pMarket": 0.0399,
-      "edge": 0.0462
+      "edge": 0.0687
     },
     {
       "name": "CALIFORNIA CAT",
@@ -430,10 +430,10 @@
       "marketRank": 2,
       "rank": 5,
       "marketDisagree": true,
-      "pWin": 0.1107,
-      "pPlace": 0.3649,
+      "pWin": 0.1232,
+      "pPlace": 0.3844,
       "pMarket": 0.1396,
-      "edge": -0.0578
+      "edge": -0.0328
     },
     {
       "name": "SCOTLAND YARD",
@@ -516,10 +516,10 @@
       "marketRank": 8,
       "rank": 6,
       "marketDisagree": false,
-      "pWin": 0.0544,
-      "pPlace": 0.1926,
+      "pWin": 0.0684,
+      "pPlace": 0.2293,
       "pMarket": 0.0322,
-      "edge": 0.0444
+      "edge": 0.0723
     },
     {
       "name": "CRACKER",
@@ -597,10 +597,10 @@
       "marketRank": 5,
       "rank": 7,
       "marketDisagree": false,
-      "pWin": 0.0663,
-      "pPlace": 0.2314,
+      "pWin": 0.0825,
+      "pPlace": 0.2719,
       "pMarket": 0.0644,
-      "edge": 0.0037
+      "edge": 0.0361
     },
     {
       "name": "HAVOC",
@@ -678,10 +678,10 @@
       "marketRank": 9,
       "rank": 8,
       "marketDisagree": false,
-      "pWin": 0.0287,
-      "pPlace": 0.1045,
+      "pWin": 0.0518,
+      "pPlace": 0.1773,
       "pMarket": 0.0246,
-      "edge": 0.0081
+      "edge": 0.0544
     },
     {
       "name": "HAPPY WINTER",
@@ -760,10 +760,10 @@
       "marketRank": 6,
       "rank": 9,
       "marketDisagree": true,
-      "pWin": 0.0375,
-      "pPlace": 0.1354,
+      "pWin": 0.0611,
+      "pPlace": 0.2067,
       "pMarket": 0.0559,
-      "edge": -0.0367
+      "edge": 0.0105
     }
   ],
   "comparison": [
@@ -1131,5 +1131,6 @@
     }
   ],
   "strongest": "EDICTAL CITATION",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

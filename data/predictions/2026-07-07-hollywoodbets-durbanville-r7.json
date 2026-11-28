@@ -88,10 +88,10 @@
       "marketRank": 3,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.2351,
-      "pPlace": 0.6181,
+      "pWin": 0.1648,
+      "pPlace": 0.4727,
       "pMarket": 0.1668,
-      "edge": 0.1366
+      "edge": -0.004
     },
     {
       "name": "ONE MAGIC",
@@ -182,10 +182,10 @@
       "marketRank": 1,
       "rank": 2,
       "marketDisagree": false,
-      "pWin": 0.2143,
-      "pPlace": 0.5838,
+      "pWin": 0.2036,
+      "pPlace": 0.5496,
       "pMarket": 0.278,
-      "edge": -0.1273
+      "edge": -0.1487
     },
     {
       "name": "TYPICALLY FRENCH",
@@ -262,10 +262,10 @@
       "marketRank": 8,
       "rank": 3,
       "marketDisagree": true,
-      "pWin": 0.0653,
-      "pPlace": 0.2215,
+      "pWin": 0.0699,
+      "pPlace": 0.2283,
       "pMarket": 0.0245,
-      "edge": 0.0816
+      "edge": 0.0907
     },
     {
       "name": "LOVERS LANE",
@@ -341,10 +341,10 @@
       "marketRank": 5,
       "rank": 4,
       "marketDisagree": false,
-      "pWin": 0.0834,
-      "pPlace": 0.2765,
+      "pWin": 0.0891,
+      "pPlace": 0.2841,
       "pMarket": 0.0641,
-      "edge": 0.0385
+      "edge": 0.0499
     },
     {
       "name": "RUN FOR COVER",
@@ -426,10 +426,10 @@
       "marketRank": 9,
       "rank": 5,
       "marketDisagree": true,
-      "pWin": 0.0562,
-      "pPlace": 0.1926,
+      "pWin": 0.0639,
+      "pPlace": 0.2103,
       "pMarket": 0.0164,
-      "edge": 0.0797
+      "edge": 0.0952
     },
     {
       "name": "AVIGNON",
@@ -511,10 +511,10 @@
       "marketRank": 2,
       "rank": 6,
       "marketDisagree": true,
-      "pWin": 0.1427,
-      "pPlace": 0.436,
+      "pWin": 0.1518,
+      "pPlace": 0.4441,
       "pMarket": 0.1939,
-      "edge": -0.1026
+      "edge": -0.0842
     },
     {
       "name": "OZARK",
@@ -596,10 +596,10 @@
       "marketRank": 4,
       "rank": 7,
       "marketDisagree": true,
-      "pWin": 0.1138,
-      "pPlace": 0.3626,
+      "pWin": 0.1275,
+      "pPlace": 0.3862,
       "pMarket": 0.1516,
-      "edge": -0.0756
+      "edge": -0.0483
     },
     {
       "name": "COMMANDING",
@@ -682,10 +682,10 @@
       "marketRank": 7,
       "rank": 8,
       "marketDisagree": false,
-      "pWin": 0.0546,
-      "pPlace": 0.1876,
+      "pWin": 0.0724,
+      "pPlace": 0.2356,
       "pMarket": 0.0491,
-      "edge": 0.0112
+      "edge": 0.0466
     },
     {
       "name": "OCTOBER FEST",
@@ -764,10 +764,10 @@
       "marketRank": 6,
       "rank": 9,
       "marketDisagree": true,
-      "pWin": 0.0345,
-      "pPlace": 0.1212,
+      "pWin": 0.057,
+      "pPlace": 0.1891,
       "pMarket": 0.0556,
-      "edge": -0.0422
+      "edge": 0.0029
     }
   ],
   "comparison": [
@@ -1135,5 +1135,6 @@
     }
   ],
   "strongest": "RUN FOR COVER",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

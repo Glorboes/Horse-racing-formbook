@@ -112,10 +112,10 @@
       "marketRank": 8,
       "rank": 1,
       "marketDisagree": true,
-      "pWin": 0.1764,
-      "pPlace": 0.4979,
+      "pWin": 0.1094,
+      "pPlace": 0.3312,
       "pMarket": 0.0515,
-      "edge": 0.2499
+      "edge": 0.1158
     },
     {
       "name": "CHASINGTHERAINBOW",
@@ -225,10 +225,10 @@
       "marketRank": 4,
       "rank": 2,
       "marketDisagree": false,
-      "pWin": 0.1936,
-      "pPlace": 0.5317,
+      "pWin": 0.1265,
+      "pPlace": 0.3744,
       "pMarket": 0.0858,
-      "edge": 0.2156
+      "edge": 0.0815
     },
     {
       "name": "OUTLAW KING",
@@ -332,10 +332,10 @@
       "marketRank": 9,
       "rank": 3,
       "marketDisagree": true,
-      "pWin": 0.0767,
-      "pPlace": 0.2488,
+      "pWin": 0.0796,
+      "pPlace": 0.2504,
       "pMarket": 0.0368,
-      "edge": 0.0798
+      "edge": 0.0857
     },
     {
       "name": "JET FORCE",
@@ -434,10 +434,10 @@
       "marketRank": 1,
       "rank": 4,
       "marketDisagree": true,
-      "pWin": 0.1888,
-      "pPlace": 0.5226,
+      "pWin": 0.2027,
+      "pPlace": 0.5354,
       "pMarket": 0.2969,
-      "edge": -0.2161
+      "edge": -0.1884
     },
     {
       "name": "GOLD GIBOSKI",
@@ -529,10 +529,10 @@
       "marketRank": 5,
       "rank": 5,
       "marketDisagree": false,
-      "pWin": 0.0738,
-      "pPlace": 0.2405,
+      "pWin": 0.0926,
+      "pPlace": 0.2866,
       "pMarket": 0.0858,
-      "edge": -0.0239
+      "edge": 0.0137
     },
     {
       "name": "LA PULGA",
@@ -635,10 +635,10 @@
       "marketRank": 7,
       "rank": 6,
       "marketDisagree": false,
-      "pWin": 0.0617,
-      "pPlace": 0.204,
+      "pWin": 0.0824,
+      "pPlace": 0.2584,
       "pMarket": 0.0702,
-      "edge": -0.0169
+      "edge": 0.0245
     },
     {
       "name": "CAFE CULTURE",
@@ -739,10 +739,10 @@
       "marketRank": 6,
       "rank": 7,
       "marketDisagree": false,
-      "pWin": 0.0678,
-      "pPlace": 0.2224,
+      "pWin": 0.0892,
+      "pPlace": 0.2773,
       "pMarket": 0.0858,
-      "edge": -0.036
+      "edge": 0.0068
     },
     {
       "name": "MAGMA FLOW",
@@ -824,10 +824,10 @@
       "marketRank": 10,
       "rank": 8,
       "marketDisagree": false,
-      "pWin": 0.0262,
-      "pPlace": 0.0901,
+      "pWin": 0.0504,
+      "pPlace": 0.1642,
       "pMarket": 0.0227,
-      "edge": 0.007
+      "edge": 0.0554
     },
     {
       "name": "LEGAL COUNSEL",
@@ -926,10 +926,10 @@
       "marketRank": 2,
       "rank": 9,
       "marketDisagree": true,
-      "pWin": 0.0789,
-      "pPlace": 0.2554,
+      "pWin": 0.0964,
+      "pPlace": 0.2969,
       "pMarket": 0.1544,
-      "edge": -0.151
+      "edge": -0.116
     },
     {
       "name": "SUGAR MOUNTAIN",
@@ -1031,10 +1031,10 @@
       "marketRank": 3,
       "rank": 10,
       "marketDisagree": true,
-      "pWin": 0.0561,
-      "pPlace": 0.1865,
+      "pWin": 0.0708,
+      "pPlace": 0.2251,
       "pMarket": 0.1103,
-      "edge": -0.1084
+      "edge": -0.079
     }
   ],
   "comparison": [
@@ -1462,5 +1462,6 @@
     }
   ],
   "strongest": "JET FORCE",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

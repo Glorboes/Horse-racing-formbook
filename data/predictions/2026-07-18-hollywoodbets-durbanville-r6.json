@@ -102,10 +102,10 @@
       "marketRank": 1,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.3087,
-      "pPlace": 0.7139,
+      "pWin": 0.1933,
+      "pPlace": 0.5186,
       "pMarket": 0.2185,
-      "edge": 0.1804
+      "edge": -0.0505
     },
     {
       "name": "WORLDLY",
@@ -182,10 +182,10 @@
       "marketRank": 8,
       "rank": 2,
       "marketDisagree": true,
-      "pWin": 0.0747,
-      "pPlace": 0.2514,
+      "pWin": 0.0785,
+      "pPlace": 0.2477,
       "pMarket": 0.051,
-      "edge": 0.0474
+      "edge": 0.0551
     },
     {
       "name": "LYRICAL GANGSTER",
@@ -266,10 +266,10 @@
       "marketRank": 3,
       "rank": 3,
       "marketDisagree": false,
-      "pWin": 0.1129,
-      "pPlace": 0.3612,
+      "pWin": 0.1168,
+      "pPlace": 0.3506,
       "pMarket": 0.1275,
-      "edge": -0.0291
+      "edge": -0.0214
     },
     {
       "name": "BEHAVE HARRIS",
@@ -359,10 +359,10 @@
       "marketRank": 5,
       "rank": 4,
       "marketDisagree": false,
-      "pWin": 0.0737,
-      "pPlace": 0.2485,
+      "pWin": 0.0839,
+      "pPlace": 0.2628,
       "pMarket": 0.0695,
-      "edge": 0.0084
+      "edge": 0.0287
     },
     {
       "name": "ESCARPMENT",
@@ -453,10 +453,10 @@
       "marketRank": 10,
       "rank": 5,
       "marketDisagree": true,
-      "pWin": 0.0505,
-      "pPlace": 0.1752,
+      "pWin": 0.0625,
+      "pPlace": 0.201,
       "pMarket": 0.0294,
-      "edge": 0.0423
+      "edge": 0.0662
     },
     {
       "name": "SOOTY",
@@ -549,10 +549,10 @@
       "marketRank": 2,
       "rank": 6,
       "marketDisagree": true,
-      "pWin": 0.1406,
-      "pPlace": 0.4319,
+      "pWin": 0.155,
+      "pPlace": 0.4408,
       "pMarket": 0.2185,
-      "edge": -0.1558
+      "edge": -0.127
     },
     {
       "name": "MEET THE KING",
@@ -630,10 +630,10 @@
       "marketRank": 6,
       "rank": 7,
       "marketDisagree": false,
-      "pWin": 0.0627,
-      "pPlace": 0.2141,
+      "pWin": 0.0788,
+      "pPlace": 0.2484,
       "pMarket": 0.0695,
-      "edge": -0.0137
+      "edge": 0.0185
     },
     {
       "name": "FOLLOW YOUR HEART",
@@ -711,10 +711,10 @@
       "marketRank": 9,
       "rank": 8,
       "marketDisagree": false,
-      "pWin": 0.0507,
-      "pPlace": 0.1759,
+      "pWin": 0.0681,
+      "pPlace": 0.2175,
       "pMarket": 0.051,
-      "edge": -0.0005
+      "edge": 0.0342
     },
     {
       "name": "JOU LEKKER DING",
@@ -800,10 +800,10 @@
       "marketRank": 4,
       "rank": 9,
       "marketDisagree": true,
-      "pWin": 0.0706,
-      "pPlace": 0.239,
+      "pWin": 0.089,
+      "pPlace": 0.2772,
       "pMarket": 0.0956,
-      "edge": -0.0499
+      "edge": -0.0132
     },
     {
       "name": "ANOTHER HERO",
@@ -896,10 +896,10 @@
       "marketRank": 7,
       "rank": 10,
       "marketDisagree": true,
-      "pWin": 0.0548,
-      "pPlace": 0.1889,
+      "pWin": 0.0742,
+      "pPlace": 0.2353,
       "pMarket": 0.0695,
-      "edge": -0.0295
+      "edge": 0.0094
     }
   ],
   "comparison": [
@@ -1307,5 +1307,6 @@
     }
   ],
   "strongest": "SOOTY",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

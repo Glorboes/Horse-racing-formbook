@@ -86,10 +86,10 @@
       "marketRank": 3,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.2773,
-      "pPlace": 0.6852,
+      "pWin": 0.1824,
+      "pPlace": 0.5113,
       "pMarket": 0.1698,
-      "edge": 0.2149
+      "edge": 0.0251
     },
     {
       "name": "ABSOLUTELY YES",
@@ -175,10 +175,10 @@
       "marketRank": 6,
       "rank": 2,
       "marketDisagree": true,
-      "pWin": 0.1294,
-      "pPlace": 0.4089,
+      "pWin": 0.1209,
+      "pPlace": 0.3712,
       "pMarket": 0.0943,
-      "edge": 0.0701
+      "edge": 0.0531
     },
     {
       "name": "BEWARE",
@@ -261,10 +261,10 @@
       "marketRank": 2,
       "rank": 3,
       "marketDisagree": false,
-      "pWin": 0.1573,
-      "pPlace": 0.4766,
+      "pWin": 0.1619,
+      "pPlace": 0.4684,
       "pMarket": 0.1887,
-      "edge": -0.0627
+      "edge": -0.0536
     },
     {
       "name": "KING REGENT",
@@ -340,10 +340,10 @@
       "marketRank": 4,
       "rank": 4,
       "marketDisagree": false,
-      "pWin": 0.1206,
-      "pPlace": 0.386,
+      "pWin": 0.1333,
+      "pPlace": 0.4022,
       "pMarket": 0.1415,
-      "edge": -0.0418
+      "edge": -0.0164
     },
     {
       "name": "DREAMLAND",
@@ -420,10 +420,10 @@
       "marketRank": 8,
       "rank": 5,
       "marketDisagree": true,
-      "pWin": 0.0591,
-      "pPlace": 0.2049,
+      "pWin": 0.0737,
+      "pPlace": 0.2405,
       "pMarket": 0.025,
-      "edge": 0.0683
+      "edge": 0.0974
     },
     {
       "name": "THE US OF A",
@@ -507,10 +507,10 @@
       "marketRank": 1,
       "rank": 6,
       "marketDisagree": true,
-      "pWin": 0.1395,
-      "pPlace": 0.4344,
+      "pWin": 0.1573,
+      "pPlace": 0.4583,
       "pMarket": 0.1974,
-      "edge": -0.1158
+      "edge": -0.0803
     },
     {
       "name": "DANCE VARIETY",
@@ -596,10 +596,10 @@
       "marketRank": 5,
       "rank": 7,
       "marketDisagree": false,
-      "pWin": 0.0686,
-      "pPlace": 0.235,
+      "pWin": 0.0957,
+      "pPlace": 0.3039,
       "pMarket": 0.1061,
-      "edge": -0.0751
+      "edge": -0.0209
     },
     {
       "name": "DUMBLEDORE",
@@ -677,10 +677,10 @@
       "marketRank": 7,
       "rank": 8,
       "marketDisagree": false,
-      "pWin": 0.0482,
-      "pPlace": 0.1691,
+      "pWin": 0.075,
+      "pPlace": 0.2443,
       "pMarket": 0.0772,
-      "edge": -0.058
+      "edge": -0.0044
     }
   ],
   "comparison": [
@@ -1008,5 +1008,6 @@
     }
   ],
   "strongest": "ABSOLUTELY YES",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

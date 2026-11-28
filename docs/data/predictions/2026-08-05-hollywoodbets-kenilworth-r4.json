@@ -116,10 +116,10 @@
       "marketRank": 1,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.5132,
-      "pPlace": 0.905,
+      "pWin": 0.2879,
+      "pPlace": 0.6732,
       "pMarket": 0.3704,
-      "edge": 0.2857
+      "edge": -0.1649
     },
     {
       "name": "BE RATIONAL",
@@ -223,10 +223,10 @@
       "marketRank": 8,
       "rank": 2,
       "marketDisagree": true,
-      "pWin": 0.0528,
-      "pPlace": 0.2276,
+      "pWin": 0.067,
+      "pPlace": 0.2198,
       "pMarket": 0.0353,
-      "edge": 0.035
+      "edge": 0.0634
     },
     {
       "name": "WHAT THE FLUFF",
@@ -326,10 +326,10 @@
       "marketRank": 4,
       "rank": 3,
       "marketDisagree": false,
-      "pWin": 0.062,
-      "pPlace": 0.2635,
+      "pWin": 0.0796,
+      "pPlace": 0.2572,
       "pMarket": 0.0673,
-      "edge": -0.0107
+      "edge": 0.0245
     },
     {
       "name": "UNITED WE STAND",
@@ -410,10 +410,10 @@
       "marketRank": 9,
       "rank": 4,
       "marketDisagree": true,
-      "pWin": 0.0356,
-      "pPlace": 0.1571,
+      "pWin": 0.0561,
+      "pPlace": 0.1866,
       "pMarket": 0.0285,
-      "edge": 0.0142
+      "edge": 0.0552
     },
     {
       "name": "LIMERANCE",
@@ -514,10 +514,10 @@
       "marketRank": 10,
       "rank": 5,
       "marketDisagree": true,
-      "pWin": 0.0342,
-      "pPlace": 0.1513,
+      "pWin": 0.0552,
+      "pPlace": 0.1837,
       "pMarket": 0.0285,
-      "edge": 0.0114
+      "edge": 0.0534
     },
     {
       "name": "MACRO GRAVITY",
@@ -616,10 +616,10 @@
       "marketRank": 3,
       "rank": 6,
       "marketDisagree": true,
-      "pWin": 0.0804,
-      "pPlace": 0.3319,
+      "pWin": 0.1018,
+      "pPlace": 0.3195,
       "pMarket": 0.1235,
-      "edge": -0.0861
+      "edge": -0.0433
     },
     {
       "name": "PROXIMA",
@@ -715,10 +715,10 @@
       "marketRank": 11,
       "rank": 7,
       "marketDisagree": true,
-      "pWin": 0.0272,
-      "pPlace": 0.1213,
+      "pWin": 0.0498,
+      "pPlace": 0.1667,
       "pMarket": 0.0285,
-      "edge": -0.0026
+      "edge": 0.0425
     },
     {
       "name": "MOONSHINE BAY",
@@ -799,10 +799,10 @@
       "marketRank": 5,
       "rank": 8,
       "marketDisagree": true,
-      "pWin": 0.0348,
-      "pPlace": 0.1537,
+      "pWin": 0.0574,
+      "pPlace": 0.1906,
       "pMarket": 0.0494,
-      "edge": -0.0292
+      "edge": 0.016
     },
     {
       "name": "RUNWAY ROMANCE",
@@ -908,10 +908,10 @@
       "marketRank": 6,
       "rank": 9,
       "marketDisagree": true,
-      "pWin": 0.0338,
-      "pPlace": 0.1496,
+      "pWin": 0.0563,
+      "pPlace": 0.1873,
       "pMarket": 0.0494,
-      "edge": -0.0312
+      "edge": 0.0139
     },
     {
       "name": "GLAMOUR GIRL",
@@ -989,10 +989,10 @@
       "marketRank": 12,
       "rank": 10,
       "marketDisagree": false,
-      "pWin": 0.0191,
-      "pPlace": 0.0863,
+      "pWin": 0.0415,
+      "pPlace": 0.1404,
       "pMarket": 0.0218,
-      "edge": -0.0053
+      "edge": 0.0395
     },
     {
       "name": "REMUNERATION",
@@ -1086,10 +1086,10 @@
       "marketRank": 7,
       "rank": 11,
       "marketDisagree": true,
-      "pWin": 0.0294,
-      "pPlace": 0.1311,
+      "pWin": 0.0503,
+      "pPlace": 0.1683,
       "pMarket": 0.0494,
-      "edge": -0.0399
+      "edge": 0.0018
     },
     {
       "name": "NTIBINDI",
@@ -1169,10 +1169,10 @@
       "marketRank": 2,
       "rank": 12,
       "marketDisagree": true,
-      "pWin": 0.0775,
-      "pPlace": 0.3216,
+      "pWin": 0.0971,
+      "pPlace": 0.3067,
       "pMarket": 0.1481,
-      "edge": -0.1412
+      "edge": -0.1021
     }
   ],
   "comparison": [
@@ -1700,5 +1700,6 @@
     }
   ],
   "strongest": "ODDS AND EVENS",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

@@ -112,10 +112,10 @@
       "marketRank": 2,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.3866,
-      "pPlace": 0.8051,
+      "pWin": 0.1779,
+      "pPlace": 0.4814,
       "pMarket": 0.1194,
-      "edge": 0.5345
+      "edge": 0.117
     },
     {
       "name": "GIN PALACE",
@@ -205,10 +205,10 @@
       "marketRank": 7,
       "rank": 2,
       "marketDisagree": true,
-      "pWin": 0.1187,
-      "pPlace": 0.399,
+      "pWin": 0.1088,
+      "pPlace": 0.3248,
       "pMarket": 0.0651,
-      "edge": 0.1072
+      "edge": 0.0874
     },
     {
       "name": "UNA THE UNICORN",
@@ -314,10 +314,10 @@
       "marketRank": 3,
       "rank": 3,
       "marketDisagree": false,
-      "pWin": 0.0893,
-      "pPlace": 0.3136,
+      "pWin": 0.1134,
+      "pPlace": 0.3365,
       "pMarket": 0.1194,
-      "edge": -0.0601
+      "edge": -0.0119
     },
     {
       "name": "TAKE IT AS RED",
@@ -405,10 +405,10 @@
       "marketRank": 4,
       "rank": 4,
       "marketDisagree": false,
-      "pWin": 0.0739,
-      "pPlace": 0.2651,
+      "pWin": 0.1019,
+      "pPlace": 0.307,
       "pMarket": 0.1194,
-      "edge": -0.0909
+      "edge": -0.035
     },
     {
       "name": "MONEY EXTRACTOR",
@@ -517,10 +517,10 @@
       "marketRank": 9,
       "rank": 5,
       "marketDisagree": true,
-      "pWin": 0.0334,
-      "pPlace": 0.126,
+      "pWin": 0.0609,
+      "pPlace": 0.1929,
       "pMarket": 0.0478,
-      "edge": -0.0287
+      "edge": 0.0263
     },
     {
       "name": "DREAM SEARCHER",
@@ -614,10 +614,10 @@
       "marketRank": 10,
       "rank": 6,
       "marketDisagree": true,
-      "pWin": 0.0334,
-      "pPlace": 0.126,
+      "pWin": 0.0609,
+      "pPlace": 0.1929,
       "pMarket": 0.0478,
-      "edge": -0.0287
+      "edge": 0.0263
     },
     {
       "name": "SOUTH OF FRANCE",
@@ -719,10 +719,10 @@
       "marketRank": 8,
       "rank": 7,
       "marketDisagree": false,
-      "pWin": 0.0394,
-      "pPlace": 0.1475,
+      "pWin": 0.0657,
+      "pPlace": 0.2071,
       "pMarket": 0.0651,
-      "edge": -0.0514
+      "edge": 0.0012
     },
     {
       "name": "SUPREME FATE",
@@ -823,10 +823,10 @@
       "marketRank": 1,
       "rank": 8,
       "marketDisagree": true,
-      "pWin": 0.078,
-      "pPlace": 0.2782,
+      "pWin": 0.1041,
+      "pPlace": 0.3126,
       "pMarket": 0.1433,
-      "edge": -0.1305
+      "edge": -0.0783
     },
     {
       "name": "JOU LEKKER DING",
@@ -928,10 +928,10 @@
       "marketRank": 11,
       "rank": 9,
       "marketDisagree": false,
-      "pWin": 0.023,
-      "pPlace": 0.0879,
+      "pWin": 0.0488,
+      "pPlace": 0.1568,
       "pMarket": 0.0341,
-      "edge": -0.0221
+      "edge": 0.0294
     },
     {
       "name": "HAMPSTEAD HEATH",
@@ -1043,10 +1043,10 @@
       "marketRank": 5,
       "rank": 10,
       "marketDisagree": true,
-      "pWin": 0.0642,
-      "pPlace": 0.2331,
+      "pWin": 0.0886,
+      "pPlace": 0.2715,
       "pMarket": 0.1194,
-      "edge": -0.1104
+      "edge": -0.0615
     },
     {
       "name": "AMAYAH",
@@ -1147,10 +1147,10 @@
       "marketRank": 6,
       "rank": 11,
       "marketDisagree": true,
-      "pWin": 0.0598,
-      "pPlace": 0.2185,
+      "pWin": 0.069,
+      "pPlace": 0.2164,
       "pMarket": 0.1194,
-      "edge": -0.1191
+      "edge": -0.1009
     }
   ],
   "comparison": [
@@ -1675,5 +1675,6 @@
     }
   ],
   "strongest": "EISTEDDFOD",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

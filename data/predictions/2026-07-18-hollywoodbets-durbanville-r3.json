@@ -100,10 +100,10 @@
       "marketRank": 1,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.2605,
-      "pPlace": 0.6529,
+      "pWin": 0.2235,
+      "pPlace": 0.5884,
       "pMarket": 0.3023,
-      "edge": -0.0838
+      "edge": -0.1577
     },
     {
       "name": "O’FELLOW",
@@ -180,10 +180,10 @@
       "marketRank": 6,
       "rank": 2,
       "marketDisagree": true,
-      "pWin": 0.1024,
-      "pPlace": 0.3299,
+      "pWin": 0.085,
+      "pPlace": 0.275,
       "pMarket": 0.0374,
-      "edge": 0.13
+      "edge": 0.0951
     },
     {
       "name": "EL DOURO",
@@ -260,10 +260,10 @@
       "marketRank": 9,
       "rank": 3,
       "marketDisagree": true,
-      "pWin": 0.0718,
-      "pPlace": 0.2406,
+      "pWin": 0.0684,
+      "pPlace": 0.226,
       "pMarket": 0.0154,
-      "edge": 0.1128
+      "edge": 0.106
     },
     {
       "name": "BORN TO MASTER",
@@ -355,10 +355,10 @@
       "marketRank": 4,
       "rank": 4,
       "marketDisagree": false,
-      "pWin": 0.0862,
-      "pPlace": 0.2836,
+      "pWin": 0.0856,
+      "pPlace": 0.2768,
       "pMarket": 0.0524,
-      "edge": 0.0676
+      "edge": 0.0664
     },
     {
       "name": "READY FOR THE ROAD",
@@ -442,10 +442,10 @@
       "marketRank": 2,
       "rank": 5,
       "marketDisagree": true,
-      "pWin": 0.189,
-      "pPlace": 0.5347,
+      "pWin": 0.1898,
+      "pPlace": 0.5279,
       "pMarket": 0.262,
-      "edge": -0.146
+      "edge": -0.1446
     },
     {
       "name": "DIVINE STATE",
@@ -535,10 +535,10 @@
       "marketRank": 8,
       "rank": 6,
       "marketDisagree": false,
-      "pWin": 0.0623,
-      "pPlace": 0.2112,
+      "pWin": 0.0678,
+      "pPlace": 0.2241,
       "pMarket": 0.0231,
-      "edge": 0.0784
+      "edge": 0.0893
     },
     {
       "name": "SEE THE SIGN",
@@ -623,10 +623,10 @@
       "marketRank": 7,
       "rank": 7,
       "marketDisagree": false,
-      "pWin": 0.0515,
-      "pPlace": 0.1767,
+      "pWin": 0.0655,
+      "pPlace": 0.2172,
       "pMarket": 0.0302,
-      "edge": 0.0425
+      "edge": 0.0705
     },
     {
       "name": "FATE OF PACE",
@@ -717,10 +717,10 @@
       "marketRank": 5,
       "rank": 8,
       "marketDisagree": true,
-      "pWin": 0.058,
-      "pPlace": 0.1977,
+      "pWin": 0.0744,
+      "pPlace": 0.2441,
       "pMarket": 0.0524,
-      "edge": 0.0113
+      "edge": 0.0441
     },
     {
       "name": "BIG DEAL",
@@ -799,10 +799,10 @@
       "marketRank": 3,
       "rank": 9,
       "marketDisagree": true,
-      "pWin": 0.1182,
-      "pPlace": 0.3727,
+      "pWin": 0.14,
+      "pPlace": 0.4206,
       "pMarket": 0.2246,
-      "edge": -0.2128
+      "edge": -0.1691
     }
   ],
   "comparison": [
@@ -1170,5 +1170,6 @@
     }
   ],
   "strongest": "DIVINE STATE",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

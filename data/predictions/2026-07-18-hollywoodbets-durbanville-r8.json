@@ -103,10 +103,10 @@
       "marketRank": 5,
       "rank": 1,
       "marketDisagree": true,
-      "pWin": 0.1556,
-      "pPlace": 0.4356,
+      "pWin": 0.1088,
+      "pPlace": 0.3206,
       "pMarket": 0.0906,
-      "edge": 0.1301
+      "edge": 0.0365
     },
     {
       "name": "ALL ABOUT AL",
@@ -198,10 +198,10 @@
       "marketRank": 2,
       "rank": 2,
       "marketDisagree": false,
-      "pWin": 0.1586,
-      "pPlace": 0.4419,
+      "pWin": 0.1215,
+      "pPlace": 0.352,
       "pMarket": 0.1207,
-      "edge": 0.0756
+      "edge": 0.0015
     },
     {
       "name": "KELP FOREST",
@@ -294,10 +294,10 @@
       "marketRank": 7,
       "rank": 3,
       "marketDisagree": true,
-      "pWin": 0.0977,
-      "pPlace": 0.296,
+      "pWin": 0.0863,
+      "pPlace": 0.2616,
       "pMarket": 0.0659,
-      "edge": 0.0636
+      "edge": 0.0408
     },
     {
       "name": "TANNERON",
@@ -387,10 +387,10 @@
       "marketRank": 6,
       "rank": 4,
       "marketDisagree": false,
-      "pWin": 0.0887,
-      "pPlace": 0.2718,
+      "pWin": 0.092,
+      "pPlace": 0.2771,
       "pMarket": 0.0906,
-      "edge": -0.0038
+      "edge": 0.003
     },
     {
       "name": "FLYING FINLEY",
@@ -478,10 +478,10 @@
       "marketRank": 3,
       "rank": 5,
       "marketDisagree": false,
-      "pWin": 0.0996,
-      "pPlace": 0.3012,
+      "pWin": 0.1056,
+      "pPlace": 0.3125,
       "pMarket": 0.1207,
-      "edge": -0.0422
+      "edge": -0.0303
     },
     {
       "name": "NORTH POINT",
@@ -564,10 +564,10 @@
       "marketRank": 8,
       "rank": 6,
       "marketDisagree": false,
-      "pWin": 0.0635,
-      "pPlace": 0.2007,
+      "pWin": 0.0746,
+      "pPlace": 0.2295,
       "pMarket": 0.0659,
-      "edge": -0.0047
+      "edge": 0.0175
     },
     {
       "name": "DEMANDING DAVE",
@@ -651,10 +651,10 @@
       "marketRank": 11,
       "rank": 7,
       "marketDisagree": true,
-      "pWin": 0.0532,
-      "pPlace": 0.1703,
+      "pWin": 0.0651,
+      "pPlace": 0.2027,
       "pMarket": 0.0483,
-      "edge": 0.0099
+      "edge": 0.0337
     },
     {
       "name": "UN BEL DI",
@@ -726,10 +726,10 @@
       "marketRank": 4,
       "rank": 8,
       "marketDisagree": true,
-      "pWin": 0.0863,
-      "pPlace": 0.2652,
+      "pWin": 0.0998,
+      "pPlace": 0.2976,
       "pMarket": 0.1207,
-      "edge": -0.069
+      "edge": -0.0418
     },
     {
       "name": "ELUSIVE WINTER",
@@ -800,10 +800,10 @@
       "marketRank": 9,
       "rank": 9,
       "marketDisagree": false,
-      "pWin": 0.0538,
-      "pPlace": 0.1719,
+      "pWin": 0.0697,
+      "pPlace": 0.2156,
       "pMarket": 0.0659,
-      "edge": -0.0242
+      "edge": 0.0076
     },
     {
       "name": "MAGICAL PLACE",
@@ -895,10 +895,10 @@
       "marketRank": 10,
       "rank": 10,
       "marketDisagree": false,
-      "pWin": 0.0528,
-      "pPlace": 0.1689,
+      "pWin": 0.0691,
+      "pPlace": 0.2139,
       "pMarket": 0.0659,
-      "edge": -0.0262
+      "edge": 0.0064
     },
     {
       "name": "TROIS SEPT HUIT",
@@ -991,10 +991,10 @@
       "marketRank": 1,
       "rank": 11,
       "marketDisagree": true,
-      "pWin": 0.0904,
-      "pPlace": 0.2765,
+      "pWin": 0.1074,
+      "pPlace": 0.3171,
       "pMarket": 0.1449,
-      "edge": -0.109
+      "edge": -0.0749
     }
   ],
   "comparison": [
@@ -1442,5 +1442,6 @@
     }
   ],
   "strongest": "KELP FOREST",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

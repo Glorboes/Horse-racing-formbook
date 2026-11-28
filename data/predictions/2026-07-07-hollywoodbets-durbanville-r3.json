@@ -91,10 +91,10 @@
       "marketRank": 3,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.2018,
-      "pPlace": 0.4008,
+      "pWin": 0.1877,
+      "pPlace": 0.3737,
       "pMarket": 0.1888,
-      "edge": 0.0261
+      "edge": -0.0022
     },
     {
       "name": "SPANISH WORLD",
@@ -178,10 +178,10 @@
       "marketRank": 1,
       "rank": 2,
       "marketDisagree": false,
-      "pWin": 0.2473,
-      "pPlace": 0.4723,
+      "pWin": 0.2344,
+      "pPlace": 0.449,
       "pMarket": 0.2832,
-      "edge": -0.0719
+      "edge": -0.0976
     },
     {
       "name": "HURRICANE PAIGE",
@@ -255,10 +255,10 @@
       "marketRank": 5,
       "rank": 3,
       "marketDisagree": false,
-      "pWin": 0.1588,
-      "pPlace": 0.3254,
+      "pWin": 0.1459,
+      "pPlace": 0.2992,
       "pMarket": 0.1062,
-      "edge": 0.1051
+      "edge": 0.0794
     },
     {
       "name": "ODDS AND EVENS",
@@ -334,10 +334,10 @@
       "marketRank": 2,
       "rank": 4,
       "marketDisagree": false,
-      "pWin": 0.2157,
-      "pPlace": 0.4236,
+      "pWin": 0.2041,
+      "pPlace": 0.4011,
       "pMarket": 0.2236,
-      "edge": -0.0157
+      "edge": -0.039
     },
     {
       "name": "PINK BLOSSOM",
@@ -413,10 +413,10 @@
       "marketRank": 6,
       "rank": 5,
       "marketDisagree": false,
-      "pWin": 0.0873,
-      "pPlace": 0.187,
+      "pWin": 0.1049,
+      "pPlace": 0.2208,
       "pMarket": 0.0566,
-      "edge": 0.0613
+      "edge": 0.0966
     },
     {
       "name": "MACRO GRAVITY",
@@ -497,10 +497,10 @@
       "marketRank": 4,
       "rank": 6,
       "marketDisagree": false,
-      "pWin": 0.0892,
-      "pPlace": 0.1909,
+      "pWin": 0.123,
+      "pPlace": 0.2561,
       "pMarket": 0.1416,
-      "edge": -0.1049
+      "edge": -0.0372
     }
   ],
   "comparison": [
@@ -748,5 +748,6 @@
     }
   ],
   "strongest": "MACRO GRAVITY",
-  "places": 2
+  "places": 2,
+  "probTemp": 18.26
 }

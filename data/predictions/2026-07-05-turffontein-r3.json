@@ -93,10 +93,10 @@
       "marketRank": 1,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.3561,
-      "pPlace": 0.6173,
+      "pWin": 0.2427,
+      "pPlace": 0.4552,
       "pMarket": 0.26,
-      "edge": 0.1921
+      "edge": -0.0346
     },
     {
       "name": "QUEEN LEILA",
@@ -177,10 +177,10 @@
       "marketRank": 3,
       "rank": 2,
       "marketDisagree": false,
-      "pWin": 0.1714,
-      "pPlace": 0.3566,
+      "pWin": 0.1713,
+      "pPlace": 0.3407,
       "pMarket": 0.182,
-      "edge": -0.0212
+      "edge": -0.0215
     },
     {
       "name": "BELLFLOWER",
@@ -257,10 +257,10 @@
       "marketRank": 6,
       "rank": 3,
       "marketDisagree": true,
-      "pWin": 0.0984,
-      "pPlace": 0.2143,
+      "pWin": 0.1063,
+      "pPlace": 0.2208,
       "pMarket": 0.0607,
-      "edge": 0.0755
+      "edge": 0.0913
     },
     {
       "name": "UP AND UP",
@@ -336,10 +336,10 @@
       "marketRank": 4,
       "rank": 4,
       "marketDisagree": false,
-      "pWin": 0.1198,
-      "pPlace": 0.2577,
+      "pWin": 0.1358,
+      "pPlace": 0.2768,
       "pMarket": 0.13,
-      "edge": -0.0204
+      "edge": 0.0115
     },
     {
       "name": "UNVARNISHED GOLD",
@@ -415,10 +415,10 @@
       "marketRank": 7,
       "rank": 5,
       "marketDisagree": false,
-      "pWin": 0.0471,
-      "pPlace": 0.1054,
+      "pWin": 0.0753,
+      "pPlace": 0.1592,
       "pMarket": 0.035,
-      "edge": 0.0242
+      "edge": 0.0806
     },
     {
       "name": "WITHIN REACH",
@@ -502,10 +502,10 @@
       "marketRank": 2,
       "rank": 6,
       "marketDisagree": true,
-      "pWin": 0.122,
-      "pPlace": 0.262,
+      "pWin": 0.1526,
+      "pPlace": 0.3077,
       "pMarket": 0.2022,
-      "edge": -0.1605
+      "edge": -0.0992
     },
     {
       "name": "IMPRESSIVE",
@@ -583,10 +583,10 @@
       "marketRank": 5,
       "rank": 7,
       "marketDisagree": false,
-      "pWin": 0.0852,
-      "pPlace": 0.1868,
+      "pWin": 0.116,
+      "pPlace": 0.2394,
       "pMarket": 0.13,
-      "edge": -0.0897
+      "edge": -0.0281
     }
   ],
   "comparison": [
@@ -874,5 +874,6 @@
     }
   ],
   "strongest": "QUEEN LEILA",
-  "places": 2
+  "places": 2,
+  "probTemp": 18.26
 }

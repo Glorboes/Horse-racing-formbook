@@ -95,10 +95,10 @@
       "marketRank": 1,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.3768,
-      "pPlace": 0.6449,
+      "pWin": 0.2934,
+      "pPlace": 0.5314,
       "pMarket": 0.3788,
-      "edge": -0.0041
+      "edge": -0.1708
     },
     {
       "name": "BREEZE OVER",
@@ -175,10 +175,10 @@
       "marketRank": 5,
       "rank": 2,
       "marketDisagree": true,
-      "pWin": 0.1333,
-      "pPlace": 0.2883,
+      "pWin": 0.1272,
+      "pPlace": 0.2646,
       "pMarket": 0.0926,
-      "edge": 0.0815
+      "edge": 0.0691
     },
     {
       "name": "ETHICAL",
@@ -263,10 +263,10 @@
       "marketRank": 3,
       "rank": 3,
       "marketDisagree": false,
-      "pWin": 0.16,
-      "pPlace": 0.34,
+      "pWin": 0.1557,
+      "pPlace": 0.318,
       "pMarket": 0.1515,
-      "edge": 0.0168
+      "edge": 0.0084
     },
     {
       "name": "DECEPTION PASS",
@@ -342,10 +342,10 @@
       "marketRank": 4,
       "rank": 4,
       "marketDisagree": false,
-      "pWin": 0.0975,
-      "pPlace": 0.2153,
+      "pWin": 0.1174,
+      "pPlace": 0.2457,
       "pMarket": 0.1042,
-      "edge": -0.0133
+      "edge": 0.0264
     },
     {
       "name": "KUDZU",
@@ -417,10 +417,10 @@
       "marketRank": 2,
       "rank": 5,
       "marketDisagree": true,
-      "pWin": 0.1373,
-      "pPlace": 0.2961,
+      "pWin": 0.1576,
+      "pPlace": 0.3213,
       "pMarket": 0.1852,
-      "edge": -0.0958
+      "edge": -0.0553
     },
     {
       "name": "EUPHRATES",
@@ -496,10 +496,10 @@
       "marketRank": 7,
       "rank": 6,
       "marketDisagree": false,
-      "pWin": 0.0545,
-      "pPlace": 0.1231,
+      "pWin": 0.0779,
+      "pPlace": 0.1667,
       "pMarket": 0.0321,
-      "edge": 0.0449
+      "edge": 0.0916
     },
     {
       "name": "MO MENT",
@@ -575,10 +575,10 @@
       "marketRank": 6,
       "rank": 7,
       "marketDisagree": false,
-      "pWin": 0.0406,
-      "pPlace": 0.0923,
+      "pWin": 0.0709,
+      "pPlace": 0.1523,
       "pMarket": 0.0556,
-      "edge": -0.03
+      "edge": 0.0306
     }
   ],
   "comparison": [
@@ -866,5 +866,6 @@
     }
   ],
   "strongest": "ENFLAME",
-  "places": 2
+  "places": 2,
+  "probTemp": 18.26
 }

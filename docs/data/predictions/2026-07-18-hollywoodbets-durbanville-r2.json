@@ -88,10 +88,10 @@
       "marketRank": 1,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.3269,
-      "pPlace": 0.7455,
+      "pWin": 0.2123,
+      "pPlace": 0.5598,
       "pMarket": 0.2539,
-      "edge": 0.1462
+      "edge": -0.083
     },
     {
       "name": "WINTERWORLDOFLOVE",
@@ -183,10 +183,10 @@
       "marketRank": 2,
       "rank": 2,
       "marketDisagree": false,
-      "pWin": 0.1903,
-      "pPlace": 0.5533,
+      "pWin": 0.1855,
+      "pPlace": 0.5104,
       "pMarket": 0.2539,
-      "edge": -0.1272
+      "edge": -0.1368
     },
     {
       "name": "MAC D",
@@ -265,10 +265,10 @@
       "marketRank": 10,
       "rank": 3,
       "marketDisagree": true,
-      "pWin": 0.0622,
-      "pPlace": 0.2193,
+      "pWin": 0.0657,
+      "pPlace": 0.2137,
       "pMarket": 0.0224,
-      "edge": 0.0796
+      "edge": 0.0866
     },
     {
       "name": "CROWN CHASER",
@@ -340,10 +340,10 @@
       "marketRank": 7,
       "rank": 4,
       "marketDisagree": true,
-      "pWin": 0.0592,
-      "pPlace": 0.2094,
+      "pWin": 0.0689,
+      "pPlace": 0.2232,
       "pMarket": 0.0363,
-      "edge": 0.0459
+      "edge": 0.0653
     },
     {
       "name": "VICTORIA CROSS",
@@ -427,10 +427,10 @@
       "marketRank": 9,
       "rank": 5,
       "marketDisagree": true,
-      "pWin": 0.0488,
-      "pPlace": 0.1749,
+      "pWin": 0.0624,
+      "pPlace": 0.2038,
       "pMarket": 0.0293,
-      "edge": 0.0391
+      "edge": 0.0663
     },
     {
       "name": "LOVE HER MADLY",
@@ -520,10 +520,10 @@
       "marketRank": 4,
       "rank": 6,
       "marketDisagree": false,
-      "pWin": 0.079,
-      "pPlace": 0.2729,
+      "pWin": 0.0941,
+      "pPlace": 0.2954,
       "pMarket": 0.0952,
-      "edge": -0.0323
+      "edge": -0.0022
     },
     {
       "name": "RUNWAY ROMANCE",
@@ -613,10 +613,10 @@
       "marketRank": 6,
       "rank": 7,
       "marketDisagree": false,
-      "pWin": 0.0563,
-      "pPlace": 0.1999,
+      "pWin": 0.0716,
+      "pPlace": 0.2313,
       "pMarket": 0.0508,
-      "edge": 0.0111
+      "edge": 0.0417
     },
     {
       "name": "SIGN OF SPRING",
@@ -694,10 +694,10 @@
       "marketRank": 8,
       "rank": 8,
       "marketDisagree": false,
-      "pWin": 0.0426,
-      "pPlace": 0.1538,
+      "pWin": 0.061,
+      "pPlace": 0.1994,
       "pMarket": 0.0363,
-      "edge": 0.0127
+      "edge": 0.0494
     },
     {
       "name": "SPURIOUS",
@@ -776,10 +776,10 @@
       "marketRank": 3,
       "rank": 9,
       "marketDisagree": true,
-      "pWin": 0.0756,
-      "pPlace": 0.2622,
+      "pWin": 0.0975,
+      "pPlace": 0.3047,
       "pMarket": 0.1269,
-      "edge": -0.1026
+      "edge": -0.0588
     },
     {
       "name": "LANA’S GAL",
@@ -863,10 +863,10 @@
       "marketRank": 5,
       "rank": 10,
       "marketDisagree": true,
-      "pWin": 0.059,
-      "pPlace": 0.2087,
+      "pWin": 0.0809,
+      "pPlace": 0.2582,
       "pMarket": 0.0952,
-      "edge": -0.0724
+      "edge": -0.0286
     }
   ],
   "comparison": [
@@ -1274,5 +1274,6 @@
     }
   ],
   "strongest": "WINTERWORLDOFLOVE",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

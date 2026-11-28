@@ -107,10 +107,10 @@
       "marketRank": 1,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.2507,
-      "pPlace": 0.6463,
+      "pWin": 0.1755,
+      "pPlace": 0.4953,
       "pMarket": 0.1558,
-      "edge": 0.1898
+      "edge": 0.0394
     },
     {
       "name": "SHIFTING PATH",
@@ -203,10 +203,10 @@
       "marketRank": 5,
       "rank": 2,
       "marketDisagree": true,
-      "pWin": 0.1827,
-      "pPlace": 0.5286,
+      "pWin": 0.151,
+      "pPlace": 0.4421,
       "pMarket": 0.1299,
-      "edge": 0.1057
+      "edge": 0.0423
     },
     {
       "name": "VIVO PER LEI",
@@ -313,10 +313,10 @@
       "marketRank": 2,
       "rank": 3,
       "marketDisagree": false,
-      "pWin": 0.1666,
-      "pPlace": 0.4947,
+      "pWin": 0.1563,
+      "pPlace": 0.4542,
       "pMarket": 0.1558,
-      "edge": 0.0216
+      "edge": 0.001
     },
     {
       "name": "VERCICAT",
@@ -424,10 +424,10 @@
       "marketRank": 3,
       "rank": 4,
       "marketDisagree": false,
-      "pWin": 0.1205,
-      "pPlace": 0.3833,
+      "pWin": 0.1395,
+      "pPlace": 0.4155,
       "pMarket": 0.1558,
-      "edge": -0.0706
+      "edge": -0.0326
     },
     {
       "name": "BLACK PATH",
@@ -528,10 +528,10 @@
       "marketRank": 8,
       "rank": 5,
       "marketDisagree": true,
-      "pWin": 0.0658,
-      "pPlace": 0.2248,
+      "pWin": 0.0863,
+      "pPlace": 0.2759,
       "pMarket": 0.0519,
-      "edge": 0.0278
+      "edge": 0.0686
     },
     {
       "name": "COMMANDING",
@@ -637,10 +637,10 @@
       "marketRank": 6,
       "rank": 6,
       "marketDisagree": false,
-      "pWin": 0.0759,
-      "pPlace": 0.2559,
+      "pWin": 0.1019,
+      "pPlace": 0.3194,
       "pMarket": 0.0974,
-      "edge": -0.0431
+      "edge": 0.0089
     },
     {
       "name": "PRINCE OF TIBET",
@@ -732,10 +732,10 @@
       "marketRank": 4,
       "rank": 7,
       "marketDisagree": true,
-      "pWin": 0.0839,
-      "pPlace": 0.2801,
+      "pWin": 0.1102,
+      "pPlace": 0.3418,
       "pMarket": 0.1558,
-      "edge": -0.1439
+      "edge": -0.0913
     },
     {
       "name": "CANTONA",
@@ -830,10 +830,10 @@
       "marketRank": 7,
       "rank": 8,
       "marketDisagree": false,
-      "pWin": 0.0537,
-      "pPlace": 0.1862,
+      "pWin": 0.0793,
+      "pPlace": 0.2558,
       "pMarket": 0.0974,
-      "edge": -0.0873
+      "edge": -0.0363
     }
   ],
   "comparison": [
@@ -1214,5 +1214,6 @@
     }
   ],
   "strongest": "AVIGNON",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

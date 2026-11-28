@@ -101,10 +101,10 @@
       "marketRank": 1,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.2614,
-      "pPlace": 0.6591,
+      "pWin": 0.177,
+      "pPlace": 0.4977,
       "pMarket": 0.1666,
-      "edge": 0.1897
+      "edge": 0.0208
     },
     {
       "name": "MIDWAY",
@@ -183,10 +183,10 @@
       "marketRank": 5,
       "rank": 2,
       "marketDisagree": true,
-      "pWin": 0.1437,
-      "pPlace": 0.44,
+      "pWin": 0.1327,
+      "pPlace": 0.3985,
       "pMarket": 0.119,
-      "edge": 0.0493
+      "edge": 0.0275
     },
     {
       "name": "GOLD INDEX",
@@ -269,10 +269,10 @@
       "marketRank": 2,
       "rank": 3,
       "marketDisagree": false,
-      "pWin": 0.1634,
-      "pPlace": 0.4854,
+      "pWin": 0.1553,
+      "pPlace": 0.4514,
       "pMarket": 0.1666,
-      "edge": -0.0065
+      "edge": -0.0225
     },
     {
       "name": "SMART HORSE",
@@ -355,10 +355,10 @@
       "marketRank": 3,
       "rank": 4,
       "marketDisagree": false,
-      "pWin": 0.1172,
-      "pPlace": 0.3728,
+      "pWin": 0.1302,
+      "pPlace": 0.3924,
       "pMarket": 0.1388,
-      "edge": -0.0434
+      "edge": -0.0173
     },
     {
       "name": "RED DAWN",
@@ -441,10 +441,10 @@
       "marketRank": 6,
       "rank": 5,
       "marketDisagree": false,
-      "pWin": 0.0949,
-      "pPlace": 0.3111,
+      "pWin": 0.1146,
+      "pPlace": 0.3528,
       "pMarket": 0.119,
-      "edge": -0.0483
+      "edge": -0.0088
     },
     {
       "name": "DEVIL A SAINT",
@@ -527,10 +527,10 @@
       "marketRank": 4,
       "rank": 6,
       "marketDisagree": false,
-      "pWin": 0.1036,
-      "pPlace": 0.3359,
+      "pWin": 0.1239,
+      "pPlace": 0.3767,
       "pMarket": 0.1388,
-      "edge": -0.0704
+      "edge": -0.0299
     },
     {
       "name": "DISTRICT MASTER",
@@ -608,10 +608,10 @@
       "marketRank": 8,
       "rank": 7,
       "marketDisagree": false,
-      "pWin": 0.0422,
-      "pPlace": 0.1476,
+      "pWin": 0.0659,
+      "pPlace": 0.2159,
       "pMarket": 0.032,
-      "edge": 0.0204
+      "edge": 0.0678
     },
     {
       "name": "BATON ROUGE",
@@ -692,10 +692,10 @@
       "marketRank": 7,
       "rank": 8,
       "marketDisagree": false,
-      "pWin": 0.0736,
-      "pPlace": 0.2481,
+      "pWin": 0.1003,
+      "pPlace": 0.3146,
       "pMarket": 0.119,
-      "edge": -0.0907
+      "edge": -0.0375
     }
   ],
   "comparison": [
@@ -1023,5 +1023,6 @@
     }
   ],
   "strongest": "DEVIL A SAINT",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

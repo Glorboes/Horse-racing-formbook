@@ -86,10 +86,10 @@
       "marketRank": 1,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.263,
-      "pPlace": 0.6504,
+      "pWin": 0.1677,
+      "pPlace": 0.4691,
       "pMarket": 0.1606,
-      "edge": 0.2049
+      "edge": 0.0142
     },
     {
       "name": "KENSAL GREEN",
@@ -173,10 +173,10 @@
       "marketRank": 5,
       "rank": 2,
       "marketDisagree": true,
-      "pWin": 0.128,
-      "pPlace": 0.3933,
+      "pWin": 0.1213,
+      "pPlace": 0.3628,
       "pMarket": 0.1147,
-      "edge": 0.0267
+      "edge": 0.0132
     },
     {
       "name": "DANTONFROMSANDTON",
@@ -257,10 +257,10 @@
       "marketRank": 3,
       "rank": 3,
       "marketDisagree": false,
-      "pWin": 0.1143,
-      "pPlace": 0.3579,
+      "pWin": 0.123,
+      "pPlace": 0.3669,
       "pMarket": 0.1338,
-      "edge": -0.0391
+      "edge": -0.0216
     },
     {
       "name": "ENSUING",
@@ -337,10 +337,10 @@
       "marketRank": 7,
       "rank": 4,
       "marketDisagree": true,
-      "pWin": 0.0831,
-      "pPlace": 0.2711,
+      "pWin": 0.0923,
+      "pPlace": 0.2867,
       "pMarket": 0.073,
-      "edge": 0.0202
+      "edge": 0.0386
     },
     {
       "name": "CHESTNUT BOMBER",
@@ -419,10 +419,10 @@
       "marketRank": 2,
       "rank": 5,
       "marketDisagree": true,
-      "pWin": 0.1144,
-      "pPlace": 0.3583,
+      "pWin": 0.1267,
+      "pPlace": 0.376,
       "pMarket": 0.146,
-      "edge": -0.063
+      "edge": -0.0386
     },
     {
       "name": "MASTER CHRISTMAS",
@@ -505,10 +505,10 @@
       "marketRank": 4,
       "rank": 6,
       "marketDisagree": false,
-      "pWin": 0.1077,
-      "pPlace": 0.3403,
+      "pWin": 0.1203,
+      "pPlace": 0.3602,
       "pMarket": 0.1338,
-      "edge": -0.0523
+      "edge": -0.027
     },
     {
       "name": "FOSTINOVO",
@@ -589,10 +589,10 @@
       "marketRank": 6,
       "rank": 7,
       "marketDisagree": false,
-      "pWin": 0.0891,
-      "pPlace": 0.2886,
+      "pWin": 0.1065,
+      "pPlace": 0.3249,
       "pMarket": 0.1147,
-      "edge": -0.0512
+      "edge": -0.0163
     },
     {
       "name": "SILVER TUDOR",
@@ -670,10 +670,10 @@
       "marketRank": 8,
       "rank": 8,
       "marketDisagree": false,
-      "pWin": 0.0606,
-      "pPlace": 0.2032,
+      "pWin": 0.079,
+      "pPlace": 0.2495,
       "pMarket": 0.0618,
-      "edge": -0.0023
+      "edge": 0.0345
     },
     {
       "name": "PAUL REVERE",
@@ -749,10 +749,10 @@
       "marketRank": 9,
       "rank": 9,
       "marketDisagree": false,
-      "pWin": 0.0398,
-      "pPlace": 0.1368,
+      "pWin": 0.0633,
+      "pPlace": 0.2038,
       "pMarket": 0.0618,
-      "edge": -0.0439
+      "edge": 0.0031
     }
   ],
   "comparison": [
@@ -1120,5 +1120,6 @@
     }
   ],
   "strongest": "SILVER TUDOR",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

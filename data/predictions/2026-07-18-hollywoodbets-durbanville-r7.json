@@ -89,10 +89,10 @@
       "marketRank": 4,
       "rank": 1,
       "marketDisagree": true,
-      "pWin": 0.1379,
-      "pPlace": 0.3948,
+      "pWin": 0.1052,
+      "pPlace": 0.3124,
       "pMarket": 0.0917,
-      "edge": 0.0923
+      "edge": 0.0271
     },
     {
       "name": "HERITAGE RIDGE",
@@ -180,10 +180,10 @@
       "marketRank": 1,
       "rank": 2,
       "marketDisagree": false,
-      "pWin": 0.1683,
-      "pPlace": 0.4612,
+      "pWin": 0.1476,
+      "pPlace": 0.4136,
       "pMarket": 0.1834,
-      "edge": -0.0302
+      "edge": -0.0716
     },
     {
       "name": "EASY MONEY",
@@ -274,10 +274,10 @@
       "marketRank": 10,
       "rank": 3,
       "marketDisagree": true,
-      "pWin": 0.0841,
-      "pPlace": 0.2587,
+      "pWin": 0.076,
+      "pPlace": 0.234,
       "pMarket": 0.0489,
-      "edge": 0.0704
+      "edge": 0.0541
     },
     {
       "name": "TRUE HORIZON",
@@ -367,10 +367,10 @@
       "marketRank": 5,
       "rank": 4,
       "marketDisagree": false,
-      "pWin": 0.0892,
-      "pPlace": 0.2725,
+      "pWin": 0.0837,
+      "pPlace": 0.2555,
       "pMarket": 0.0667,
-      "edge": 0.0449
+      "edge": 0.0341
     },
     {
       "name": "SHIFTING PATH",
@@ -446,10 +446,10 @@
       "marketRank": 6,
       "rank": 5,
       "marketDisagree": false,
-      "pWin": 0.0798,
-      "pPlace": 0.2467,
+      "pWin": 0.0808,
+      "pPlace": 0.2474,
       "pMarket": 0.0667,
-      "edge": 0.0262
+      "edge": 0.0282
     },
     {
       "name": "GRAVITY",
@@ -539,10 +539,10 @@
       "marketRank": 7,
       "rank": 6,
       "marketDisagree": false,
-      "pWin": 0.0695,
-      "pPlace": 0.2177,
+      "pWin": 0.0771,
+      "pPlace": 0.237,
       "pMarket": 0.0667,
-      "edge": 0.0057
+      "edge": 0.0207
     },
     {
       "name": "HIAWATHA GOLDBERG",
@@ -628,10 +628,10 @@
       "marketRank": 2,
       "rank": 7,
       "marketDisagree": true,
-      "pWin": 0.1078,
-      "pPlace": 0.3216,
+      "pWin": 0.1164,
+      "pPlace": 0.3404,
       "pMarket": 0.1467,
-      "edge": -0.0779
+      "edge": -0.0608
     },
     {
       "name": "COUNTRY TIME",
@@ -719,10 +719,10 @@
       "marketRank": 8,
       "rank": 8,
       "marketDisagree": false,
-      "pWin": 0.065,
-      "pPlace": 0.2046,
+      "pWin": 0.0752,
+      "pPlace": 0.2318,
       "pMarket": 0.0667,
-      "edge": -0.0034
+      "edge": 0.017
     },
     {
       "name": "GALACTUS",
@@ -814,10 +814,10 @@
       "marketRank": 9,
       "rank": 9,
       "marketDisagree": false,
-      "pWin": 0.0645,
-      "pPlace": 0.2031,
+      "pWin": 0.075,
+      "pPlace": 0.2311,
       "pMarket": 0.0667,
-      "edge": -0.0044
+      "edge": 0.0165
     },
     {
       "name": "LOVE SHACK",
@@ -900,10 +900,10 @@
       "marketRank": 11,
       "rank": 10,
       "marketDisagree": false,
-      "pWin": 0.0546,
-      "pPlace": 0.1739,
+      "pWin": 0.0656,
+      "pPlace": 0.2046,
       "pMarket": 0.0489,
-      "edge": 0.0113
+      "edge": 0.0334
     },
     {
       "name": "BARNEY MCGREW",
@@ -994,10 +994,10 @@
       "marketRank": 3,
       "rank": 11,
       "marketDisagree": true,
-      "pWin": 0.0793,
-      "pPlace": 0.2452,
+      "pWin": 0.0974,
+      "pPlace": 0.2922,
       "pMarket": 0.1467,
-      "edge": -0.135
+      "edge": -0.0986
     }
   ],
   "comparison": [
@@ -1445,5 +1445,6 @@
     }
   ],
   "strongest": "GRAVITY",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

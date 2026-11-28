@@ -93,10 +93,10 @@
       "marketRank": 1,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.4204,
-      "pPlace": 0.8561,
+      "pWin": 0.3126,
+      "pPlace": 0.7362,
       "pMarket": 0.4267,
-      "edge": -0.0125
+      "edge": -0.2281
     },
     {
       "name": "NIGHT FEVER",
@@ -178,10 +178,10 @@
       "marketRank": 7,
       "rank": 2,
       "marketDisagree": true,
-      "pWin": 0.0751,
-      "pPlace": 0.2917,
+      "pWin": 0.081,
+      "pPlace": 0.2802,
       "pMarket": 0.0295,
-      "edge": 0.0911
+      "edge": 0.1029
     },
     {
       "name": "COLORADO COLUMBINE",
@@ -255,10 +255,10 @@
       "marketRank": 3,
       "rank": 3,
       "marketDisagree": false,
-      "pWin": 0.1008,
-      "pPlace": 0.3774,
+      "pWin": 0.1114,
+      "pPlace": 0.37,
       "pMarket": 0.096,
-      "edge": 0.0096
+      "edge": 0.0307
     },
     {
       "name": "LEONISTA",
@@ -348,10 +348,10 @@
       "marketRank": 5,
       "rank": 4,
       "marketDisagree": false,
-      "pWin": 0.0694,
-      "pPlace": 0.2715,
+      "pWin": 0.081,
+      "pPlace": 0.2802,
       "pMarket": 0.0366,
-      "edge": 0.0656
+      "edge": 0.0888
     },
     {
       "name": "VERSE FOR SUZANNE",
@@ -434,10 +434,10 @@
       "marketRank": 2,
       "rank": 5,
       "marketDisagree": true,
-      "pWin": 0.1742,
-      "pPlace": 0.5726,
+      "pWin": 0.1887,
+      "pPlace": 0.5544,
       "pMarket": 0.256,
-      "edge": -0.1636
+      "edge": -0.1347
     },
     {
       "name": "GIMME PERFECT",
@@ -528,10 +528,10 @@
       "marketRank": 8,
       "rank": 6,
       "marketDisagree": false,
-      "pWin": 0.0485,
-      "pPlace": 0.195,
+      "pWin": 0.0678,
+      "pPlace": 0.2385,
       "pMarket": 0.0226,
-      "edge": 0.0518
+      "edge": 0.0904
     },
     {
       "name": "EVANA",
@@ -622,10 +622,10 @@
       "marketRank": 4,
       "rank": 7,
       "marketDisagree": true,
-      "pWin": 0.0846,
-      "pPlace": 0.3243,
+      "pWin": 0.1042,
+      "pPlace": 0.3496,
       "pMarket": 0.096,
-      "edge": -0.0228
+      "edge": 0.0164
     },
     {
       "name": "MISS ARIZONA",
@@ -710,10 +710,10 @@
       "marketRank": 6,
       "rank": 8,
       "marketDisagree": false,
-      "pWin": 0.027,
-      "pPlace": 0.1114,
+      "pWin": 0.0534,
+      "pPlace": 0.191,
       "pMarket": 0.0366,
-      "edge": -0.0191
+      "edge": 0.0336
     }
   ],
   "comparison": [
@@ -1041,5 +1041,6 @@
     }
   ],
   "strongest": "LEONISTA",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

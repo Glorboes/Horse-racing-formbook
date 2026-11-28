@@ -113,10 +113,10 @@
       "marketRank": 2,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.5012,
-      "pPlace": 0.9074,
+      "pWin": 0.2207,
+      "pPlace": 0.5728,
       "pMarket": 0.1432,
-      "edge": 0.716
+      "edge": 0.1549
     },
     {
       "name": "ROYAL EMULATION",
@@ -205,10 +205,10 @@
       "marketRank": 9,
       "rank": 2,
       "marketDisagree": true,
-      "pWin": 0.0436,
-      "pPlace": 0.1937,
+      "pWin": 0.0758,
+      "pPlace": 0.2431,
       "pMarket": 0.0275,
-      "edge": 0.0322
+      "edge": 0.0966
     },
     {
       "name": "ROCK THE ROAD",
@@ -290,10 +290,10 @@
       "marketRank": 3,
       "rank": 3,
       "marketDisagree": false,
-      "pWin": 0.0826,
-      "pPlace": 0.3463,
+      "pWin": 0.1163,
+      "pPlace": 0.3537,
       "pMarket": 0.1432,
-      "edge": -0.1212
+      "edge": -0.0538
     },
     {
       "name": "MIND OVER YOU",
@@ -395,10 +395,10 @@
       "marketRank": 4,
       "rank": 4,
       "marketDisagree": false,
-      "pWin": 0.0691,
-      "pPlace": 0.296,
+      "pWin": 0.1022,
+      "pPlace": 0.3168,
       "pMarket": 0.1193,
-      "edge": -0.1004
+      "edge": -0.0343
     },
     {
       "name": "ONE STEP",
@@ -502,10 +502,10 @@
       "marketRank": 6,
       "rank": 5,
       "marketDisagree": false,
-      "pWin": 0.0295,
-      "pPlace": 0.1334,
+      "pWin": 0.0598,
+      "pPlace": 0.1953,
       "pMarket": 0.0477,
-      "edge": -0.0365
+      "edge": 0.0241
     },
     {
       "name": "OVER MY SHOULDER",
@@ -596,10 +596,10 @@
       "marketRank": 1,
       "rank": 6,
       "marketDisagree": true,
-      "pWin": 0.1412,
-      "pPlace": 0.5296,
+      "pWin": 0.1685,
+      "pPlace": 0.475,
       "pMarket": 0.2754,
-      "edge": -0.2683
+      "edge": -0.2138
     },
     {
       "name": "HURRICANE PAIGE",
@@ -679,10 +679,10 @@
       "marketRank": 7,
       "rank": 7,
       "marketDisagree": false,
-      "pWin": 0.0199,
-      "pPlace": 0.0912,
+      "pWin": 0.0459,
+      "pPlace": 0.1523,
       "pMarket": 0.0341,
-      "edge": -0.0283
+      "edge": 0.0236
     },
     {
       "name": "WINTER BLOSSOM",
@@ -771,10 +771,10 @@
       "marketRank": 5,
       "rank": 8,
       "marketDisagree": true,
-      "pWin": 0.0624,
-      "pPlace": 0.27,
+      "pWin": 0.088,
+      "pPlace": 0.2779,
       "pMarket": 0.1193,
-      "edge": -0.1138
+      "edge": -0.0626
     },
     {
       "name": "QILIN",
@@ -850,10 +850,10 @@
       "marketRank": 8,
       "rank": 9,
       "marketDisagree": false,
-      "pWin": 0.0198,
-      "pPlace": 0.0904,
+      "pWin": 0.0453,
+      "pPlace": 0.1504,
       "pMarket": 0.0341,
-      "edge": -0.0287
+      "edge": 0.0223
     },
     {
       "name": "NAUGHTY PRINCESS",
@@ -936,10 +936,10 @@
       "marketRank": 10,
       "rank": 10,
       "marketDisagree": false,
-      "pWin": 0.0127,
-      "pPlace": 0.0588,
+      "pWin": 0.0369,
+      "pPlace": 0.1239,
       "pMarket": 0.0211,
-      "edge": -0.0166
+      "edge": 0.0318
     },
     {
       "name": "CLOUDY DAY",
@@ -1025,10 +1025,10 @@
       "marketRank": 11,
       "rank": 11,
       "marketDisagree": false,
-      "pWin": 0.0108,
-      "pPlace": 0.05,
+      "pWin": 0.024,
+      "pPlace": 0.0816,
       "pMarket": 0.0211,
-      "edge": -0.0205
+      "edge": 0.0059
     },
     {
       "name": "EYE OPENER",
@@ -1123,10 +1123,10 @@
       "marketRank": 12,
       "rank": 12,
       "marketDisagree": false,
-      "pWin": 0.0071,
-      "pPlace": 0.0331,
+      "pWin": 0.0167,
+      "pPlace": 0.0573,
       "pMarket": 0.014,
-      "edge": -0.0138
+      "edge": 0.0054
     }
   ],
   "comparison": [
@@ -1636,5 +1636,6 @@
     }
   ],
   "strongest": "SABRE WING",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

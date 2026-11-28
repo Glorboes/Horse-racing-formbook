@@ -79,10 +79,10 @@
       "marketRank": 1,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.3198,
-      "pPlace": 0.7391,
+      "pWin": 0.2208,
+      "pPlace": 0.5822,
       "pMarket": 0.2422,
-      "edge": 0.1553
+      "edge": -0.0428
     },
     {
       "name": "WHAT NOW MY LOVE",
@@ -158,10 +158,10 @@
       "marketRank": 4,
       "rank": 2,
       "marketDisagree": false,
-      "pWin": 0.1544,
-      "pPlace": 0.4763,
+      "pWin": 0.1385,
+      "pPlace": 0.4151,
       "pMarket": 0.1211,
-      "edge": 0.0667
+      "edge": 0.0347
     },
     {
       "name": "BLUE STORM RUNNER",
@@ -231,10 +231,10 @@
       "marketRank": 7,
       "rank": 3,
       "marketDisagree": true,
-      "pWin": 0.0881,
-      "pPlace": 0.2994,
+      "pWin": 0.0955,
+      "pPlace": 0.3035,
       "pMarket": 0.0565,
-      "edge": 0.0632
+      "edge": 0.0779
     },
     {
       "name": "REGAL QUEEN",
@@ -303,10 +303,10 @@
       "marketRank": 6,
       "rank": 4,
       "marketDisagree": false,
-      "pWin": 0.0937,
-      "pPlace": 0.3161,
+      "pWin": 0.109,
+      "pPlace": 0.3404,
       "pMarket": 0.0942,
-      "edge": -0.0009
+      "edge": 0.0296
     },
     {
       "name": "PENNYS CHOICE",
@@ -382,10 +382,10 @@
       "marketRank": 5,
       "rank": 5,
       "marketDisagree": false,
-      "pWin": 0.0952,
-      "pPlace": 0.3204,
+      "pWin": 0.1129,
+      "pPlace": 0.3507,
       "pMarket": 0.1059,
-      "edge": -0.0216
+      "edge": 0.0139
     },
     {
       "name": "ERIK’S GIRL",
@@ -461,10 +461,10 @@
       "marketRank": 8,
       "rank": 6,
       "marketDisagree": false,
-      "pWin": 0.0652,
-      "pPlace": 0.228,
+      "pWin": 0.0856,
+      "pPlace": 0.2756,
       "pMarket": 0.0565,
-      "edge": 0.0173
+      "edge": 0.0582
     },
     {
       "name": "IRISH WILMA",
@@ -534,10 +534,10 @@
       "marketRank": 2,
       "rank": 7,
       "marketDisagree": true,
-      "pWin": 0.099,
-      "pPlace": 0.3317,
+      "pWin": 0.1267,
+      "pPlace": 0.3863,
       "pMarket": 0.1695,
-      "edge": -0.141
+      "edge": -0.0856
     },
     {
       "name": "WINIKA",
@@ -609,10 +609,10 @@
       "marketRank": 3,
       "rank": 8,
       "marketDisagree": true,
-      "pWin": 0.0846,
-      "pPlace": 0.2889,
+      "pWin": 0.1111,
+      "pPlace": 0.3461,
       "pMarket": 0.1541,
-      "edge": -0.1389
+      "edge": -0.0859
     }
   ],
   "comparison": [
@@ -940,5 +940,6 @@
     }
   ],
   "strongest": "WINIKA",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

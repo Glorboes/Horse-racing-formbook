@@ -1,0 +1,750 @@
+{
+  "id": "2026-09-27-turffontein-r4",
+  "date": "2026-09-27",
+  "track": "Turffontein",
+  "race": 4,
+  "time": "14:35",
+  "distance": 1800,
+  "going": "Good",
+  "surface": null,
+  "classLabel": "Handicap",
+  "source": "sportinglife",
+  "generated": "2026-11-28T09:01:28.381Z",
+  "settled": false,
+  "marketPriced": false,
+  "backfilled": true,
+  "ranked": [
+    {
+      "name": "Surprise Party",
+      "key": "SURPRISE PARTY",
+      "draw": 3,
+      "rating": null,
+      "jockey": "Craig Zackey",
+      "trainer": "Paul Matchett",
+      "weight": 55.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 66,
+      "factors": {
+        "form": 0.476,
+        "rating": 0.5,
+        "distance": 0.621,
+        "going": 0.892,
+        "draw": 0.8,
+        "jockey": 0.498,
+        "trainer": 0.403,
+        "weight": 1,
+        "headToHead": 1,
+        "recencyMargin": 0.598
+      },
+      "contrib": {
+        "form": 8.57,
+        "rating": 8,
+        "distance": 6.21,
+        "going": 7.13,
+        "draw": 4.8,
+        "jockey": 1.49,
+        "trainer": 2.02,
+        "weight": 6,
+        "headToHead": 12,
+        "recencyMargin": 7.17
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "1-0",
+        "wins": 1,
+        "losses": 0,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [
+          "Frangipani"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "Beaten only 1L into 2nd last start — right there."
+      ],
+      "combo": {
+        "starts": 3,
+        "wins": 0,
+        "places": 2,
+        "winPct": 0,
+        "record": "0-3"
+      },
+      "jockeyRec": {
+        "starts": 194,
+        "wins": 32,
+        "places": 84,
+        "winPct": 16,
+        "placePct": 43,
+        "record": "32-194"
+      },
+      "trainerRec": {
+        "starts": 21,
+        "wins": 1,
+        "places": 13,
+        "winPct": 5,
+        "record": "1-21"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Handicap",
+        "to": "Handicap",
+        "direction": "same"
+      },
+      "reasoning": [
+        "Beaten only 1L into 2nd last start — right there.",
+        "Why it can win: handles the Good going; well-in at the weights (55.5kg); has beaten Frangipani.",
+        "Against it: stable out of form; lightly-supported jockey booking.",
+        "Has beaten Frangipani before (H2H 1-0 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "going",
+        "weight",
+        "headToHead"
+      ],
+      "_concerns": [
+        "trainer",
+        "jockey"
+      ],
+      "_strReasons": [
+        "handles the Good going",
+        "well-in at the weights (55.5kg)",
+        "has beaten Frangipani"
+      ],
+      "_conReasons": [
+        "stable out of form",
+        "lightly-supported jockey booking"
+      ],
+      "rank": 1,
+      "pWin": 0.4048,
+      "pPlace": 0.6907,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Frangipani",
+      "key": "FRANGIPANI",
+      "draw": 1,
+      "rating": null,
+      "jockey": "M Yeni",
+      "trainer": "Robyn Klaasen",
+      "weight": 58.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 53.5,
+      "factors": {
+        "form": 0.5,
+        "rating": 0.5,
+        "distance": 0.675,
+        "going": 0.675,
+        "draw": 1,
+        "jockey": 0.426,
+        "trainer": 0.439,
+        "weight": 0.4,
+        "headToHead": 0,
+        "recencyMargin": 0.858
+      },
+      "contrib": {
+        "form": 9,
+        "rating": 8,
+        "distance": 6.75,
+        "going": 5.4,
+        "draw": 6,
+        "jockey": 1.28,
+        "trainer": 2.2,
+        "weight": 2.4,
+        "headToHead": 0,
+        "recencyMargin": 10.3
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "0-1",
+        "wins": 0,
+        "losses": 1,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "Surprise Party"
+        ]
+      },
+      "recentForm": [
+        "4th of 7 last start."
+      ],
+      "combo": {
+        "starts": 4,
+        "wins": 1,
+        "places": 2,
+        "winPct": 25,
+        "record": "1-4"
+      },
+      "jockeyRec": {
+        "starts": 101,
+        "wins": 10,
+        "places": 29,
+        "winPct": 10,
+        "placePct": 29,
+        "record": "10-101"
+      },
+      "trainerRec": {
+        "starts": 13,
+        "wins": 1,
+        "places": 4,
+        "winPct": 8,
+        "record": "1-13"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Handicap",
+        "to": "Handicap",
+        "direction": "same"
+      },
+      "reasoning": [
+        "4th of 7 last start.",
+        "Why it can win: suited to this distance; drawn 1 — a handy low draw; hitting the line hard lately.",
+        "Against it: lightly-supported jockey booking; beaten by Surprise Party before.",
+        "Beaten by Surprise Party in the past (H2H 0-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "distance",
+        "draw",
+        "recencyMargin"
+      ],
+      "_concerns": [
+        "jockey",
+        "headToHead"
+      ],
+      "_strReasons": [
+        "suited to this distance",
+        "drawn 1 — a handy low draw",
+        "hitting the line hard lately"
+      ],
+      "_conReasons": [
+        "lightly-supported jockey booking",
+        "beaten by Surprise Party before"
+      ],
+      "rank": 2,
+      "pWin": 0.2041,
+      "pPlace": 0.4348,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Future Date",
+      "key": "FUTURE DATE",
+      "draw": 4,
+      "rating": null,
+      "jockey": "Jason Gates",
+      "trainer": "D Gray St John",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 46,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.7,
+        "jockey": 0.567,
+        "trainer": 0.532,
+        "weight": 0.1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 4.2,
+        "jockey": 1.7,
+        "trainer": 2.66,
+        "weight": 0.6,
+        "headToHead": 6,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 5,
+        "wins": 2,
+        "places": 3,
+        "winPct": 40,
+        "record": "2-5"
+      },
+      "jockeyRec": {
+        "starts": 11,
+        "wins": 3,
+        "places": 5,
+        "winPct": 27,
+        "placePct": 45,
+        "record": "3-11"
+      },
+      "trainerRec": {
+        "starts": 9,
+        "wins": 2,
+        "places": 7,
+        "winPct": 22,
+        "record": "2-9"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: 27%-strike jockey booked; stable in form (22%).",
+        "Against it: unproven at this trip; questions on the going.",
+        "Jockey Jason Gates in form (27% strike).",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "jockey",
+        "trainer"
+      ],
+      "_concerns": [
+        "distance",
+        "going"
+      ],
+      "_strReasons": [
+        "27%-strike jockey booked",
+        "stable in form (22%)"
+      ],
+      "_conReasons": [
+        "unproven at this trip",
+        "questions on the going"
+      ],
+      "rank": 3,
+      "pWin": 0.1354,
+      "pPlace": 0.3019,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Merryweather",
+      "key": "MERRYWEATHER",
+      "draw": 6,
+      "rating": null,
+      "jockey": "K De Melo",
+      "trainer": "Johan J Vuuren",
+      "weight": 59,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 45.4,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.5,
+        "jockey": 0.561,
+        "trainer": 0.411,
+        "weight": 0.3,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 3,
+        "jockey": 1.68,
+        "trainer": 2.06,
+        "weight": 1.8,
+        "headToHead": 6,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 6,
+        "wins": 0,
+        "places": 2,
+        "winPct": 0,
+        "record": "0-6"
+      },
+      "jockeyRec": {
+        "starts": 117,
+        "wins": 26,
+        "places": 54,
+        "winPct": 22,
+        "placePct": 46,
+        "record": "26-117"
+      },
+      "trainerRec": {
+        "starts": 8,
+        "wins": 0,
+        "places": 2,
+        "winPct": 0,
+        "record": "0-8"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: 22%-strike jockey booked.",
+        "Against it: unproven at this trip; questions on the going.",
+        "Jockey K De Melo in form (22% strike).",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "jockey"
+      ],
+      "_concerns": [
+        "distance",
+        "going"
+      ],
+      "_strReasons": [
+        "22%-strike jockey booked"
+      ],
+      "_conReasons": [
+        "unproven at this trip",
+        "questions on the going"
+      ],
+      "rank": 4,
+      "pWin": 0.131,
+      "pPlace": 0.2929,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Tomyris",
+      "key": "TOMYRIS",
+      "draw": 5,
+      "rating": null,
+      "jockey": "Kabelo Matsunyane",
+      "trainer": "Tony Peter",
+      "weight": 60.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 44.5,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.6,
+        "jockey": 0.5,
+        "trainer": 0.524,
+        "weight": 0,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 3.6,
+        "jockey": 1.5,
+        "trainer": 2.62,
+        "weight": 0,
+        "headToHead": 6,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 11,
+        "wins": 3,
+        "places": 6,
+        "winPct": 27,
+        "record": "3-11"
+      },
+      "jockeyRec": {
+        "starts": 36,
+        "wins": 6,
+        "places": 13,
+        "winPct": 17,
+        "placePct": 36,
+        "record": "6-36"
+      },
+      "trainerRec": {
+        "starts": 15,
+        "wins": 3,
+        "places": 7,
+        "winPct": 20,
+        "record": "3-15"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: stable in form (20%).",
+        "Against it: unproven at this trip; questions on the going.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "trainer"
+      ],
+      "_concerns": [
+        "distance",
+        "going"
+      ],
+      "_strReasons": [
+        "stable in form (20%)"
+      ],
+      "_conReasons": [
+        "unproven at this trip",
+        "questions on the going"
+      ],
+      "rank": 5,
+      "pWin": 0.1247,
+      "pPlace": 0.2798,
+      "pMarket": null,
+      "edge": null
+    }
+  ],
+  "comparison": [
+    {
+      "no": null,
+      "name": "Surprise Party",
+      "rank": 1,
+      "score": 66,
+      "rating": null,
+      "draw": 3,
+      "weight": 55.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Craig Zackey",
+      "trainer": "Paul Matchett",
+      "lastFive": "27",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.476,
+        "rating": 0.5,
+        "distance": 0.621,
+        "going": 0.892,
+        "draw": 0.8,
+        "jockey": 0.498,
+        "trainer": 0.403,
+        "weight": 1,
+        "headToHead": 1,
+        "recencyMargin": 0.598
+      }
+    },
+    {
+      "no": null,
+      "name": "Frangipani",
+      "rank": 2,
+      "score": 53.5,
+      "rating": null,
+      "draw": 1,
+      "weight": 58.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "M Yeni",
+      "trainer": "Robyn Klaasen",
+      "lastFive": "4",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.5,
+        "rating": 0.5,
+        "distance": 0.675,
+        "going": 0.675,
+        "draw": 1,
+        "jockey": 0.426,
+        "trainer": 0.439,
+        "weight": 0.4,
+        "headToHead": 0,
+        "recencyMargin": 0.858
+      }
+    },
+    {
+      "no": null,
+      "name": "Future Date",
+      "rank": 3,
+      "score": 46,
+      "rating": null,
+      "draw": 4,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Jason Gates",
+      "trainer": "D Gray St John",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.7,
+        "jockey": 0.567,
+        "trainer": 0.532,
+        "weight": 0.1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Merryweather",
+      "rank": 4,
+      "score": 45.4,
+      "rating": null,
+      "draw": 6,
+      "weight": 59,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "K De Melo",
+      "trainer": "Johan J Vuuren",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.5,
+        "jockey": 0.561,
+        "trainer": 0.411,
+        "weight": 0.3,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Tomyris",
+      "rank": 5,
+      "score": 44.5,
+      "rating": null,
+      "draw": 5,
+      "weight": 60.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Kabelo Matsunyane",
+      "trainer": "Tony Peter",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.6,
+        "jockey": 0.5,
+        "trainer": 0.524,
+        "weight": 0,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      }
+    }
+  ],
+  "headToHead": [
+    {
+      "name": "Surprise Party",
+      "key": "SURPRISE PARTY",
+      "points": 1.036,
+      "wins": 1,
+      "losses": 0,
+      "meetings": 1,
+      "beats": [
+        "Frangipani"
+      ],
+      "losesTo": [],
+      "record": "1-0",
+      "smallSample": true
+    },
+    {
+      "name": "Tomyris",
+      "key": "TOMYRIS",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Future Date",
+      "key": "FUTURE DATE",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Merryweather",
+      "key": "MERRYWEATHER",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Frangipani",
+      "key": "FRANGIPANI",
+      "points": -1.036,
+      "wins": 0,
+      "losses": 1,
+      "meetings": 1,
+      "beats": [],
+      "losesTo": [
+        "Surprise Party"
+      ],
+      "record": "0-1",
+      "smallSample": true
+    }
+  ],
+  "strongest": "Surprise Party",
+  "places": 2,
+  "probTemp": 18.26
+}

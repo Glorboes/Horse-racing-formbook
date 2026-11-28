@@ -93,10 +93,10 @@
       "marketRank": 1,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.2046,
-      "pPlace": 0.542,
+      "pWin": 0.1663,
+      "pPlace": 0.461,
       "pMarket": 0.1995,
-      "edge": 0.0102
+      "edge": -0.0665
     },
     {
       "name": "THE LAST DUKE",
@@ -178,10 +178,10 @@
       "marketRank": 9,
       "rank": 2,
       "marketDisagree": true,
-      "pWin": 0.0961,
-      "pPlace": 0.2982,
+      "pWin": 0.0824,
+      "pPlace": 0.2564,
       "pMarket": 0.0469,
-      "edge": 0.0984
+      "edge": 0.071
     },
     {
       "name": "AFRICAN PRIDE",
@@ -264,10 +264,10 @@
       "marketRank": 2,
       "rank": 3,
       "marketDisagree": false,
-      "pWin": 0.1434,
-      "pPlace": 0.417,
+      "pWin": 0.1362,
+      "pPlace": 0.3946,
       "pMarket": 0.1596,
-      "edge": -0.0324
+      "edge": -0.0467
     },
     {
       "name": "SLINKY MAPIMPI",
@@ -351,10 +351,10 @@
       "marketRank": 7,
       "rank": 4,
       "marketDisagree": true,
-      "pWin": 0.0943,
-      "pPlace": 0.2932,
+      "pWin": 0.0871,
+      "pPlace": 0.2694,
       "pMarket": 0.0614,
-      "edge": 0.0658
+      "edge": 0.0515
     },
     {
       "name": "ZALATORIS",
@@ -435,10 +435,10 @@
       "marketRank": 6,
       "rank": 5,
       "marketDisagree": false,
-      "pWin": 0.1028,
-      "pPlace": 0.3163,
+      "pWin": 0.0992,
+      "pPlace": 0.3022,
       "pMarket": 0.0887,
-      "edge": 0.0283
+      "edge": 0.0212
     },
     {
       "name": "ALMOND SEA",
@@ -522,10 +522,10 @@
       "marketRank": 3,
       "rank": 6,
       "marketDisagree": true,
-      "pWin": 0.121,
-      "pPlace": 0.3632,
+      "pWin": 0.1287,
+      "pPlace": 0.3768,
       "pMarket": 0.1596,
-      "edge": -0.0771
+      "edge": -0.0617
     },
     {
       "name": "CHARMING CHEETAH",
@@ -603,10 +603,10 @@
       "marketRank": 8,
       "rank": 7,
       "marketDisagree": false,
-      "pWin": 0.0706,
-      "pPlace": 0.226,
+      "pWin": 0.0791,
+      "pPlace": 0.247,
       "pMarket": 0.0614,
-      "edge": 0.0184
+      "edge": 0.0354
     },
     {
       "name": "QUANTUM THEORY",
@@ -684,10 +684,10 @@
       "marketRank": 10,
       "rank": 8,
       "marketDisagree": false,
-      "pWin": 0.0438,
-      "pPlace": 0.1449,
+      "pWin": 0.0568,
+      "pPlace": 0.1822,
       "pMarket": 0.0235,
-      "edge": 0.0407
+      "edge": 0.0667
     },
     {
       "name": "ONE FINE WINTER",
@@ -769,10 +769,10 @@
       "marketRank": 4,
       "rank": 9,
       "marketDisagree": true,
-      "pWin": 0.065,
-      "pPlace": 0.2097,
+      "pWin": 0.0851,
+      "pPlace": 0.2638,
       "pMarket": 0.0997,
-      "edge": -0.0694
+      "edge": -0.0293
     },
     {
       "name": "CHAPBOOK",
@@ -844,10 +844,10 @@
       "marketRank": 5,
       "rank": 10,
       "marketDisagree": true,
-      "pWin": 0.0583,
-      "pPlace": 0.1896,
+      "pWin": 0.079,
+      "pPlace": 0.2466,
       "pMarket": 0.0997,
-      "edge": -0.0828
+      "edge": -0.0416
     }
   ],
   "comparison": [
@@ -1255,5 +1255,6 @@
     }
   ],
   "strongest": "TAXI TO THE MOON",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

@@ -120,10 +120,10 @@
       "marketRank": 2,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.2018,
-      "pPlace": 0.5393,
+      "pWin": 0.1469,
+      "pPlace": 0.4188,
       "pMarket": 0.1505,
-      "edge": 0.1026
+      "edge": -0.0073
     },
     {
       "name": "SPLASH OF COLOUR",
@@ -206,10 +206,10 @@
       "marketRank": 6,
       "rank": 2,
       "marketDisagree": true,
-      "pWin": 0.1136,
-      "pPlace": 0.3459,
+      "pWin": 0.0957,
+      "pPlace": 0.2924,
       "pMarket": 0.0684,
-      "edge": 0.0903
+      "edge": 0.0545
     },
     {
       "name": "SING FOREVERMORE",
@@ -290,10 +290,10 @@
       "marketRank": 9,
       "rank": 3,
       "marketDisagree": true,
-      "pWin": 0.0945,
-      "pPlace": 0.2953,
+      "pWin": 0.0839,
+      "pPlace": 0.2603,
       "pMarket": 0.0502,
-      "edge": 0.0887
+      "edge": 0.0675
     },
     {
       "name": "OVER MY SHOULDER",
@@ -387,10 +387,10 @@
       "marketRank": 1,
       "rank": 4,
       "marketDisagree": true,
-      "pWin": 0.1613,
-      "pPlace": 0.4588,
+      "pWin": 0.1523,
+      "pPlace": 0.4308,
       "pMarket": 0.1882,
-      "edge": -0.0538
+      "edge": -0.0718
     },
     {
       "name": "MARITZBURG MEMORY",
@@ -492,10 +492,10 @@
       "marketRank": 7,
       "rank": 5,
       "marketDisagree": false,
-      "pWin": 0.0785,
-      "pPlace": 0.2502,
+      "pWin": 0.0849,
+      "pPlace": 0.2632,
       "pMarket": 0.0684,
-      "edge": 0.0202
+      "edge": 0.033
     },
     {
       "name": "STAR WORLD",
@@ -603,10 +603,10 @@
       "marketRank": 3,
       "rank": 6,
       "marketDisagree": true,
-      "pWin": 0.1092,
-      "pPlace": 0.3345,
+      "pWin": 0.1217,
+      "pPlace": 0.3595,
       "pMarket": 0.1505,
-      "edge": -0.0827
+      "edge": -0.0576
     },
     {
       "name": "WYZE DECLARATION",
@@ -707,10 +707,10 @@
       "marketRank": 4,
       "rank": 7,
       "marketDisagree": true,
-      "pWin": 0.095,
-      "pPlace": 0.2965,
+      "pWin": 0.1084,
+      "pPlace": 0.326,
       "pMarket": 0.1254,
-      "edge": -0.0609
+      "edge": -0.034
     },
     {
       "name": "PUSHING LIMITS",
@@ -805,10 +805,10 @@
       "marketRank": 8,
       "rank": 8,
       "marketDisagree": false,
-      "pWin": 0.0535,
-      "pPlace": 0.1755,
+      "pWin": 0.0728,
+      "pPlace": 0.2289,
       "pMarket": 0.0684,
-      "edge": -0.0299
+      "edge": 0.0087
     },
     {
       "name": "LADY LOOK ALIKE",
@@ -911,10 +911,10 @@
       "marketRank": 5,
       "rank": 9,
       "marketDisagree": true,
-      "pWin": 0.0653,
-      "pPlace": 0.2116,
+      "pWin": 0.085,
+      "pPlace": 0.2633,
       "pMarket": 0.0941,
-      "edge": -0.0575
+      "edge": -0.0182
     },
     {
       "name": "MISS WILLIAM",
@@ -1023,10 +1023,10 @@
       "marketRank": 10,
       "rank": 10,
       "marketDisagree": false,
-      "pWin": 0.0273,
-      "pPlace": 0.0923,
+      "pWin": 0.0484,
+      "pPlace": 0.1566,
       "pMarket": 0.0358,
-      "edge": -0.017
+      "edge": 0.0251
     }
   ],
   "comparison": [
@@ -1480,5 +1480,6 @@
     }
   ],
   "strongest": "GIRL LIKE US",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }

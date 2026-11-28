@@ -98,10 +98,10 @@
       "marketRank": 6,
       "rank": 1,
       "marketDisagree": true,
-      "pWin": 0.1247,
-      "pPlace": 0.3597,
+      "pWin": 0.0872,
+      "pPlace": 0.2608,
       "pMarket": 0.0652,
-      "edge": 0.1191
+      "edge": 0.044
     },
     {
       "name": "GOLD INDEX",
@@ -216,10 +216,10 @@
       "marketRank": 2,
       "rank": 2,
       "marketDisagree": false,
-      "pWin": 0.1431,
-      "pPlace": 0.4023,
+      "pWin": 0.1126,
+      "pPlace": 0.3261,
       "pMarket": 0.1195,
-      "edge": 0.0472
+      "edge": -0.0139
     },
     {
       "name": "KISSES",
@@ -319,10 +319,10 @@
       "marketRank": 7,
       "rank": 3,
       "marketDisagree": true,
-      "pWin": 0.1068,
-      "pPlace": 0.3154,
+      "pWin": 0.0834,
+      "pPlace": 0.2508,
       "pMarket": 0.0652,
-      "edge": 0.0832
+      "edge": 0.0365
     },
     {
       "name": "MISS NEW YORK",
@@ -401,10 +401,10 @@
       "marketRank": 10,
       "rank": 4,
       "marketDisagree": true,
-      "pWin": 0.0753,
-      "pPlace": 0.2314,
+      "pWin": 0.069,
+      "pPlace": 0.211,
       "pMarket": 0.0478,
-      "edge": 0.055
+      "edge": 0.0423
     },
     {
       "name": "PHANTOM MAN",
@@ -508,10 +508,10 @@
       "marketRank": 3,
       "rank": 5,
       "marketDisagree": false,
-      "pWin": 0.0998,
-      "pPlace": 0.2974,
+      "pWin": 0.1013,
+      "pPlace": 0.2976,
       "pMarket": 0.1195,
-      "edge": -0.0395
+      "edge": -0.0365
     },
     {
       "name": "RUN FOR COVER",
@@ -592,10 +592,10 @@
       "marketRank": 11,
       "rank": 6,
       "marketDisagree": true,
-      "pWin": 0.0532,
-      "pPlace": 0.1677,
+      "pWin": 0.0551,
+      "pPlace": 0.1712,
       "pMarket": 0.0276,
-      "edge": 0.0512
+      "edge": 0.055
     },
     {
       "name": "MASTER COINER",
@@ -703,10 +703,10 @@
       "marketRank": 1,
       "rank": 7,
       "marketDisagree": true,
-      "pWin": 0.1034,
-      "pPlace": 0.3068,
+      "pWin": 0.1102,
+      "pPlace": 0.3201,
       "pMarket": 0.1434,
-      "edge": -0.08
+      "edge": -0.0665
     },
     {
       "name": "MELA STRENGTH",
@@ -784,10 +784,10 @@
       "marketRank": 8,
       "rank": 8,
       "marketDisagree": false,
-      "pWin": 0.0535,
-      "pPlace": 0.1687,
+      "pWin": 0.0661,
+      "pPlace": 0.2029,
       "pMarket": 0.0652,
-      "edge": -0.0234
+      "edge": 0.0019
     },
     {
       "name": "DOUBLE DASH",
@@ -890,10 +890,10 @@
       "marketRank": 9,
       "rank": 9,
       "marketDisagree": false,
-      "pWin": 0.0509,
-      "pPlace": 0.1609,
+      "pWin": 0.0647,
+      "pPlace": 0.1989,
       "pMarket": 0.0652,
-      "edge": -0.0286
+      "edge": -0.001
     },
     {
       "name": "ETOILEFILLANTE",
@@ -1010,10 +1010,10 @@
       "marketRank": 4,
       "rank": 10,
       "marketDisagree": true,
-      "pWin": 0.0763,
-      "pPlace": 0.2342,
+      "pWin": 0.0908,
+      "pPlace": 0.2705,
       "pMarket": 0.1195,
-      "edge": -0.0864
+      "edge": -0.0574
     },
     {
       "name": "TOTHEMOONANDBACK",
@@ -1110,10 +1110,10 @@
       "marketRank": 12,
       "rank": 11,
       "marketDisagree": false,
-      "pWin": 0.0255,
-      "pPlace": 0.083,
+      "pWin": 0.0406,
+      "pPlace": 0.1283,
       "pMarket": 0.0211,
-      "edge": 0.0089
+      "edge": 0.039
     },
     {
       "name": "MIDWAY",
@@ -1221,10 +1221,10 @@
       "marketRank": 5,
       "rank": 12,
       "marketDisagree": true,
-      "pWin": 0.0722,
-      "pPlace": 0.2228,
+      "pWin": 0.0881,
+      "pPlace": 0.2632,
       "pMarket": 0.1195,
-      "edge": -0.0946
+      "edge": -0.0629
     },
     {
       "name": "TWICE THE MASTER",
@@ -1322,10 +1322,10 @@
       "marketRank": 13,
       "rank": 13,
       "marketDisagree": false,
-      "pWin": 0.0151,
-      "pPlace": 0.0498,
+      "pWin": 0.0309,
+      "pPlace": 0.0987,
       "pMarket": 0.0211,
-      "edge": -0.0119
+      "edge": 0.0196
     }
   ],
   "comparison": [
@@ -1934,5 +1934,6 @@
     }
   ],
   "strongest": "PHANTOM MAN",
-  "places": 3
+  "places": 3,
+  "probTemp": 18.26
 }
