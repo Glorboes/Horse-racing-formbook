@@ -101,6 +101,15 @@ function run() {
     { date: '2026-03-01', finish: 5, field: 8, distance: 1600, track: 'Vaal' }], { asOf: '2026-02-01', today: { distance: 1200, track: 'Vaal' } });
   assert.strictEqual(pr.starts, 1, 'profile is as-of');
 
+  // pasted odds parse in every common format
+  const { parsePrice, parseFile } = require('../import-odds');
+  assert.strictEqual(parsePrice('9-2').value, 4.5);
+  assert.strictEqual(parsePrice('5.50').frac, '9/2');
+  assert.strictEqual(parsePrice('Evs').value, 1);
+  assert(parsePrice('SCR').scratched, 'non-runner');
+  const po = parseFile('Race 3 14:20 MR 80\n1 Gold Index 5/1\nSmart Horse 4.50\nR4\nAvignon Evs');
+  assert(po[3].length === 2 && po[3][0].no === 1 && po[4][0].name === 'Avignon', 'odds file parse');
+
   console.log('✓ selftest passed');
 }
 

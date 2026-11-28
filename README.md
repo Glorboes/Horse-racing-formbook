@@ -57,17 +57,21 @@ Commit. The **“Predict on racecard upload”** Action
 (`.github/workflows/predict.yml`) runs automatically, generates the prediction,
 and pushes it — the dashboard shows the new race a minute later. No git, no CLI.
 
-**Auto-updating results.** The **“Fetch results”** Action
-(`.github/workflows/fetch-results.yml`) runs nightly (21:17 SAST). It pulls
-official results from **Sporting Life** for every day since the last logged
-meeting, settles your uploaded predictions, and pushes — no phone action
-needed. Run it by hand any time: **Actions tab → “Fetch results” → Run
-workflow** (optional `from` / `to` / `track`).
+**Results.** Paste the Computaform/Formgrids results grid into a `.txt`
+and run `scripts/import-results.js` (or drop it in `data/results-inbox/`).
 
-> Sporting Life carries the SA meetings broadcast in the UK — usually 1–3 a
-> week, not every meeting. For a meeting it doesn't carry (e.g. Durbanville
-> 26 Sep 2026), paste the Computaform/Formgrids results grid into a `.txt` and
-> run `scripts/import-results.js` — that path always works.
+**Prices.** Copy the current prices from wherever you bet (TAB app,
+bookmaker, oncourse board) into `data/odds/YYYY-MM-DD-<track>.txt` (format in
+`data/odds/EXAMPLE.txt`) and upload it. The **“Import odds”** Action applies
+them: win chances re-blend with the new market, scratchings drop out, and the
+race page shows price moves (e.g. *10/1 → 6/1 · backed in*). Locally:
+`node scripts/import-odds.js data/odds/2026-11-29-turffontein.txt`.
+
+> **Data sources & terms.** Sporting Life, Gallop TV and Gallop.co.za all
+> prohibit data mining / screen scraping in their terms of use, so nothing
+> here scrapes them automatically. `scripts/fetch-results.js` (Sporting Life)
+> is kept only as a manual tool and should not be run without their
+> permission. Prices come from what you paste in.
 
 ---
 
@@ -145,7 +149,7 @@ See **`predict-race.md`**. 8 base factors + head-to-head vs today's field +
 recency-weighted margins. All weights in `scripts/lib/scoring.js`.
 
 ## Results sources
-- **Sporting Life** (`scripts/fetch-results.js`, adapter in
+- **Sporting Life** — ⚠ terms prohibit scraping; manual tool only (`scripts/fetch-results.js`, adapter in
   `scripts/lib/sportinglife.js`). Pages embed their data as JSON
   (`__NEXT_DATA__`), so there are no CSS selectors to break. Gives finishing
   order, beaten distances, draw, weight, jockey, trainer, SP, distance, going

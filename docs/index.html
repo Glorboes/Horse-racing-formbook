@@ -27,7 +27,7 @@
 <div id="nav"></div>
 <div class="wrap" id="app" style="display:none">
   <div class="pagehead">
-    <h1>Race day</h1>
+    <div><h1 id="dayTitle">Race day</h1><div class="sub" id="daySub"></div></div>
     <div class="chips" id="srChips"></div>
   </div>
   <div class="daybar" id="daybar"></div>
@@ -62,41 +62,65 @@ F.initGate(async function(){
 
 function renderStrike(sr){
   const el=document.getElementById('srChips'); if(!sr){el.innerHTML='';return;}
-  el.innerHTML='<a class="chip" href="history.html">Win <b>'+sr.winPct+'%</b></a>'+
-    '<a class="chip" href="history.html">Place <b>'+sr.placePct+'%</b></a>'+
-    '<a class="chip" href="history.html">Settled <b>'+sr.settled+'</b></a>';
+  el.innerHTML='<a class="chip" href="history.html" title="Top pick strike rate">Top pick <b>'+sr.winPct+'%</b> win</a>'+
+    '<a class="chip" href="history.html"><b>'+sr.placePct+'%</b> place</a>'+
+    '<a class="chip" href="history.html"><b>'+sr.settled.toLocaleString()+'</b> settled</a>';
 }
 
 function renderDaybar(days){
   const el=document.getElementById('daybar');
   el.innerHTML=days.map(d=>`
-    <div class="day ${d.date===CURDAY?'active':''}" onclick="pickDay('${d.date||''}')">
+    <button class="day ${d.date===CURDAY?'active':''}" onclick="pickDay('${d.date||''}')">
       <div class="d1">${d.date?F.fmtDate(d.date):'All'}</div>
-      <div class="d2">${d.tracks&&d.tracks.length?F.esc(d.tracks[0]):d.races+' races'}</div>
-      ${d.circuit&&d.circuit!=='Other'?`<div class="d2" style="color:var(--gold2)">${d.circuit} circuit</div>`:''}
-    </div>`).join('');
+      <div class="d2">${d.tracks&&d.tracks.length?F.esc(shortTrack(d.tracks[0]))+(d.tracks.length>1?' +'+(d.tracks.length-1):''):d.races+' races'}</div>
+    </button>`).join('');
 }
 function pickDay(d){ CURDAY=d||null; renderDaybar((MANIFEST.days||[])); renderList(); }
 
+const shortTrack=t=>String(t||'').replace(/^hollywoodbets\s+|^tab\s+/i,'').toLowerCase().replace(/\b\w/g,c=>c.toUpperCase());
+function resultBadge(r){
+  if(!r.settled||!r.result) return '<span class="badge open">upcoming</span>';
+  if(r.result.topPickScratched) return '<span class="badge miss">pick scratched</span>';
+  if(r.result.topPickWon) return '<span class="badge win">✓ won</span>';
+  if(r.result.topPickPlaced) return '<span class="badge place">placed</span>';
+  return '<span class="badge miss">missed</span>';
+}
 function renderList(){
   let races=(MANIFEST.predictions||[]);
   if(CURDAY) races=races.filter(r=>r.date===CURDAY);
-  races=races.slice().sort((a,b)=>(a.race||0)-(b.race||0));
   const el=document.getElementById('list');
-  if(!races.length){ el.innerHTML='<div class="empty">No races for this day.</div>'; return; }
-  el.innerHTML=races.map(r=>`
-    <div class="racecard" onclick="location.href='race.html?id=${encodeURIComponent(r.id)}'">
-      <div class="num">R${r.race}</div>
-      <div class="mid">
-        <div class="t">${F.esc(r.track)||'—'}${r.time?' · '+r.time:''}</div>
-        <div class="s">${r.distance||'?'}m · ${F.esc(r.going||r.classLabel||'')||'—'} · ${r.runners} runners</div>
+  document.getElementById('dayTitle').textContent=CURDAY?new Date(CURDAY+'T00:00:00').toLocaleDateString(undefined,{weekday:'long',day:'numeric',month:'long'}):'All races';
+  if(!races.length){ el.innerHTML='<div class="empty">No races for this day.</div>'; document.getElementById('daySub').textContent=''; return; }
+  const byTrack={};
+  races.forEach(r=>{(byTrack[r.track]=byTrack[r.track]||[]).push(r);});
+  const meetings=Object.entries(byTrack).sort((a,b)=>String((a[1][0]||{}).time).localeCompare(String((b[1][0]||{}).time)));
+  const settled=races.filter(r=>r.settled), won=settled.filter(r=>r.result&&r.result.topPickWon).length;
+  document.getElementById('daySub').textContent=`${meetings.length} meeting${meetings.length>1?'s':''} · ${races.length} races`+(settled.length?` · top pick won ${won} of ${settled.length}`:'');
+  el.innerHTML=meetings.map(([track,rs])=>{
+    rs.sort((a,b)=>(a.race||0)-(b.race||0));
+    const r0=rs[0]||{}; const going=rs.find(x=>x.going)?.going;
+    const w=rs.filter(x=>x.settled&&x.result&&x.result.topPickWon).length, st=rs.filter(x=>x.settled).length;
+    return `<section class="meeting">
+      <div class="meeting-head">
+        <div><h2>${F.esc(shortTrack(track))}</h2><div class="mm">${F.esc(r0.circuit&&r0.circuit!=='Other'?r0.circuit+' · ':'')}${rs.length} races${going?' · '+F.esc(going):''}</div></div>
+        <div class="mr">${st?`<span class="badge ${w?'win':'miss'}">${w}/${st} picks won</span>`:'<span class="badge open">upcoming</span>'}</div>
       </div>
-      <div class="rt">
-        <div class="pk">★ ${F.esc(r.mostLikely?r.mostLikely.name:r.topPick)||'—'}</div>
-        ${r.mostLikely?`<div style="font-size:11px;color:var(--muted)">${r.mostLikely.pWin}% most likely</div>`:''}
-        ${r.settled?'<span class="settledtag">settled</span>':'<div style="font-size:11px;margin-top:2px">view ›</div>'}
-      </div>
-    </div>`).join('');
+      ${rs.map(r=>{
+        const ml=r.mostLikely; const pk=ml?ml.name:r.topPick;
+        return `<div class="racecard" role="link" tabindex="0" onclick="location.href='race.html?id=${encodeURIComponent(r.id)}'" onkeydown="if(event.key==='Enter')this.click()">
+          <div class="num">R${r.race}${r.time?`<small>${F.esc(r.time)}</small>`:''}</div>
+          <div class="mid">
+            <div class="t">${F.esc(r.classLabel||'Race '+r.race)}</div>
+            <div class="s">${r.distance?r.distance+'m · ':''}${r.runners} runners</div>
+          </div>
+          <div class="rt">
+            <div class="pk"><span class="star">★</span> ${F.esc(pk)||'—'}</div>
+            ${r.settled?`<div style="margin-top:4px">${resultBadge(r)}</div>`:(ml?`<div>${ml.pWin}% win chance</div><div class="minibar"><i style="width:${Math.min(100,ml.pWin*2)}%"></i></div>`:'')}
+          </div>
+          <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg>
+        </div>`;}).join('')}
+    </section>`;
+  }).join('');
 }
 </script>
 </body>

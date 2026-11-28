@@ -1,0 +1,55 @@
+name: Import odds
+
+# Upload a prices file into data/odds/ (GitHub website: Add file → Upload
+# files). Name it YYYY-MM-DD-<track>.txt — see data/odds/EXAMPLE.txt. This
+# applies the prices to that day's predictions (re-blending win chances and
+# recording price moves) and pushes, so the dashboard updates.
+
+on:
+  push:
+    paths:
+      - 'data/odds/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: formbook-write
+  cancel-in-progress: false
+
+jobs:
+  odds:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Apply newly uploaded odds files
+        run: |
+          set -e
+          BEFORE='${{ github.event.before }}'
+          if git cat-file -e "$BEFORE" 2>/dev/null; then
+            FILES=$(git diff --name-only --diff-filter=AM "$BEFORE" '${{ github.sha }}' -- 'data/odds/**' || true)
+          else
+            FILES=$(git ls-files 'data/odds/**')
+          fi
+          FOUND=0
+          while IFS= read -r f; do
+            [ -z "$f" ] && continue
+            case "$f" in *EXAMPLE*) continue;; esac
+            [ -f "$f" ] || continue
+            echo "→ import-odds $f"
+            node scripts/import-odds.js "$f" --no-push && FOUND=1
+          done <<< "$FILES"
+          echo "found=$FOUND" >> "$GITHUB_ENV"
+      - name: Commit + push
+        if: env.found == '1'
+        run: |
+          git config user.name 'formbook-bot'
+          git config user.email 'actions@github.com'
+          git add data docs
+          git commit -m 'Import odds [skip ci]' || { echo 'nothing to commit'; exit 0; }
+          git push

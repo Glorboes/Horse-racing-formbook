@@ -1,13 +1,12 @@
 name: Fetch results
 
-# Nightly: pull official SA results from Sporting Life for every day since the
-# last logged meeting, settle predictions, update form / head-to-head / strike
-# rate, and push so the dashboard refreshes. Also runnable by hand from the
-# Actions tab (optionally with a date range, e.g. to re-check a past week).
+# Pull SA results from Sporting Life and log them.
+#
+# ⚠ NOT SCHEDULED. Sporting Life's terms prohibit data capture / screen
+# scraping, so this no longer runs automatically. It stays here only as a
+# manual action — check you have their permission before running it.
 
 on:
-  schedule:
-    - cron: '17 19 * * *'   # 21:17 SAST, after the day's racing
   workflow_dispatch:
     inputs:
       from:

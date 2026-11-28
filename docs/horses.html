@@ -64,7 +64,7 @@ function showHorse(k){
   document.getElementById('dbMeta').textContent='';
   document.getElementById('detail').innerHTML=`
     <button class="back" onclick="renderList()">‹ Back to list</button>
-    <section class="card"><h2>🐎 ${esc(h.name)}</h2>
+    <section class="card"><h2>${esc(h.name)}</h2>
       <div class="kpis">
         <div class="kpi"><b>${h.starts}</b>starts</div><div class="kpi"><b>${h.wins}</b>wins</div>
         <div class="kpi"><b>${h.places}</b>places</div><div class="kpi"><b>${h.winPct}%</b>win</div>

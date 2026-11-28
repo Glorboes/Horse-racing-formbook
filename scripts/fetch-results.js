@@ -3,6 +3,11 @@
 
 // fetch-results.js — pull SA results from Sporting Life and log them.
 //
+// ⚠ Sporting Life's terms and conditions prohibit "data capture including,
+// but not limited to, screen scraping". Don't run this without their
+// permission; the preferred results path is a pasted grid
+// (scripts/import-results.js).
+//
 //   node scripts/fetch-results.js                      # since the last logged meeting → today
 //   node scripts/fetch-results.js --from 2026-08-01 --to 2026-08-31
 //   node scripts/fetch-results.js --track kenilworth,durbanville

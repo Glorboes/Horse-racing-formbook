@@ -11,24 +11,24 @@
   .form{display:grid;grid-template-columns:1fr 1fr;gap:10px}
   .form label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted)}
   .form>*{min-width:0}
-  .form input,.form select{width:100%;box-sizing:border-box;min-width:0;background:#18181d;color:var(--ink);border:1px solid #2c2c35;border-radius:8px;padding:9px 10px;font-size:15px;min-height:40px}
+  .form input,.form select{width:100%;box-sizing:border-box;min-width:0;background:var(--surface-2);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:9px 10px;font-size:15px;min-height:40px}
   .form .full{grid-column:1/-1}
   .goal{display:flex;gap:6px;flex-wrap:wrap}
-  .goal button{flex:1;min-width:92px;min-height:40px;background:#18181d;color:var(--ink);border:1px solid #2c2c35;border-radius:8px;font-size:13px;cursor:pointer}
-  .goal button.active{border-color:var(--gold);color:var(--gold);background:rgba(212,175,55,.08)}
-  .ticket{border:1px solid #2c2c35;border-radius:12px;padding:12px;margin-top:12px}
+  .goal button{flex:1;min-width:92px;min-height:40px;background:var(--surface-2);color:var(--ink);border:1px solid var(--line);border-radius:8px;font-size:13px;cursor:pointer}
+  .goal button.active{border-color:var(--accent-line);color:var(--accent-2);background:var(--accent-soft)}
+  .ticket{border:1px solid var(--line);border-radius:12px;padding:12px;margin-top:12px}
   .ticket .tk{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:10px}
-  .ticket .tk div{background:#16161b;border-radius:8px;padding:8px;text-align:center;font-size:11px;color:var(--muted)}
+  .ticket .tk div{background:var(--surface-2);border-radius:8px;padding:8px;text-align:center;font-size:11px;color:var(--muted)}
   .ticket .tk b{display:block;font-size:16px;color:var(--ink);font-variant-numeric:tabular-nums}
-  .tleg{display:flex;gap:10px;padding:8px 0;border-top:1px solid #22222a;align-items:flex-start}
+  .tleg{display:flex;gap:10px;padding:8px 0;border-top:1px solid var(--line-soft);align-items:flex-start}
   .tleg .lr{min-width:44px;font-weight:700;color:var(--gold);font-size:13px}
   .tleg .pk{flex:1;display:flex;flex-wrap:wrap;gap:5px}
-  .tleg .pk span{background:#1d1d24;border:1px solid #2c2c35;border-radius:6px;padding:3px 7px;font-size:12px}
+  .tleg .pk span{background:var(--surface-3);border:1px solid var(--line);border-radius:6px;padding:3px 7px;font-size:12px}
   .tleg .pk span small{color:var(--muted)}
   .tleg .lc{font-size:12px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
-  .line{font-family:ui-monospace,Menlo,monospace;font-size:12px;background:#111116;border-radius:8px;padding:8px;margin-top:8px;word-break:break-word;color:var(--ink)}
-  .warnbox{border:1px solid rgba(224,108,108,.35);background:rgba(224,108,108,.06);border-radius:10px;padding:10px 12px;font-size:13px;line-height:1.45;margin-bottom:12px}
-  .brow{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid #22222a;font-size:14px}
+  .line{font-family:ui-monospace,Menlo,monospace;font-size:12px;background:var(--bg);border-radius:8px;padding:8px;margin-top:8px;word-break:break-word;color:var(--ink)}
+  .warnbox{border:1px solid rgba(232,164,60,.35);background:var(--warn-soft);border-radius:10px;padding:10px 12px;font-size:13px;line-height:1.45;margin-bottom:12px}
+  .brow{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--line-soft);font-size:14px}
   .brow .bl small{display:block;color:var(--muted);font-size:12px}
   .brow .br{text-align:right;font-variant-numeric:tabular-nums}
   .brow .br small{display:block;color:var(--muted);font-size:12px}
@@ -110,7 +110,7 @@ function builderCard(rs){
   if(T.pool && (S.first==null || S.first>n-legsN+1)) S.first=Math.max(1,n-legsN+1); // TAB usually runs these over the last races
   const raceOpts=rs.map(r=>`<option value="${r.race}" ${(+S.race===r.race)?'selected':''}>Race ${r.race}${r.time?' · '+r.time:''}</option>`).join('');
   const firstOpts=rs.slice(0,Math.max(1,n-legsN+1)).map(r=>`<option value="${r.race}" ${(+S.first===r.race)?'selected':''}>Legs start at race ${r.race}</option>`).join('');
-  return `<section class="card"><h2>💥 Long-shot builder</h2>
+  return `<section class="card"><h2>Long-shot builder <span class="hint">Pick 6 · Jackpot · PA · multis · exotics</span></h2>
     <div class="form">
       <label class="full">Bet type<select onchange="S.type=this.value;S.first=null;savePrefs();render()">${Object.entries(TYPES).map(([k,v])=>`<option value="${k}" ${k===S.type?'selected':''}>${v.label}</option>`).join('')}</select></label>
       ${T.pool?`<label class="full">Legs<select onchange="S.first=+this.value;runBuilder()">${firstOpts}</select></label>
@@ -184,7 +184,7 @@ function accaTicket(a){
 function normalCard(rs){
   const nb=B.normalBets(rs);
   const row=(x,main,sub)=>`<div class="brow"><div class="bl">${x.no?'#'+x.no+' ':''}${esc(x.name)}<small>Race ${x.race}${x.time?' · '+x.time:''}${x.odds?' · '+esc(x.odds):''}</small></div><div class="br"><b>${main}</b><small>${sub}</small></div></div>`;
-  return `<section class="card"><h2>🎯 Normal bets</h2>
+  return `<section class="card"><h2>Normal bets</h2>
     <h3 style="font-size:.95rem;margin:4px 0">Best win chances</h3>
     ${nb.win.slice(0,5).map(x=>row(x,pc(x.pWin),'win'+(x.qWin!=null?' · market '+pc(x.qWin):''))).join('')}
     <h3 style="font-size:.95rem;margin:14px 0 4px">Best place bets</h3>
@@ -205,7 +205,7 @@ function readyMadeCard(rs){
   if(jp&&!jp.error) out.push(['Jackpot · R60 · big payout',jp]);
   if(pa&&!pa.error) out.push(['Place Accumulator · R48 · most likely',pa]);
   const acc=rs.length>=4?B.targetAccumulator(rs.map(r=>B.legFromRace(r,'win')),{stake:10,target:1000000}):null;
-  return `<section class="card"><h2>🔥 Ready-made long shots — ${esc(MEET||'')}</h2>
+  return `<section class="card"><h2>Ready-made long shots — ${esc(MEET||'')}</h2>
     ${out.map(([l,t])=>`<div class="brow"><div class="bl">${esc(l)}<small>${t.legs.map((g,i)=>'L'+(i+1)+': '+g.picks.map(p=>p.no||p.name).join(',')).join(' / ')}</small></div><div class="br"><b>~${R(t.estDividend)}</b><small>${oneIn(t.oneIn)}</small></div></div>`).join('')}
     ${acc?`<div class="brow"><div class="bl">R10 win multi → R1M target<small>${acc.legs.map(l=>'R'+l.race+' '+esc(l.pick.name)).join(' · ')}</small></div><div class="br"><b>${R(acc.payout)}</b><small>${oneIn(acc.oneIn)}</small></div></div>`:''}
     <div class="foot" style="text-align:left;margin-top:8px">Defaults assume legs over the meeting's last races, a R1 unit, a 25% deduction and the placeholder pool sizes. Open the builder above to change them.</div>

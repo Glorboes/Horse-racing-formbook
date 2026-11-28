@@ -54,7 +54,7 @@ function render(){
   document.getElementById('body').innerHTML =
     (hero?heroCard(hero):'') +
     bankersCard(m.bankers||[]) +
-    `<section class="card"><h2>🎟️ Accumulators</h2>
+    `<section class="card"><h2>Accumulators</h2>
        <div class="segbtns">
          <button class="${MODE==='place'?'active':''}" onclick="setMode('place')">Place multis</button>
          <button class="${MODE==='win'?'active':''}" onclick="setMode('win')">Win multis</button>
@@ -68,7 +68,7 @@ function render(){
 function badge(c){ return `<span class="cbadge ${c}">${c}</span>`; }
 
 function heroCard(h){
-  return `<section class="card"><h2>⭐ Most likely multi today</h2>
+  return `<section class="card"><h2>Most likely multi today</h2>
     <div class="multi hero">
       <div class="mh"><div class="mt">${h.legs}-leg ${h.kind} multi</div>
         <div class="big"><b>${h.combinedPct}%</b><span>combined</span></div></div>
@@ -94,7 +94,7 @@ function legRow(s){
 
 function bankersCard(b){
   if(!b.length) return '';
-  return `<section class="card"><h2>🔒 Bankers — strongest singles</h2>
+  return `<section class="card"><h2>Bankers — strongest singles</h2>
     ${b.map(x=>`<div class="banker">
       <div><div class="bn">${esc(x.selection)} ${badge(x.confidence)}</div>
       <div class="bd">Race ${x.race}${x.track?' · '+esc(x.track):''}${x.time?' · '+x.time:''}</div>
@@ -106,7 +106,7 @@ function bankersCard(b){
 }
 
 function valueCard(v){
-  if(!v.length) return `<section class="card"><h2>💎 Value picks</h2>
+  if(!v.length) return `<section class="card"><h2>Value picks</h2>
     <div class="empty">No horses today where the model materially outrates the market.</div></section>`;
   const rows=v.map(x=>`<div class="banker">
       <div><div class="bn">${esc(x.name)} <span class="cbadge fair">+${x.edgePts} pts</span></div>
@@ -114,7 +114,7 @@ function valueCard(v){
       <div class="pbar"><i style="width:${Math.min(100,x.modelPct)}%"></i></div></div>
       <div class="bp"><b>${x.modelPct}%</b>model · ${x.marketPct}% mkt</div>
     </div>`).join('');
-  return `<section class="card"><h2>💎 Value picks — model rates above the market</h2>
+  return `<section class="card"><h2>Value picks — model rates above the market</h2>
     ${rows}
     <div class="foot" style="text-align:left">Every runner whose <b>model</b> win chance beats the <b>market-implied</b> chance by 6+ points — i.e. the model thinks it's overpriced. Bar = model win %. ⚠ With unraced/cold fields these gaps are noisy; they get trustworthy as form history builds and the calibration confirms the model's disagreements pay off.</div>
   </section>`;
