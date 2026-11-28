@@ -81,10 +81,28 @@ function guessCard(p){
       </div>
       <div class="bar"><i style="width:${r.pWin!=null?Math.round((r.pWin/maxP)*100):r.score}%"></i></div>
       <ul class="why">${why}</ul>
+      ${profileBlock(r.profile)}
     </div>`;
   }).join('');
   return `<section class="card"><h2>🎯 Educated Guess — ranked by win chance</h2>${banner}${rows}
     <div class="foot" style="text-align:left;margin-top:8px">Order & big number = win probability (model score blended with market odds). Bar length is relative to the favourite. Model score shown alongside; when they differ the reasoning flags it.</div></section>`;
+}
+
+// HORSE PROFILE — splits + last runs, as known BEFORE this race
+function splitRows(arr){
+  return (arr||[]).sort((a,b)=>b.starts-a.starts).map(x=>`<span class="tag ${x.wins?'win':''}">${esc(x.label)} ${x.wins}-${x.places}-${x.starts}</span>`).join('');
+}
+function profileBlock(pr){
+  if(!pr||!pr.starts) return pr&&pr.notes?`<details class="prof"><summary>Profile</summary><div class="foot" style="text-align:left">${esc(pr.notes[0])}</div></details>`:'';
+  const runs=(pr.lastRuns||[]).map(r=>`<tr><td class="name">${esc(r.date)}</td><td>${esc(r.track)}</td><td>${r.distance||'—'}</td><td>${esc(r.going||'—')}</td>
+    <td class="${r.finish===1?'pos1':''}">${r.finish}/${r.field||'?'}</td><td>${r.margin==null?'—':(r.margin<=0?(r.margin<0?'won '+(-r.margin)+'L':'won'):'+'+r.margin+'L')}</td><td>${esc(r.sp||'—')}</td><td>${r.weight??'—'}</td><td>${esc(r.jockey||'—')}</td></tr>`).join('');
+  return `<details class="prof"><summary>Profile · ${pr.wins}W ${pr.places}P from ${pr.starts}${pr.daysSince!=null?' · '+pr.daysSince+'d since run':''}${pr.trend!=='steady'?' · '+pr.trend:''}</summary>
+    <ul class="why">${(pr.notes||[]).map(n=>`<li>${esc(n)}</li>`).join('')}</ul>
+    <div class="tagrow">${splitRows(pr.byDistance)}</div>
+    <div class="tagrow">${splitRows(pr.byGoing)}${splitRows(pr.byTrack)}</div>
+    <div class="foot" style="text-align:left;margin:4px 0">Records shown as wins-places-runs.${pr.avgSp?' Average SP '+esc(pr.avgSp)+'.':''}</div>
+    <div class="scroll"><table><tr><th class="name">Date</th><th>Track</th><th>m</th><th>Going</th><th>Fin</th><th>Margin</th><th>SP</th><th>Wt</th><th>Jockey</th></tr>${runs}</table></div>
+  </details>`;
 }
 
 // MARKET vs MODEL

@@ -47,14 +47,16 @@ function renderList(){
     </div>`).join('')||'<div class="empty">No horses match.</div>';
 }
 
+function split(arr){ return (arr||[]).sort((a,b)=>b.starts-a.starts).map(x=>`<span class="tag ${x.wins?'win':''}">${esc(x.label)} ${x.wins}-${x.places}-${x.starts}</span>`).join(''); }
 function showHorse(k){
   const key=decodeURIComponent(k), h=HORSES.find(x=>x.key===key); if(!h) return;
   const runs=[...(h.runs||[])].sort((a,b)=>(b.date||'').localeCompare(a.date||''));
   const rows=runs.map(r=>`<tr>
     <td class="name">${r.date||'—'}</td><td>${esc(r.track)||'—'}</td><td>R${r.race||'—'}</td>
-    <td>${r.distance||'—'}m</td><td>${esc(r.classLabel)||'—'}</td>
+    <td>${r.distance||'—'}m</td><td>${esc(r.going)||'—'}</td><td>${esc(r.classLabel)||'—'}</td>
     <td class="${r.finish===1?'pos1':''}">${r.finish||'—'}/${r.field||'—'}</td>
-    <td>${r.marginBehindWinner!=null?(r.finish===1?'won':('+'+r.marginBehindWinner)):'—'}</td>
+    <td>${r.marginBehindWinner!=null?(r.finish===1?(r.wonBy?'won '+r.wonBy+'L':'won'):('+'+r.marginBehindWinner)):'—'}</td>
+    <td>${esc(r.sp)||'—'}</td><td>${r.draw??'—'}</td><td>${r.weight??'—'}</td>
     <td>${esc(r.jockey)||'—'}</td></tr>`).join('');
   const beats=(h.h2h&&h.h2h.beats)||[], loses=(h.h2h&&h.h2h.losesTo)||[];
   const tags=beats.map(n=>`<span class="tag win">beat ${esc(n)}</span>`).join('')+loses.map(n=>`<span class="tag loss">lost to ${esc(n)}</span>`).join('');
@@ -68,11 +70,13 @@ function showHorse(k){
         <div class="kpi"><b>${h.places}</b>places</div><div class="kpi"><b>${h.winPct}%</b>win</div>
         <div class="kpi"><b>${h.rating??'—'}</b>rating</div>
       </div>
+      ${h.profile&&h.profile.notes?`<ul class="why" style="margin-top:10px">${h.profile.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>`:''}
+      ${h.profile?`<div class="tagrow">${split(h.profile.byDistance)}</div><div class="tagrow">${split(h.profile.byGoing)}${split(h.profile.byTrack)}</div><div class="foot" style="text-align:left;margin:4px 0">Records = wins-places-runs.${h.profile.avgSp?' Average SP '+esc(h.profile.avgSp)+'.':''}${h.profile.bigPriceWins?' Won at 10/1+ '+h.profile.bigPriceWins+'×.':''}</div>`:''}
       ${tags?`<div class="tagrow">${tags}</div>`:''}
       ${(h.jockeys&&h.jockeys.length)?`<div style="margin-top:12px"><div class="foot" style="text-align:left;margin:0 0 6px">Record by jockey</div>${h.jockeys.map(j=>`<div class="leg"><span class="ls">${esc(j.jockey)}</span><span class="lp">${j.wins}-${j.starts}${j.places>j.wins?' ('+j.places+' plc)':''}</span></div>`).join('')}${h.trainer?`<div class="foot" style="text-align:left;margin-top:6px">Trainer: ${esc(h.trainer)}</div>`:''}</div>`:''}
       <div class="scroll" style="margin-top:12px"><table>
-        <tr><th class="name">Date</th><th>Track</th><th>R</th><th>Dist</th><th>Class</th><th>Fin</th><th>Margin</th><th>Jockey</th></tr>
-        ${rows||'<tr><td colspan="8">No runs recorded.</td></tr>'}
+        <tr><th class="name">Date</th><th>Track</th><th>R</th><th>Dist</th><th>Going</th><th>Class</th><th>Fin</th><th>Margin</th><th>SP</th><th>Draw</th><th>Wt</th><th>Jockey</th></tr>
+        ${rows||'<tr><td colspan="12">No runs recorded.</td></tr>'}
       </table></div>
     </section>`;
   window.scrollTo({top:0,behavior:'smooth'});

@@ -117,11 +117,83 @@ async function listSaMeetings(date) {
     }));
 }
 
+// ---- discovery of hidden meetings -----------------------------------------
+// Some SA meetings are marked hidden and never appear in the per-day index,
+// though their race pages (and results) exist. Every runner on a race page
+// lists its previous races (id, date, course), so crawling outward from known
+// SA races finds them. A race page also carries its whole meeting's race list.
+const SA_COURSES = /kenilworth|durbanville|turffontein|vaal|scottsville|greyville|fairview|flamingo|kimberley/i;
+
+async function fetchRacePageById(id, date = '2026-01-01', course = 'x') {
+  return getNextData(`${BASE}/racing/results/${date}/${slugify(course) || 'x'}/${id}/race`);
+}
+function meetingFromPage(pp) {
+  const m = Array.isArray(pp.meeting) ? pp.meeting[0] : pp.meeting;
+  if (!m || !m.meeting_summary) return null;
+  return {
+    course: m.meeting_summary.course.name,
+    date: m.meeting_summary.date,
+    meetingId: m.meeting_summary.meeting_reference && m.meeting_summary.meeting_reference.id,
+    hidden: m.meeting_summary.visible === false,
+    abandoned: !!m.meeting_summary.abandoned,
+    races: (m.races || []).map((r) => ({
+      id: r.race_summary_reference && r.race_summary_reference.id,
+      name: r.name, time: r.time, distance: r.distance, going: r.going, stage: r.race_stage,
+    })).sort((a, b) => String(a.time).localeCompare(String(b.time))),
+  };
+}
+function previousRaceRefs(pp) {
+  const out = [];
+  for (const r of (pp.race && pp.race.rides) || []) {
+    for (const x of (r.horse && r.horse.previous_results) || []) {
+      if (x.race_id && x.date && x.course_name && SA_COURSES.test(x.course_name)) out.push({ id: x.race_id, date: x.date, course: x.course_name });
+    }
+  }
+  return out;
+}
+// seeds: [{ id, date, course }] known SA race ids. Returns meetings in range
+// that are NOT in `knownKeys` (Set of "date|canonicalCourse").
+async function discoverMeetings({ seeds, from, to, knownKeys, canon, maxPages = 400, log = () => {} }) {
+  const seenMeet = new Set(knownKeys);
+  const found = [];
+  const queue = [...seeds];
+  const seenRace = new Set();
+  let pages = 0;
+  while (queue.length && pages < maxPages) {
+    const ref = queue.shift();
+    if (seenRace.has(ref.id)) continue;
+    seenRace.add(ref.id);
+    let pp;
+    try { pp = await fetchRacePageById(ref.id, ref.date, ref.course); pages++; } catch { continue; }
+    await sleep(300);
+    const mt = meetingFromPage(pp);
+    for (const r of previousRaceRefs(pp)) {
+      if (r.date < from || r.date > to) continue;
+      const k = `${r.date}|${canon(r.course)}`;
+      if (seenMeet.has(k)) continue;
+      seenMeet.add(k);
+      queue.push(r); // fetch it to learn the meeting's race list
+    }
+    if (mt && mt.date >= from && mt.date <= to && !knownKeys.has(`${mt.date}|${canon(mt.course)}`)
+        && !found.some((f) => f.date === mt.date && canon(f.course) === canon(mt.course))) {
+      found.push(mt);
+      log(`    found ${mt.date} ${mt.course} (${mt.races.length} races${mt.hidden ? ', hidden' : ''})`);
+      // its other races carry more horses → more links
+      for (const r of mt.races.slice(0, 3)) if (!seenRace.has(r.id)) queue.push({ id: r.id, date: mt.date, course: mt.course });
+    }
+  }
+  return found.sort((a, b) => a.date.localeCompare(b.date));
+}
+
 // One race → a formbook result object (see formbook.logResult).
 async function fetchRace(date, course, race) {
   const url = `${BASE}/racing/results/${date}/${slugify(course)}/${race.id}/${slugify(race.name) || 'race'}`;
   const pp = await getNextData(url);
   return pp.race;
+}
+// Race page with everything (for the horse-profile/research tooling).
+async function fetchRaceFull(date, course, raceId) {
+  return getNextData(`${BASE}/racing/results/${date}/${slugify(course) || 'x'}/${raceId}/race`);
 }
 
 function toResult(raw, { date, track, raceNo }) {
@@ -169,6 +241,6 @@ function toResult(raw, { date, track, raceNo }) {
 }
 
 module.exports = {
-  listSaMeetings, fetchRace, toResult,
+  listSaMeetings, fetchRace, fetchRaceFull, toResult, discoverMeetings, meetingFromPage, previousRaceRefs, SA_COURSES,
   distanceToMetres, stLbToKg, spToDecimal, marginToLengths, utcToSast, sleep,
 };

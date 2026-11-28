@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0c0c0e">
+<title>Bets — Formbook</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .form{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .form label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted)}
+  .form>*{min-width:0}
+  .form input,.form select{width:100%;box-sizing:border-box;min-width:0;background:#18181d;color:var(--ink);border:1px solid #2c2c35;border-radius:8px;padding:9px 10px;font-size:15px;min-height:40px}
+  .form .full{grid-column:1/-1}
+  .goal{display:flex;gap:6px;flex-wrap:wrap}
+  .goal button{flex:1;min-width:92px;min-height:40px;background:#18181d;color:var(--ink);border:1px solid #2c2c35;border-radius:8px;font-size:13px;cursor:pointer}
+  .goal button.active{border-color:var(--gold);color:var(--gold);background:rgba(212,175,55,.08)}
+  .ticket{border:1px solid #2c2c35;border-radius:12px;padding:12px;margin-top:12px}
+  .ticket .tk{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:10px}
+  .ticket .tk div{background:#16161b;border-radius:8px;padding:8px;text-align:center;font-size:11px;color:var(--muted)}
+  .ticket .tk b{display:block;font-size:16px;color:var(--ink);font-variant-numeric:tabular-nums}
+  .tleg{display:flex;gap:10px;padding:8px 0;border-top:1px solid #22222a;align-items:flex-start}
+  .tleg .lr{min-width:44px;font-weight:700;color:var(--gold);font-size:13px}
+  .tleg .pk{flex:1;display:flex;flex-wrap:wrap;gap:5px}
+  .tleg .pk span{background:#1d1d24;border:1px solid #2c2c35;border-radius:6px;padding:3px 7px;font-size:12px}
+  .tleg .pk span small{color:var(--muted)}
+  .tleg .lc{font-size:12px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+  .line{font-family:ui-monospace,Menlo,monospace;font-size:12px;background:#111116;border-radius:8px;padding:8px;margin-top:8px;word-break:break-word;color:var(--ink)}
+  .warnbox{border:1px solid rgba(224,108,108,.35);background:rgba(224,108,108,.06);border-radius:10px;padding:10px 12px;font-size:13px;line-height:1.45;margin-bottom:12px}
+  .brow{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid #22222a;font-size:14px}
+  .brow .bl small{display:block;color:var(--muted);font-size:12px}
+  .brow .br{text-align:right;font-variant-numeric:tabular-nums}
+  .brow .br small{display:block;color:var(--muted);font-size:12px}
+  @media (max-width:420px){ .ticket .tk{grid-template-columns:repeat(2,1fr)} }
+</style>
+</head>
+<body>
+<div id="nav"></div>
+<div class="wrap" id="app">
+  <div class="pagehead"><h1>Bets</h1></div>
+  <div class="daybar" id="daybar"></div>
+  <div class="daybar" id="meetbar"></div>
+  <div id="body"><div class="empty">Loading…</div></div>
+</div>
+
+<script src="assets/common.js"></script>
+<script src="assets/bets.js"></script>
+<script>
+const F=window.Formbook, esc=F.esc, B=window.BetEngine;
+let DATA=null, DAY=null, MEET=null;
+// Pool sizes are PLACEHOLDERS — type in the real pool (incl. carry-over) from TAB.
+const POOL_DEFAULT={pick6:1500000, jackpot:800000, pa:400000, trifecta:150000, quartet:100000};
+const S={type:'pick6', budget:100, unit:1, goal:'balanced', first:null, takeout:25, stake:10, target:1000000, race:null, pools:{...POOL_DEFAULT}};
+try{ Object.assign(S, JSON.parse(localStorage.getItem('bets_prefs')||'{}')); }catch(e){}
+function savePrefs(){ try{ localStorage.setItem('bets_prefs', JSON.stringify({budget:S.budget,unit:S.unit,goal:S.goal,takeout:S.takeout,stake:S.stake,target:S.target,type:S.type,pools:S.pools})); }catch(e){} }
+S.pools={...POOL_DEFAULT,...(S.pools||{})};
+
+if(F.requireUnlock()){ F.renderNav('bets'); boot(); }
+
+async function boot(){
+  try{
+    DATA=await F.fetchJSON('data/multis.json'); DATA.days={};
+    const days=Object.keys(DATA.index||{}).sort((a,b)=>b.localeCompare(a));
+    if(!days.length){ document.getElementById('body').innerHTML='<div class="empty">No race days yet — upload a racecard first.</div>'; return; }
+    await pickDay(days[0]);
+  }catch(err){ document.getElementById('body').innerHTML='<div class="empty">Could not load.<br><small>'+esc(err.message)+'</small></div>'; }
+}
+const R=(x)=>'R'+Math.round(x).toLocaleString('en-ZA');
+const pc=(x)=>(x*100).toFixed(x<0.1?1:0)+'%';
+const oneIn=(n)=>n==null?'—':(n<=1?'very likely':'1 in '+n.toLocaleString('en-ZA'));
+
+function renderDays(days){
+  document.getElementById('daybar').innerHTML=days.slice(0,30).map(d=>`<div class="day ${d===DAY?'active':''}" onclick="pickDay('${d}')"><div class="d1">${F.fmtDate(d)}</div></div>`).join('');
+}
+async function pickDay(d){
+  DAY=d; renderDays(Object.keys(DATA.index).sort((a,b)=>b.localeCompare(a)));
+  if(!DATA.days[d]){ document.getElementById('body').innerHTML='<div class="empty">Loading…</div>'; DATA.days[d]=await F.fetchJSON('data/multis/'+d+'.json'); }
+  pickMeet(null);
+}
+function meetings(){ return [...new Set((DATA.days[DAY].races||[]).map(r=>r.track))]; }
+function pickMeet(t){
+  const ms=meetings(); MEET=t&&ms.includes(t)?t:ms[0]; S.first=null; S.race=null;
+  document.getElementById('meetbar').innerHTML=ms.length>1?ms.map(m=>`<div class="day ${m===MEET?'active':''}" onclick="pickMeet('${esc(m)}')"><div class="d1">${esc(m)}</div></div>`).join(''):'';
+  render();
+}
+function races(){ return (DATA.days[DAY].races||[]).filter(r=>r.track===MEET).sort((a,b)=>a.race-b.race); }
+
+function render(){
+  const rs=races();
+  document.getElementById('body').innerHTML=
+    `<div class="warnbox"><b>No bet is guaranteed.</b> These are the model's estimates from public form and prices. There's no inside information here. Long-shot tickets lose most of the time by design: a "1 in 5,000" ticket usually loses 5,000 times before it pays. Stake only what you're happy to lose. The model hasn't yet shown it beats the market (see History). If gambling stops being fun: <a href="https://responsiblegambling.org.za" style="color:var(--gold)">responsiblegambling.org.za</a> · 0800 006 008.</div>`+
+    builderCard(rs)+normalCard(rs)+readyMadeCard(rs)+
+    `<div class="foot" style="margin:14px 0"><a href="multi.html" style="color:var(--gold)">Classic multis & bankers ›</a></div>`;
+  runBuilder();
+}
+
+// ---------------- builder ----------------
+const TYPES={
+  pick6:{label:'Pick 6 (6 winners)', legs:6, kind:'win', pool:true},
+  jackpot:{label:'Jackpot (4 winners)', legs:4, kind:'win', pool:true},
+  pa:{label:'Place Accumulator (6 placers)', legs:6, kind:'place', pool:true},
+  acca:{label:'Long-string win multi (fixed odds)', kind:'win', acca:true},
+  trifecta:{label:'Trifecta (1-2-3 any order box)', k:3},
+  quartet:{label:'Quartet (1-2-3-4 any order box)', k:4},
+};
+function builderCard(rs){
+  const T=TYPES[S.type]; const n=rs.length;
+  const legsN=T.legs?Math.min(T.legs,n):0;
+  if(T.pool && (S.first==null || S.first>n-legsN+1)) S.first=Math.max(1,n-legsN+1); // TAB usually runs these over the last races
+  const raceOpts=rs.map(r=>`<option value="${r.race}" ${(+S.race===r.race)?'selected':''}>Race ${r.race}${r.time?' · '+r.time:''}</option>`).join('');
+  const firstOpts=rs.slice(0,Math.max(1,n-legsN+1)).map(r=>`<option value="${r.race}" ${(+S.first===r.race)?'selected':''}>Legs start at race ${r.race}</option>`).join('');
+  return `<section class="card"><h2>💥 Long-shot builder</h2>
+    <div class="form">
+      <label class="full">Bet type<select onchange="S.type=this.value;S.first=null;savePrefs();render()">${Object.entries(TYPES).map(([k,v])=>`<option value="${k}" ${k===S.type?'selected':''}>${v.label}</option>`).join('')}</select></label>
+      ${T.pool?`<label class="full">Legs<select onchange="S.first=+this.value;runBuilder()">${firstOpts}</select></label>
+        <label>Budget (R)<input type="number" inputmode="decimal" min="1" value="${S.budget}" onchange="S.budget=+this.value;savePrefs();runBuilder()"></label>
+        <label>Unit stake (R)<input type="number" inputmode="decimal" min="0.1" step="0.1" value="${S.unit}" onchange="S.unit=+this.value;savePrefs();runBuilder()"></label>`:''}
+      ${T.acca?`<label>Stake (R)<input type="number" inputmode="decimal" min="1" value="${S.stake}" onchange="S.stake=+this.value;savePrefs();runBuilder()"></label>
+        <label>Target payout (R)<input type="number" inputmode="decimal" min="100" step="1000" value="${S.target}" onchange="S.target=+this.value;savePrefs();runBuilder()"></label>`:''}
+      ${T.k?`<label class="full">Race<select onchange="S.race=+this.value;runBuilder()">${raceOpts}</select></label>
+        <label>Unit stake (R)<input type="number" inputmode="decimal" min="0.1" step="0.1" value="${S.unit}" onchange="S.unit=+this.value;savePrefs();runBuilder()"></label>`:''}
+      ${(T.pool||T.k)?`<label>Pool size (R)<input type="number" inputmode="decimal" min="0" step="10000" value="${S.pools[S.type]}" onchange="S.pools[S.type]=+this.value;savePrefs();runBuilder()"></label>`:''}
+      ${(T.pool||T.k)?`<label>Pool deduction %<input type="number" min="0" max="50" value="${S.takeout}" onchange="S.takeout=+this.value;savePrefs();runBuilder()"></label>`:''}
+      ${T.pool?`<div class="full"><div style="font-size:12px;color:var(--muted);margin-bottom:4px">Goal</div><div class="goal">
+        ${[['likely','Most likely'],['balanced','Balanced'],['payout','Big payout']].map(([k,l])=>`<button class="${S.goal===k?'active':''}" onclick="S.goal='${k}';savePrefs();render()">${l}</button>`).join('')}
+      </div></div>`:''}
+    </div>
+    <div id="ticket"></div>
+  </section>`;
+}
+function runBuilder(){
+  const el=document.getElementById('ticket'); if(!el) return;
+  const T=TYPES[S.type], rs=races(); const t=S.takeout/100;
+  if(T.pool){
+    const sel=rs.filter(r=>r.race>=S.first).slice(0,T.legs);
+    if(sel.length<T.legs){ el.innerHTML=`<div class="empty">This meeting has only ${rs.length} race(s) — a ${T.label} needs ${T.legs}.</div>`; return; }
+    const legs=sel.map(r=>B.legFromRace(r,T.kind));
+    const tk=B.optimisePool(legs,{budget:S.budget,unit:S.unit,goal:S.goal,takeout:t,pool:S.pools[S.type]});
+    el.innerHTML=tk.error?`<div class="empty">${esc(tk.error)}</div>`:poolTicket(tk,T);
+  } else if(T.acca){
+    const legs=rs.map(r=>B.legFromRace(r,'win'));
+    if(legs.length<2){ el.innerHTML='<div class="empty">Need at least 2 races.</div>'; return; }
+    el.innerHTML=accaTicket(B.targetAccumulator(legs,{stake:S.stake,target:S.target}));
+  } else {
+    const r=rs.find(x=>x.race===+S.race)||rs[0]; if(!r){el.innerHTML='';return;} S.race=r.race;
+    const boxes=B.exoticBoxes(B.legFromRace(r,'win'),T.k,{unit:S.unit,takeout:t,pool:S.pools[S.type]});
+    el.innerHTML=boxes.length?boxes.map(b=>`<div class="ticket">
+      <div style="font-weight:700;margin-bottom:6px">${esc(b.label)} — Race ${r.race}</div>
+      <div class="tk"><div><b>${R(b.cost)}</b>cost</div><div><b>${b.combos}</b>combos</div><div><b>${oneIn(b.oneIn)}</b>hit chance</div><div><b>~${R(b.estDividend)}</b>est. dividend</div></div>
+      <div class="tleg"><span class="lr">R${r.race}</span><span class="pk">${b.picks.map(p=>`<span>${p.no?'#'+p.no+' ':''}${esc(p.name)} <small>${pc(p.pWin)}</small></span>`).join('')}</span></div>
+    </div>`).join(''):'<div class="empty">Not enough runners.</div>';
+  }
+}
+function poolTicket(tk,T){
+  const anyNoMkt=tk.legs.some(l=>!l.market);
+  const line=tk.legs.map((l,i)=>`L${i+1}(R${l.race}): `+l.picks.map(p=>p.no||p.name).join(',')).join(' / ');
+  return `<div class="ticket">
+    <div class="tk">
+      <div><b>${R(tk.cost)}</b>${tk.combos} combos × R${tk.unit}</div>
+      <div><b>${oneIn(tk.oneIn)}</b>hit chance</div>
+      <div><b>~${R(tk.estDividend)}</b>est. payout if it hits</div>
+      <div><b>${R(tk.minDividend)}–${R(tk.maxDividend)}</b>payout range</div>
+    </div>
+    ${tk.legs.map((l,i)=>`<div class="tleg"><span class="lr">Leg ${i+1}<br><small style="color:var(--muted);font-weight:400">R${l.race}</small></span>
+      <span class="pk">${l.picks.map(p=>`<span>${p.no?'#'+p.no+' ':''}${esc(p.name)} <small>${pc(p.p)}${p.odds?' · '+esc(p.odds):''}</small></span>`).join('')}</span>
+      <span class="lc">${pc(l.legChance)}</span></div>`).join('')}
+    <div class="line">${esc(line)}</div>
+    <div class="foot" style="text-align:left;margin-top:8px">Payout estimates assume a ${Math.round(tk.takeout*100)}% pool deduction, a pool of ${R(tk.pool)} (no combination can pay more than the net pool), and that the public bets in line with the card prices. <b>Enter the real pool from TAB</b> for a better estimate. Real dividends depend on the pool size, any carry-over and late money. Check the leg races and minimum unit on TAB before betting.${anyNoMkt?' ⚠ Some legs have no card prices, so their payout uses the model as a stand-in for the public. Treat it as rough.':''}</div>
+  </div>`;
+}
+function accaTicket(a){
+  return `<div class="ticket">
+    <div class="tk">
+      <div><b>${R(a.stake)}</b>stake</div><div><b>${R(a.payout)}</b>pays if all win</div>
+      <div><b>${oneIn(a.oneIn)}</b>hit chance</div><div><b>${a.legs.length}</b>legs</div>
+    </div>
+    ${a.legs.map(l=>`<div class="tleg"><span class="lr">R${l.race}</span><span class="pk"><span>${l.pick.no?'#'+l.pick.no+' ':''}${esc(l.pick.name)} <small>${pc(l.pick.pWin)} · ${l.pick.estPrice?'~':''}${l.pick.price.toFixed(1)}</small></span></span></div>`).join('')}
+    <div class="foot" style="text-align:left;margin-top:8px">For each race this picks the horse that gets to your target with the <b>best overall chance</b>. That's often a mid-priced horse the model rates, rather than the outsider. Prices are the card odds (decimal, incl. stake)${a.estimatedPrices?'. ~ marks an estimate where the card had no price (model chance less a 20% bookmaker margin)':''}. Bookmaker prices move, so check them before you bet.${a.reached?'':' ⚠ Target not reachable with these races.'}</div>
+  </div>`;
+}
+
+// ---------------- normal bets ----------------
+function normalCard(rs){
+  const nb=B.normalBets(rs);
+  const row=(x,main,sub)=>`<div class="brow"><div class="bl">${x.no?'#'+x.no+' ':''}${esc(x.name)}<small>Race ${x.race}${x.time?' · '+x.time:''}${x.odds?' · '+esc(x.odds):''}</small></div><div class="br"><b>${main}</b><small>${sub}</small></div></div>`;
+  return `<section class="card"><h2>🎯 Normal bets</h2>
+    <h3 style="font-size:.95rem;margin:4px 0">Best win chances</h3>
+    ${nb.win.slice(0,5).map(x=>row(x,pc(x.pWin),'win'+(x.qWin!=null?' · market '+pc(x.qWin):''))).join('')}
+    <h3 style="font-size:.95rem;margin:14px 0 4px">Best place bets</h3>
+    ${nb.place.slice(0,5).map(x=>row(x,pc(x.pPlace),'place')).join('')}
+    <h3 style="font-size:.95rem;margin:14px 0 4px">Roughies: 8/1 or bigger that the model rates above their price</h3>
+    ${nb.roughies.length?nb.roughies.slice(0,6).map(x=>row(x,pc(x.pWin),'model · market '+pc(x.qWin))).join(''):'<div class="foot" style="text-align:left">None today, or the card has no prices.</div>'}
+    <div class="foot" style="text-align:left;margin-top:8px">Win chance = model score blended with card odds. Roughies make good each-way bets and good "Big payout" legs.</div>
+  </section>`;
+}
+
+// ---------------- ready-made ----------------
+function readyMadeCard(rs){
+  const out=[];
+  const pool=(type,budget,goal)=>{ const T=TYPES[type]; if(rs.length<T.legs) return null;
+    const legs=rs.slice(-T.legs).map(r=>B.legFromRace(r,T.kind)); return B.optimisePool(legs,{budget,unit:1,goal,takeout:0.25,pool:S.pools[type]}); };
+  const p6=pool('pick6',200,'payout'), jp=pool('jackpot',60,'payout'), pa=pool('pa',48,'likely');
+  if(p6&&!p6.error) out.push(['Pick 6 · R200 · big payout',p6]);
+  if(jp&&!jp.error) out.push(['Jackpot · R60 · big payout',jp]);
+  if(pa&&!pa.error) out.push(['Place Accumulator · R48 · most likely',pa]);
+  const acc=rs.length>=4?B.targetAccumulator(rs.map(r=>B.legFromRace(r,'win')),{stake:10,target:1000000}):null;
+  return `<section class="card"><h2>🔥 Ready-made long shots — ${esc(MEET||'')}</h2>
+    ${out.map(([l,t])=>`<div class="brow"><div class="bl">${esc(l)}<small>${t.legs.map((g,i)=>'L'+(i+1)+': '+g.picks.map(p=>p.no||p.name).join(',')).join(' / ')}</small></div><div class="br"><b>~${R(t.estDividend)}</b><small>${oneIn(t.oneIn)}</small></div></div>`).join('')}
+    ${acc?`<div class="brow"><div class="bl">R10 win multi → R1M target<small>${acc.legs.map(l=>'R'+l.race+' '+esc(l.pick.name)).join(' · ')}</small></div><div class="br"><b>${R(acc.payout)}</b><small>${oneIn(acc.oneIn)}</small></div></div>`:''}
+    <div class="foot" style="text-align:left;margin-top:8px">Defaults assume legs over the meeting's last races, a R1 unit, a 25% deduction and the placeholder pool sizes. Open the builder above to change them.</div>
+  </section>`;
+}
+</script>
+</body>
+</html>

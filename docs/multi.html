@@ -20,16 +20,14 @@
 <script>
 const F=window.Formbook, esc=F.esc;
 let DATA=null, CURDAY=null, MODE='place';
-if(F.requireUnlock()){ F.renderNav('multi'); boot(); }
+if(F.requireUnlock()){ F.renderNav('bets'); boot(); }
 
 async function boot(){
   try{
-    DATA=await F.fetchJSON('data/multis.json');
-    const days=Object.keys(DATA.days||{}).sort((a,b)=>b.localeCompare(a));
+    DATA=await F.fetchJSON('data/multis.json'); DATA.days={};
+    const days=Object.keys(DATA.index||{}).sort((a,b)=>b.localeCompare(a));
     if(!days.length){ document.getElementById('body').innerHTML='<div class="empty">No multis yet — generate predictions for a race day first.</div>'; return; }
-    CURDAY=days[0];
-    renderDaybar(days);
-    render();
+    await pickDay(days[0]);
   }catch(err){
     document.getElementById('body').innerHTML='<div class="empty">Could not load multis.<br><small>'+esc(err.message)+'</small></div>';
   }
@@ -38,9 +36,13 @@ async function boot(){
 function renderDaybar(days){
   const el=document.getElementById('daybar');
   if(days.length<2){ el.innerHTML=''; return; }
-  el.innerHTML=days.map(d=>`<div class="day ${d===CURDAY?'active':''}" onclick="pickDay('${d}')"><div class="d1">${F.fmtDate(d)}</div></div>`).join('');
+  el.innerHTML=days.slice(0,30).map(d=>`<div class="day ${d===CURDAY?'active':''}" onclick="pickDay('${d}')"><div class="d1">${F.fmtDate(d)}</div></div>`).join('');
 }
-function pickDay(d){ CURDAY=d; renderDaybar(Object.keys(DATA.days).sort((a,b)=>b.localeCompare(a))); render(); }
+async function pickDay(d){
+  CURDAY=d; renderDaybar(Object.keys(DATA.index).sort((a,b)=>b.localeCompare(a)));
+  if(!DATA.days[d]) DATA.days[d]=await F.fetchJSON('data/multis/'+d+'.json');
+  render();
+}
 function setMode(m){ MODE=m; render(); }
 
 function render(){

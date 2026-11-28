@@ -65,6 +65,20 @@ const server = http.createServer((req, res) => {
   ok.afterToggle = await page.$$eval('.multi', (e) => e.length);
   await page.screenshot({ path: path.join(DOCS, 'preview-multi.png'), fullPage: true });
 
+  // ---- bets: every bet type renders a ticket ----
+  await page.goto(base + '/bets.html');
+  await page.waitForSelector('#ticket .ticket, #ticket .empty', { timeout: 8000 });
+  ok.betTypes = {};
+  for (const t of ['pick6', 'jackpot', 'pa', 'acca', 'trifecta', 'quartet']) {
+    await page.selectOption('select', t);
+    await page.waitForTimeout(250);
+    ok.betTypes[t] = await page.$$eval('#ticket .ticket', (e) => e.length);
+  }
+  ok.betSections = await page.$$eval('#body section.card h2', (e) => e.map((x) => x.textContent.trim()));
+  await page.selectOption('select', 'pick6');
+  await page.waitForTimeout(250);
+  await page.screenshot({ path: path.join(DOCS, 'preview-bets.png'), fullPage: true });
+
   // ---- database ----
   await page.goto(base + '/horses.html');
   await page.waitForSelector('.horse', { timeout: 5000 });
@@ -87,7 +101,8 @@ const server = http.createServer((req, res) => {
 
   const pass = ok.gateShown && ok.days >= 1 && ok.races >= 1 && ok.hasMarket &&
     ok.hasCalibration && ok.horses > 0 && ok.horseKpis >= 4 &&
-    ok.bankers >= 1 && ok.multiCards >= 1 && ok.gateRedirect && errors.length === 0;
+    ok.bankers >= 1 && ok.multiCards >= 1 && ok.gateRedirect && errors.length === 0 &&
+    Object.values(ok.betTypes || {}).every((n) => n >= 1);
   console.log(pass ? '\n✓ ALL PAGES PASSED' : '\n✗ FAILED');
   process.exit(pass ? 0 : 1);
 })().catch((e) => { console.error(e); process.exit(1); });

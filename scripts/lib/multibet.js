@@ -168,7 +168,19 @@ function buildDayMultis(races) {
   }
   valuePicks.sort((a, b) => b.edgePts - a.edgePts);
 
-  return { bankers, winMultis, placeMultis, edges, valuePicks, best,
+  // Full per-race runner data for the interactive bet builder (docs/bets.html):
+  // every runner's win/place/market probability and card price.
+  const raceDetail = races.map((r) => ({
+    id: r.id, race: r.race, track: r.track, time: r.time || null, distance: r.distance ?? null,
+    runners: (r.ranked || []).map((x) => ({
+      no: x.no ?? null, name: x.name, rank: x.rank, score: x.score,
+      pWin: x.pWin ?? null, pPlace: x.pPlace ?? null, pMarket: x.pMarket ?? null,
+      odds: x.odds ?? null, oddsDecimal: x.oddsDecimal ?? null,
+      jockey: x.jockey ?? null, trainer: x.trainer ?? null,
+    })),
+  })).sort((a, b) => String(a.track).localeCompare(String(b.track)) || a.race - b.race);
+
+  return { bankers, winMultis, placeMultis, edges, valuePicks, best, races: raceDetail,
     note: 'Probabilities blend model score with market odds; place uses the Harville model. Confidence only — no stakes or payouts.' };
 }
 

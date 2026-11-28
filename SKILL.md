@@ -26,6 +26,11 @@ The formbook (`data/formbook.json`) is the single source of truth and updates
 itself. Never hand-edit `headToHead`.
 
 ## Guardrails
-- No ROI / staking advice. This is form analysis, not betting instruction.
+- Never call a horse a "certainty", "guaranteed" or "inside info". Every pick
+  and ticket is a probability from public form and prices, and long-shot
+  tickets lose most of the time by design. Show hit chances honestly (1 in N).
+- The bet builder shows ticket cost and estimated payouts; it doesn't tell
+  anyone how much to stake. Point to the betting-readiness gate on the History
+  page for whether the model has shown an edge yet.
 - If a horse or result can't be confidently matched, it goes to `data/review/`
   — flag it, don't guess silently.

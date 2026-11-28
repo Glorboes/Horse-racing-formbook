@@ -181,3 +181,8 @@ tr.lead td.name{background:#1c190f}
 .segbtns button{flex:1;background:var(--panel);border:1px solid var(--line);color:var(--muted);border-radius:10px;padding:9px;font-size:13px;font-weight:600;cursor:pointer}
 .segbtns button.active{border-color:var(--gold);color:var(--gold2);background:linear-gradient(180deg,#1d1a10,#141418)}
 .disclaimer{color:var(--muted);font-size:11px;border:1px dashed var(--line);border-radius:10px;padding:10px 12px;margin:14px 0}
+
+/* horse profile (race page + database) */
+details.prof{margin-top:8px;border-top:1px dashed #2a2a33;padding-top:6px}
+details.prof summary{cursor:pointer;font-size:13px;color:var(--gold);min-height:32px;display:flex;align-items:center}
+details.prof .tagrow{margin-top:6px}

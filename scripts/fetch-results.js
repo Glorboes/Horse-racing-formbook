@@ -9,6 +9,7 @@
 //   node scripts/fetch-results.js --dry-run            # list what would be logged
 //   options: --no-push  --no-backfill  --refresh (ignore cache)
 //            --enrich-only (only fill gaps on meetings already logged; add nothing new)
+//            --no-discover (skip crawling for hidden meetings — see sportinglife.discoverMeetings)
 //
 // For every SA meeting Sporting Life carries, in DATE ORDER:
 //   • meeting already in the formbook → ENRICH: fill missing distance, going,
@@ -148,12 +149,41 @@ async function main() {
   console.log(`Sporting Life SA results ${from} → ${to}${trackFilter.length ? ` (tracks: ${trackFilter.join(', ')})` : ''}`);
 
   let meetingsSeen = 0, logged = 0, backfilled = 0, enrichedRuns = 0, settled = 0;
+  // Hidden meetings: not in the day index, found by crawling runners' previous
+  // races outward from SA races we know (cached meetings + today's index).
+  const extra = {};
+  if (!args.includes('--no-discover') && !enrichOnly && !dry) {
+    const seeds = [], known = new Set();
+    for (const f of fs.existsSync(CACHE) ? fs.readdirSync(CACHE) : []) {
+      try {
+        const races = JSON.parse(fs.readFileSync(path.join(CACHE, f), 'utf8'));
+        if (!races.length) continue;
+        known.add(`${races[0].date}|${canonicalTrack(races[0].track)}`);
+        if (races[0].date >= addDays(from, -60) && races[0].sourceRaceId) seeds.push({ id: races[races.length - 1].sourceRaceId, date: races[0].date, course: races[0].track });
+      } catch { /* skip */ }
+    }
+    for (let d = from; d <= to; d = addDays(d, 1)) {
+      try {
+        for (const mt of await sl.listSaMeetings(d)) {
+          known.add(`${d}|${canonicalTrack(mt.course)}`);
+          if (mt.races[0]) seeds.push({ id: mt.races[mt.races.length - 1].id, date: d, course: mt.course });
+        }
+      } catch { /* skip day */ }
+      await sl.sleep(200);
+    }
+    console.log(`Crawling for hidden meetings from ${seeds.length} seed races…`);
+    const found = await sl.discoverMeetings({ seeds, from, to, knownKeys: known, canon: canonicalTrack, log: console.log });
+    for (const m of found) (extra[m.date] = extra[m.date] || []).push(m);
+    console.log(`  ${found.length} hidden meeting(s) found.`);
+  }
+
   const loggedDates = new Set();
   for (const h of Object.values(book.horses)) for (const r of h.runs || []) loggedDates.add(r.date);
   for (let d = from; d <= to; d = addDays(d, 1)) {
     if (enrichOnly && !loggedDates.has(d)) continue; // nothing to enrich that day
     let meetings;
-    try { meetings = await sl.listSaMeetings(d); } catch (e) { console.log(`  ${d}  ✗ ${e.message}`); continue; }
+    try { meetings = await sl.listSaMeetings(d); } catch (e) { console.log(`  ${d}  ✗ ${e.message}`); meetings = []; }
+    for (const m of extra[d] || []) if (!meetings.some((x) => sameTrack(x.course, m.course))) meetings.push(m);
     await sl.sleep(300);
     for (const mt of meetings) {
       if (trackFilter.length && !trackFilter.some((t) => canonicalTrack(mt.course).toLowerCase().includes(t.toLowerCase()))) continue;

@@ -79,10 +79,11 @@ other pages redirect there if the session isn't unlocked). Persistent top nav.
 | Page | What it shows |
 |------|---------------|
 | `index.html` | **Race list + calendar.** Days across the top; tap a day to see its races as cards (track, R#, time, distance, class, runner count, top pick). Tap a race → detail. |
-| `multi.html` | **Multi builder.** Suggested accumulators for the day — win & place multis ranked by combined probability, "bankers" (strongest singles), and model-vs-market edges. Probabilities blend model score with market odds; place uses the Harville model. Confidence only — no stakes/payouts. |
+| `bets.html` | **Bets.** *Long-shot builder*: Pick 6, Jackpot, Place Accumulator, long-string fixed-odds win multi (target payout, e.g. R10 → R1M), Trifecta/Quartet boxes. Set budget, unit, pool size and goal (most likely / balanced / big payout); it builds the permutation ticket and shows cost, hit chance ("1 in N") and estimated payout (capped at the net pool). *Normal bets*: best win and place chances plus 8/1+ roughies the model rates above their price. *Ready-made long shots* per meeting. |
+| `multi.html` | **Classic multis** (linked from Bets). Suggested accumulators for the day — win & place multis ranked by combined probability, "bankers" (strongest singles), and model-vs-market edges. Probabilities blend model score with market odds; place uses the Harville model. Confidence only — no stakes/payouts. |
 | `race.html?id=…` | **Race detail.** Educated-guess reasoning per horse, **Model vs Market** (odds → market rank vs model rank, disagreements flagged), comparison table, and head-to-head (matchup grid + strongest call). Records under 5 meetings are tagged *small sample*. |
 | `history.html` | **Strike rate + confidence calibration** (actual win rate by score tier) + settled-race list. |
-| `horses.html` | **Database** — searchable horse list with per-horse run history + H2H summary. |
+| `horses.html` | **Database** — searchable horse list; each horse has a profile (notes, days since run, form trend, records by trip / going / track, wins at 10/1+), full run history with going, SP, draw and weight, plus H2H. Race pages show the same profile per runner, as known before that race. |
 
 Prediction reasoning also surfaces **class movement** (e.g. "Dropping: Grade 3 →
 MR 96 Handicap") and **jockey/trainer combo** strike rate when that data is
@@ -152,6 +153,9 @@ recency-weighted margins. All weights in `scripts/lib/scoring.js`.
   For a meeting **already logged** it only fills gaps (distance, going, SP…);
   for a **new** meeting it backfills a walk-forward prediction per race
   (data dated before the race only, no odds fed in) and then settles it.
+  It also **crawls for hidden meetings**: Sporting Life lists only some SA
+  meetings in its daily index, but every runner links to its previous races,
+  so the fetcher follows those links to find the rest (`--no-discover` to skip).
 - **Pasted grids** (`scripts/import-results.js`) — Computaform (with
   sectionals), Formgrids, or Raceform text. Same walk-forward backfill.
 - Gold Circle / 4Racing (`scripts/pull-results.js`) are Cloudflare-protected

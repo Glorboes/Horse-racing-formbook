@@ -81,6 +81,26 @@ function run() {
   assert.strictEqual(sl.spToDecimal('9/4'), 3.25);
   assert.strictEqual(sl.utcToSast('12:20'), '14:20');
 
+  // bet engine: tickets respect the budget; 'payout' trades hit-chance for dividend
+  const BE = require('../../docs/assets/bets.js');
+  const mkRace = (i) => ({ race: i, track: 'T', runners: [0.3, 0.2, 0.15, 0.12, 0.1, 0.08, 0.05].map((pw, j) => ({
+    name: `H${i}${j}`, pWin: pw, pMarket: [0.45, 0.2, 0.12, 0.09, 0.06, 0.05, 0.03][j], oddsDecimal: 1 / [0.45, 0.2, 0.12, 0.09, 0.06, 0.05, 0.03][j] - 1 })) });
+  const legs = [1, 2, 3, 4, 5, 6].map((i) => BE.legFromRace(mkRace(i), 'win'));
+  const likely = BE.optimisePool(legs, { budget: 100, unit: 1, goal: 'likely' });
+  const big = BE.optimisePool(legs, { budget: 100, unit: 1, goal: 'payout' });
+  assert(likely.cost <= 100 && big.cost <= 100, 'pool tickets within budget');
+  assert(likely.P >= big.P && big.estDividend >= likely.estDividend, 'payout goal: lower chance, bigger dividend');
+  const acc = BE.targetAccumulator(legs, { stake: 10, target: 100000 });
+  assert(acc.reached && acc.payout >= 100000, 'accumulator reaches target');
+  const tri = BE.exoticBoxes(legs[0], 3, { unit: 1 });
+  assert(tri[0].combos === 6 && tri[0].P > 0 && tri[0].P < 1, 'trifecta box maths');
+
+  // profile only sees runs before the date
+  const { buildProfile } = require('./profile');
+  const pr = buildProfile([{ date: '2026-01-01', finish: 1, field: 8, distance: 1200, track: 'Vaal' },
+    { date: '2026-03-01', finish: 5, field: 8, distance: 1600, track: 'Vaal' }], { asOf: '2026-02-01', today: { distance: 1200, track: 'Vaal' } });
+  assert.strictEqual(pr.starts, 1, 'profile is as-of');
+
   console.log('✓ selftest passed');
 }
 
