@@ -1,0 +1,1324 @@
+{
+  "id": "2026-08-21-greyville-r5",
+  "date": "2026-08-21",
+  "track": "Greyville",
+  "race": 5,
+  "time": "18:30",
+  "distance": 2000,
+  "going": "Standard",
+  "surface": null,
+  "classLabel": "Stakes",
+  "source": "sportinglife",
+  "generated": "2026-11-28T09:22:18.418Z",
+  "settled": false,
+  "marketPriced": false,
+  "backfilled": true,
+  "ranked": [
+    {
+      "name": "Sesame",
+      "key": "SESAME",
+      "draw": 2,
+      "rating": null,
+      "jockey": "Anaas Mosaheb",
+      "trainer": "Glen Kotzen",
+      "weight": 62.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 69.9,
+      "factors": {
+        "form": 1,
+        "rating": 0.5,
+        "distance": 1,
+        "going": 0.45,
+        "draw": 0.944,
+        "jockey": 0.511,
+        "trainer": 0.461,
+        "weight": 0,
+        "headToHead": 0.5,
+        "recencyMargin": 1
+      },
+      "contrib": {
+        "form": 18,
+        "rating": 8,
+        "distance": 10,
+        "going": 3.6,
+        "draw": 5.67,
+        "jockey": 1.53,
+        "trainer": 2.31,
+        "weight": 0,
+        "headToHead": 6,
+        "recencyMargin": 12
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "Won last start by 3.25L over 2000m at Scottsville.",
+        "Won by 3.25L recently — has a telling turn of foot."
+      ],
+      "combo": {
+        "starts": 4,
+        "wins": 1,
+        "places": 1,
+        "winPct": 25,
+        "record": "1-4"
+      },
+      "jockeyRec": {
+        "starts": 8,
+        "wins": 1,
+        "places": 1,
+        "winPct": 13,
+        "placePct": 13,
+        "record": "1-8"
+      },
+      "trainerRec": {
+        "starts": 103,
+        "wins": 9,
+        "places": 26,
+        "winPct": 9,
+        "record": "9-103"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "Won last start by 3.25L over 2000m at Scottsville.",
+        "Won by 3.25L recently — has a telling turn of foot.",
+        "Why it can win: strong recent form; has won at 2000m; hitting the line hard lately.",
+        "Against it: top-weight (62.5kg); outclassed by this field."
+      ],
+      "_strengths": [
+        "form",
+        "distance",
+        "recencyMargin"
+      ],
+      "_concerns": [
+        "weight",
+        "headToHead"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "has won at 2000m",
+        "hitting the line hard lately"
+      ],
+      "_conReasons": [
+        "top-weight (62.5kg)",
+        "outclassed by this field"
+      ],
+      "rank": 1,
+      "pWin": 0.2672,
+      "pPlace": 0.661,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Queue Wing",
+      "key": "QUEUE WING",
+      "draw": 9,
+      "rating": null,
+      "jockey": "Divesh Ramkhalawon",
+      "trainer": "Garth Puller",
+      "weight": 61.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 62.1,
+      "factors": {
+        "form": 0.818,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.45,
+        "draw": 0.556,
+        "jockey": 0.481,
+        "trainer": 0.35,
+        "weight": 0.182,
+        "headToHead": 1,
+        "recencyMargin": 0.808
+      },
+      "contrib": {
+        "form": 14.73,
+        "rating": 8,
+        "distance": 4,
+        "going": 3.6,
+        "draw": 3.33,
+        "jockey": 1.44,
+        "trainer": 1.75,
+        "weight": 1.09,
+        "headToHead": 12,
+        "recencyMargin": 9.7
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "1-0",
+        "wins": 1,
+        "losses": 0,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [
+          "Red Cardinal"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "3rd of 12 last start."
+      ],
+      "combo": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-1"
+      },
+      "jockeyRec": {
+        "starts": 21,
+        "wins": 2,
+        "places": 9,
+        "winPct": 10,
+        "placePct": 43,
+        "record": "2-21"
+      },
+      "trainerRec": {
+        "starts": 30,
+        "wins": 0,
+        "places": 6,
+        "winPct": 0,
+        "record": "0-30"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "3rd of 12 last start.",
+        "Why it can win: has beaten Red Cardinal; strong recent form; hitting the line hard lately.",
+        "Against it: unproven at this trip; stable out of form.",
+        "Has beaten Red Cardinal before (H2H 1-0 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "headToHead",
+        "form",
+        "recencyMargin"
+      ],
+      "_concerns": [
+        "distance",
+        "trainer"
+      ],
+      "_strReasons": [
+        "has beaten Red Cardinal",
+        "strong recent form",
+        "hitting the line hard lately"
+      ],
+      "_conReasons": [
+        "unproven at this trip",
+        "stable out of form"
+      ],
+      "rank": 2,
+      "pWin": 0.1743,
+      "pPlace": 0.5041,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "The Mikado",
+      "key": "THE MIKADO",
+      "draw": 5,
+      "rating": null,
+      "jockey": "Dezahn Louw",
+      "trainer": "Nathan Kotzen",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 55.9,
+      "factors": {
+        "form": 0.455,
+        "rating": 0.5,
+        "distance": 0.645,
+        "going": 0.45,
+        "draw": 0.778,
+        "jockey": 0.535,
+        "trainer": 0.446,
+        "weight": 0.455,
+        "headToHead": 0.893,
+        "recencyMargin": 0.458
+      },
+      "contrib": {
+        "form": 8.18,
+        "rating": 8,
+        "distance": 6.45,
+        "going": 3.6,
+        "draw": 4.67,
+        "jockey": 1.61,
+        "trainer": 2.23,
+        "weight": 2.73,
+        "headToHead": 10.72,
+        "recencyMargin": 5.5
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "1-0",
+        "wins": 1,
+        "losses": 0,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [
+          "No Pressure"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "7th of 12 last start."
+      ],
+      "combo": {
+        "starts": 7,
+        "wins": 1,
+        "places": 3,
+        "winPct": 14,
+        "record": "1-7"
+      },
+      "jockeyRec": {
+        "starts": 52,
+        "wins": 7,
+        "places": 18,
+        "winPct": 13,
+        "placePct": 35,
+        "record": "7-52"
+      },
+      "trainerRec": {
+        "starts": 16,
+        "wins": 1,
+        "places": 6,
+        "winPct": 6,
+        "record": "1-16"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": null,
+      "reasoning": [
+        "7th of 12 last start.",
+        "Why it can win: suited to this distance; has beaten No Pressure.",
+        "Has beaten No Pressure before (H2H 1-0 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "distance",
+        "headToHead"
+      ],
+      "_concerns": [],
+      "_strReasons": [
+        "suited to this distance",
+        "has beaten No Pressure"
+      ],
+      "_conReasons": [],
+      "rank": 3,
+      "pWin": 0.1241,
+      "pPlace": 0.3874,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Hodgepodge",
+      "key": "HODGEPODGE",
+      "draw": 1,
+      "rating": null,
+      "jockey": "K De Melo",
+      "trainer": "Stuart Ferrie",
+      "weight": 61.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 49.5,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 1,
+        "jockey": 0.783,
+        "trainer": 0.608,
+        "weight": 0.182,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 6,
+        "jockey": 2.35,
+        "trainer": 3.04,
+        "weight": 1.09,
+        "headToHead": 6,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 2,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-2"
+      },
+      "jockeyRec": {
+        "starts": 173,
+        "wins": 48,
+        "places": 86,
+        "winPct": 28,
+        "placePct": 50,
+        "record": "48-173"
+      },
+      "trainerRec": {
+        "starts": 14,
+        "wins": 3,
+        "places": 7,
+        "winPct": 21,
+        "record": "3-14"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: drawn 1 — a handy low draw; 28%-strike jockey booked; stable in form (21%).",
+        "Against it: patchy recent form; top-weight (61.5kg).",
+        "Jockey K De Melo in form (28% strike).",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "draw",
+        "jockey",
+        "trainer"
+      ],
+      "_concerns": [
+        "form",
+        "weight"
+      ],
+      "_strReasons": [
+        "drawn 1 — a handy low draw",
+        "28%-strike jockey booked",
+        "stable in form (21%)"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "top-weight (61.5kg)"
+      ],
+      "rank": 4,
+      "pWin": 0.0874,
+      "pPlace": 0.2867,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Tee Dog",
+      "key": "TEE DOG",
+      "draw": 6,
+      "rating": null,
+      "jockey": "Calvin Habib",
+      "trainer": "Wendy Whitehead",
+      "weight": 58.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 48.8,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.722,
+        "jockey": 0.445,
+        "trainer": 0.356,
+        "weight": 0.727,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 4.33,
+        "jockey": 1.34,
+        "trainer": 1.78,
+        "weight": 4.36,
+        "headToHead": 6,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 9,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-9"
+      },
+      "jockeyRec": {
+        "starts": 140,
+        "wins": 11,
+        "places": 50,
+        "winPct": 8,
+        "placePct": 36,
+        "record": "11-140"
+      },
+      "trainerRec": {
+        "starts": 26,
+        "wins": 0,
+        "places": 3,
+        "winPct": 0,
+        "record": "0-26"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: carries 58.5kg.",
+        "Against it: lightly-supported jockey booking; patchy recent form.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "weight"
+      ],
+      "_concerns": [
+        "jockey",
+        "form"
+      ],
+      "_strReasons": [
+        "carries 58.5kg"
+      ],
+      "_conReasons": [
+        "lightly-supported jockey booking",
+        "patchy recent form"
+      ],
+      "rank": 5,
+      "pWin": 0.0841,
+      "pPlace": 0.2771,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Fine Wine",
+      "key": "FINE WINE",
+      "draw": 7,
+      "rating": null,
+      "jockey": "Damyan Pillay",
+      "trainer": "Garth Puller",
+      "weight": 59,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 48.2,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.667,
+        "jockey": 0.562,
+        "trainer": 0.35,
+        "weight": 0.636,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 4,
+        "jockey": 1.69,
+        "trainer": 1.75,
+        "weight": 3.82,
+        "headToHead": 6,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 32,
+        "wins": 5,
+        "places": 11,
+        "winPct": 16,
+        "placePct": 34,
+        "record": "5-32"
+      },
+      "trainerRec": {
+        "starts": 30,
+        "wins": 0,
+        "places": 6,
+        "winPct": 0,
+        "record": "0-30"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: 16%-strike jockey booked; carries 59kg.",
+        "Against it: stable out of form; patchy recent form.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "jockey",
+        "weight"
+      ],
+      "_concerns": [
+        "trainer",
+        "form"
+      ],
+      "_strReasons": [
+        "16%-strike jockey booked",
+        "carries 59kg"
+      ],
+      "_conReasons": [
+        "stable out of form",
+        "patchy recent form"
+      ],
+      "rank": 6,
+      "pWin": 0.0814,
+      "pPlace": 0.2691,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "No Pressure",
+      "key": "NO PRESSURE",
+      "draw": 3,
+      "rating": null,
+      "jockey": "Serino Moodley",
+      "trainer": "Adam Azzie",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 44,
+      "factors": {
+        "form": 0.364,
+        "rating": 0.5,
+        "distance": 0.586,
+        "going": 0.45,
+        "draw": 0.889,
+        "jockey": 0.564,
+        "trainer": 0.481,
+        "weight": 0.455,
+        "headToHead": 0.107,
+        "recencyMargin": 0.396
+      },
+      "contrib": {
+        "form": 6.55,
+        "rating": 8,
+        "distance": 5.86,
+        "going": 3.6,
+        "draw": 5.33,
+        "jockey": 1.69,
+        "trainer": 2.4,
+        "weight": 2.73,
+        "headToHead": 1.28,
+        "recencyMargin": 4.75
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "0-1",
+        "wins": 0,
+        "losses": 1,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "The Mikado"
+        ]
+      },
+      "recentForm": [
+        "8th of 12 last start."
+      ],
+      "combo": {
+        "starts": 2,
+        "wins": 1,
+        "places": 1,
+        "winPct": 50,
+        "record": "1-2"
+      },
+      "jockeyRec": {
+        "starts": 59,
+        "wins": 9,
+        "places": 27,
+        "winPct": 15,
+        "placePct": 46,
+        "record": "9-59"
+      },
+      "trainerRec": {
+        "starts": 11,
+        "wins": 1,
+        "places": 3,
+        "winPct": 9,
+        "record": "1-11"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "8th of 12 last start.",
+        "Why it can win: 15%-strike jockey booked; suited to this distance; drawn 3 — a handy low draw.",
+        "Against it: patchy recent form; beaten by The Mikado before.",
+        "Beaten by The Mikado in the past (H2H 0-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "jockey",
+        "distance",
+        "draw"
+      ],
+      "_concerns": [
+        "form",
+        "headToHead"
+      ],
+      "_strReasons": [
+        "15%-strike jockey booked",
+        "suited to this distance",
+        "drawn 3 — a handy low draw"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "beaten by The Mikado before"
+      ],
+      "rank": 7,
+      "pWin": 0.0647,
+      "pPlace": 0.2182,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Red Cardinal",
+      "key": "RED CARDINAL",
+      "draw": 4,
+      "rating": null,
+      "jockey": "Chad Little",
+      "trainer": "Wendy Whitehead",
+      "weight": 57,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 42.2,
+      "factors": {
+        "form": 0.273,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.45,
+        "draw": 0.833,
+        "jockey": 0.43,
+        "trainer": 0.356,
+        "weight": 1,
+        "headToHead": 0,
+        "recencyMargin": 0.492
+      },
+      "contrib": {
+        "form": 4.91,
+        "rating": 8,
+        "distance": 4,
+        "going": 3.6,
+        "draw": 5,
+        "jockey": 1.29,
+        "trainer": 1.78,
+        "weight": 6,
+        "headToHead": 0,
+        "recencyMargin": 5.9
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "0-1",
+        "wins": 0,
+        "losses": 1,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "Queue Wing"
+        ]
+      },
+      "recentForm": [
+        "9th of 12 last start."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 116,
+        "wins": 8,
+        "places": 28,
+        "winPct": 7,
+        "placePct": 24,
+        "record": "8-116"
+      },
+      "trainerRec": {
+        "starts": 26,
+        "wins": 0,
+        "places": 3,
+        "winPct": 0,
+        "record": "0-26"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "9th of 12 last start.",
+        "Why it can win: well-in at the weights (57kg).",
+        "Against it: patchy recent form; unproven at this trip.",
+        "Beaten by Queue Wing in the past (H2H 0-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "weight"
+      ],
+      "_concerns": [
+        "form",
+        "distance"
+      ],
+      "_strReasons": [
+        "well-in at the weights (57kg)"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "unproven at this trip"
+      ],
+      "rank": 8,
+      "pWin": 0.0586,
+      "pPlace": 0.1992,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Thoonsil",
+      "key": "THOONSIL",
+      "draw": 8,
+      "rating": null,
+      "jockey": "Girish Samo-burthia",
+      "trainer": "Mano Pandaram",
+      "weight": 62,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 42,
+      "factors": {
+        "form": 0.417,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.45,
+        "draw": 0.611,
+        "jockey": 0.46,
+        "trainer": 0.473,
+        "weight": 0.091,
+        "headToHead": 0.5,
+        "recencyMargin": 0.275
+      },
+      "contrib": {
+        "form": 7.5,
+        "rating": 8,
+        "distance": 4,
+        "going": 3.6,
+        "draw": 3.67,
+        "jockey": 1.38,
+        "trainer": 2.36,
+        "weight": 0.55,
+        "headToHead": 6,
+        "recencyMargin": 3.3
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "8th of 13 last start."
+      ],
+      "combo": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-1"
+      },
+      "jockeyRec": {
+        "starts": 25,
+        "wins": 2,
+        "places": 5,
+        "winPct": 8,
+        "placePct": 20,
+        "record": "2-25"
+      },
+      "trainerRec": {
+        "starts": 12,
+        "wins": 1,
+        "places": 1,
+        "winPct": 8,
+        "record": "1-12"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "8th of 13 last start.",
+        "Against it: unproven at this trip; well beaten lately."
+      ],
+      "_strengths": [],
+      "_concerns": [
+        "distance",
+        "recencyMargin"
+      ],
+      "_strReasons": [],
+      "_conReasons": [
+        "unproven at this trip",
+        "well beaten lately"
+      ],
+      "rank": 9,
+      "pWin": 0.058,
+      "pPlace": 0.1972,
+      "pMarket": null,
+      "edge": null
+    }
+  ],
+  "comparison": [
+    {
+      "no": null,
+      "name": "Sesame",
+      "rank": 1,
+      "score": 69.9,
+      "rating": null,
+      "draw": 2,
+      "weight": 62.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Anaas Mosaheb",
+      "trainer": "Glen Kotzen",
+      "lastFive": "1",
+      "runsKnown": 1,
+      "factors": {
+        "form": 1,
+        "rating": 0.5,
+        "distance": 1,
+        "going": 0.45,
+        "draw": 0.944,
+        "jockey": 0.511,
+        "trainer": 0.461,
+        "weight": 0,
+        "headToHead": 0.5,
+        "recencyMargin": 1
+      }
+    },
+    {
+      "no": null,
+      "name": "Queue Wing",
+      "rank": 2,
+      "score": 62.1,
+      "rating": null,
+      "draw": 9,
+      "weight": 61.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Divesh Ramkhalawon",
+      "trainer": "Garth Puller",
+      "lastFive": "3",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.818,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.45,
+        "draw": 0.556,
+        "jockey": 0.481,
+        "trainer": 0.35,
+        "weight": 0.182,
+        "headToHead": 1,
+        "recencyMargin": 0.808
+      }
+    },
+    {
+      "no": null,
+      "name": "The Mikado",
+      "rank": 3,
+      "score": 55.9,
+      "rating": null,
+      "draw": 5,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Dezahn Louw",
+      "trainer": "Nathan Kotzen",
+      "lastFive": "7",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.455,
+        "rating": 0.5,
+        "distance": 0.645,
+        "going": 0.45,
+        "draw": 0.778,
+        "jockey": 0.535,
+        "trainer": 0.446,
+        "weight": 0.455,
+        "headToHead": 0.893,
+        "recencyMargin": 0.458
+      }
+    },
+    {
+      "no": null,
+      "name": "Hodgepodge",
+      "rank": 4,
+      "score": 49.5,
+      "rating": null,
+      "draw": 1,
+      "weight": 61.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "K De Melo",
+      "trainer": "Stuart Ferrie",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 1,
+        "jockey": 0.783,
+        "trainer": 0.608,
+        "weight": 0.182,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Tee Dog",
+      "rank": 5,
+      "score": 48.8,
+      "rating": null,
+      "draw": 6,
+      "weight": 58.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Calvin Habib",
+      "trainer": "Wendy Whitehead",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.722,
+        "jockey": 0.445,
+        "trainer": 0.356,
+        "weight": 0.727,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Fine Wine",
+      "rank": 6,
+      "score": 48.2,
+      "rating": null,
+      "draw": 7,
+      "weight": 59,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Damyan Pillay",
+      "trainer": "Garth Puller",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.667,
+        "jockey": 0.562,
+        "trainer": 0.35,
+        "weight": 0.636,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "No Pressure",
+      "rank": 7,
+      "score": 44,
+      "rating": null,
+      "draw": 3,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Serino Moodley",
+      "trainer": "Adam Azzie",
+      "lastFive": "8",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.364,
+        "rating": 0.5,
+        "distance": 0.586,
+        "going": 0.45,
+        "draw": 0.889,
+        "jockey": 0.564,
+        "trainer": 0.481,
+        "weight": 0.455,
+        "headToHead": 0.107,
+        "recencyMargin": 0.396
+      }
+    },
+    {
+      "no": null,
+      "name": "Red Cardinal",
+      "rank": 8,
+      "score": 42.2,
+      "rating": null,
+      "draw": 4,
+      "weight": 57,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Chad Little",
+      "trainer": "Wendy Whitehead",
+      "lastFive": "9",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.273,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.45,
+        "draw": 0.833,
+        "jockey": 0.43,
+        "trainer": 0.356,
+        "weight": 1,
+        "headToHead": 0,
+        "recencyMargin": 0.492
+      }
+    },
+    {
+      "no": null,
+      "name": "Thoonsil",
+      "rank": 9,
+      "score": 42,
+      "rating": null,
+      "draw": 8,
+      "weight": 62,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Girish Samo-burthia",
+      "trainer": "Mano Pandaram",
+      "lastFive": "8",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.417,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.45,
+        "draw": 0.611,
+        "jockey": 0.46,
+        "trainer": 0.473,
+        "weight": 0.091,
+        "headToHead": 0.5,
+        "recencyMargin": 0.275
+      }
+    }
+  ],
+  "headToHead": [
+    {
+      "name": "Queue Wing",
+      "key": "QUEUE WING",
+      "points": 1.331,
+      "wins": 1,
+      "losses": 0,
+      "meetings": 1,
+      "beats": [
+        "Red Cardinal"
+      ],
+      "losesTo": [],
+      "record": "1-0",
+      "smallSample": true
+    },
+    {
+      "name": "The Mikado",
+      "key": "THE MIKADO",
+      "points": 1.047,
+      "wins": 1,
+      "losses": 0,
+      "meetings": 1,
+      "beats": [
+        "No Pressure"
+      ],
+      "losesTo": [],
+      "record": "1-0",
+      "smallSample": true
+    },
+    {
+      "name": "Fine Wine",
+      "key": "FINE WINE",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Tee Dog",
+      "key": "TEE DOG",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Thoonsil",
+      "key": "THOONSIL",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Sesame",
+      "key": "SESAME",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Hodgepodge",
+      "key": "HODGEPODGE",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "No Pressure",
+      "key": "NO PRESSURE",
+      "points": -1.047,
+      "wins": 0,
+      "losses": 1,
+      "meetings": 1,
+      "beats": [],
+      "losesTo": [
+        "The Mikado"
+      ],
+      "record": "0-1",
+      "smallSample": true
+    },
+    {
+      "name": "Red Cardinal",
+      "key": "RED CARDINAL",
+      "points": -1.331,
+      "wins": 0,
+      "losses": 1,
+      "meetings": 1,
+      "beats": [],
+      "losesTo": [
+        "Queue Wing"
+      ],
+      "record": "0-1",
+      "smallSample": true
+    }
+  ],
+  "strongest": "Queue Wing",
+  "places": 3,
+  "probTemp": 18.26
+}

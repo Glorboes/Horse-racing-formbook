@@ -1,0 +1,1530 @@
+{
+  "id": "2026-08-15-kenilworth-r4",
+  "date": "2026-08-15",
+  "track": "Kenilworth",
+  "race": 4,
+  "time": "14:15",
+  "distance": 1800,
+  "going": "Good to Soft",
+  "surface": null,
+  "classLabel": "Maiden",
+  "source": "sportinglife",
+  "generated": "2026-11-28T09:21:30.270Z",
+  "settled": false,
+  "marketPriced": false,
+  "backfilled": true,
+  "ranked": [
+    {
+      "name": "Masteronthemoon",
+      "key": "MASTERONTHEMOON",
+      "draw": 8,
+      "rating": 32,
+      "jockey": "Kabelo Matsunyane",
+      "trainer": "James Crawford",
+      "weight": 61.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 60.4,
+      "factors": {
+        "form": 0.696,
+        "rating": 0.094,
+        "distance": 0.829,
+        "going": 0.827,
+        "draw": 0.611,
+        "jockey": 0.548,
+        "trainer": 0.526,
+        "weight": 0,
+        "headToHead": 1,
+        "recencyMargin": 0.762
+      },
+      "contrib": {
+        "form": 12.52,
+        "rating": 1.5,
+        "distance": 8.29,
+        "going": 6.61,
+        "draw": 3.67,
+        "jockey": 1.65,
+        "trainer": 2.63,
+        "weight": 0,
+        "headToHead": 12,
+        "recencyMargin": 9.14
+      },
+      "knownRuns": 6,
+      "career": null,
+      "h2h": {
+        "record": "10-1",
+        "wins": 10,
+        "losses": 1,
+        "meetings": 11,
+        "smallSample": false,
+        "beats": [
+          "O'fellow",
+          "O'fellow",
+          "O'fellow",
+          "Echo Foxtrot",
+          "Conditionally",
+          "Conditionally",
+          "Wizarding World",
+          "Fate Of Pace",
+          "Quiet Place",
+          "Quiet Place"
+        ],
+        "losesTo": [
+          "Born To Master"
+        ]
+      },
+      "recentForm": [
+        "Beaten only half a length into 3rd last start — right there.",
+        "Consistent — placed in 4 of last 6."
+      ],
+      "combo": {
+        "starts": 4,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-4"
+      },
+      "jockeyRec": {
+        "starts": 56,
+        "wins": 8,
+        "places": 18,
+        "winPct": 14,
+        "placePct": 32,
+        "record": "8-56"
+      },
+      "trainerRec": {
+        "starts": 150,
+        "wins": 19,
+        "places": 60,
+        "winPct": 13,
+        "record": "19-150"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "Beaten only half a length into 3rd last start — right there.",
+        "Consistent — placed in 4 of last 6.",
+        "Why it can win: strong recent form; suited to this distance; 14%-strike jockey booked.",
+        "Against it: top-weight (61.5kg); lower-rated (MR 32).",
+        "Has beaten O'fellow, Echo Foxtrot, Conditionally, Wizarding World, Fate Of Pace, Quiet Place before (H2H 10-1)."
+      ],
+      "_strengths": [
+        "form",
+        "distance",
+        "jockey"
+      ],
+      "_concerns": [
+        "weight",
+        "rating"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "suited to this distance",
+        "14%-strike jockey booked"
+      ],
+      "_conReasons": [
+        "top-weight (61.5kg)",
+        "lower-rated (MR 32)"
+      ],
+      "rank": 1,
+      "pWin": 0.1611,
+      "pPlace": 0.4577,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Wizarding World",
+      "key": "WIZARDING WORLD",
+      "draw": 9,
+      "rating": 50,
+      "jockey": "Varun Jodhee",
+      "trainer": "Vaughan Marshall",
+      "weight": 53.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 57.8,
+      "factors": {
+        "form": 0.456,
+        "rating": 0.656,
+        "distance": 0.725,
+        "going": 0.729,
+        "draw": 0.556,
+        "jockey": 0.414,
+        "trainer": 0.456,
+        "weight": 0.941,
+        "headToHead": 0.462,
+        "recencyMargin": 0.468
+      },
+      "contrib": {
+        "form": 8.21,
+        "rating": 10.5,
+        "distance": 7.25,
+        "going": 5.83,
+        "draw": 3.33,
+        "jockey": 1.24,
+        "trainer": 2.28,
+        "weight": 5.65,
+        "headToHead": 5.55,
+        "recencyMargin": 5.62
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "5-4",
+        "wins": 5,
+        "losses": 4,
+        "meetings": 9,
+        "smallSample": false,
+        "beats": [
+          "Born To Master",
+          "O'fellow",
+          "Echo Foxtrot",
+          "Conditionally",
+          "Conditionally"
+        ],
+        "losesTo": [
+          "O'fellow",
+          "Masteronthemoon",
+          "Quiet Place",
+          "Quiet Place"
+        ]
+      },
+      "recentForm": [
+        "4th of 8 last start."
+      ],
+      "combo": {
+        "starts": 2,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-2"
+      },
+      "jockeyRec": {
+        "starts": 55,
+        "wins": 3,
+        "places": 14,
+        "winPct": 5,
+        "placePct": 25,
+        "record": "3-55"
+      },
+      "trainerRec": {
+        "starts": 187,
+        "wins": 16,
+        "places": 60,
+        "winPct": 9,
+        "record": "16-187"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": null,
+      "reasoning": [
+        "4th of 8 last start.",
+        "Why it can win: suited to this distance; acts on the going.",
+        "Against it: stable out of form.",
+        "Has beaten Born To Master, O'fellow, Echo Foxtrot, Conditionally before (H2H 5-4)."
+      ],
+      "_strengths": [
+        "distance",
+        "going"
+      ],
+      "_concerns": [
+        "trainer"
+      ],
+      "_strReasons": [
+        "suited to this distance",
+        "acts on the going"
+      ],
+      "_conReasons": [
+        "stable out of form"
+      ],
+      "rank": 2,
+      "pWin": 0.1397,
+      "pPlace": 0.4096,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Born To Master",
+      "key": "BORN TO MASTER",
+      "draw": 4,
+      "rating": 59,
+      "jockey": "Brevan Plaatjies",
+      "trainer": "Robert Barrett",
+      "weight": 53.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 57.2,
+      "factors": {
+        "form": 0.279,
+        "rating": 0.938,
+        "distance": 0.675,
+        "going": 0.521,
+        "draw": 0.833,
+        "jockey": 0.383,
+        "trainer": 0.654,
+        "weight": 0.941,
+        "headToHead": 0.335,
+        "recencyMargin": 0.404
+      },
+      "contrib": {
+        "form": 5.03,
+        "rating": 15,
+        "distance": 6.75,
+        "going": 4.17,
+        "draw": 5,
+        "jockey": 1.15,
+        "trainer": 3.27,
+        "weight": 5.65,
+        "headToHead": 4.03,
+        "recencyMargin": 4.84
+      },
+      "knownRuns": 5,
+      "career": null,
+      "h2h": {
+        "record": "4-5",
+        "wins": 4,
+        "losses": 5,
+        "meetings": 9,
+        "smallSample": false,
+        "beats": [
+          "O'fellow",
+          "Masteronthemoon",
+          "Fate Of Pace",
+          "Quiet Place"
+        ],
+        "losesTo": [
+          "O'fellow",
+          "Conditionally",
+          "Wizarding World",
+          "Quiet Place",
+          "Quiet Place"
+        ]
+      },
+      "recentForm": [
+        "Beaten only a nose into 2nd last start — right there."
+      ],
+      "combo": {
+        "starts": 5,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-5"
+      },
+      "jockeyRec": {
+        "starts": 79,
+        "wins": 3,
+        "places": 14,
+        "winPct": 4,
+        "placePct": 18,
+        "record": "3-79"
+      },
+      "trainerRec": {
+        "starts": 16,
+        "wins": 4,
+        "places": 6,
+        "winPct": 25,
+        "record": "4-16"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": null,
+      "reasoning": [
+        "Beaten only a nose into 2nd last start — right there.",
+        "Why it can win: stable in form (25%); well-rated (MR 59).",
+        "Against it: patchy recent form; questions on the going.",
+        "Has beaten O'fellow, Masteronthemoon, Fate Of Pace, Quiet Place before (H2H 4-5)."
+      ],
+      "_strengths": [
+        "trainer",
+        "rating"
+      ],
+      "_concerns": [
+        "form",
+        "going"
+      ],
+      "_strReasons": [
+        "stable in form (25%)",
+        "well-rated (MR 59)"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "questions on the going"
+      ],
+      "rank": 3,
+      "pWin": 0.1352,
+      "pPlace": 0.3989,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Conditionally",
+      "key": "CONDITIONALLY",
+      "draw": 6,
+      "rating": 61,
+      "jockey": "Oswald Noach",
+      "trainer": "Vaughan Marshall",
+      "weight": 53.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 56.3,
+      "factors": {
+        "form": 0.415,
+        "rating": 1,
+        "distance": 0.587,
+        "going": 0.567,
+        "draw": 0.722,
+        "jockey": 0.35,
+        "trainer": 0.456,
+        "weight": 0.941,
+        "headToHead": 0.148,
+        "recencyMargin": 0.421
+      },
+      "contrib": {
+        "form": 7.46,
+        "rating": 16,
+        "distance": 5.87,
+        "going": 4.53,
+        "draw": 4.33,
+        "jockey": 1.05,
+        "trainer": 2.28,
+        "weight": 5.65,
+        "headToHead": 1.78,
+        "recencyMargin": 5.06
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "4-8",
+        "wins": 4,
+        "losses": 8,
+        "meetings": 12,
+        "smallSample": false,
+        "beats": [
+          "Born To Master",
+          "O'fellow",
+          "O'fellow",
+          "Echo Foxtrot"
+        ],
+        "losesTo": [
+          "O'fellow",
+          "Masteronthemoon",
+          "Masteronthemoon",
+          "Wizarding World",
+          "Wizarding World",
+          "Quiet Place",
+          "Quiet Place",
+          "Quiet Place"
+        ]
+      },
+      "recentForm": [
+        "5th of 8 last start."
+      ],
+      "combo": {
+        "starts": 28,
+        "wins": 1,
+        "places": 4,
+        "winPct": 4,
+        "record": "1-28"
+      },
+      "jockeyRec": {
+        "starts": 66,
+        "wins": 1,
+        "places": 5,
+        "winPct": 2,
+        "placePct": 8,
+        "record": "1-66"
+      },
+      "trainerRec": {
+        "starts": 187,
+        "wins": 16,
+        "places": 60,
+        "winPct": 9,
+        "record": "16-187"
+      },
+      "partnership": {
+        "starts": 2,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-2"
+      },
+      "classMove": null,
+      "reasoning": [
+        "5th of 8 last start.",
+        "Why it can win: top-rated in the field (MR 61).",
+        "Against it: stable out of form; lightly-supported jockey booking.",
+        "Has beaten Born To Master, O'fellow, Echo Foxtrot before (H2H 4-8)."
+      ],
+      "_strengths": [
+        "rating"
+      ],
+      "_concerns": [
+        "trainer",
+        "jockey"
+      ],
+      "_strReasons": [
+        "top-rated in the field (MR 61)"
+      ],
+      "_conReasons": [
+        "stable out of form",
+        "lightly-supported jockey booking"
+      ],
+      "rank": 4,
+      "pWin": 0.1287,
+      "pPlace": 0.3832,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "O'fellow",
+      "key": "OFELLOW",
+      "draw": 1,
+      "rating": 60,
+      "jockey": "S Veale",
+      "trainer": "Justin Snaith",
+      "weight": 54.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 55.2,
+      "factors": {
+        "form": 0.336,
+        "rating": 0.969,
+        "distance": 0.625,
+        "going": 0.418,
+        "draw": 1,
+        "jockey": 0.504,
+        "trainer": 0.569,
+        "weight": 0.824,
+        "headToHead": 0.033,
+        "recencyMargin": 0.512
+      },
+      "contrib": {
+        "form": 6.05,
+        "rating": 15.5,
+        "distance": 6.25,
+        "going": 3.34,
+        "draw": 6,
+        "jockey": 1.51,
+        "trainer": 2.85,
+        "weight": 4.94,
+        "headToHead": 0.4,
+        "recencyMargin": 6.14
+      },
+      "knownRuns": 5,
+      "career": null,
+      "h2h": {
+        "record": "6-11",
+        "wins": 6,
+        "losses": 11,
+        "meetings": 17,
+        "smallSample": false,
+        "beats": [
+          "Born To Master",
+          "Echo Foxtrot",
+          "Conditionally",
+          "Wizarding World",
+          "Fate Of Pace",
+          "Quiet Place"
+        ],
+        "losesTo": [
+          "Born To Master",
+          "Masteronthemoon",
+          "Masteronthemoon",
+          "Masteronthemoon",
+          "Echo Foxtrot",
+          "Conditionally",
+          "Conditionally",
+          "Wizarding World",
+          "Quiet Place",
+          "Quiet Place",
+          "Quiet Place"
+        ]
+      },
+      "recentForm": [
+        "2nd of 8 last start."
+      ],
+      "combo": {
+        "starts": 7,
+        "wins": 1,
+        "places": 4,
+        "winPct": 14,
+        "record": "1-7"
+      },
+      "jockeyRec": {
+        "starts": 141,
+        "wins": 16,
+        "places": 59,
+        "winPct": 11,
+        "placePct": 42,
+        "record": "16-141"
+      },
+      "trainerRec": {
+        "starts": 332,
+        "wins": 50,
+        "places": 136,
+        "winPct": 15,
+        "record": "50-332"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": null,
+      "reasoning": [
+        "2nd of 8 last start.",
+        "Why it can win: drawn 1 — a handy low draw; well-rated (MR 60); 11%-strike jockey booked.",
+        "Against it: questions on the going; beaten by Born To Master, Masteronthemoon before.",
+        "Has beaten Born To Master, Echo Foxtrot, Conditionally, Wizarding World, Fate Of Pace, Quiet Place before (H2H 6-11)."
+      ],
+      "_strengths": [
+        "draw",
+        "rating",
+        "jockey"
+      ],
+      "_concerns": [
+        "going",
+        "headToHead"
+      ],
+      "_strReasons": [
+        "drawn 1 — a handy low draw",
+        "well-rated (MR 60)",
+        "11%-strike jockey booked"
+      ],
+      "_conReasons": [
+        "questions on the going",
+        "beaten by Born To Master, Masteronthemoon before"
+      ],
+      "rank": 5,
+      "pWin": 0.1212,
+      "pPlace": 0.3645,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Quiet Place",
+      "key": "QUIET PLACE",
+      "draw": 3,
+      "rating": 31,
+      "jockey": "Callan Murray",
+      "trainer": "Des McLachlan",
+      "weight": 58,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 54.3,
+      "factors": {
+        "form": 0.6,
+        "rating": 0.063,
+        "distance": 0.657,
+        "going": 0.662,
+        "draw": 0.889,
+        "jockey": 0.464,
+        "trainer": 0.466,
+        "weight": 0.412,
+        "headToHead": 0.83,
+        "recencyMargin": 0.58
+      },
+      "contrib": {
+        "form": 10.81,
+        "rating": 1,
+        "distance": 6.57,
+        "going": 5.3,
+        "draw": 5.33,
+        "jockey": 1.39,
+        "trainer": 2.33,
+        "weight": 2.47,
+        "headToHead": 9.96,
+        "recencyMargin": 6.96
+      },
+      "knownRuns": 10,
+      "career": null,
+      "h2h": {
+        "record": "12-6",
+        "wins": 12,
+        "losses": 6,
+        "meetings": 18,
+        "smallSample": false,
+        "beats": [
+          "Born To Master",
+          "Born To Master",
+          "O'fellow",
+          "O'fellow",
+          "O'fellow",
+          "Echo Foxtrot",
+          "Conditionally",
+          "Conditionally",
+          "Conditionally",
+          "Wizarding World",
+          "Wizarding World",
+          "Fate Of Pace"
+        ],
+        "losesTo": [
+          "Born To Master",
+          "O'fellow",
+          "Masteronthemoon",
+          "Masteronthemoon",
+          "Echo Foxtrot",
+          "Echo Foxtrot"
+        ]
+      },
+      "recentForm": [
+        "3rd of 8 last start."
+      ],
+      "combo": {
+        "starts": 11,
+        "wins": 0,
+        "places": 4,
+        "winPct": 0,
+        "record": "0-11"
+      },
+      "jockeyRec": {
+        "starts": 134,
+        "wins": 12,
+        "places": 38,
+        "winPct": 9,
+        "placePct": 28,
+        "record": "12-134"
+      },
+      "trainerRec": {
+        "starts": 132,
+        "wins": 12,
+        "places": 39,
+        "winPct": 9,
+        "record": "12-132"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "3rd of 8 last start.",
+        "Why it can win: strong recent form; has beaten Born To Master, O'fellow; hitting the line hard lately.",
+        "Against it: lower-rated (MR 31); carries 58kg.",
+        "Has beaten Born To Master, O'fellow, Echo Foxtrot, Conditionally, Wizarding World, Fate Of Pace before (H2H 12-6)."
+      ],
+      "_strengths": [
+        "form",
+        "headToHead",
+        "recencyMargin"
+      ],
+      "_concerns": [
+        "rating",
+        "weight"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "has beaten Born To Master, O'fellow",
+        "hitting the line hard lately"
+      ],
+      "_conReasons": [
+        "lower-rated (MR 31)",
+        "carries 58kg"
+      ],
+      "rank": 6,
+      "pWin": 0.1154,
+      "pPlace": 0.3498,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Echo Foxtrot",
+      "key": "ECHO FOXTROT",
+      "draw": 5,
+      "rating": 34,
+      "jockey": "Dezahn Louw",
+      "trainer": "Adam Marcus",
+      "weight": 54,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 50.7,
+      "factors": {
+        "form": 0.568,
+        "rating": 0.156,
+        "distance": 0.675,
+        "going": 0.838,
+        "draw": 0.778,
+        "jockey": 0.488,
+        "trainer": 0.628,
+        "weight": 0.882,
+        "headToHead": 0.155,
+        "recencyMargin": 0.509
+      },
+      "contrib": {
+        "form": 10.22,
+        "rating": 2.5,
+        "distance": 6.75,
+        "going": 6.7,
+        "draw": 4.67,
+        "jockey": 1.46,
+        "trainer": 3.14,
+        "weight": 5.29,
+        "headToHead": 1.85,
+        "recencyMargin": 6.1
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "3-5",
+        "wins": 3,
+        "losses": 5,
+        "meetings": 8,
+        "smallSample": false,
+        "beats": [
+          "O'fellow",
+          "Quiet Place",
+          "Quiet Place"
+        ],
+        "losesTo": [
+          "O'fellow",
+          "Masteronthemoon",
+          "Conditionally",
+          "Wizarding World",
+          "Quiet Place"
+        ]
+      },
+      "recentForm": [
+        "8th of 8 last start.",
+        "Consistent — placed in 2 of last 3."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 39,
+        "wins": 4,
+        "places": 12,
+        "winPct": 10,
+        "placePct": 31,
+        "record": "4-39"
+      },
+      "trainerRec": {
+        "starts": 84,
+        "wins": 16,
+        "places": 38,
+        "winPct": 19,
+        "record": "16-84"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "8th of 8 last start.",
+        "Consistent — placed in 2 of last 3.",
+        "Why it can win: handles the Good to Soft going; stable in form (19%); strong recent form.",
+        "Has beaten O'fellow, Quiet Place before (H2H 3-5)."
+      ],
+      "_strengths": [
+        "going",
+        "trainer",
+        "form"
+      ],
+      "_concerns": [],
+      "_strReasons": [
+        "handles the Good to Soft going",
+        "stable in form (19%)",
+        "strong recent form"
+      ],
+      "_conReasons": [],
+      "rank": 7,
+      "pWin": 0.0947,
+      "pPlace": 0.2951,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Fate Of Pace",
+      "key": "FATE OF PACE",
+      "draw": 2,
+      "rating": 29,
+      "jockey": "Keanen Steyn",
+      "trainer": "Des McLachlan",
+      "weight": 53,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 39.9,
+      "factors": {
+        "form": 0.47,
+        "rating": 0,
+        "distance": 0.597,
+        "going": 0.579,
+        "draw": 0.944,
+        "jockey": 0.337,
+        "trainer": 0.466,
+        "weight": 1,
+        "headToHead": 0,
+        "recencyMargin": 0.354
+      },
+      "contrib": {
+        "form": 8.47,
+        "rating": 0,
+        "distance": 5.97,
+        "going": 4.63,
+        "draw": 5.67,
+        "jockey": 1.01,
+        "trainer": 2.33,
+        "weight": 6,
+        "headToHead": 0,
+        "recencyMargin": 4.25
+      },
+      "knownRuns": 5,
+      "career": null,
+      "h2h": {
+        "record": "0-4",
+        "wins": 0,
+        "losses": 4,
+        "meetings": 4,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "Born To Master",
+          "O'fellow",
+          "Masteronthemoon",
+          "Quiet Place"
+        ]
+      },
+      "recentForm": [
+        "7th of 9 last start."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 44,
+        "wins": 0,
+        "places": 2,
+        "winPct": 0,
+        "placePct": 5,
+        "record": "0-44"
+      },
+      "trainerRec": {
+        "starts": 132,
+        "wins": 12,
+        "places": 39,
+        "winPct": 9,
+        "record": "12-132"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "7th of 9 last start.",
+        "Why it can win: well-in at the weights (53kg); drawn 2 — a handy low draw.",
+        "Against it: lower-rated (MR 29); lightly-supported jockey booking.",
+        "Beaten by Born To Master, O'fellow, Masteronthemoon, Quiet Place in the past (H2H 0-4 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "weight",
+        "draw"
+      ],
+      "_concerns": [
+        "rating",
+        "jockey"
+      ],
+      "_strReasons": [
+        "well-in at the weights (53kg)",
+        "drawn 2 — a handy low draw"
+      ],
+      "_conReasons": [
+        "lower-rated (MR 29)",
+        "lightly-supported jockey booking"
+      ],
+      "rank": 8,
+      "pWin": 0.0524,
+      "pPlace": 0.1719,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Gimme More Apache",
+      "key": "GIMME MORE APACHE",
+      "draw": 7,
+      "rating": null,
+      "jockey": "Mpumelelo Mjoka",
+      "trainer": "Justin Snaith",
+      "weight": 53.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 39.6,
+      "factors": {
+        "form": 0.162,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.512,
+        "draw": 0.667,
+        "jockey": 0.403,
+        "trainer": 0.569,
+        "weight": 0.941,
+        "headToHead": 0.37,
+        "recencyMargin": 0.069
+      },
+      "contrib": {
+        "form": 2.92,
+        "rating": 8,
+        "distance": 4,
+        "going": 4.1,
+        "draw": 4,
+        "jockey": 1.21,
+        "trainer": 2.85,
+        "weight": 5.65,
+        "headToHead": 4.44,
+        "recencyMargin": 0.83
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "8th of 8 last start."
+      ],
+      "combo": {
+        "starts": 2,
+        "wins": 1,
+        "places": 1,
+        "winPct": 50,
+        "record": "1-2"
+      },
+      "jockeyRec": {
+        "starts": 27,
+        "wins": 1,
+        "places": 3,
+        "winPct": 4,
+        "placePct": 11,
+        "record": "1-27"
+      },
+      "trainerRec": {
+        "starts": 332,
+        "wins": 50,
+        "places": 136,
+        "winPct": 15,
+        "record": "50-332"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "8th of 8 last start.",
+        "Against it: patchy recent form; unproven at this trip."
+      ],
+      "_strengths": [],
+      "_concerns": [
+        "form",
+        "distance"
+      ],
+      "_strReasons": [],
+      "_conReasons": [
+        "patchy recent form",
+        "unproven at this trip"
+      ],
+      "rank": 9,
+      "pWin": 0.0516,
+      "pPlace": 0.1693,
+      "pMarket": null,
+      "edge": null
+    }
+  ],
+  "comparison": [
+    {
+      "no": null,
+      "name": "Masteronthemoon",
+      "rank": 1,
+      "score": 60.4,
+      "rating": 32,
+      "draw": 8,
+      "weight": 61.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Kabelo Matsunyane",
+      "trainer": "James Crawford",
+      "lastFive": "35342",
+      "runsKnown": 6,
+      "factors": {
+        "form": 0.696,
+        "rating": 0.094,
+        "distance": 0.829,
+        "going": 0.827,
+        "draw": 0.611,
+        "jockey": 0.548,
+        "trainer": 0.526,
+        "weight": 0,
+        "headToHead": 1,
+        "recencyMargin": 0.762
+      }
+    },
+    {
+      "no": null,
+      "name": "Wizarding World",
+      "rank": 2,
+      "score": 57.8,
+      "rating": 50,
+      "draw": 9,
+      "weight": 53.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Varun Jodhee",
+      "trainer": "Vaughan Marshall",
+      "lastFive": "694",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.456,
+        "rating": 0.656,
+        "distance": 0.725,
+        "going": 0.729,
+        "draw": 0.556,
+        "jockey": 0.414,
+        "trainer": 0.456,
+        "weight": 0.941,
+        "headToHead": 0.462,
+        "recencyMargin": 0.468
+      }
+    },
+    {
+      "no": null,
+      "name": "Born To Master",
+      "rank": 3,
+      "score": 57.2,
+      "rating": 59,
+      "draw": 4,
+      "weight": 53.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Brevan Plaatjies",
+      "trainer": "Robert Barrett",
+      "lastFive": "671082",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.279,
+        "rating": 0.938,
+        "distance": 0.675,
+        "going": 0.521,
+        "draw": 0.833,
+        "jockey": 0.383,
+        "trainer": 0.654,
+        "weight": 0.941,
+        "headToHead": 0.335,
+        "recencyMargin": 0.404
+      }
+    },
+    {
+      "no": null,
+      "name": "Conditionally",
+      "rank": 4,
+      "score": 56.3,
+      "rating": 61,
+      "draw": 6,
+      "weight": 53.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Oswald Noach",
+      "trainer": "Vaughan Marshall",
+      "lastFive": "4875",
+      "runsKnown": 4,
+      "factors": {
+        "form": 0.415,
+        "rating": 1,
+        "distance": 0.587,
+        "going": 0.567,
+        "draw": 0.722,
+        "jockey": 0.35,
+        "trainer": 0.456,
+        "weight": 0.941,
+        "headToHead": 0.148,
+        "recencyMargin": 0.421
+      }
+    },
+    {
+      "no": null,
+      "name": "O'fellow",
+      "rank": 5,
+      "score": 55.2,
+      "rating": 60,
+      "draw": 1,
+      "weight": 54.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "S Veale",
+      "trainer": "Justin Snaith",
+      "lastFive": "512824",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.336,
+        "rating": 0.969,
+        "distance": 0.625,
+        "going": 0.418,
+        "draw": 1,
+        "jockey": 0.504,
+        "trainer": 0.569,
+        "weight": 0.824,
+        "headToHead": 0.033,
+        "recencyMargin": 0.512
+      }
+    },
+    {
+      "no": null,
+      "name": "Quiet Place",
+      "rank": 6,
+      "score": 54.3,
+      "rating": 31,
+      "draw": 3,
+      "weight": 58,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Callan Murray",
+      "trainer": "Des McLachlan",
+      "lastFive": "28454",
+      "runsKnown": 10,
+      "factors": {
+        "form": 0.6,
+        "rating": 0.063,
+        "distance": 0.657,
+        "going": 0.662,
+        "draw": 0.889,
+        "jockey": 0.464,
+        "trainer": 0.466,
+        "weight": 0.412,
+        "headToHead": 0.83,
+        "recencyMargin": 0.58
+      }
+    },
+    {
+      "no": null,
+      "name": "Echo Foxtrot",
+      "rank": 7,
+      "score": 50.7,
+      "rating": 34,
+      "draw": 5,
+      "weight": 54,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Dezahn Louw",
+      "trainer": "Adam Marcus",
+      "lastFive": "338",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.568,
+        "rating": 0.156,
+        "distance": 0.675,
+        "going": 0.838,
+        "draw": 0.778,
+        "jockey": 0.488,
+        "trainer": 0.628,
+        "weight": 0.882,
+        "headToHead": 0.155,
+        "recencyMargin": 0.509
+      }
+    },
+    {
+      "no": null,
+      "name": "Fate Of Pace",
+      "rank": 8,
+      "score": 39.9,
+      "rating": 29,
+      "draw": 2,
+      "weight": 53,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Keanen Steyn",
+      "trainer": "Des McLachlan",
+      "lastFive": "72727",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.47,
+        "rating": 0,
+        "distance": 0.597,
+        "going": 0.579,
+        "draw": 0.944,
+        "jockey": 0.337,
+        "trainer": 0.466,
+        "weight": 1,
+        "headToHead": 0,
+        "recencyMargin": 0.354
+      }
+    },
+    {
+      "no": null,
+      "name": "Gimme More Apache",
+      "rank": 9,
+      "score": 39.6,
+      "rating": null,
+      "draw": 7,
+      "weight": 53.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Mpumelelo Mjoka",
+      "trainer": "Justin Snaith",
+      "lastFive": "688",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.162,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.512,
+        "draw": 0.667,
+        "jockey": 0.403,
+        "trainer": 0.569,
+        "weight": 0.941,
+        "headToHead": 0.37,
+        "recencyMargin": 0.069
+      }
+    }
+  ],
+  "headToHead": [
+    {
+      "name": "Masteronthemoon",
+      "key": "MASTERONTHEMOON",
+      "points": 11.873,
+      "wins": 10,
+      "losses": 1,
+      "meetings": 11,
+      "beats": [
+        "O'fellow",
+        "O'fellow",
+        "O'fellow",
+        "Echo Foxtrot",
+        "Conditionally",
+        "Conditionally",
+        "Wizarding World",
+        "Fate Of Pace",
+        "Quiet Place",
+        "Quiet Place"
+      ],
+      "losesTo": [
+        "Born To Master"
+      ],
+      "record": "10-1",
+      "smallSample": false
+    },
+    {
+      "name": "Quiet Place",
+      "key": "QUIET PLACE",
+      "points": 8.661,
+      "wins": 12,
+      "losses": 6,
+      "meetings": 18,
+      "beats": [
+        "Born To Master",
+        "Born To Master",
+        "O'fellow",
+        "O'fellow",
+        "O'fellow",
+        "Echo Foxtrot",
+        "Conditionally",
+        "Conditionally",
+        "Conditionally",
+        "Wizarding World",
+        "Wizarding World",
+        "Fate Of Pace"
+      ],
+      "losesTo": [
+        "Born To Master",
+        "O'fellow",
+        "Masteronthemoon",
+        "Masteronthemoon",
+        "Echo Foxtrot",
+        "Echo Foxtrot"
+      ],
+      "record": "12-6",
+      "smallSample": false
+    },
+    {
+      "name": "Wizarding World",
+      "key": "WIZARDING WORLD",
+      "points": 1.734,
+      "wins": 5,
+      "losses": 4,
+      "meetings": 9,
+      "beats": [
+        "Born To Master",
+        "O'fellow",
+        "Echo Foxtrot",
+        "Conditionally",
+        "Conditionally"
+      ],
+      "losesTo": [
+        "O'fellow",
+        "Masteronthemoon",
+        "Quiet Place",
+        "Quiet Place"
+      ],
+      "record": "5-4",
+      "smallSample": false
+    },
+    {
+      "name": "Gimme More Apache",
+      "key": "GIMME MORE APACHE",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Born To Master",
+      "key": "BORN TO MASTER",
+      "points": -0.659,
+      "wins": 4,
+      "losses": 5,
+      "meetings": 9,
+      "beats": [
+        "O'fellow",
+        "Masteronthemoon",
+        "Fate Of Pace",
+        "Quiet Place"
+      ],
+      "losesTo": [
+        "O'fellow",
+        "Conditionally",
+        "Wizarding World",
+        "Quiet Place",
+        "Quiet Place"
+      ],
+      "record": "4-5",
+      "smallSample": false
+    },
+    {
+      "name": "Echo Foxtrot",
+      "key": "ECHO FOXTROT",
+      "points": -4.071,
+      "wins": 3,
+      "losses": 5,
+      "meetings": 8,
+      "beats": [
+        "O'fellow",
+        "Quiet Place",
+        "Quiet Place"
+      ],
+      "losesTo": [
+        "O'fellow",
+        "Masteronthemoon",
+        "Conditionally",
+        "Wizarding World",
+        "Quiet Place"
+      ],
+      "record": "3-5",
+      "smallSample": false
+    },
+    {
+      "name": "Conditionally",
+      "key": "CONDITIONALLY",
+      "points": -4.195,
+      "wins": 4,
+      "losses": 8,
+      "meetings": 12,
+      "beats": [
+        "Born To Master",
+        "O'fellow",
+        "O'fellow",
+        "Echo Foxtrot"
+      ],
+      "losesTo": [
+        "O'fellow",
+        "Masteronthemoon",
+        "Masteronthemoon",
+        "Wizarding World",
+        "Wizarding World",
+        "Quiet Place",
+        "Quiet Place",
+        "Quiet Place"
+      ],
+      "record": "4-8",
+      "smallSample": false
+    },
+    {
+      "name": "O'fellow",
+      "key": "OFELLOW",
+      "points": -6.358,
+      "wins": 6,
+      "losses": 11,
+      "meetings": 17,
+      "beats": [
+        "Born To Master",
+        "Echo Foxtrot",
+        "Conditionally",
+        "Wizarding World",
+        "Fate Of Pace",
+        "Quiet Place"
+      ],
+      "losesTo": [
+        "Born To Master",
+        "Masteronthemoon",
+        "Masteronthemoon",
+        "Masteronthemoon",
+        "Echo Foxtrot",
+        "Conditionally",
+        "Conditionally",
+        "Wizarding World",
+        "Quiet Place",
+        "Quiet Place",
+        "Quiet Place"
+      ],
+      "record": "6-11",
+      "smallSample": false
+    },
+    {
+      "name": "Fate Of Pace",
+      "key": "FATE OF PACE",
+      "points": -6.985,
+      "wins": 0,
+      "losses": 4,
+      "meetings": 4,
+      "beats": [],
+      "losesTo": [
+        "Born To Master",
+        "O'fellow",
+        "Masteronthemoon",
+        "Quiet Place"
+      ],
+      "record": "0-4",
+      "smallSample": true
+    }
+  ],
+  "strongest": "Masteronthemoon",
+  "places": 3,
+  "probTemp": 18.26
+}

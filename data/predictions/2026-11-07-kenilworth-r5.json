@@ -1,0 +1,813 @@
+{
+  "id": "2026-11-07-kenilworth-r5",
+  "date": "2026-11-07",
+  "track": "Kenilworth",
+  "race": 5,
+  "time": "14:55",
+  "distance": 2400,
+  "going": "Good",
+  "surface": null,
+  "classLabel": "Stakes",
+  "source": "sportinglife",
+  "generated": "2026-11-28T09:32:34.535Z",
+  "settled": false,
+  "marketPriced": false,
+  "backfilled": true,
+  "ranked": [
+    {
+      "name": "Miami Summer",
+      "key": "MIAMI SUMMER",
+      "draw": 4,
+      "rating": 84,
+      "jockey": "J V'd Merwe",
+      "trainer": "Justin Snaith",
+      "weight": 54,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 75.7,
+      "factors": {
+        "form": 0.912,
+        "rating": 0.571,
+        "distance": 0.4,
+        "going": 1,
+        "draw": 0.7,
+        "jockey": 0.449,
+        "trainer": 0.488,
+        "weight": 0.667,
+        "headToHead": 1,
+        "recencyMargin": 0.93
+      },
+      "contrib": {
+        "form": 16.41,
+        "rating": 9.14,
+        "distance": 4,
+        "going": 8,
+        "draw": 4.2,
+        "jockey": 1.35,
+        "trainer": 2.44,
+        "weight": 4,
+        "headToHead": 12,
+        "recencyMargin": 11.16
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "1-0",
+        "wins": 1,
+        "losses": 0,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [
+          "Gentleman Joe"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "Won last start by 0.75L over 2000m at HOLLYWOODBETS DURBANVILLE.",
+        "In form — 3 wins from last 4."
+      ],
+      "combo": {
+        "starts": 115,
+        "wins": 18,
+        "places": 41,
+        "winPct": 16,
+        "record": "18-115"
+      },
+      "jockeyRec": {
+        "starts": 269,
+        "wins": 33,
+        "places": 101,
+        "winPct": 12,
+        "placePct": 38,
+        "record": "33-269"
+      },
+      "trainerRec": {
+        "starts": 574,
+        "wins": 90,
+        "places": 244,
+        "winPct": 16,
+        "record": "90-574"
+      },
+      "partnership": {
+        "starts": 4,
+        "wins": 3,
+        "places": 3,
+        "newPartnership": false,
+        "record": "3-4"
+      },
+      "classMove": {
+        "from": "Listed",
+        "to": "Stakes",
+        "direction": "down"
+      },
+      "reasoning": [
+        "Won last start by 0.75L over 2000m at HOLLYWOODBETS DURBANVILLE.",
+        "In form — 3 wins from last 4.",
+        "Why it can win: strong recent form; handles the Good going; has beaten Gentleman Joe.",
+        "Against it: unproven at this trip.",
+        "Dropping in class: Listed → Stakes since last run.",
+        "Winning partnership: J V'd Merwe 3-4 on this horse.",
+        "Has beaten Gentleman Joe before (H2H 1-0 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "form",
+        "going",
+        "headToHead"
+      ],
+      "_concerns": [
+        "distance"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "handles the Good going",
+        "has beaten Gentleman Joe"
+      ],
+      "_conReasons": [
+        "unproven at this trip"
+      ],
+      "rank": 1,
+      "pWin": 0.427,
+      "pPlace": 0.7166,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Ahead Of The Facts",
+      "key": "AHEAD OF THE FACTS",
+      "draw": 6,
+      "rating": null,
+      "jockey": "Craig Zackey",
+      "trainer": "Justin Snaith",
+      "weight": 62,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 61.4,
+      "factors": {
+        "form": 0.909,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.941,
+        "draw": 0.5,
+        "jockey": 0.507,
+        "trainer": 0.488,
+        "weight": 0,
+        "headToHead": 0.504,
+        "recencyMargin": 0.833
+      },
+      "contrib": {
+        "form": 16.36,
+        "rating": 8,
+        "distance": 4,
+        "going": 7.53,
+        "draw": 3,
+        "jockey": 1.52,
+        "trainer": 2.44,
+        "weight": 0,
+        "headToHead": 6.04,
+        "recencyMargin": 10
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "2nd of 12 last start."
+      ],
+      "combo": {
+        "starts": 50,
+        "wins": 14,
+        "places": 30,
+        "winPct": 28,
+        "record": "14-50"
+      },
+      "jockeyRec": {
+        "starts": 480,
+        "wins": 83,
+        "places": 219,
+        "winPct": 17,
+        "placePct": 46,
+        "record": "83-480"
+      },
+      "trainerRec": {
+        "starts": 574,
+        "wins": 90,
+        "places": 244,
+        "winPct": 16,
+        "record": "90-574"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Grade 3",
+        "to": "Stakes",
+        "direction": "change"
+      },
+      "reasoning": [
+        "2nd of 12 last start.",
+        "Why it can win: 17%-strike jockey booked; strong recent form; handles the Good going.",
+        "Against it: drawn wide (6); top-weight (62kg).",
+        "Moving in class: Grade 3 → Stakes since last run."
+      ],
+      "_strengths": [
+        "jockey",
+        "form",
+        "going"
+      ],
+      "_concerns": [
+        "draw",
+        "weight"
+      ],
+      "_strReasons": [
+        "17%-strike jockey booked",
+        "strong recent form",
+        "handles the Good going"
+      ],
+      "_conReasons": [
+        "drawn wide (6)",
+        "top-weight (62kg)"
+      ],
+      "rank": 2,
+      "pWin": 0.1951,
+      "pPlace": 0.4256,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Fort Liam",
+      "key": "FORT LIAM",
+      "draw": 5,
+      "rating": 80,
+      "jockey": "Mickaelle Michel",
+      "trainer": "Greg Ennion",
+      "weight": 50,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 57.6,
+      "factors": {
+        "form": 0.77,
+        "rating": 0,
+        "distance": 0.4,
+        "going": 0.867,
+        "draw": 0.6,
+        "jockey": 0.456,
+        "trainer": 0.405,
+        "weight": 1,
+        "headToHead": 0.728,
+        "recencyMargin": 0.734
+      },
+      "contrib": {
+        "form": 13.86,
+        "rating": 0,
+        "distance": 4,
+        "going": 6.94,
+        "draw": 3.6,
+        "jockey": 1.37,
+        "trainer": 2.02,
+        "weight": 6,
+        "headToHead": 8.74,
+        "recencyMargin": 8.81
+      },
+      "knownRuns": 8,
+      "career": null,
+      "h2h": {
+        "record": "2-1",
+        "wins": 2,
+        "losses": 1,
+        "meetings": 3,
+        "smallSample": true,
+        "beats": [
+          "Gentleman Joe",
+          "Eric Liddell"
+        ],
+        "losesTo": [
+          "Eric Liddell"
+        ]
+      },
+      "recentForm": [
+        "Won last start by 0.75L over 2000m at Durbanville.",
+        "In form — 3 wins from last 6."
+      ],
+      "combo": {
+        "starts": 3,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-3"
+      },
+      "jockeyRec": {
+        "starts": 72,
+        "wins": 9,
+        "places": 19,
+        "winPct": 13,
+        "placePct": 26,
+        "record": "9-72"
+      },
+      "trainerRec": {
+        "starts": 181,
+        "wins": 15,
+        "places": 52,
+        "winPct": 8,
+        "record": "15-181"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "Won last start by 0.75L over 2000m at Durbanville.",
+        "In form — 3 wins from last 6.",
+        "Why it can win: has beaten Gentleman Joe, Eric Liddell.",
+        "Against it: lower-rated (MR 80); unproven at this trip.",
+        "Has beaten Gentleman Joe, Eric Liddell before (H2H 2-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "headToHead"
+      ],
+      "_concerns": [
+        "rating",
+        "distance"
+      ],
+      "_strReasons": [
+        "has beaten Gentleman Joe, Eric Liddell"
+      ],
+      "_conReasons": [
+        "lower-rated (MR 80)",
+        "unproven at this trip"
+      ],
+      "rank": 3,
+      "pWin": 0.1585,
+      "pPlace": 0.3542,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Eric Liddell",
+      "key": "ERIC LIDDELL",
+      "draw": 2,
+      "rating": 87,
+      "jockey": "Joshwin Solomons",
+      "trainer": "Justin Snaith",
+      "weight": 50,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 53.8,
+      "factors": {
+        "form": 0.249,
+        "rating": 1,
+        "distance": 0.35,
+        "going": 0.489,
+        "draw": 0.9,
+        "jockey": 0.398,
+        "trainer": 0.488,
+        "weight": 1,
+        "headToHead": 0.286,
+        "recencyMargin": 0.442
+      },
+      "contrib": {
+        "form": 4.49,
+        "rating": 16,
+        "distance": 3.5,
+        "going": 3.91,
+        "draw": 5.4,
+        "jockey": 1.19,
+        "trainer": 2.44,
+        "weight": 6,
+        "headToHead": 3.44,
+        "recencyMargin": 5.31
+      },
+      "knownRuns": 5,
+      "career": null,
+      "h2h": {
+        "record": "1-2",
+        "wins": 1,
+        "losses": 2,
+        "meetings": 3,
+        "smallSample": true,
+        "beats": [
+          "Fort Liam"
+        ],
+        "losesTo": [
+          "Gentleman Joe",
+          "Fort Liam"
+        ]
+      },
+      "recentForm": [
+        "6th of 6 last start.",
+        "Won by 4.50L recently — has a telling turn of foot."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 35,
+        "wins": 2,
+        "places": 9,
+        "winPct": 6,
+        "placePct": 26,
+        "record": "2-35"
+      },
+      "trainerRec": {
+        "starts": 574,
+        "wins": 90,
+        "places": 244,
+        "winPct": 16,
+        "record": "90-574"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "6th of 6 last start.",
+        "Won by 4.50L recently — has a telling turn of foot.",
+        "Why it can win: top-rated in the field (MR 87); drawn 2 — a handy low draw.",
+        "Against it: patchy recent form; unproven at this trip.",
+        "Has beaten Fort Liam before (H2H 1-2 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "rating",
+        "draw"
+      ],
+      "_concerns": [
+        "form",
+        "distance"
+      ],
+      "_strReasons": [
+        "top-rated in the field (MR 87)",
+        "drawn 2 — a handy low draw"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "unproven at this trip"
+      ],
+      "rank": 4,
+      "pWin": 0.1287,
+      "pPlace": 0.2929,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Gentleman Joe",
+      "key": "GENTLEMAN JOE",
+      "draw": 3,
+      "rating": 83,
+      "jockey": "A Mgudlwa",
+      "trainer": "Willem Nel",
+      "weight": 50,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 47.4,
+      "factors": {
+        "form": 0.396,
+        "rating": 0.429,
+        "distance": 0.567,
+        "going": 0.598,
+        "draw": 0.8,
+        "jockey": 0.431,
+        "trainer": 0.495,
+        "weight": 1,
+        "headToHead": 0,
+        "recencyMargin": 0.541
+      },
+      "contrib": {
+        "form": 7.13,
+        "rating": 6.86,
+        "distance": 5.67,
+        "going": 4.78,
+        "draw": 4.8,
+        "jockey": 1.29,
+        "trainer": 2.47,
+        "weight": 6,
+        "headToHead": 0,
+        "recencyMargin": 6.5
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "1-2",
+        "wins": 1,
+        "losses": 2,
+        "meetings": 3,
+        "smallSample": true,
+        "beats": [
+          "Eric Liddell"
+        ],
+        "losesTo": [
+          "Fort Liam",
+          "Miami Summer"
+        ]
+      },
+      "recentForm": [
+        "5th of 8 last start."
+      ],
+      "combo": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-1"
+      },
+      "jockeyRec": {
+        "starts": 124,
+        "wins": 13,
+        "places": 33,
+        "winPct": 10,
+        "placePct": 27,
+        "record": "13-124"
+      },
+      "trainerRec": {
+        "starts": 105,
+        "wins": 17,
+        "places": 47,
+        "winPct": 16,
+        "record": "17-105"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Listed",
+        "to": "Stakes",
+        "direction": "down"
+      },
+      "reasoning": [
+        "5th of 8 last start.",
+        "Why it can win: placed at this trip before; drawn 3.",
+        "Against it: beaten by Fort Liam, Miami Summer before; patchy recent form.",
+        "Dropping in class: Listed → Stakes since last run.",
+        "Has beaten Eric Liddell before (H2H 1-2 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "distance",
+        "draw"
+      ],
+      "_concerns": [
+        "headToHead",
+        "form"
+      ],
+      "_strReasons": [
+        "placed at this trip before",
+        "drawn 3"
+      ],
+      "_conReasons": [
+        "beaten by Fort Liam, Miami Summer before",
+        "patchy recent form"
+      ],
+      "rank": 5,
+      "pWin": 0.0907,
+      "pPlace": 0.2107,
+      "pMarket": null,
+      "edge": null
+    }
+  ],
+  "comparison": [
+    {
+      "no": null,
+      "name": "Miami Summer",
+      "rank": 1,
+      "score": 75.7,
+      "rating": 84,
+      "draw": 4,
+      "weight": 54,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "J V'd Merwe",
+      "trainer": "Justin Snaith",
+      "lastFive": "1141",
+      "runsKnown": 4,
+      "factors": {
+        "form": 0.912,
+        "rating": 0.571,
+        "distance": 0.4,
+        "going": 1,
+        "draw": 0.7,
+        "jockey": 0.449,
+        "trainer": 0.488,
+        "weight": 0.667,
+        "headToHead": 1,
+        "recencyMargin": 0.93
+      }
+    },
+    {
+      "no": null,
+      "name": "Ahead Of The Facts",
+      "rank": 2,
+      "score": 61.4,
+      "rating": null,
+      "draw": 6,
+      "weight": 62,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Craig Zackey",
+      "trainer": "Justin Snaith",
+      "lastFive": "2",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.909,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.941,
+        "draw": 0.5,
+        "jockey": 0.507,
+        "trainer": 0.488,
+        "weight": 0,
+        "headToHead": 0.504,
+        "recencyMargin": 0.833
+      }
+    },
+    {
+      "no": null,
+      "name": "Fort Liam",
+      "rank": 3,
+      "score": 57.6,
+      "rating": 80,
+      "draw": 5,
+      "weight": 50,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Mickaelle Michel",
+      "trainer": "Greg Ennion",
+      "lastFive": "11625",
+      "runsKnown": 8,
+      "factors": {
+        "form": 0.77,
+        "rating": 0,
+        "distance": 0.4,
+        "going": 0.867,
+        "draw": 0.6,
+        "jockey": 0.456,
+        "trainer": 0.405,
+        "weight": 1,
+        "headToHead": 0.728,
+        "recencyMargin": 0.734
+      }
+    },
+    {
+      "no": null,
+      "name": "Eric Liddell",
+      "rank": 4,
+      "score": 53.8,
+      "rating": 87,
+      "draw": 2,
+      "weight": 50,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Joshwin Solomons",
+      "trainer": "Justin Snaith",
+      "lastFive": "64714",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.249,
+        "rating": 1,
+        "distance": 0.35,
+        "going": 0.489,
+        "draw": 0.9,
+        "jockey": 0.398,
+        "trainer": 0.488,
+        "weight": 1,
+        "headToHead": 0.286,
+        "recencyMargin": 0.442
+      }
+    },
+    {
+      "no": null,
+      "name": "Gentleman Joe",
+      "rank": 5,
+      "score": 47.4,
+      "rating": 83,
+      "draw": 3,
+      "weight": 50,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "A Mgudlwa",
+      "trainer": "Willem Nel",
+      "lastFive": "543",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.396,
+        "rating": 0.429,
+        "distance": 0.567,
+        "going": 0.598,
+        "draw": 0.8,
+        "jockey": 0.431,
+        "trainer": 0.495,
+        "weight": 1,
+        "headToHead": 0,
+        "recencyMargin": 0.541
+      }
+    }
+  ],
+  "headToHead": [
+    {
+      "name": "Miami Summer",
+      "key": "MIAMI SUMMER",
+      "points": 1.547,
+      "wins": 1,
+      "losses": 0,
+      "meetings": 1,
+      "beats": [
+        "Gentleman Joe"
+      ],
+      "losesTo": [],
+      "record": "1-0",
+      "smallSample": true
+    },
+    {
+      "name": "Fort Liam",
+      "key": "FORT LIAM",
+      "points": 0.7,
+      "wins": 2,
+      "losses": 1,
+      "meetings": 3,
+      "beats": [
+        "Gentleman Joe",
+        "Eric Liddell"
+      ],
+      "losesTo": [
+        "Eric Liddell"
+      ],
+      "record": "2-1",
+      "smallSample": true
+    },
+    {
+      "name": "Ahead Of The Facts",
+      "key": "AHEAD OF THE FACTS",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Eric Liddell",
+      "key": "ERIC LIDDELL",
+      "points": -0.677,
+      "wins": 1,
+      "losses": 2,
+      "meetings": 3,
+      "beats": [
+        "Fort Liam"
+      ],
+      "losesTo": [
+        "Gentleman Joe",
+        "Fort Liam"
+      ],
+      "record": "1-2",
+      "smallSample": true
+    },
+    {
+      "name": "Gentleman Joe",
+      "key": "GENTLEMAN JOE",
+      "points": -1.569,
+      "wins": 1,
+      "losses": 2,
+      "meetings": 3,
+      "beats": [
+        "Eric Liddell"
+      ],
+      "losesTo": [
+        "Fort Liam",
+        "Miami Summer"
+      ],
+      "record": "1-2",
+      "smallSample": true
+    }
+  ],
+  "strongest": "Miami Summer",
+  "places": 2,
+  "probTemp": 18.26
+}

@@ -1,0 +1,1838 @@
+{
+  "id": "2026-11-26-vaal-r6",
+  "date": "2026-11-26",
+  "track": "Vaal",
+  "race": 6,
+  "time": "14:35",
+  "distance": 2000,
+  "going": "Good to Soft",
+  "surface": null,
+  "classLabel": "MR 74 Handicap",
+  "source": "sportinglife",
+  "generated": "2026-11-28T09:35:12.771Z",
+  "settled": false,
+  "marketPriced": false,
+  "backfilled": true,
+  "ranked": [
+    {
+      "name": "Naretoi",
+      "key": "NARETOI",
+      "draw": 11,
+      "rating": null,
+      "jockey": "Calvin Habib",
+      "trainer": "Brett Webber",
+      "weight": 55.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 69.9,
+      "factors": {
+        "form": 0.726,
+        "rating": 0.5,
+        "distance": 0.926,
+        "going": 0.804,
+        "draw": 0.545,
+        "jockey": 0.539,
+        "trainer": 0.466,
+        "weight": 0.647,
+        "headToHead": 0.894,
+        "recencyMargin": 0.709
+      },
+      "contrib": {
+        "form": 13.06,
+        "rating": 8,
+        "distance": 9.26,
+        "going": 6.43,
+        "draw": 3.27,
+        "jockey": 1.62,
+        "trainer": 2.33,
+        "weight": 3.88,
+        "headToHead": 10.72,
+        "recencyMargin": 8.51
+      },
+      "knownRuns": 7,
+      "career": null,
+      "h2h": {
+        "record": "7-3",
+        "wins": 7,
+        "losses": 3,
+        "meetings": 10,
+        "smallSample": false,
+        "beats": [
+          "Arumugam",
+          "American Rebel",
+          "World Order",
+          "World Order",
+          "World Order",
+          "Peace Treaty",
+          "Peace Treaty"
+        ],
+        "losesTo": [
+          "Rock My Boat",
+          "Rock My Boat",
+          "Rock My Boat"
+        ]
+      },
+      "recentForm": [
+        "3rd of 9 last start.",
+        "Consistent — placed in 5 of last 6."
+      ],
+      "combo": {
+        "starts": 18,
+        "wins": 0,
+        "places": 8,
+        "winPct": 0,
+        "record": "0-18"
+      },
+      "jockeyRec": {
+        "starts": 403,
+        "wins": 44,
+        "places": 153,
+        "winPct": 11,
+        "placePct": 38,
+        "record": "44-403"
+      },
+      "trainerRec": {
+        "starts": 135,
+        "wins": 10,
+        "places": 36,
+        "winPct": 7,
+        "record": "10-135"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "MR 74 Handicap",
+        "direction": "change"
+      },
+      "reasoning": [
+        "3rd of 9 last start.",
+        "Consistent — placed in 5 of last 6.",
+        "Why it can win: strong recent form; has won at 2000m; handles the Good to Soft going.",
+        "Against it: drawn wide (11).",
+        "Moving in class: Stakes → MR 74 Handicap since last run.",
+        "Has beaten Arumugam, American Rebel, World Order, Peace Treaty before (H2H 7-3)."
+      ],
+      "_strengths": [
+        "form",
+        "distance",
+        "going"
+      ],
+      "_concerns": [
+        "draw"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "has won at 2000m",
+        "handles the Good to Soft going"
+      ],
+      "_conReasons": [
+        "drawn wide (11)"
+      ],
+      "rank": 1,
+      "pWin": 0.2084,
+      "pPlace": 0.5445,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Rock My Boat",
+      "key": "ROCK MY BOAT",
+      "draw": 5,
+      "rating": null,
+      "jockey": "Kobeli Lihaba",
+      "trainer": "Chris Jonker",
+      "weight": 57,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 62,
+      "factors": {
+        "form": 0.463,
+        "rating": 0.5,
+        "distance": 0.747,
+        "going": 0.745,
+        "draw": 0.818,
+        "jockey": 0.428,
+        "trainer": 0.435,
+        "weight": 0.471,
+        "headToHead": 1,
+        "recencyMargin": 0.543
+      },
+      "contrib": {
+        "form": 8.34,
+        "rating": 8,
+        "distance": 7.47,
+        "going": 5.96,
+        "draw": 4.91,
+        "jockey": 1.29,
+        "trainer": 2.17,
+        "weight": 2.82,
+        "headToHead": 12,
+        "recencyMargin": 6.51
+      },
+      "knownRuns": 9,
+      "career": null,
+      "h2h": {
+        "record": "9-3",
+        "wins": 9,
+        "losses": 3,
+        "meetings": 12,
+        "smallSample": false,
+        "beats": [
+          "Top Floor",
+          "American Rebel",
+          "World Order",
+          "World Order",
+          "Peace Treaty",
+          "Peace Treaty",
+          "Naretoi",
+          "Naretoi",
+          "Naretoi"
+        ],
+        "losesTo": [
+          "Arumugam",
+          "American Rebel",
+          "Peace Treaty"
+        ]
+      },
+      "recentForm": [
+        "8th of 10 last start."
+      ],
+      "combo": {
+        "starts": 5,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-5"
+      },
+      "jockeyRec": {
+        "starts": 57,
+        "wins": 3,
+        "places": 10,
+        "winPct": 5,
+        "placePct": 18,
+        "record": "3-57"
+      },
+      "trainerRec": {
+        "starts": 70,
+        "wins": 4,
+        "places": 17,
+        "winPct": 6,
+        "record": "4-70"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "MR 74 Handicap",
+        "to": "MR 74 Handicap",
+        "direction": "same"
+      },
+      "reasoning": [
+        "8th of 10 last start.",
+        "Why it can win: has beaten Top Floor, American Rebel; suited to this distance; handles the Good to Soft going.",
+        "Against it: lightly-supported jockey booking.",
+        "Has beaten Top Floor, American Rebel, World Order, Peace Treaty, Naretoi before (H2H 9-3)."
+      ],
+      "_strengths": [
+        "headToHead",
+        "distance",
+        "going"
+      ],
+      "_concerns": [
+        "jockey"
+      ],
+      "_strReasons": [
+        "has beaten Top Floor, American Rebel",
+        "suited to this distance",
+        "handles the Good to Soft going"
+      ],
+      "_conReasons": [
+        "lightly-supported jockey booking"
+      ],
+      "rank": 2,
+      "pWin": 0.1352,
+      "pPlace": 0.3945,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Gus On The Bus",
+      "key": "GUS ON THE BUS",
+      "draw": 10,
+      "rating": null,
+      "jockey": "Craig Zackey",
+      "trainer": "Chris Jonker",
+      "weight": 56,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 58.6,
+      "factors": {
+        "form": 0.694,
+        "rating": 0.5,
+        "distance": 0.689,
+        "going": 0.667,
+        "draw": 0.591,
+        "jockey": 0.684,
+        "trainer": 0.435,
+        "weight": 0.588,
+        "headToHead": 0.529,
+        "recencyMargin": 0.488
+      },
+      "contrib": {
+        "form": 12.48,
+        "rating": 8,
+        "distance": 6.89,
+        "going": 5.34,
+        "draw": 3.55,
+        "jockey": 2.05,
+        "trainer": 2.17,
+        "weight": 3.53,
+        "headToHead": 6.34,
+        "recencyMargin": 5.86
+      },
+      "knownRuns": 8,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "6th of 7 last start.",
+        "Consistent — placed in 4 of last 6.",
+        "Won by 3L recently — has a telling turn of foot."
+      ],
+      "combo": {
+        "starts": 1,
+        "wins": 1,
+        "places": 1,
+        "winPct": 100,
+        "record": "1-1"
+      },
+      "jockeyRec": {
+        "starts": 563,
+        "wins": 99,
+        "places": 263,
+        "winPct": 18,
+        "placePct": 47,
+        "record": "99-563"
+      },
+      "trainerRec": {
+        "starts": 70,
+        "wins": 4,
+        "places": 17,
+        "winPct": 6,
+        "record": "4-70"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "MR 95 Handicap",
+        "to": "MR 74 Handicap",
+        "direction": "down"
+      },
+      "reasoning": [
+        "6th of 7 last start.",
+        "Consistent — placed in 4 of last 6.",
+        "Won by 3L recently — has a telling turn of foot.",
+        "Why it can win: 18%-strike jockey booked; strong recent form; placed at this trip before.",
+        "Dropping in class: MR 95 Handicap → MR 74 Handicap since last run.",
+        "Jockey Craig Zackey in form (18% strike)."
+      ],
+      "_strengths": [
+        "jockey",
+        "form",
+        "distance"
+      ],
+      "_concerns": [],
+      "_strReasons": [
+        "18%-strike jockey booked",
+        "strong recent form",
+        "placed at this trip before"
+      ],
+      "_conReasons": [],
+      "rank": 3,
+      "pWin": 0.1122,
+      "pPlace": 0.338,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Dual Prophecy",
+      "key": "DUAL PROPHECY",
+      "draw": 2,
+      "rating": null,
+      "jockey": "Kyle Strydom",
+      "trainer": "Joey Soma",
+      "weight": 59,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 57.1,
+      "factors": {
+        "form": 0.473,
+        "rating": 0.5,
+        "distance": 0.675,
+        "going": 0.585,
+        "draw": 0.955,
+        "jockey": 0.473,
+        "trainer": 0.753,
+        "weight": 0.235,
+        "headToHead": 0.719,
+        "recencyMargin": 0.493
+      },
+      "contrib": {
+        "form": 8.51,
+        "rating": 8,
+        "distance": 6.75,
+        "going": 4.68,
+        "draw": 5.73,
+        "jockey": 1.42,
+        "trainer": 3.76,
+        "weight": 1.41,
+        "headToHead": 8.63,
+        "recencyMargin": 5.92
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "3-0",
+        "wins": 3,
+        "losses": 0,
+        "meetings": 3,
+        "smallSample": true,
+        "beats": [
+          "Top Floor",
+          "Repetition",
+          "World Order"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "3rd of 13 last start."
+      ],
+      "combo": {
+        "starts": 2,
+        "wins": 0,
+        "places": 2,
+        "winPct": 0,
+        "record": "0-2"
+      },
+      "jockeyRec": {
+        "starts": 230,
+        "wins": 18,
+        "places": 59,
+        "winPct": 8,
+        "placePct": 26,
+        "record": "18-230"
+      },
+      "trainerRec": {
+        "starts": 43,
+        "wins": 10,
+        "places": 25,
+        "winPct": 23,
+        "record": "10-43"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "MR 84 Handicap",
+        "to": "MR 74 Handicap",
+        "direction": "down"
+      },
+      "reasoning": [
+        "3rd of 13 last start.",
+        "Why it can win: stable in form (23%); drawn 2 — a handy low draw; has beaten Top Floor, Repetition.",
+        "Against it: carries 59kg; lightly-supported jockey booking.",
+        "Dropping in class: MR 84 Handicap → MR 74 Handicap since last run.",
+        "Has beaten Top Floor, Repetition, World Order before (H2H 3-0 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "trainer",
+        "draw",
+        "headToHead"
+      ],
+      "_concerns": [
+        "weight",
+        "jockey"
+      ],
+      "_strReasons": [
+        "stable in form (23%)",
+        "drawn 2 — a handy low draw",
+        "has beaten Top Floor, Repetition"
+      ],
+      "_conReasons": [
+        "carries 59kg",
+        "lightly-supported jockey booking"
+      ],
+      "rank": 4,
+      "pWin": 0.1034,
+      "pPlace": 0.315,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Top Floor",
+      "key": "TOP FLOOR",
+      "draw": 7,
+      "rating": null,
+      "jockey": "Callan Murray",
+      "trainer": "Mike/mathe Kock",
+      "weight": 61,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 53.7,
+      "factors": {
+        "form": 0.486,
+        "rating": 0.5,
+        "distance": 0.675,
+        "going": 0.636,
+        "draw": 0.727,
+        "jockey": 0.55,
+        "trainer": 0.669,
+        "weight": 0,
+        "headToHead": 0.491,
+        "recencyMargin": 0.642
+      },
+      "contrib": {
+        "form": 8.76,
+        "rating": 8,
+        "distance": 6.75,
+        "going": 5.09,
+        "draw": 4.36,
+        "jockey": 1.65,
+        "trainer": 3.35,
+        "weight": 0,
+        "headToHead": 5.89,
+        "recencyMargin": 7.7
+      },
+      "knownRuns": 5,
+      "career": null,
+      "h2h": {
+        "record": "2-3",
+        "wins": 2,
+        "losses": 3,
+        "meetings": 5,
+        "smallSample": false,
+        "beats": [
+          "Repetition",
+          "Arumugam"
+        ],
+        "losesTo": [
+          "Peace Treaty",
+          "Rock My Boat",
+          "Dual Prophecy"
+        ]
+      },
+      "recentForm": [
+        "5th of 13 last start."
+      ],
+      "combo": {
+        "starts": 88,
+        "wins": 16,
+        "places": 40,
+        "winPct": 18,
+        "record": "16-88"
+      },
+      "jockeyRec": {
+        "starts": 447,
+        "wins": 51,
+        "places": 159,
+        "winPct": 11,
+        "placePct": 36,
+        "record": "51-447"
+      },
+      "trainerRec": {
+        "starts": 216,
+        "wins": 37,
+        "places": 93,
+        "winPct": 17,
+        "record": "37-216"
+      },
+      "partnership": {
+        "starts": 3,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-3"
+      },
+      "classMove": {
+        "from": "MR 84 Handicap",
+        "to": "MR 74 Handicap",
+        "direction": "down"
+      },
+      "reasoning": [
+        "5th of 13 last start.",
+        "Why it can win: stable in form (17%); hitting the line hard lately.",
+        "Against it: top-weight (61kg).",
+        "Dropping in class: MR 84 Handicap → MR 74 Handicap since last run.",
+        "Has beaten Repetition, Arumugam before (H2H 2-3)."
+      ],
+      "_strengths": [
+        "trainer",
+        "recencyMargin"
+      ],
+      "_concerns": [
+        "weight"
+      ],
+      "_strReasons": [
+        "stable in form (17%)",
+        "hitting the line hard lately"
+      ],
+      "_conReasons": [
+        "top-weight (61kg)"
+      ],
+      "rank": 5,
+      "pWin": 0.0858,
+      "pPlace": 0.2675,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Arumugam",
+      "key": "ARUMUGAM",
+      "draw": 6,
+      "rating": null,
+      "jockey": "Mickaelle Michel",
+      "trainer": "Kobus Roux",
+      "weight": 54,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 51.5,
+      "factors": {
+        "form": 0.404,
+        "rating": 0.5,
+        "distance": 0.679,
+        "going": 0.655,
+        "draw": 0.773,
+        "jockey": 0.513,
+        "trainer": 0.365,
+        "weight": 0.824,
+        "headToHead": 0.464,
+        "recencyMargin": 0.306
+      },
+      "contrib": {
+        "form": 7.28,
+        "rating": 8,
+        "distance": 6.79,
+        "going": 5.24,
+        "draw": 4.64,
+        "jockey": 1.54,
+        "trainer": 1.82,
+        "weight": 4.94,
+        "headToHead": 5.57,
+        "recencyMargin": 3.67
+      },
+      "knownRuns": 7,
+      "career": null,
+      "h2h": {
+        "record": "2-2",
+        "wins": 2,
+        "losses": 2,
+        "meetings": 4,
+        "smallSample": true,
+        "beats": [
+          "Rock My Boat",
+          "Hat Furious"
+        ],
+        "losesTo": [
+          "Top Floor",
+          "Naretoi"
+        ]
+      },
+      "recentForm": [
+        "8th of 13 last start."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 144,
+        "wins": 14,
+        "places": 41,
+        "winPct": 10,
+        "placePct": 28,
+        "record": "14-144"
+      },
+      "trainerRec": {
+        "starts": 21,
+        "wins": 0,
+        "places": 4,
+        "winPct": 0,
+        "record": "0-21"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "MR 74 Handicap",
+        "to": "MR 74 Handicap",
+        "direction": "same"
+      },
+      "reasoning": [
+        "8th of 13 last start.",
+        "Why it can win: carries 54kg; placed at this trip before; handles the Good to Soft going.",
+        "Against it: stable out of form; well beaten lately.",
+        "Has beaten Rock My Boat, Hat Furious before (H2H 2-2 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "weight",
+        "distance",
+        "going"
+      ],
+      "_concerns": [
+        "trainer",
+        "recencyMargin"
+      ],
+      "_strReasons": [
+        "carries 54kg",
+        "placed at this trip before",
+        "handles the Good to Soft going"
+      ],
+      "_conReasons": [
+        "stable out of form",
+        "well beaten lately"
+      ],
+      "rank": 6,
+      "pWin": 0.0761,
+      "pPlace": 0.24,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "American Rebel",
+      "key": "AMERICAN REBEL",
+      "draw": 1,
+      "rating": null,
+      "jockey": "R Danielson",
+      "trainer": "Weiho Marwing",
+      "weight": 59,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 48.8,
+      "factors": {
+        "form": 0.387,
+        "rating": 0.5,
+        "distance": 0.576,
+        "going": 0.576,
+        "draw": 1,
+        "jockey": 0.472,
+        "trainer": 0.495,
+        "weight": 0.235,
+        "headToHead": 0.671,
+        "recencyMargin": 0.182
+      },
+      "contrib": {
+        "form": 6.96,
+        "rating": 8,
+        "distance": 5.76,
+        "going": 4.61,
+        "draw": 6,
+        "jockey": 1.42,
+        "trainer": 2.47,
+        "weight": 1.41,
+        "headToHead": 8.06,
+        "recencyMargin": 2.18
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "4-2",
+        "wins": 4,
+        "losses": 2,
+        "meetings": 6,
+        "smallSample": false,
+        "beats": [
+          "World Order",
+          "Peace Treaty",
+          "Peace Treaty",
+          "Rock My Boat"
+        ],
+        "losesTo": [
+          "Rock My Boat",
+          "Naretoi"
+        ]
+      },
+      "recentForm": [
+        "6th of 10 last start."
+      ],
+      "combo": {
+        "starts": 2,
+        "wins": 1,
+        "places": 2,
+        "winPct": 50,
+        "record": "1-2"
+      },
+      "jockeyRec": {
+        "starts": 40,
+        "wins": 3,
+        "places": 14,
+        "winPct": 8,
+        "placePct": 35,
+        "record": "3-40"
+      },
+      "trainerRec": {
+        "starts": 136,
+        "wins": 12,
+        "places": 37,
+        "winPct": 9,
+        "record": "12-136"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "MR 74 Handicap",
+        "to": "MR 74 Handicap",
+        "direction": "same"
+      },
+      "reasoning": [
+        "6th of 10 last start.",
+        "Why it can win: drawn 1 — a handy low draw; has beaten World Order, Peace Treaty.",
+        "Against it: well beaten lately; lightly-supported jockey booking.",
+        "Has beaten World Order, Peace Treaty, Rock My Boat before (H2H 4-2)."
+      ],
+      "_strengths": [
+        "draw",
+        "headToHead"
+      ],
+      "_concerns": [
+        "recencyMargin",
+        "jockey"
+      ],
+      "_strReasons": [
+        "drawn 1 — a handy low draw",
+        "has beaten World Order, Peace Treaty"
+      ],
+      "_conReasons": [
+        "well beaten lately",
+        "lightly-supported jockey booking"
+      ],
+      "rank": 7,
+      "pWin": 0.0656,
+      "pPlace": 0.2096,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Repetition",
+      "key": "REPETITION",
+      "draw": 8,
+      "rating": null,
+      "jockey": "Trent Mayhew",
+      "trainer": "Craig Mayhew",
+      "weight": 61,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 47.9,
+      "factors": {
+        "form": 0.461,
+        "rating": 0.5,
+        "distance": 0.586,
+        "going": 0.652,
+        "draw": 0.682,
+        "jockey": 0.451,
+        "trainer": 0.418,
+        "weight": 0,
+        "headToHead": 0.413,
+        "recencyMargin": 0.507
+      },
+      "contrib": {
+        "form": 8.29,
+        "rating": 8,
+        "distance": 5.86,
+        "going": 5.21,
+        "draw": 4.09,
+        "jockey": 1.35,
+        "trainer": 2.09,
+        "weight": 0,
+        "headToHead": 4.96,
+        "recencyMargin": 6.09
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "0-2",
+        "wins": 0,
+        "losses": 2,
+        "meetings": 2,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "Top Floor",
+          "Dual Prophecy"
+        ]
+      },
+      "recentForm": [
+        "6th of 13 last start."
+      ],
+      "combo": {
+        "starts": 6,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-6"
+      },
+      "jockeyRec": {
+        "starts": 76,
+        "wins": 5,
+        "places": 15,
+        "winPct": 7,
+        "placePct": 20,
+        "record": "5-76"
+      },
+      "trainerRec": {
+        "starts": 7,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-7"
+      },
+      "partnership": {
+        "starts": 3,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-3"
+      },
+      "classMove": {
+        "from": "MR 84 Handicap",
+        "to": "MR 74 Handicap",
+        "direction": "down"
+      },
+      "reasoning": [
+        "6th of 13 last start.",
+        "Why it can win: hitting the line hard lately.",
+        "Against it: top-weight (61kg); lightly-supported jockey booking.",
+        "Dropping in class: MR 84 Handicap → MR 74 Handicap since last run.",
+        "Beaten by Top Floor, Dual Prophecy in the past (H2H 0-2 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "recencyMargin"
+      ],
+      "_concerns": [
+        "weight",
+        "jockey"
+      ],
+      "_strReasons": [
+        "hitting the line hard lately"
+      ],
+      "_conReasons": [
+        "top-weight (61kg)",
+        "lightly-supported jockey booking"
+      ],
+      "rank": 8,
+      "pWin": 0.0625,
+      "pPlace": 0.2003,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Peace Treaty",
+      "key": "PEACE TREATY",
+      "draw": 9,
+      "rating": null,
+      "jockey": "Kabelo Matsunyane",
+      "trainer": "Sean Tarry",
+      "weight": 59,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 44.8,
+      "factors": {
+        "form": 0.329,
+        "rating": 0.5,
+        "distance": 0.549,
+        "going": 0.646,
+        "draw": 0.636,
+        "jockey": 0.586,
+        "trainer": 0.523,
+        "weight": 0.235,
+        "headToHead": 0.235,
+        "recencyMargin": 0.5
+      },
+      "contrib": {
+        "form": 5.93,
+        "rating": 8,
+        "distance": 5.49,
+        "going": 5.17,
+        "draw": 3.82,
+        "jockey": 1.76,
+        "trainer": 2.61,
+        "weight": 1.41,
+        "headToHead": 2.83,
+        "recencyMargin": 6.01
+      },
+      "knownRuns": 7,
+      "career": null,
+      "h2h": {
+        "record": "3-6",
+        "wins": 3,
+        "losses": 6,
+        "meetings": 9,
+        "smallSample": false,
+        "beats": [
+          "Top Floor",
+          "World Order",
+          "Rock My Boat"
+        ],
+        "losesTo": [
+          "American Rebel",
+          "American Rebel",
+          "Rock My Boat",
+          "Rock My Boat",
+          "Naretoi",
+          "Naretoi"
+        ]
+      },
+      "recentForm": [
+        "4th of 5 last start."
+      ],
+      "combo": {
+        "starts": 23,
+        "wins": 1,
+        "places": 10,
+        "winPct": 4,
+        "record": "1-23"
+      },
+      "jockeyRec": {
+        "starts": 382,
+        "wins": 50,
+        "places": 144,
+        "winPct": 13,
+        "placePct": 38,
+        "record": "50-382"
+      },
+      "trainerRec": {
+        "starts": 256,
+        "wins": 26,
+        "places": 74,
+        "winPct": 10,
+        "record": "26-256"
+      },
+      "partnership": {
+        "starts": 4,
+        "wins": 1,
+        "places": 2,
+        "newPartnership": false,
+        "record": "1-4"
+      },
+      "classMove": {
+        "from": "MR 74 Handicap",
+        "to": "MR 74 Handicap",
+        "direction": "same"
+      },
+      "reasoning": [
+        "4th of 5 last start.",
+        "Why it can win: stable in form (10%); 13%-strike jockey booked.",
+        "Against it: patchy recent form; beaten by American Rebel, Rock My Boat before.",
+        "Winning partnership: Kabelo Matsunyane 1-4 on this horse.",
+        "Has beaten Top Floor, World Order, Rock My Boat before (H2H 3-6)."
+      ],
+      "_strengths": [
+        "trainer",
+        "jockey"
+      ],
+      "_concerns": [
+        "form",
+        "headToHead"
+      ],
+      "_strReasons": [
+        "stable in form (10%)",
+        "13%-strike jockey booked"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "beaten by American Rebel, Rock My Boat before"
+      ],
+      "rank": 9,
+      "pWin": 0.0527,
+      "pPlace": 0.171,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Hat Furious",
+      "key": "HAT FURIOUS",
+      "draw": 4,
+      "rating": null,
+      "jockey": "Philasande Mxoli",
+      "trainer": "Erico Verdonese",
+      "weight": 52.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 44.7,
+      "factors": {
+        "form": 0.213,
+        "rating": 0.5,
+        "distance": 0.487,
+        "going": 0.487,
+        "draw": 0.864,
+        "jockey": 0.61,
+        "trainer": 0.417,
+        "weight": 1,
+        "headToHead": 0.399,
+        "recencyMargin": 0.201
+      },
+      "contrib": {
+        "form": 3.83,
+        "rating": 8,
+        "distance": 4.87,
+        "going": 3.9,
+        "draw": 5.18,
+        "jockey": 1.83,
+        "trainer": 2.08,
+        "weight": 6,
+        "headToHead": 4.79,
+        "recencyMargin": 2.42
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "0-2",
+        "wins": 0,
+        "losses": 2,
+        "meetings": 2,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "Arumugam",
+          "World Order"
+        ]
+      },
+      "recentForm": [
+        "8th of 10 last start."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 202,
+        "wins": 29,
+        "places": 78,
+        "winPct": 14,
+        "placePct": 39,
+        "record": "29-202"
+      },
+      "trainerRec": {
+        "starts": 26,
+        "wins": 1,
+        "places": 5,
+        "winPct": 4,
+        "record": "1-26"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "MR 74 Handicap",
+        "direction": "change"
+      },
+      "reasoning": [
+        "8th of 10 last start.",
+        "Why it can win: well-in at the weights (52.5kg); 14%-strike jockey booked; drawn 4 — a handy low draw.",
+        "Against it: patchy recent form; unproven at this trip.",
+        "Moving in class: Stakes → MR 74 Handicap since last run.",
+        "Beaten by Arumugam, World Order in the past (H2H 0-2 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "weight",
+        "jockey",
+        "draw"
+      ],
+      "_concerns": [
+        "form",
+        "distance"
+      ],
+      "_strReasons": [
+        "well-in at the weights (52.5kg)",
+        "14%-strike jockey booked",
+        "drawn 4 — a handy low draw"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "unproven at this trip"
+      ],
+      "rank": 10,
+      "pWin": 0.0524,
+      "pPlace": 0.1701,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "World Order",
+      "key": "WORLD ORDER",
+      "draw": 3,
+      "rating": null,
+      "jockey": "Tristan Godden",
+      "trainer": "Fanie Bronkhorst",
+      "weight": 56.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 42.2,
+      "factors": {
+        "form": 0.384,
+        "rating": 0.5,
+        "distance": 0.508,
+        "going": 0.527,
+        "draw": 0.909,
+        "jockey": 0.641,
+        "trainer": 0.377,
+        "weight": 0.529,
+        "headToHead": 0,
+        "recencyMargin": 0.326
+      },
+      "contrib": {
+        "form": 6.9,
+        "rating": 8,
+        "distance": 5.08,
+        "going": 4.21,
+        "draw": 5.45,
+        "jockey": 1.92,
+        "trainer": 1.89,
+        "weight": 3.18,
+        "headToHead": 0,
+        "recencyMargin": 3.91
+      },
+      "knownRuns": 7,
+      "career": null,
+      "h2h": {
+        "record": "1-8",
+        "wins": 1,
+        "losses": 8,
+        "meetings": 9,
+        "smallSample": false,
+        "beats": [
+          "Hat Furious"
+        ],
+        "losesTo": [
+          "American Rebel",
+          "Peace Treaty",
+          "Rock My Boat",
+          "Rock My Boat",
+          "Naretoi",
+          "Naretoi",
+          "Naretoi",
+          "Dual Prophecy"
+        ]
+      },
+      "recentForm": [
+        "6th of 10 last start."
+      ],
+      "combo": {
+        "starts": 10,
+        "wins": 1,
+        "places": 4,
+        "winPct": 10,
+        "record": "1-10"
+      },
+      "jockeyRec": {
+        "starts": 267,
+        "wins": 42,
+        "places": 106,
+        "winPct": 16,
+        "placePct": 40,
+        "record": "42-267"
+      },
+      "trainerRec": {
+        "starts": 158,
+        "wins": 5,
+        "places": 37,
+        "winPct": 3,
+        "record": "5-158"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "MR 74 Handicap",
+        "direction": "change"
+      },
+      "reasoning": [
+        "6th of 10 last start.",
+        "Why it can win: 16%-strike jockey booked; drawn 3 — a handy low draw.",
+        "Against it: beaten by American Rebel, Peace Treaty before; unproven at this trip.",
+        "Moving in class: Stakes → MR 74 Handicap since last run.",
+        "Has beaten Hat Furious before (H2H 1-8)."
+      ],
+      "_strengths": [
+        "jockey",
+        "draw"
+      ],
+      "_concerns": [
+        "headToHead",
+        "distance"
+      ],
+      "_strReasons": [
+        "16%-strike jockey booked",
+        "drawn 3 — a handy low draw"
+      ],
+      "_conReasons": [
+        "beaten by American Rebel, Peace Treaty before",
+        "unproven at this trip"
+      ],
+      "rank": 11,
+      "pWin": 0.0457,
+      "pPlace": 0.1495,
+      "pMarket": null,
+      "edge": null
+    }
+  ],
+  "comparison": [
+    {
+      "no": null,
+      "name": "Naretoi",
+      "rank": 1,
+      "score": 69.9,
+      "rating": null,
+      "draw": 11,
+      "weight": 55.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Calvin Habib",
+      "trainer": "Brett Webber",
+      "lastFive": "323210",
+      "runsKnown": 7,
+      "factors": {
+        "form": 0.726,
+        "rating": 0.5,
+        "distance": 0.926,
+        "going": 0.804,
+        "draw": 0.545,
+        "jockey": 0.539,
+        "trainer": 0.466,
+        "weight": 0.647,
+        "headToHead": 0.894,
+        "recencyMargin": 0.709
+      }
+    },
+    {
+      "no": null,
+      "name": "Rock My Boat",
+      "rank": 2,
+      "score": 62,
+      "rating": null,
+      "draw": 5,
+      "weight": 57,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Kobeli Lihaba",
+      "trainer": "Chris Jonker",
+      "lastFive": "89195",
+      "runsKnown": 9,
+      "factors": {
+        "form": 0.463,
+        "rating": 0.5,
+        "distance": 0.747,
+        "going": 0.745,
+        "draw": 0.818,
+        "jockey": 0.428,
+        "trainer": 0.435,
+        "weight": 0.471,
+        "headToHead": 1,
+        "recencyMargin": 0.543
+      }
+    },
+    {
+      "no": null,
+      "name": "Gus On The Bus",
+      "rank": 3,
+      "score": 58.6,
+      "rating": null,
+      "draw": 10,
+      "weight": 56,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Craig Zackey",
+      "trainer": "Chris Jonker",
+      "lastFive": "12366",
+      "runsKnown": 8,
+      "factors": {
+        "form": 0.694,
+        "rating": 0.5,
+        "distance": 0.689,
+        "going": 0.667,
+        "draw": 0.591,
+        "jockey": 0.684,
+        "trainer": 0.435,
+        "weight": 0.588,
+        "headToHead": 0.529,
+        "recencyMargin": 0.488
+      }
+    },
+    {
+      "no": null,
+      "name": "Dual Prophecy",
+      "rank": 4,
+      "score": 57.1,
+      "rating": null,
+      "draw": 2,
+      "weight": 59,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Kyle Strydom",
+      "trainer": "Joey Soma",
+      "lastFive": "386",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.473,
+        "rating": 0.5,
+        "distance": 0.675,
+        "going": 0.585,
+        "draw": 0.955,
+        "jockey": 0.473,
+        "trainer": 0.753,
+        "weight": 0.235,
+        "headToHead": 0.719,
+        "recencyMargin": 0.493
+      }
+    },
+    {
+      "no": null,
+      "name": "Top Floor",
+      "rank": 5,
+      "score": 53.7,
+      "rating": null,
+      "draw": 7,
+      "weight": 61,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Callan Murray",
+      "trainer": "Mike/mathe Kock",
+      "lastFive": "53455",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.486,
+        "rating": 0.5,
+        "distance": 0.675,
+        "going": 0.636,
+        "draw": 0.727,
+        "jockey": 0.55,
+        "trainer": 0.669,
+        "weight": 0,
+        "headToHead": 0.491,
+        "recencyMargin": 0.642
+      }
+    },
+    {
+      "no": null,
+      "name": "Arumugam",
+      "rank": 6,
+      "score": 51.5,
+      "rating": null,
+      "draw": 6,
+      "weight": 54,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Mickaelle Michel",
+      "trainer": "Kobus Roux",
+      "lastFive": "87276",
+      "runsKnown": 7,
+      "factors": {
+        "form": 0.404,
+        "rating": 0.5,
+        "distance": 0.679,
+        "going": 0.655,
+        "draw": 0.773,
+        "jockey": 0.513,
+        "trainer": 0.365,
+        "weight": 0.824,
+        "headToHead": 0.464,
+        "recencyMargin": 0.306
+      }
+    },
+    {
+      "no": null,
+      "name": "American Rebel",
+      "rank": 7,
+      "score": 48.8,
+      "rating": null,
+      "draw": 1,
+      "weight": 59,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "R Danielson",
+      "trainer": "Weiho Marwing",
+      "lastFive": "657",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.387,
+        "rating": 0.5,
+        "distance": 0.576,
+        "going": 0.576,
+        "draw": 1,
+        "jockey": 0.472,
+        "trainer": 0.495,
+        "weight": 0.235,
+        "headToHead": 0.671,
+        "recencyMargin": 0.182
+      }
+    },
+    {
+      "no": null,
+      "name": "Repetition",
+      "rank": 8,
+      "score": 47.9,
+      "rating": null,
+      "draw": 8,
+      "weight": 61,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Trent Mayhew",
+      "trainer": "Craig Mayhew",
+      "lastFive": "675",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.461,
+        "rating": 0.5,
+        "distance": 0.586,
+        "going": 0.652,
+        "draw": 0.682,
+        "jockey": 0.451,
+        "trainer": 0.418,
+        "weight": 0,
+        "headToHead": 0.413,
+        "recencyMargin": 0.507
+      }
+    },
+    {
+      "no": null,
+      "name": "Peace Treaty",
+      "rank": 9,
+      "score": 44.8,
+      "rating": null,
+      "draw": 9,
+      "weight": 59,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Kabelo Matsunyane",
+      "trainer": "Sean Tarry",
+      "lastFive": "49666",
+      "runsKnown": 7,
+      "factors": {
+        "form": 0.329,
+        "rating": 0.5,
+        "distance": 0.549,
+        "going": 0.646,
+        "draw": 0.636,
+        "jockey": 0.586,
+        "trainer": 0.523,
+        "weight": 0.235,
+        "headToHead": 0.235,
+        "recencyMargin": 0.5
+      }
+    },
+    {
+      "no": null,
+      "name": "Hat Furious",
+      "rank": 10,
+      "score": 44.7,
+      "rating": null,
+      "draw": 4,
+      "weight": 52.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Philasande Mxoli",
+      "trainer": "Erico Verdonese",
+      "lastFive": "89",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.213,
+        "rating": 0.5,
+        "distance": 0.487,
+        "going": 0.487,
+        "draw": 0.864,
+        "jockey": 0.61,
+        "trainer": 0.417,
+        "weight": 1,
+        "headToHead": 0.399,
+        "recencyMargin": 0.201
+      }
+    },
+    {
+      "no": null,
+      "name": "World Order",
+      "rank": 11,
+      "score": 42.2,
+      "rating": null,
+      "draw": 3,
+      "weight": 56.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Tristan Godden",
+      "trainer": "Fanie Bronkhorst",
+      "lastFive": "6410511",
+      "runsKnown": 7,
+      "factors": {
+        "form": 0.384,
+        "rating": 0.5,
+        "distance": 0.508,
+        "going": 0.527,
+        "draw": 0.909,
+        "jockey": 0.641,
+        "trainer": 0.377,
+        "weight": 0.529,
+        "headToHead": 0,
+        "recencyMargin": 0.326
+      }
+    }
+  ],
+  "headToHead": [
+    {
+      "name": "Rock My Boat",
+      "key": "ROCK MY BOAT",
+      "points": 8.756,
+      "wins": 9,
+      "losses": 3,
+      "meetings": 12,
+      "beats": [
+        "Top Floor",
+        "American Rebel",
+        "World Order",
+        "World Order",
+        "Peace Treaty",
+        "Peace Treaty",
+        "Naretoi",
+        "Naretoi",
+        "Naretoi"
+      ],
+      "losesTo": [
+        "Arumugam",
+        "American Rebel",
+        "Peace Treaty"
+      ],
+      "record": "9-3",
+      "smallSample": false
+    },
+    {
+      "name": "Naretoi",
+      "key": "NARETOI",
+      "points": 6.778,
+      "wins": 7,
+      "losses": 3,
+      "meetings": 10,
+      "beats": [
+        "Arumugam",
+        "American Rebel",
+        "World Order",
+        "World Order",
+        "World Order",
+        "Peace Treaty",
+        "Peace Treaty"
+      ],
+      "losesTo": [
+        "Rock My Boat",
+        "Rock My Boat",
+        "Rock My Boat"
+      ],
+      "record": "7-3",
+      "smallSample": false
+    },
+    {
+      "name": "Dual Prophecy",
+      "key": "DUAL PROPHECY",
+      "points": 3.539,
+      "wins": 3,
+      "losses": 0,
+      "meetings": 3,
+      "beats": [
+        "Top Floor",
+        "Repetition",
+        "World Order"
+      ],
+      "losesTo": [],
+      "record": "3-0",
+      "smallSample": true
+    },
+    {
+      "name": "American Rebel",
+      "key": "AMERICAN REBEL",
+      "points": 2.65,
+      "wins": 4,
+      "losses": 2,
+      "meetings": 6,
+      "beats": [
+        "World Order",
+        "Peace Treaty",
+        "Peace Treaty",
+        "Rock My Boat"
+      ],
+      "losesTo": [
+        "Rock My Boat",
+        "Naretoi"
+      ],
+      "record": "4-2",
+      "smallSample": false
+    },
+    {
+      "name": "Gus On The Bus",
+      "key": "GUS ON THE BUS",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Top Floor",
+      "key": "TOP FLOOR",
+      "points": -0.707,
+      "wins": 2,
+      "losses": 3,
+      "meetings": 5,
+      "beats": [
+        "Repetition",
+        "Arumugam"
+      ],
+      "losesTo": [
+        "Peace Treaty",
+        "Rock My Boat",
+        "Dual Prophecy"
+      ],
+      "record": "2-3",
+      "smallSample": false
+    },
+    {
+      "name": "Arumugam",
+      "key": "ARUMUGAM",
+      "points": -1.203,
+      "wins": 2,
+      "losses": 2,
+      "meetings": 4,
+      "beats": [
+        "Rock My Boat",
+        "Hat Furious"
+      ],
+      "losesTo": [
+        "Top Floor",
+        "Naretoi"
+      ],
+      "record": "2-2",
+      "smallSample": true
+    },
+    {
+      "name": "Repetition",
+      "key": "REPETITION",
+      "points": -2.149,
+      "wins": 0,
+      "losses": 2,
+      "meetings": 2,
+      "beats": [],
+      "losesTo": [
+        "Top Floor",
+        "Dual Prophecy"
+      ],
+      "record": "0-2",
+      "smallSample": true
+    },
+    {
+      "name": "Hat Furious",
+      "key": "HAT FURIOUS",
+      "points": -2.4,
+      "wins": 0,
+      "losses": 2,
+      "meetings": 2,
+      "beats": [],
+      "losesTo": [
+        "Arumugam",
+        "World Order"
+      ],
+      "record": "0-2",
+      "smallSample": true
+    },
+    {
+      "name": "Peace Treaty",
+      "key": "PEACE TREATY",
+      "points": -5.445,
+      "wins": 3,
+      "losses": 6,
+      "meetings": 9,
+      "beats": [
+        "Top Floor",
+        "World Order",
+        "Rock My Boat"
+      ],
+      "losesTo": [
+        "American Rebel",
+        "American Rebel",
+        "Rock My Boat",
+        "Rock My Boat",
+        "Naretoi",
+        "Naretoi"
+      ],
+      "record": "3-6",
+      "smallSample": false
+    },
+    {
+      "name": "World Order",
+      "key": "WORLD ORDER",
+      "points": -9.819,
+      "wins": 1,
+      "losses": 8,
+      "meetings": 9,
+      "beats": [
+        "Hat Furious"
+      ],
+      "losesTo": [
+        "American Rebel",
+        "Peace Treaty",
+        "Rock My Boat",
+        "Rock My Boat",
+        "Naretoi",
+        "Naretoi",
+        "Naretoi",
+        "Dual Prophecy"
+      ],
+      "record": "1-8",
+      "smallSample": false
+    }
+  ],
+  "strongest": "Rock My Boat",
+  "places": 3,
+  "probTemp": 18.26
+}

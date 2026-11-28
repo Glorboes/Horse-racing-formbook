@@ -1,0 +1,954 @@
+{
+  "id": "2026-10-24-turffontein-r2",
+  "date": "2026-10-24",
+  "track": "Turffontein",
+  "race": 2,
+  "time": "12:50",
+  "distance": 2000,
+  "going": "Good",
+  "surface": null,
+  "classLabel": "Maiden Plate",
+  "source": "sportinglife",
+  "generated": "2026-11-28T09:30:21.527Z",
+  "settled": false,
+  "marketPriced": false,
+  "backfilled": true,
+  "ranked": [
+    {
+      "name": "Clairwood Breeze",
+      "key": "CLAIRWOOD BREEZE",
+      "draw": 1,
+      "rating": null,
+      "jockey": "M Yeni",
+      "trainer": "Paul Matchett",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 63.9,
+      "factors": {
+        "form": 0.674,
+        "rating": 0.5,
+        "distance": 0.751,
+        "going": 0.724,
+        "draw": 1,
+        "jockey": 0.454,
+        "trainer": 0.421,
+        "weight": 0,
+        "headToHead": 1,
+        "recencyMargin": 0.541
+      },
+      "contrib": {
+        "form": 12.13,
+        "rating": 8,
+        "distance": 7.51,
+        "going": 5.79,
+        "draw": 6,
+        "jockey": 1.36,
+        "trainer": 2.1,
+        "weight": 0,
+        "headToHead": 12,
+        "recencyMargin": 6.49
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "3-1",
+        "wins": 3,
+        "losses": 1,
+        "meetings": 4,
+        "smallSample": true,
+        "beats": [
+          "Gus On The Bus",
+          "Sivaji",
+          "Sivaji"
+        ],
+        "losesTo": [
+          "Gus On The Bus"
+        ]
+      },
+      "recentForm": [
+        "4th of 6 last start.",
+        "Consistent — placed in 2 of last 3."
+      ],
+      "combo": {
+        "starts": 12,
+        "wins": 1,
+        "places": 5,
+        "winPct": 8,
+        "record": "1-12"
+      },
+      "jockeyRec": {
+        "starts": 323,
+        "wins": 41,
+        "places": 134,
+        "winPct": 13,
+        "placePct": 41,
+        "record": "41-323"
+      },
+      "trainerRec": {
+        "starts": 86,
+        "wins": 8,
+        "places": 30,
+        "winPct": 9,
+        "record": "8-86"
+      },
+      "partnership": {
+        "starts": 2,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-2"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "4th of 6 last start.",
+        "Consistent — placed in 2 of last 3.",
+        "Why it can win: strong recent form; drawn 1 — a handy low draw; has beaten Gus On The Bus, Sivaji.",
+        "Against it: top-weight (60kg).",
+        "Has beaten Gus On The Bus, Sivaji before (H2H 3-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "form",
+        "draw",
+        "headToHead"
+      ],
+      "_concerns": [
+        "weight"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "drawn 1 — a handy low draw",
+        "has beaten Gus On The Bus, Sivaji"
+      ],
+      "_conReasons": [
+        "top-weight (60kg)"
+      ],
+      "rank": 1,
+      "pWin": 0.2916,
+      "pPlace": 0.5401,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Whatwillbewillbe",
+      "key": "WHATWILLBEWILLBE",
+      "draw": 2,
+      "rating": 69,
+      "jockey": "Tristan Godden",
+      "trainer": "Weiho Marwing",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 58.9,
+      "factors": {
+        "form": 0.634,
+        "rating": 0.5,
+        "distance": 0.779,
+        "going": 0.739,
+        "draw": 0.917,
+        "jockey": 0.47,
+        "trainer": 0.402,
+        "weight": 0,
+        "headToHead": 0.636,
+        "recencyMargin": 0.571
+      },
+      "contrib": {
+        "form": 11.42,
+        "rating": 8,
+        "distance": 7.79,
+        "going": 5.91,
+        "draw": 5.5,
+        "jockey": 1.41,
+        "trainer": 2.01,
+        "weight": 0,
+        "headToHead": 7.63,
+        "recencyMargin": 6.85
+      },
+      "knownRuns": 6,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "3rd of 9 last start."
+      ],
+      "combo": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-1"
+      },
+      "jockeyRec": {
+        "starts": 164,
+        "wins": 23,
+        "places": 70,
+        "winPct": 14,
+        "placePct": 43,
+        "record": "23-164"
+      },
+      "trainerRec": {
+        "starts": 92,
+        "wins": 7,
+        "places": 22,
+        "winPct": 8,
+        "record": "7-92"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "3rd of 9 last start.",
+        "Why it can win: suited to this distance; handles the Good going; hitting the line hard lately.",
+        "Against it: top-weight (60kg)."
+      ],
+      "_strengths": [
+        "distance",
+        "going",
+        "recencyMargin"
+      ],
+      "_concerns": [
+        "weight"
+      ],
+      "_strReasons": [
+        "suited to this distance",
+        "handles the Good going",
+        "hitting the line hard lately"
+      ],
+      "_conReasons": [
+        "top-weight (60kg)"
+      ],
+      "rank": 2,
+      "pWin": 0.2217,
+      "pPlace": 0.4388,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Gus On The Bus",
+      "key": "GUS ON THE BUS",
+      "draw": 3,
+      "rating": null,
+      "jockey": "Callan Murray",
+      "trainer": "Chris Jonker",
+      "weight": 57,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 54.7,
+      "factors": {
+        "form": 0.459,
+        "rating": 0.5,
+        "distance": 0.624,
+        "going": 0.664,
+        "draw": 0.833,
+        "jockey": 0.439,
+        "trainer": 0.397,
+        "weight": 0.462,
+        "headToHead": 0.791,
+        "recencyMargin": 0.349
+      },
+      "contrib": {
+        "form": 8.26,
+        "rating": 8,
+        "distance": 6.24,
+        "going": 5.31,
+        "draw": 5,
+        "jockey": 1.32,
+        "trainer": 1.98,
+        "weight": 2.77,
+        "headToHead": 9.5,
+        "recencyMargin": 4.19
+      },
+      "knownRuns": 5,
+      "career": null,
+      "h2h": {
+        "record": "4-3",
+        "wins": 4,
+        "losses": 3,
+        "meetings": 7,
+        "smallSample": false,
+        "beats": [
+          "Clairwood Breeze",
+          "Sivaji",
+          "Sivaji",
+          "Sivaji"
+        ],
+        "losesTo": [
+          "Lanteri",
+          "Clairwood Breeze",
+          "Sivaji"
+        ]
+      },
+      "recentForm": [
+        "3rd of 9 last start."
+      ],
+      "combo": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-1"
+      },
+      "jockeyRec": {
+        "starts": 332,
+        "wins": 38,
+        "places": 113,
+        "winPct": 11,
+        "placePct": 34,
+        "record": "38-332"
+      },
+      "trainerRec": {
+        "starts": 48,
+        "wins": 3,
+        "places": 14,
+        "winPct": 6,
+        "record": "3-48"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "3rd of 9 last start.",
+        "Why it can win: has beaten Clairwood Breeze, Sivaji.",
+        "Against it: patchy recent form.",
+        "Has beaten Clairwood Breeze, Sivaji before (H2H 4-3)."
+      ],
+      "_strengths": [
+        "headToHead"
+      ],
+      "_concerns": [
+        "form"
+      ],
+      "_strReasons": [
+        "has beaten Clairwood Breeze, Sivaji"
+      ],
+      "_conReasons": [
+        "patchy recent form"
+      ],
+      "rank": 3,
+      "pWin": 0.1762,
+      "pPlace": 0.3612,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Lanteri",
+      "key": "LANTERI",
+      "draw": 6,
+      "rating": null,
+      "jockey": "Qiniso Ngcobo",
+      "trainer": "Mano Pandaram",
+      "weight": 56.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 53,
+      "factors": {
+        "form": 0.483,
+        "rating": 0.5,
+        "distance": 0.67,
+        "going": 0.556,
+        "draw": 0.583,
+        "jockey": 0.373,
+        "trainer": 0.417,
+        "weight": 0.538,
+        "headToHead": 0.751,
+        "recencyMargin": 0.341
+      },
+      "contrib": {
+        "form": 8.69,
+        "rating": 8,
+        "distance": 6.7,
+        "going": 4.45,
+        "draw": 3.5,
+        "jockey": 1.12,
+        "trainer": 2.08,
+        "weight": 3.23,
+        "headToHead": 9.01,
+        "recencyMargin": 4.1
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "1-0",
+        "wins": 1,
+        "losses": 0,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [
+          "Gus On The Bus"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "6th of 8 last start."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 83,
+        "wins": 4,
+        "places": 21,
+        "winPct": 5,
+        "placePct": 25,
+        "record": "4-83"
+      },
+      "trainerRec": {
+        "starts": 38,
+        "wins": 3,
+        "places": 8,
+        "winPct": 8,
+        "record": "3-38"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "6th of 8 last start.",
+        "Why it can win: carries 56.5kg.",
+        "Against it: well beaten lately.",
+        "Has beaten Gus On The Bus before (H2H 1-0 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "weight"
+      ],
+      "_concerns": [
+        "recencyMargin"
+      ],
+      "_strReasons": [
+        "carries 56.5kg"
+      ],
+      "_conReasons": [
+        "well beaten lately"
+      ],
+      "rank": 4,
+      "pWin": 0.1605,
+      "pPlace": 0.3327,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Sivaji",
+      "key": "SIVAJI",
+      "draw": 7,
+      "rating": null,
+      "jockey": "Calvin Habib",
+      "trainer": "Chris Jonker",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 39.1,
+      "factors": {
+        "form": 0.461,
+        "rating": 0.5,
+        "distance": 0.641,
+        "going": 0.561,
+        "draw": 0.5,
+        "jockey": 0.416,
+        "trainer": 0.397,
+        "weight": 0,
+        "headToHead": 0,
+        "recencyMargin": 0.343
+      },
+      "contrib": {
+        "form": 8.3,
+        "rating": 8,
+        "distance": 6.41,
+        "going": 4.49,
+        "draw": 3,
+        "jockey": 1.25,
+        "trainer": 1.98,
+        "weight": 0,
+        "headToHead": 0,
+        "recencyMargin": 4.12
+      },
+      "knownRuns": 5,
+      "career": null,
+      "h2h": {
+        "record": "1-5",
+        "wins": 1,
+        "losses": 5,
+        "meetings": 6,
+        "smallSample": false,
+        "beats": [
+          "Gus On The Bus"
+        ],
+        "losesTo": [
+          "Gus On The Bus",
+          "Gus On The Bus",
+          "Gus On The Bus",
+          "Clairwood Breeze",
+          "Clairwood Breeze"
+        ]
+      },
+      "recentForm": [
+        "4th of 9 last start."
+      ],
+      "combo": {
+        "starts": 2,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-2"
+      },
+      "jockeyRec": {
+        "starts": 297,
+        "wins": 28,
+        "places": 108,
+        "winPct": 9,
+        "placePct": 36,
+        "record": "28-297"
+      },
+      "trainerRec": {
+        "starts": 48,
+        "wins": 3,
+        "places": 14,
+        "winPct": 6,
+        "record": "3-48"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "4th of 9 last start.",
+        "Against it: drawn wide (7); top-weight (60kg).",
+        "Has beaten Gus On The Bus before (H2H 1-5)."
+      ],
+      "_strengths": [],
+      "_concerns": [
+        "draw",
+        "weight"
+      ],
+      "_strReasons": [],
+      "_conReasons": [
+        "drawn wide (7)",
+        "top-weight (60kg)"
+      ],
+      "rank": 5,
+      "pWin": 0.075,
+      "pPlace": 0.1637,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Volare Veloce",
+      "key": "VOLARE VELOCE",
+      "draw": 4,
+      "rating": null,
+      "jockey": "Blaine Marx-jacobson",
+      "trainer": "Coerie Lensley",
+      "weight": 53.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 39.1,
+      "factors": {
+        "form": 0.061,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.412,
+        "draw": 0.75,
+        "jockey": 0.404,
+        "trainer": 0.362,
+        "weight": 1,
+        "headToHead": 0.636,
+        "recencyMargin": 0
+      },
+      "contrib": {
+        "form": 1.1,
+        "rating": 8,
+        "distance": 4,
+        "going": 3.3,
+        "draw": 4.5,
+        "jockey": 1.21,
+        "trainer": 1.81,
+        "weight": 6,
+        "headToHead": 7.63,
+        "recencyMargin": 0
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "7th of 7 last start."
+      ],
+      "combo": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-1"
+      },
+      "jockeyRec": {
+        "starts": 136,
+        "wins": 11,
+        "places": 54,
+        "winPct": 8,
+        "placePct": 40,
+        "record": "11-136"
+      },
+      "trainerRec": {
+        "starts": 22,
+        "wins": 0,
+        "places": 2,
+        "winPct": 0,
+        "record": "0-22"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "7th of 7 last start.",
+        "Why it can win: well-in at the weights (53.5kg).",
+        "Against it: patchy recent form; unproven at this trip."
+      ],
+      "_strengths": [
+        "weight"
+      ],
+      "_concerns": [
+        "form",
+        "distance"
+      ],
+      "_strReasons": [
+        "well-in at the weights (53.5kg)"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "unproven at this trip"
+      ],
+      "rank": 6,
+      "pWin": 0.075,
+      "pPlace": 0.1637,
+      "pMarket": null,
+      "edge": null
+    }
+  ],
+  "comparison": [
+    {
+      "no": null,
+      "name": "Clairwood Breeze",
+      "rank": 1,
+      "score": 63.9,
+      "rating": null,
+      "draw": 1,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "M Yeni",
+      "trainer": "Paul Matchett",
+      "lastFive": "224",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.674,
+        "rating": 0.5,
+        "distance": 0.751,
+        "going": 0.724,
+        "draw": 1,
+        "jockey": 0.454,
+        "trainer": 0.421,
+        "weight": 0,
+        "headToHead": 1,
+        "recencyMargin": 0.541
+      }
+    },
+    {
+      "no": null,
+      "name": "Whatwillbewillbe",
+      "rank": 2,
+      "score": 58.9,
+      "rating": 69,
+      "draw": 2,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Tristan Godden",
+      "trainer": "Weiho Marwing",
+      "lastFive": "36573",
+      "runsKnown": 6,
+      "factors": {
+        "form": 0.634,
+        "rating": 0.5,
+        "distance": 0.779,
+        "going": 0.739,
+        "draw": 0.917,
+        "jockey": 0.47,
+        "trainer": 0.402,
+        "weight": 0,
+        "headToHead": 0.636,
+        "recencyMargin": 0.571
+      }
+    },
+    {
+      "no": null,
+      "name": "Gus On The Bus",
+      "rank": 3,
+      "score": 54.7,
+      "rating": null,
+      "draw": 3,
+      "weight": 57,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Callan Murray",
+      "trainer": "Chris Jonker",
+      "lastFive": "36643",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.459,
+        "rating": 0.5,
+        "distance": 0.624,
+        "going": 0.664,
+        "draw": 0.833,
+        "jockey": 0.439,
+        "trainer": 0.397,
+        "weight": 0.462,
+        "headToHead": 0.791,
+        "recencyMargin": 0.349
+      }
+    },
+    {
+      "no": null,
+      "name": "Lanteri",
+      "rank": 4,
+      "score": 53,
+      "rating": null,
+      "draw": 6,
+      "weight": 56.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Qiniso Ngcobo",
+      "trainer": "Mano Pandaram",
+      "lastFive": "625",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.483,
+        "rating": 0.5,
+        "distance": 0.67,
+        "going": 0.556,
+        "draw": 0.583,
+        "jockey": 0.373,
+        "trainer": 0.417,
+        "weight": 0.538,
+        "headToHead": 0.751,
+        "recencyMargin": 0.341
+      }
+    },
+    {
+      "no": null,
+      "name": "Sivaji",
+      "rank": 5,
+      "score": 39.1,
+      "rating": null,
+      "draw": 7,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Calvin Habib",
+      "trainer": "Chris Jonker",
+      "lastFive": "43486",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.461,
+        "rating": 0.5,
+        "distance": 0.641,
+        "going": 0.561,
+        "draw": 0.5,
+        "jockey": 0.416,
+        "trainer": 0.397,
+        "weight": 0,
+        "headToHead": 0,
+        "recencyMargin": 0.343
+      }
+    },
+    {
+      "no": null,
+      "name": "Volare Veloce",
+      "rank": 6,
+      "score": 39.1,
+      "rating": null,
+      "draw": 4,
+      "weight": 53.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Blaine Marx-jacobson",
+      "trainer": "Coerie Lensley",
+      "lastFive": "77",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.061,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.412,
+        "draw": 0.75,
+        "jockey": 0.404,
+        "trainer": 0.362,
+        "weight": 1,
+        "headToHead": 0.636,
+        "recencyMargin": 0
+      }
+    }
+  ],
+  "headToHead": [
+    {
+      "name": "Clairwood Breeze",
+      "key": "CLAIRWOOD BREEZE",
+      "points": 3.464,
+      "wins": 3,
+      "losses": 1,
+      "meetings": 4,
+      "beats": [
+        "Gus On The Bus",
+        "Sivaji",
+        "Sivaji"
+      ],
+      "losesTo": [
+        "Gus On The Bus"
+      ],
+      "record": "3-1",
+      "smallSample": true
+    },
+    {
+      "name": "Gus On The Bus",
+      "key": "GUS ON THE BUS",
+      "points": 1.48,
+      "wins": 4,
+      "losses": 3,
+      "meetings": 7,
+      "beats": [
+        "Clairwood Breeze",
+        "Sivaji",
+        "Sivaji",
+        "Sivaji"
+      ],
+      "losesTo": [
+        "Lanteri",
+        "Clairwood Breeze",
+        "Sivaji"
+      ],
+      "record": "4-3",
+      "smallSample": false
+    },
+    {
+      "name": "Lanteri",
+      "key": "LANTERI",
+      "points": 1.097,
+      "wins": 1,
+      "losses": 0,
+      "meetings": 1,
+      "beats": [
+        "Gus On The Bus"
+      ],
+      "losesTo": [],
+      "record": "1-0",
+      "smallSample": true
+    },
+    {
+      "name": "Whatwillbewillbe",
+      "key": "WHATWILLBEWILLBE",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Volare Veloce",
+      "key": "VOLARE VELOCE",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Sivaji",
+      "key": "SIVAJI",
+      "points": -6.042,
+      "wins": 1,
+      "losses": 5,
+      "meetings": 6,
+      "beats": [
+        "Gus On The Bus"
+      ],
+      "losesTo": [
+        "Gus On The Bus",
+        "Gus On The Bus",
+        "Gus On The Bus",
+        "Clairwood Breeze",
+        "Clairwood Breeze"
+      ],
+      "record": "1-5",
+      "smallSample": false
+    }
+  ],
+  "strongest": "Clairwood Breeze",
+  "places": 2,
+  "probTemp": 18.26
+}

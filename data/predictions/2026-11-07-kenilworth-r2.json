@@ -1,0 +1,1877 @@
+{
+  "id": "2026-11-07-kenilworth-r2",
+  "date": "2026-11-07",
+  "track": "Kenilworth",
+  "race": 2,
+  "time": "13:15",
+  "distance": 1400,
+  "going": "Good",
+  "surface": null,
+  "classLabel": "Maiden Plate",
+  "source": "sportinglife",
+  "generated": "2026-11-28T09:32:34.263Z",
+  "settled": false,
+  "marketPriced": false,
+  "backfilled": true,
+  "ranked": [
+    {
+      "name": "Desert Ice",
+      "key": "DESERT ICE",
+      "draw": 12,
+      "rating": null,
+      "jockey": "K De Melo",
+      "trainer": "Vaughan Marshall",
+      "weight": 58,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 78.9,
+      "factors": {
+        "form": 0.849,
+        "rating": 0.5,
+        "distance": 0.931,
+        "going": 0.913,
+        "draw": 0.542,
+        "jockey": 0.783,
+        "trainer": 0.485,
+        "weight": 1,
+        "headToHead": 1,
+        "recencyMargin": 0.823
+      },
+      "contrib": {
+        "form": 15.28,
+        "rating": 8,
+        "distance": 9.31,
+        "going": 7.3,
+        "draw": 3.25,
+        "jockey": 2.35,
+        "trainer": 2.42,
+        "weight": 6,
+        "headToHead": 12,
+        "recencyMargin": 9.88
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "5-0",
+        "wins": 5,
+        "losses": 0,
+        "meetings": 5,
+        "smallSample": false,
+        "beats": [
+          "What The Fluff",
+          "One Ripple",
+          "Wild Weather",
+          "Qilin",
+          "Little Dark Cloud"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "Beaten only a nose into 2nd last start — right there.",
+        "Consistent — placed in 2 of last 3."
+      ],
+      "combo": {
+        "starts": 20,
+        "wins": 1,
+        "places": 11,
+        "winPct": 5,
+        "record": "1-20"
+      },
+      "jockeyRec": {
+        "starts": 436,
+        "wins": 89,
+        "places": 207,
+        "winPct": 20,
+        "placePct": 47,
+        "record": "89-436"
+      },
+      "trainerRec": {
+        "starts": 287,
+        "wins": 22,
+        "places": 94,
+        "winPct": 8,
+        "record": "22-287"
+      },
+      "partnership": {
+        "starts": 3,
+        "wins": 0,
+        "places": 2,
+        "newPartnership": false,
+        "record": "0-3"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "Beaten only a nose into 2nd last start — right there.",
+        "Consistent — placed in 2 of last 3.",
+        "Why it can win: strong recent form; placed at this trip before; handles the Good going.",
+        "Against it: drawn wide (12); stable out of form.",
+        "Jockey K De Melo in form (20% strike).",
+        "Has beaten What The Fluff, One Ripple, Wild Weather, Qilin, Little Dark Cloud before (H2H 5-0)."
+      ],
+      "_strengths": [
+        "form",
+        "distance",
+        "going"
+      ],
+      "_concerns": [
+        "draw",
+        "trainer"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "placed at this trip before",
+        "handles the Good going"
+      ],
+      "_conReasons": [
+        "drawn wide (12)",
+        "stable out of form"
+      ],
+      "rank": 1,
+      "pWin": 0.1899,
+      "pPlace": 0.5042,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "What The Fluff",
+      "key": "WHAT THE FLUFF",
+      "draw": 2,
+      "rating": null,
+      "jockey": "Andrew Fortune",
+      "trainer": "Paul Reeves",
+      "weight": 58,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 70.2,
+      "factors": {
+        "form": 0.667,
+        "rating": 0.5,
+        "distance": 0.778,
+        "going": 0.796,
+        "draw": 0.958,
+        "jockey": 0.719,
+        "trainer": 0.413,
+        "weight": 1,
+        "headToHead": 0.718,
+        "recencyMargin": 0.717
+      },
+      "contrib": {
+        "form": 12.01,
+        "rating": 8,
+        "distance": 7.78,
+        "going": 6.37,
+        "draw": 5.75,
+        "jockey": 2.16,
+        "trainer": 2.06,
+        "weight": 6,
+        "headToHead": 8.61,
+        "recencyMargin": 8.61
+      },
+      "knownRuns": 5,
+      "career": null,
+      "h2h": {
+        "record": "4-2",
+        "wins": 4,
+        "losses": 2,
+        "meetings": 6,
+        "smallSample": false,
+        "beats": [
+          "Macro Gravity",
+          "Macro Gravity",
+          "Qilin",
+          "Qilin"
+        ],
+        "losesTo": [
+          "Rock The Road",
+          "Desert Ice"
+        ]
+      },
+      "recentForm": [
+        "4th of 11 last start."
+      ],
+      "combo": {
+        "starts": 2,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-2"
+      },
+      "jockeyRec": {
+        "starts": 98,
+        "wins": 18,
+        "places": 43,
+        "winPct": 18,
+        "placePct": 44,
+        "record": "18-98"
+      },
+      "trainerRec": {
+        "starts": 114,
+        "wins": 5,
+        "places": 32,
+        "winPct": 4,
+        "record": "5-114"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "4th of 11 last start.",
+        "Why it can win: drawn 2 — a handy low draw; 18%-strike jockey booked; has beaten Macro Gravity, Qilin.",
+        "Against it: stable out of form.",
+        "Jockey Andrew Fortune in form (18% strike).",
+        "Has beaten Macro Gravity, Qilin before (H2H 4-2)."
+      ],
+      "_strengths": [
+        "draw",
+        "jockey",
+        "headToHead"
+      ],
+      "_concerns": [
+        "trainer"
+      ],
+      "_strReasons": [
+        "drawn 2 — a handy low draw",
+        "18%-strike jockey booked",
+        "has beaten Macro Gravity, Qilin"
+      ],
+      "_conReasons": [
+        "stable out of form"
+      ],
+      "rank": 2,
+      "pWin": 0.1179,
+      "pPlace": 0.3475,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "One Dawn",
+      "key": "ONE DAWN",
+      "draw": 10,
+      "rating": null,
+      "jockey": "Craig Zackey",
+      "trainer": "Dean Kannemeyer",
+      "weight": 58,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 68.2,
+      "factors": {
+        "form": 0.7,
+        "rating": 0.5,
+        "distance": 0.812,
+        "going": 0.812,
+        "draw": 0.625,
+        "jockey": 0.711,
+        "trainer": 0.649,
+        "weight": 1,
+        "headToHead": 0.505,
+        "recencyMargin": 0.755
+      },
+      "contrib": {
+        "form": 12.6,
+        "rating": 8,
+        "distance": 8.12,
+        "going": 6.5,
+        "draw": 3.75,
+        "jockey": 2.13,
+        "trainer": 3.25,
+        "weight": 6,
+        "headToHead": 6.06,
+        "recencyMargin": 9.06
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "4th of 11 last start."
+      ],
+      "combo": {
+        "starts": 78,
+        "wins": 10,
+        "places": 32,
+        "winPct": 13,
+        "record": "10-78"
+      },
+      "jockeyRec": {
+        "starts": 480,
+        "wins": 83,
+        "places": 219,
+        "winPct": 17,
+        "placePct": 46,
+        "record": "83-480"
+      },
+      "trainerRec": {
+        "starts": 147,
+        "wins": 22,
+        "places": 65,
+        "winPct": 15,
+        "record": "22-147"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "4th of 11 last start.",
+        "Why it can win: strong recent form; handles the Good going; placed at this trip before."
+      ],
+      "_strengths": [
+        "form",
+        "going",
+        "distance"
+      ],
+      "_concerns": [],
+      "_strReasons": [
+        "strong recent form",
+        "handles the Good going",
+        "placed at this trip before"
+      ],
+      "_conReasons": [],
+      "rank": 3,
+      "pWin": 0.1057,
+      "pPlace": 0.3166,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Rock The Road",
+      "key": "ROCK THE ROAD",
+      "draw": 7,
+      "rating": null,
+      "jockey": "A Domeyer",
+      "trainer": "Piet / Steyn",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 67.1,
+      "factors": {
+        "form": 0.725,
+        "rating": 0.5,
+        "distance": 0.838,
+        "going": 0.87,
+        "draw": 0.75,
+        "jockey": 0.967,
+        "trainer": 0.481,
+        "weight": 0,
+        "headToHead": 0.802,
+        "recencyMargin": 0.72
+      },
+      "contrib": {
+        "form": 13.05,
+        "rating": 8,
+        "distance": 8.38,
+        "going": 6.96,
+        "draw": 4.5,
+        "jockey": 2.9,
+        "trainer": 2.4,
+        "weight": 0,
+        "headToHead": 9.62,
+        "recencyMargin": 8.64
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "3-0",
+        "wins": 3,
+        "losses": 0,
+        "meetings": 3,
+        "smallSample": true,
+        "beats": [
+          "What The Fluff",
+          "Qilin",
+          "Qilin"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "Beaten only a head into 2nd last start — right there."
+      ],
+      "combo": {
+        "starts": 2,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-2"
+      },
+      "jockeyRec": {
+        "starts": 137,
+        "wins": 40,
+        "places": 75,
+        "winPct": 29,
+        "placePct": 55,
+        "record": "40-137"
+      },
+      "trainerRec": {
+        "starts": 94,
+        "wins": 7,
+        "places": 25,
+        "winPct": 7,
+        "record": "7-94"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "Beaten only a head into 2nd last start — right there.",
+        "Why it can win: 29%-strike jockey booked; strong recent form; handles the Good going.",
+        "Against it: top-weight (60kg); stable out of form.",
+        "Jockey A Domeyer in form (29% strike).",
+        "Has beaten What The Fluff, Qilin before (H2H 3-0 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "jockey",
+        "form",
+        "going"
+      ],
+      "_concerns": [
+        "weight",
+        "trainer"
+      ],
+      "_strReasons": [
+        "29%-strike jockey booked",
+        "strong recent form",
+        "handles the Good going"
+      ],
+      "_conReasons": [
+        "top-weight (60kg)",
+        "stable out of form"
+      ],
+      "rank": 4,
+      "pWin": 0.0995,
+      "pPlace": 0.3005,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Wild Weather",
+      "key": "WILD WEATHER",
+      "draw": 9,
+      "rating": null,
+      "jockey": "Callan Murray",
+      "trainer": "Eric Sands",
+      "weight": 58,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 66,
+      "factors": {
+        "form": 0.618,
+        "rating": 0.5,
+        "distance": 0.732,
+        "going": 0.732,
+        "draw": 0.667,
+        "jockey": 0.577,
+        "trainer": 0.599,
+        "weight": 1,
+        "headToHead": 0.517,
+        "recencyMargin": 0.844
+      },
+      "contrib": {
+        "form": 11.12,
+        "rating": 8,
+        "distance": 7.32,
+        "going": 5.86,
+        "draw": 4,
+        "jockey": 1.73,
+        "trainer": 2.99,
+        "weight": 6,
+        "headToHead": 6.21,
+        "recencyMargin": 10.13
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "1-1",
+        "wins": 1,
+        "losses": 1,
+        "meetings": 2,
+        "smallSample": true,
+        "beats": [
+          "Little Dark Cloud"
+        ],
+        "losesTo": [
+          "Desert Ice"
+        ]
+      },
+      "recentForm": [
+        "Beaten only half a length into 3rd last start — right there."
+      ],
+      "combo": {
+        "starts": 28,
+        "wins": 1,
+        "places": 3,
+        "winPct": 4,
+        "record": "1-28"
+      },
+      "jockeyRec": {
+        "starts": 387,
+        "wins": 45,
+        "places": 135,
+        "winPct": 12,
+        "placePct": 35,
+        "record": "45-387"
+      },
+      "trainerRec": {
+        "starts": 77,
+        "wins": 10,
+        "places": 20,
+        "winPct": 13,
+        "record": "10-77"
+      },
+      "partnership": {
+        "starts": 2,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-2"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "Beaten only half a length into 3rd last start — right there.",
+        "Why it can win: hitting the line hard lately.",
+        "Has beaten Little Dark Cloud before (H2H 1-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "recencyMargin"
+      ],
+      "_concerns": [],
+      "_strReasons": [
+        "hitting the line hard lately"
+      ],
+      "_conReasons": [],
+      "rank": 5,
+      "pWin": 0.0937,
+      "pPlace": 0.2851,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Chase The Ace",
+      "key": "CHASE THE ACE",
+      "draw": 5,
+      "rating": null,
+      "jockey": "Sifisokuhle Bungane",
+      "trainer": "Michelle Rix",
+      "weight": 58,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 64,
+      "factors": {
+        "form": 0.595,
+        "rating": 0.5,
+        "distance": 0.729,
+        "going": 0.729,
+        "draw": 0.833,
+        "jockey": 0.489,
+        "trainer": 0.478,
+        "weight": 1,
+        "headToHead": 0.6,
+        "recencyMargin": 0.626
+      },
+      "contrib": {
+        "form": 10.71,
+        "rating": 8,
+        "distance": 7.29,
+        "going": 5.83,
+        "draw": 5,
+        "jockey": 1.47,
+        "trainer": 2.39,
+        "weight": 6,
+        "headToHead": 7.2,
+        "recencyMargin": 7.51
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "1-0",
+        "wins": 1,
+        "losses": 0,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [
+          "Evelyn Johnson"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "Beaten only 1.45L into 4th last start — right there."
+      ],
+      "combo": {
+        "starts": 34,
+        "wins": 2,
+        "places": 11,
+        "winPct": 6,
+        "record": "2-34"
+      },
+      "jockeyRec": {
+        "starts": 178,
+        "wins": 14,
+        "places": 49,
+        "winPct": 8,
+        "placePct": 28,
+        "record": "14-178"
+      },
+      "trainerRec": {
+        "starts": 150,
+        "wins": 11,
+        "places": 50,
+        "winPct": 7,
+        "record": "11-150"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "Beaten only 1.45L into 4th last start — right there.",
+        "Why it can win: has beaten Evelyn Johnson.",
+        "Against it: stable out of form; lightly-supported jockey booking.",
+        "Has beaten Evelyn Johnson before (H2H 1-0 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "headToHead"
+      ],
+      "_concerns": [
+        "trainer",
+        "jockey"
+      ],
+      "_strReasons": [
+        "has beaten Evelyn Johnson"
+      ],
+      "_conReasons": [
+        "stable out of form",
+        "lightly-supported jockey booking"
+      ],
+      "rank": 6,
+      "pWin": 0.084,
+      "pPlace": 0.2586,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Evelyn Johnson",
+      "key": "EVELYN JOHNSON",
+      "draw": 3,
+      "rating": null,
+      "jockey": "J V'd Merwe",
+      "trainer": "Justin Snaith",
+      "weight": 58,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 60.1,
+      "factors": {
+        "form": 0.444,
+        "rating": 0.5,
+        "distance": 0.639,
+        "going": 0.639,
+        "draw": 0.917,
+        "jockey": 0.591,
+        "trainer": 0.673,
+        "weight": 1,
+        "headToHead": 0.411,
+        "recencyMargin": 0.717
+      },
+      "contrib": {
+        "form": 8,
+        "rating": 8,
+        "distance": 6.39,
+        "going": 5.11,
+        "draw": 5.5,
+        "jockey": 1.77,
+        "trainer": 3.37,
+        "weight": 6,
+        "headToHead": 4.93,
+        "recencyMargin": 8.6
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "0-1",
+        "wins": 0,
+        "losses": 1,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "Chase The Ace"
+        ]
+      },
+      "recentForm": [
+        "6th of 10 last start."
+      ],
+      "combo": {
+        "starts": 115,
+        "wins": 18,
+        "places": 41,
+        "winPct": 16,
+        "record": "18-115"
+      },
+      "jockeyRec": {
+        "starts": 269,
+        "wins": 33,
+        "places": 101,
+        "winPct": 12,
+        "placePct": 38,
+        "record": "33-269"
+      },
+      "trainerRec": {
+        "starts": 574,
+        "wins": 90,
+        "places": 244,
+        "winPct": 16,
+        "record": "90-574"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "6th of 10 last start.",
+        "Why it can win: drawn 3 — a handy low draw; stable in form (16%).",
+        "Beaten by Chase The Ace in the past (H2H 0-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "draw",
+        "trainer"
+      ],
+      "_concerns": [],
+      "_strReasons": [
+        "drawn 3 — a handy low draw",
+        "stable in form (16%)"
+      ],
+      "_conReasons": [],
+      "rank": 7,
+      "pWin": 0.0678,
+      "pPlace": 0.213,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Little Dark Cloud",
+      "key": "LITTLE DARK CLOUD",
+      "draw": 4,
+      "rating": null,
+      "jockey": "Grant Behr",
+      "trainer": "Des McLachlan",
+      "weight": 58,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 59.5,
+      "factors": {
+        "form": 0.5,
+        "rating": 0.5,
+        "distance": 0.675,
+        "going": 0.675,
+        "draw": 0.875,
+        "jockey": 0.353,
+        "trainer": 0.516,
+        "weight": 1,
+        "headToHead": 0.314,
+        "recencyMargin": 0.779
+      },
+      "contrib": {
+        "form": 9,
+        "rating": 8,
+        "distance": 6.75,
+        "going": 5.4,
+        "draw": 5.25,
+        "jockey": 1.06,
+        "trainer": 2.58,
+        "weight": 6,
+        "headToHead": 3.77,
+        "recencyMargin": 9.35
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "0-2",
+        "wins": 0,
+        "losses": 2,
+        "meetings": 2,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "Desert Ice",
+          "Wild Weather"
+        ]
+      },
+      "recentForm": [
+        "6th of 11 last start."
+      ],
+      "combo": {
+        "starts": 51,
+        "wins": 0,
+        "places": 6,
+        "winPct": 0,
+        "record": "0-51"
+      },
+      "jockeyRec": {
+        "starts": 73,
+        "wins": 1,
+        "places": 11,
+        "winPct": 1,
+        "placePct": 15,
+        "record": "1-73"
+      },
+      "trainerRec": {
+        "starts": 199,
+        "wins": 18,
+        "places": 56,
+        "winPct": 9,
+        "record": "18-199"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "6th of 11 last start.",
+        "Why it can win: hitting the line hard lately; drawn 4 — a handy low draw.",
+        "Against it: lightly-supported jockey booking; beaten by Desert Ice, Wild Weather before.",
+        "Beaten by Desert Ice, Wild Weather in the past (H2H 0-2 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "recencyMargin",
+        "draw"
+      ],
+      "_concerns": [
+        "jockey",
+        "headToHead"
+      ],
+      "_strReasons": [
+        "hitting the line hard lately",
+        "drawn 4 — a handy low draw"
+      ],
+      "_conReasons": [
+        "lightly-supported jockey booking",
+        "beaten by Desert Ice, Wild Weather before"
+      ],
+      "rank": 8,
+      "pWin": 0.0656,
+      "pPlace": 0.2067,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Bella Queen B",
+      "key": "BELLA QUEEN B",
+      "draw": 1,
+      "rating": null,
+      "jockey": "Mickaelle Michel",
+      "trainer": "Adam Marcus",
+      "weight": 58,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 54.8,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 1,
+        "jockey": 0.588,
+        "trainer": 0.756,
+        "weight": 1,
+        "headToHead": 0.505,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 6,
+        "jockey": 1.76,
+        "trainer": 3.78,
+        "weight": 6,
+        "headToHead": 6.06,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 2,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-2"
+      },
+      "jockeyRec": {
+        "starts": 72,
+        "wins": 9,
+        "places": 19,
+        "winPct": 13,
+        "placePct": 26,
+        "record": "9-72"
+      },
+      "trainerRec": {
+        "starts": 126,
+        "wins": 25,
+        "places": 59,
+        "winPct": 20,
+        "record": "25-126"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: drawn 1 — a handy low draw; stable in form (20%).",
+        "Against it: unproven at this trip; questions on the going.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "draw",
+        "trainer"
+      ],
+      "_concerns": [
+        "distance",
+        "going"
+      ],
+      "_strReasons": [
+        "drawn 1 — a handy low draw",
+        "stable in form (20%)"
+      ],
+      "_conReasons": [
+        "unproven at this trip",
+        "questions on the going"
+      ],
+      "rank": 9,
+      "pWin": 0.0507,
+      "pPlace": 0.1626,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "One Ripple",
+      "key": "ONE RIPPLE",
+      "draw": 6,
+      "rating": null,
+      "jockey": "G Wright",
+      "trainer": "Robert Barrett",
+      "weight": 58,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 54.7,
+      "factors": {
+        "form": 0.402,
+        "rating": 0.5,
+        "distance": 0.838,
+        "going": 0.711,
+        "draw": 0.792,
+        "jockey": 0.475,
+        "trainer": 0.737,
+        "weight": 1,
+        "headToHead": 0.365,
+        "recencyMargin": 0.245
+      },
+      "contrib": {
+        "form": 7.24,
+        "rating": 8,
+        "distance": 8.38,
+        "going": 5.69,
+        "draw": 4.75,
+        "jockey": 1.43,
+        "trainer": 3.69,
+        "weight": 6,
+        "headToHead": 4.39,
+        "recencyMargin": 2.94
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "0-1",
+        "wins": 0,
+        "losses": 1,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "Desert Ice"
+        ]
+      },
+      "recentForm": [
+        "3rd of 9 last start."
+      ],
+      "combo": {
+        "starts": 12,
+        "wins": 2,
+        "places": 3,
+        "winPct": 17,
+        "record": "2-12"
+      },
+      "jockeyRec": {
+        "starts": 152,
+        "wins": 11,
+        "places": 39,
+        "winPct": 7,
+        "placePct": 26,
+        "record": "11-152"
+      },
+      "trainerRec": {
+        "starts": 44,
+        "wins": 9,
+        "places": 15,
+        "winPct": 20,
+        "record": "9-44"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "3rd of 9 last start.",
+        "Why it can win: stable in form (20%); placed at this trip before.",
+        "Against it: well beaten lately; lightly-supported jockey booking.",
+        "Beaten by Desert Ice in the past (H2H 0-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "trainer",
+        "distance"
+      ],
+      "_concerns": [
+        "recencyMargin",
+        "jockey"
+      ],
+      "_strReasons": [
+        "stable in form (20%)",
+        "placed at this trip before"
+      ],
+      "_conReasons": [
+        "well beaten lately",
+        "lightly-supported jockey booking"
+      ],
+      "rank": 10,
+      "pWin": 0.0505,
+      "pPlace": 0.1617,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Macro Gravity",
+      "key": "MACRO GRAVITY",
+      "draw": 11,
+      "rating": 17,
+      "jockey": "A Mgudlwa",
+      "trainer": "Candice Bass",
+      "weight": 58,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 50.4,
+      "factors": {
+        "form": 0.394,
+        "rating": 0.5,
+        "distance": 0.645,
+        "going": 0.586,
+        "draw": 0.583,
+        "jockey": 0.548,
+        "trainer": 0.669,
+        "weight": 1,
+        "headToHead": 0.326,
+        "recencyMargin": 0.31
+      },
+      "contrib": {
+        "form": 7.09,
+        "rating": 8,
+        "distance": 6.45,
+        "going": 4.69,
+        "draw": 3.5,
+        "jockey": 1.64,
+        "trainer": 3.35,
+        "weight": 6,
+        "headToHead": 3.91,
+        "recencyMargin": 3.72
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "0-2",
+        "wins": 0,
+        "losses": 2,
+        "meetings": 2,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "What The Fluff",
+          "What The Fluff"
+        ]
+      },
+      "recentForm": [
+        "8th of 12 last start."
+      ],
+      "combo": {
+        "starts": 44,
+        "wins": 7,
+        "places": 16,
+        "winPct": 16,
+        "record": "7-44"
+      },
+      "jockeyRec": {
+        "starts": 124,
+        "wins": 13,
+        "places": 33,
+        "winPct": 10,
+        "placePct": 27,
+        "record": "13-124"
+      },
+      "trainerRec": {
+        "starts": 366,
+        "wins": 57,
+        "places": 137,
+        "winPct": 16,
+        "record": "57-366"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "8th of 12 last start.",
+        "Why it can win: stable in form (16%).",
+        "Against it: patchy recent form; well beaten lately.",
+        "Beaten by What The Fluff in the past (H2H 0-2 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "trainer"
+      ],
+      "_concerns": [
+        "form",
+        "recencyMargin"
+      ],
+      "_strReasons": [
+        "stable in form (16%)"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "well beaten lately"
+      ],
+      "rank": 11,
+      "pWin": 0.0399,
+      "pPlace": 0.1293,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Qilin",
+      "key": "QILIN",
+      "draw": 14,
+      "rating": null,
+      "jockey": "Anaas Mosaheb",
+      "trainer": "Des McLachlan",
+      "weight": 58,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 48,
+      "factors": {
+        "form": 0.428,
+        "rating": 0.5,
+        "distance": 0.598,
+        "going": 0.635,
+        "draw": 0.458,
+        "jockey": 0.599,
+        "trainer": 0.516,
+        "weight": 1,
+        "headToHead": 0,
+        "recencyMargin": 0.515
+      },
+      "contrib": {
+        "form": 7.7,
+        "rating": 8,
+        "distance": 5.98,
+        "going": 5.08,
+        "draw": 2.75,
+        "jockey": 1.8,
+        "trainer": 2.58,
+        "weight": 6,
+        "headToHead": 0,
+        "recencyMargin": 6.18
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "0-5",
+        "wins": 0,
+        "losses": 5,
+        "meetings": 5,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": [
+          "What The Fluff",
+          "What The Fluff",
+          "Rock The Road",
+          "Rock The Road",
+          "Desert Ice"
+        ]
+      },
+      "recentForm": [
+        "5th of 11 last start."
+      ],
+      "combo": {
+        "starts": 10,
+        "wins": 1,
+        "places": 4,
+        "winPct": 10,
+        "record": "1-10"
+      },
+      "jockeyRec": {
+        "starts": 157,
+        "wins": 20,
+        "places": 55,
+        "winPct": 13,
+        "placePct": 35,
+        "record": "20-157"
+      },
+      "trainerRec": {
+        "starts": 199,
+        "wins": 18,
+        "places": 56,
+        "winPct": 9,
+        "record": "18-199"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "5th of 11 last start.",
+        "Against it: drawn wide (14); beaten by What The Fluff, Rock The Road before.",
+        "Beaten by What The Fluff, Rock The Road, Desert Ice in the past (H2H 0-5)."
+      ],
+      "_strengths": [],
+      "_concerns": [
+        "draw",
+        "headToHead"
+      ],
+      "_strReasons": [],
+      "_conReasons": [
+        "drawn wide (14)",
+        "beaten by What The Fluff, Rock The Road before"
+      ],
+      "rank": 12,
+      "pWin": 0.035,
+      "pPlace": 0.114,
+      "pMarket": null,
+      "edge": null
+    }
+  ],
+  "comparison": [
+    {
+      "no": null,
+      "name": "Desert Ice",
+      "rank": 1,
+      "score": 78.9,
+      "rating": null,
+      "draw": 12,
+      "weight": 58,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "K De Melo",
+      "trainer": "Vaughan Marshall",
+      "lastFive": "242",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.849,
+        "rating": 0.5,
+        "distance": 0.931,
+        "going": 0.913,
+        "draw": 0.542,
+        "jockey": 0.783,
+        "trainer": 0.485,
+        "weight": 1,
+        "headToHead": 1,
+        "recencyMargin": 0.823
+      }
+    },
+    {
+      "no": null,
+      "name": "What The Fluff",
+      "rank": 2,
+      "score": 70.2,
+      "rating": null,
+      "draw": 2,
+      "weight": 58,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Andrew Fortune",
+      "trainer": "Paul Reeves",
+      "lastFive": "43275",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.667,
+        "rating": 0.5,
+        "distance": 0.778,
+        "going": 0.796,
+        "draw": 0.958,
+        "jockey": 0.719,
+        "trainer": 0.413,
+        "weight": 1,
+        "headToHead": 0.718,
+        "recencyMargin": 0.717
+      }
+    },
+    {
+      "no": null,
+      "name": "One Dawn",
+      "rank": 3,
+      "score": 68.2,
+      "rating": null,
+      "draw": 10,
+      "weight": 58,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Craig Zackey",
+      "trainer": "Dean Kannemeyer",
+      "lastFive": "453",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.7,
+        "rating": 0.5,
+        "distance": 0.812,
+        "going": 0.812,
+        "draw": 0.625,
+        "jockey": 0.711,
+        "trainer": 0.649,
+        "weight": 1,
+        "headToHead": 0.505,
+        "recencyMargin": 0.755
+      }
+    },
+    {
+      "no": null,
+      "name": "Rock The Road",
+      "rank": 4,
+      "score": 67.1,
+      "rating": null,
+      "draw": 7,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "A Domeyer",
+      "trainer": "Piet / Steyn",
+      "lastFive": "2534",
+      "runsKnown": 4,
+      "factors": {
+        "form": 0.725,
+        "rating": 0.5,
+        "distance": 0.838,
+        "going": 0.87,
+        "draw": 0.75,
+        "jockey": 0.967,
+        "trainer": 0.481,
+        "weight": 0,
+        "headToHead": 0.802,
+        "recencyMargin": 0.72
+      }
+    },
+    {
+      "no": null,
+      "name": "Wild Weather",
+      "rank": 5,
+      "score": 66,
+      "rating": null,
+      "draw": 9,
+      "weight": 58,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Callan Murray",
+      "trainer": "Eric Sands",
+      "lastFive": "36",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.618,
+        "rating": 0.5,
+        "distance": 0.732,
+        "going": 0.732,
+        "draw": 0.667,
+        "jockey": 0.577,
+        "trainer": 0.599,
+        "weight": 1,
+        "headToHead": 0.517,
+        "recencyMargin": 0.844
+      }
+    },
+    {
+      "no": null,
+      "name": "Chase The Ace",
+      "rank": 6,
+      "score": 64,
+      "rating": null,
+      "draw": 5,
+      "weight": 58,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Sifisokuhle Bungane",
+      "trainer": "Michelle Rix",
+      "lastFive": "47",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.595,
+        "rating": 0.5,
+        "distance": 0.729,
+        "going": 0.729,
+        "draw": 0.833,
+        "jockey": 0.489,
+        "trainer": 0.478,
+        "weight": 1,
+        "headToHead": 0.6,
+        "recencyMargin": 0.626
+      }
+    },
+    {
+      "no": null,
+      "name": "Evelyn Johnson",
+      "rank": 7,
+      "score": 60.1,
+      "rating": null,
+      "draw": 3,
+      "weight": 58,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "J V'd Merwe",
+      "trainer": "Justin Snaith",
+      "lastFive": "6",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.444,
+        "rating": 0.5,
+        "distance": 0.639,
+        "going": 0.639,
+        "draw": 0.917,
+        "jockey": 0.591,
+        "trainer": 0.673,
+        "weight": 1,
+        "headToHead": 0.411,
+        "recencyMargin": 0.717
+      }
+    },
+    {
+      "no": null,
+      "name": "Little Dark Cloud",
+      "rank": 8,
+      "score": 59.5,
+      "rating": null,
+      "draw": 4,
+      "weight": 58,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Grant Behr",
+      "trainer": "Des McLachlan",
+      "lastFive": "6",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.5,
+        "rating": 0.5,
+        "distance": 0.675,
+        "going": 0.675,
+        "draw": 0.875,
+        "jockey": 0.353,
+        "trainer": 0.516,
+        "weight": 1,
+        "headToHead": 0.314,
+        "recencyMargin": 0.779
+      }
+    },
+    {
+      "no": null,
+      "name": "Bella Queen B",
+      "rank": 9,
+      "score": 54.8,
+      "rating": null,
+      "draw": 1,
+      "weight": 58,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Mickaelle Michel",
+      "trainer": "Adam Marcus",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 1,
+        "jockey": 0.588,
+        "trainer": 0.756,
+        "weight": 1,
+        "headToHead": 0.505,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "One Ripple",
+      "rank": 10,
+      "score": 54.7,
+      "rating": null,
+      "draw": 6,
+      "weight": 58,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "G Wright",
+      "trainer": "Robert Barrett",
+      "lastFive": "311711",
+      "runsKnown": 4,
+      "factors": {
+        "form": 0.402,
+        "rating": 0.5,
+        "distance": 0.838,
+        "going": 0.711,
+        "draw": 0.792,
+        "jockey": 0.475,
+        "trainer": 0.737,
+        "weight": 1,
+        "headToHead": 0.365,
+        "recencyMargin": 0.245
+      }
+    },
+    {
+      "no": null,
+      "name": "Macro Gravity",
+      "rank": 11,
+      "score": 50.4,
+      "rating": 17,
+      "draw": 11,
+      "weight": 58,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "A Mgudlwa",
+      "trainer": "Candice Bass",
+      "lastFive": "8763",
+      "runsKnown": 4,
+      "factors": {
+        "form": 0.394,
+        "rating": 0.5,
+        "distance": 0.645,
+        "going": 0.586,
+        "draw": 0.583,
+        "jockey": 0.548,
+        "trainer": 0.669,
+        "weight": 1,
+        "headToHead": 0.326,
+        "recencyMargin": 0.31
+      }
+    },
+    {
+      "no": null,
+      "name": "Qilin",
+      "rank": 12,
+      "score": 48,
+      "rating": null,
+      "draw": 14,
+      "weight": 58,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Anaas Mosaheb",
+      "trainer": "Des McLachlan",
+      "lastFive": "5610",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.428,
+        "rating": 0.5,
+        "distance": 0.598,
+        "going": 0.635,
+        "draw": 0.458,
+        "jockey": 0.599,
+        "trainer": 0.516,
+        "weight": 1,
+        "headToHead": 0,
+        "recencyMargin": 0.515
+      }
+    }
+  ],
+  "headToHead": [
+    {
+      "name": "Desert Ice",
+      "key": "DESERT ICE",
+      "points": 5.998,
+      "wins": 5,
+      "losses": 0,
+      "meetings": 5,
+      "beats": [
+        "What The Fluff",
+        "One Ripple",
+        "Wild Weather",
+        "Qilin",
+        "Little Dark Cloud"
+      ],
+      "losesTo": [],
+      "record": "5-0",
+      "smallSample": false
+    },
+    {
+      "name": "Rock The Road",
+      "key": "ROCK THE ROAD",
+      "points": 3.598,
+      "wins": 3,
+      "losses": 0,
+      "meetings": 3,
+      "beats": [
+        "What The Fluff",
+        "Qilin",
+        "Qilin"
+      ],
+      "losesTo": [],
+      "record": "3-0",
+      "smallSample": true
+    },
+    {
+      "name": "What The Fluff",
+      "key": "WHAT THE FLUFF",
+      "points": 2.574,
+      "wins": 4,
+      "losses": 2,
+      "meetings": 6,
+      "beats": [
+        "Macro Gravity",
+        "Macro Gravity",
+        "Qilin",
+        "Qilin"
+      ],
+      "losesTo": [
+        "Rock The Road",
+        "Desert Ice"
+      ],
+      "record": "4-2",
+      "smallSample": false
+    },
+    {
+      "name": "Chase The Ace",
+      "key": "CHASE THE ACE",
+      "points": 1.148,
+      "wins": 1,
+      "losses": 0,
+      "meetings": 1,
+      "beats": [
+        "Evelyn Johnson"
+      ],
+      "losesTo": [],
+      "record": "1-0",
+      "smallSample": true
+    },
+    {
+      "name": "Wild Weather",
+      "key": "WILD WEATHER",
+      "points": 0.146,
+      "wins": 1,
+      "losses": 1,
+      "meetings": 2,
+      "beats": [
+        "Little Dark Cloud"
+      ],
+      "losesTo": [
+        "Desert Ice"
+      ],
+      "record": "1-1",
+      "smallSample": true
+    },
+    {
+      "name": "One Dawn",
+      "key": "ONE DAWN",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Bella Queen B",
+      "key": "BELLA QUEEN B",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Evelyn Johnson",
+      "key": "EVELYN JOHNSON",
+      "points": -1.148,
+      "wins": 0,
+      "losses": 1,
+      "meetings": 1,
+      "beats": [],
+      "losesTo": [
+        "Chase The Ace"
+      ],
+      "record": "0-1",
+      "smallSample": true
+    },
+    {
+      "name": "One Ripple",
+      "key": "ONE RIPPLE",
+      "points": -1.695,
+      "wins": 0,
+      "losses": 1,
+      "meetings": 1,
+      "beats": [],
+      "losesTo": [
+        "Desert Ice"
+      ],
+      "record": "0-1",
+      "smallSample": true
+    },
+    {
+      "name": "Macro Gravity",
+      "key": "MACRO GRAVITY",
+      "points": -2.175,
+      "wins": 0,
+      "losses": 2,
+      "meetings": 2,
+      "beats": [],
+      "losesTo": [
+        "What The Fluff",
+        "What The Fluff"
+      ],
+      "record": "0-2",
+      "smallSample": true
+    },
+    {
+      "name": "Little Dark Cloud",
+      "key": "LITTLE DARK CLOUD",
+      "points": -2.319,
+      "wins": 0,
+      "losses": 2,
+      "meetings": 2,
+      "beats": [],
+      "losesTo": [
+        "Desert Ice",
+        "Wild Weather"
+      ],
+      "record": "0-2",
+      "smallSample": true
+    },
+    {
+      "name": "Qilin",
+      "key": "QILIN",
+      "points": -6.125,
+      "wins": 0,
+      "losses": 5,
+      "meetings": 5,
+      "beats": [],
+      "losesTo": [
+        "What The Fluff",
+        "What The Fluff",
+        "Rock The Road",
+        "Rock The Road",
+        "Desert Ice"
+      ],
+      "record": "0-5",
+      "smallSample": false
+    }
+  ],
+  "strongest": "Desert Ice",
+  "places": 3,
+  "probTemp": 18.26
+}

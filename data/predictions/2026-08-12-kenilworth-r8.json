@@ -1,0 +1,1779 @@
+{
+  "id": "2026-08-12-kenilworth-r8",
+  "date": "2026-08-12",
+  "track": "Kenilworth",
+  "race": 8,
+  "time": "17:15",
+  "distance": 1600,
+  "going": "Good to Soft",
+  "surface": null,
+  "classLabel": null,
+  "source": "sportinglife",
+  "generated": "2026-11-28T09:20:50.018Z",
+  "settled": false,
+  "marketPriced": false,
+  "backfilled": true,
+  "ranked": [
+    {
+      "name": "Bonelli",
+      "key": "BONELLI",
+      "draw": 6,
+      "rating": 86,
+      "jockey": "A Domeyer",
+      "trainer": "Candice Bass",
+      "weight": 61.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 73.8,
+      "factors": {
+        "form": 0.714,
+        "rating": 0.926,
+        "distance": 0.838,
+        "going": 0.783,
+        "draw": 0.773,
+        "jockey": 0.894,
+        "trainer": 0.645,
+        "weight": 0.118,
+        "headToHead": 0.579,
+        "recencyMargin": 0.858
+      },
+      "contrib": {
+        "form": 12.86,
+        "rating": 14.81,
+        "distance": 8.38,
+        "going": 6.27,
+        "draw": 4.64,
+        "jockey": 2.68,
+        "trainer": 3.22,
+        "weight": 0.71,
+        "headToHead": 6.94,
+        "recencyMargin": 10.3
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "5-1",
+        "wins": 5,
+        "losses": 1,
+        "meetings": 6,
+        "smallSample": false,
+        "beats": [
+          "Diamond Rock",
+          "Cedar Point",
+          "Noble Hero",
+          "Noble Hero",
+          "Caesar's Ransom"
+        ],
+        "losesTo": [
+          "Captains Alliance"
+        ]
+      },
+      "recentForm": [
+        "5th of 9 last start."
+      ],
+      "combo": {
+        "starts": 76,
+        "wins": 23,
+        "places": 47,
+        "winPct": 30,
+        "record": "23-76"
+      },
+      "jockeyRec": {
+        "starts": 97,
+        "wins": 28,
+        "places": 55,
+        "winPct": 29,
+        "placePct": 57,
+        "record": "28-97"
+      },
+      "trainerRec": {
+        "starts": 232,
+        "wins": 37,
+        "places": 92,
+        "winPct": 16,
+        "record": "37-232"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 1,
+        "places": 1,
+        "newPartnership": false,
+        "record": "1-1"
+      },
+      "classMove": null,
+      "reasoning": [
+        "5th of 9 last start.",
+        "Why it can win: strong recent form; suited to this distance; handles the Good to Soft going.",
+        "Against it: top-weight (61.5kg).",
+        "Jockey A Domeyer in form (29% strike).",
+        "Has beaten Diamond Rock, Cedar Point, Noble Hero, Caesar's Ransom before (H2H 5-1)."
+      ],
+      "_strengths": [
+        "form",
+        "distance",
+        "going"
+      ],
+      "_concerns": [
+        "weight"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "suited to this distance",
+        "handles the Good to Soft going"
+      ],
+      "_conReasons": [
+        "top-weight (61.5kg)"
+      ],
+      "rank": 1,
+      "pWin": 0.2052,
+      "pPlace": 0.5456,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Captains Alliance",
+      "key": "CAPTAINS ALLIANCE",
+      "draw": 5,
+      "rating": 79,
+      "jockey": "S Veale",
+      "trainer": "Vaughan Marshall",
+      "weight": 58,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 69.9,
+      "factors": {
+        "form": 0.529,
+        "rating": 0.667,
+        "distance": 0.818,
+        "going": 0.754,
+        "draw": 0.818,
+        "jockey": 0.545,
+        "trainer": 0.499,
+        "weight": 0.529,
+        "headToHead": 1,
+        "recencyMargin": 0.703
+      },
+      "contrib": {
+        "form": 9.52,
+        "rating": 10.67,
+        "distance": 8.18,
+        "going": 6.03,
+        "draw": 4.91,
+        "jockey": 1.63,
+        "trainer": 2.49,
+        "weight": 3.18,
+        "headToHead": 12,
+        "recencyMargin": 8.44
+      },
+      "knownRuns": 7,
+      "career": null,
+      "h2h": {
+        "record": "13-0",
+        "wins": 13,
+        "losses": 0,
+        "meetings": 13,
+        "smallSample": false,
+        "beats": [
+          "Diamond Rock",
+          "Diamond Rock",
+          "Diamond Rock",
+          "Diamond Rock",
+          "Cedar Point",
+          "Rockanrollin",
+          "Red Dawn",
+          "Red Dawn",
+          "Groovejet",
+          "Bonelli",
+          "Noble Hero",
+          "Noble Hero",
+          "Caesar's Ransom"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "Beaten only half a length into 2nd last start — right there."
+      ],
+      "combo": {
+        "starts": 56,
+        "wins": 4,
+        "places": 21,
+        "winPct": 7,
+        "record": "4-56"
+      },
+      "jockeyRec": {
+        "starts": 133,
+        "wins": 15,
+        "places": 56,
+        "winPct": 11,
+        "placePct": 42,
+        "record": "15-133"
+      },
+      "trainerRec": {
+        "starts": 177,
+        "wins": 16,
+        "places": 58,
+        "winPct": 9,
+        "record": "16-177"
+      },
+      "partnership": {
+        "starts": 6,
+        "wins": 0,
+        "places": 3,
+        "newPartnership": false,
+        "record": "0-6"
+      },
+      "classMove": null,
+      "reasoning": [
+        "Beaten only half a length into 2nd last start — right there.",
+        "Why it can win: has beaten Diamond Rock, Cedar Point; placed at this trip before; handles the Good to Soft going.",
+        "Has beaten Diamond Rock, Cedar Point, Rockanrollin, Red Dawn, Groovejet, Bonelli, Noble Hero, Caesar's Ransom before (H2H 13-0)."
+      ],
+      "_strengths": [
+        "headToHead",
+        "distance",
+        "going"
+      ],
+      "_concerns": [],
+      "_strReasons": [
+        "has beaten Diamond Rock, Cedar Point",
+        "placed at this trip before",
+        "handles the Good to Soft going"
+      ],
+      "_conReasons": [],
+      "rank": 2,
+      "pWin": 0.1657,
+      "pPlace": 0.4687,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Cedar Point",
+      "key": "CEDAR POINT",
+      "draw": 13,
+      "rating": 79,
+      "jockey": "Craig Zackey",
+      "trainer": "Justin Snaith",
+      "weight": 56.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 66.6,
+      "factors": {
+        "form": 0.693,
+        "rating": 0.667,
+        "distance": 0.752,
+        "going": 0.704,
+        "draw": 0.455,
+        "jockey": 0.693,
+        "trainer": 0.634,
+        "weight": 0.706,
+        "headToHead": 0.455,
+        "recencyMargin": 0.833
+      },
+      "contrib": {
+        "form": 12.47,
+        "rating": 10.67,
+        "distance": 7.52,
+        "going": 5.63,
+        "draw": 2.73,
+        "jockey": 2.08,
+        "trainer": 3.17,
+        "weight": 4.24,
+        "headToHead": 5.46,
+        "recencyMargin": 10
+      },
+      "knownRuns": 5,
+      "career": null,
+      "h2h": {
+        "record": "4-3",
+        "wins": 4,
+        "losses": 3,
+        "meetings": 7,
+        "smallSample": false,
+        "beats": [
+          "Diamond Rock",
+          "Diamond Rock",
+          "District Master",
+          "Noble Hero"
+        ],
+        "losesTo": [
+          "Captains Alliance",
+          "Bonelli",
+          "Caesar's Ransom"
+        ]
+      },
+      "recentForm": [
+        "5th of 10 last start.",
+        "Consistent — placed in 3 of last 5."
+      ],
+      "combo": {
+        "starts": 37,
+        "wins": 11,
+        "places": 21,
+        "winPct": 30,
+        "record": "11-37"
+      },
+      "jockeyRec": {
+        "starts": 191,
+        "wins": 35,
+        "places": 88,
+        "winPct": 18,
+        "placePct": 46,
+        "record": "35-191"
+      },
+      "trainerRec": {
+        "starts": 312,
+        "wins": 48,
+        "places": 128,
+        "winPct": 15,
+        "record": "48-312"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": null,
+      "reasoning": [
+        "5th of 10 last start.",
+        "Consistent — placed in 3 of last 5.",
+        "Why it can win: strong recent form; hitting the line hard lately; 18%-strike jockey booked.",
+        "Against it: drawn wide (13).",
+        "Jockey Craig Zackey in form (18% strike).",
+        "Has beaten Diamond Rock, District Master, Noble Hero before (H2H 4-3)."
+      ],
+      "_strengths": [
+        "form",
+        "recencyMargin",
+        "jockey"
+      ],
+      "_concerns": [
+        "draw"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "hitting the line hard lately",
+        "18%-strike jockey booked"
+      ],
+      "_conReasons": [
+        "drawn wide (13)"
+      ],
+      "rank": 3,
+      "pWin": 0.1383,
+      "pPlace": 0.4073,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Caesar's Ransom",
+      "key": "CAESARS RANSOM",
+      "draw": 4,
+      "rating": 79,
+      "jockey": "K De Melo",
+      "trainer": "Piet / Steyn",
+      "weight": 58,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 60.6,
+      "factors": {
+        "form": 0.511,
+        "rating": 0.667,
+        "distance": 0.67,
+        "going": 0.651,
+        "draw": 0.864,
+        "jockey": 0.886,
+        "trainer": 0.492,
+        "weight": 0.529,
+        "headToHead": 0.431,
+        "recencyMargin": 0.644
+      },
+      "contrib": {
+        "form": 9.19,
+        "rating": 10.67,
+        "distance": 6.7,
+        "going": 5.21,
+        "draw": 5.18,
+        "jockey": 2.66,
+        "trainer": 2.46,
+        "weight": 3.18,
+        "headToHead": 5.18,
+        "recencyMargin": 7.72
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "3-2",
+        "wins": 3,
+        "losses": 2,
+        "meetings": 5,
+        "smallSample": false,
+        "beats": [
+          "Diamond Rock",
+          "Cedar Point",
+          "Noble Hero"
+        ],
+        "losesTo": [
+          "Captains Alliance",
+          "Bonelli"
+        ]
+      },
+      "recentForm": [
+        "6th of 9 last start.",
+        "Won by 7L recently — has a telling turn of foot."
+      ],
+      "combo": {
+        "starts": 5,
+        "wins": 2,
+        "places": 2,
+        "winPct": 40,
+        "record": "2-5"
+      },
+      "jockeyRec": {
+        "starts": 136,
+        "wins": 38,
+        "places": 72,
+        "winPct": 28,
+        "placePct": 53,
+        "record": "38-136"
+      },
+      "trainerRec": {
+        "starts": 69,
+        "wins": 6,
+        "places": 19,
+        "winPct": 9,
+        "record": "6-69"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "6th of 9 last start.",
+        "Won by 7L recently — has a telling turn of foot.",
+        "Why it can win: 28%-strike jockey booked; drawn 4 — a handy low draw.",
+        "Against it: stable out of form.",
+        "Jockey K De Melo in form (28% strike).",
+        "Has beaten Diamond Rock, Cedar Point, Noble Hero before (H2H 3-2)."
+      ],
+      "_strengths": [
+        "jockey",
+        "draw"
+      ],
+      "_concerns": [
+        "trainer"
+      ],
+      "_strReasons": [
+        "28%-strike jockey booked",
+        "drawn 4 — a handy low draw"
+      ],
+      "_conReasons": [
+        "stable out of form"
+      ],
+      "rank": 4,
+      "pWin": 0.0996,
+      "pPlace": 0.3092,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Rockanrollin",
+      "key": "ROCKANROLLIN",
+      "draw": 2,
+      "rating": 81,
+      "jockey": "G Wright",
+      "trainer": "Willem Nel",
+      "weight": 59,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 56.8,
+      "factors": {
+        "form": 0.363,
+        "rating": 0.741,
+        "distance": 0.629,
+        "going": 0.629,
+        "draw": 0.955,
+        "jockey": 0.444,
+        "trainer": 0.691,
+        "weight": 0.412,
+        "headToHead": 0.325,
+        "recencyMargin": 0.661
+      },
+      "contrib": {
+        "form": 6.53,
+        "rating": 11.85,
+        "distance": 6.29,
+        "going": 5.03,
+        "draw": 5.73,
+        "jockey": 1.33,
+        "trainer": 3.45,
+        "weight": 2.47,
+        "headToHead": 3.9,
+        "recencyMargin": 7.93
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "1-2",
+        "wins": 1,
+        "losses": 2,
+        "meetings": 3,
+        "smallSample": true,
+        "beats": [
+          "Diamond Rock"
+        ],
+        "losesTo": [
+          "Captains Alliance",
+          "District Master"
+        ]
+      },
+      "recentForm": [
+        "7th of 8 last start."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 80,
+        "wins": 5,
+        "places": 22,
+        "winPct": 6,
+        "placePct": 28,
+        "record": "5-80"
+      },
+      "trainerRec": {
+        "starts": 12,
+        "wins": 3,
+        "places": 6,
+        "winPct": 25,
+        "record": "3-12"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "7th of 8 last start.",
+        "Why it can win: stable in form (25%); drawn 2 — a handy low draw; well-rated (MR 81).",
+        "Against it: lightly-supported jockey booking; carries 59kg.",
+        "Has beaten Diamond Rock before (H2H 1-2 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "trainer",
+        "draw",
+        "rating"
+      ],
+      "_concerns": [
+        "jockey",
+        "weight"
+      ],
+      "_strReasons": [
+        "stable in form (25%)",
+        "drawn 2 — a handy low draw",
+        "well-rated (MR 81)"
+      ],
+      "_conReasons": [
+        "lightly-supported jockey booking",
+        "carries 59kg"
+      ],
+      "rank": 5,
+      "pWin": 0.0809,
+      "pPlace": 0.2572,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Red Dawn",
+      "key": "RED DAWN",
+      "draw": 9,
+      "rating": 75,
+      "jockey": "Oswald Noach",
+      "trainer": "Candice Bass",
+      "weight": 55,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 56.6,
+      "factors": {
+        "form": 0.465,
+        "rating": 0.519,
+        "distance": 0.757,
+        "going": 0.743,
+        "draw": 0.636,
+        "jockey": 0.358,
+        "trainer": 0.645,
+        "weight": 0.882,
+        "headToHead": 0.382,
+        "recencyMargin": 0.513
+      },
+      "contrib": {
+        "form": 8.38,
+        "rating": 8.3,
+        "distance": 7.57,
+        "going": 5.94,
+        "draw": 3.82,
+        "jockey": 1.07,
+        "trainer": 3.22,
+        "weight": 5.29,
+        "headToHead": 4.59,
+        "recencyMargin": 6.15
+      },
+      "knownRuns": 6,
+      "career": null,
+      "h2h": {
+        "record": "2-2",
+        "wins": 2,
+        "losses": 2,
+        "meetings": 4,
+        "smallSample": true,
+        "beats": [
+          "Diamond Rock",
+          "District Master"
+        ],
+        "losesTo": [
+          "Captains Alliance",
+          "Captains Alliance"
+        ]
+      },
+      "recentForm": [
+        "Beaten only 1L into 3rd last start — right there."
+      ],
+      "combo": {
+        "starts": 11,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-11"
+      },
+      "jockeyRec": {
+        "starts": 63,
+        "wins": 1,
+        "places": 5,
+        "winPct": 2,
+        "placePct": 8,
+        "record": "1-63"
+      },
+      "trainerRec": {
+        "starts": 232,
+        "wins": 37,
+        "places": 92,
+        "winPct": 16,
+        "record": "37-232"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "Beaten only 1L into 3rd last start — right there.",
+        "Why it can win: placed at this trip before; handles the Good to Soft going; stable in form (16%).",
+        "Against it: lightly-supported jockey booking; well beaten lately.",
+        "Has beaten Diamond Rock, District Master before (H2H 2-2 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "distance",
+        "going",
+        "trainer"
+      ],
+      "_concerns": [
+        "jockey",
+        "recencyMargin"
+      ],
+      "_strReasons": [
+        "placed at this trip before",
+        "handles the Good to Soft going",
+        "stable in form (16%)"
+      ],
+      "_conReasons": [
+        "lightly-supported jockey booking",
+        "well beaten lately"
+      ],
+      "rank": 6,
+      "pWin": 0.08,
+      "pPlace": 0.2547,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "District Master",
+      "key": "DISTRICT MASTER",
+      "draw": 8,
+      "rating": 73,
+      "jockey": "Kabelo Matsunyane",
+      "trainer": "Des McLachlan",
+      "weight": 54.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 54.8,
+      "factors": {
+        "form": 0.617,
+        "rating": 0.444,
+        "distance": 0.489,
+        "going": 0.536,
+        "draw": 0.682,
+        "jockey": 0.622,
+        "trainer": 0.493,
+        "weight": 0.941,
+        "headToHead": 0.313,
+        "recencyMargin": 0.62
+      },
+      "contrib": {
+        "form": 11.1,
+        "rating": 7.11,
+        "distance": 4.89,
+        "going": 4.29,
+        "draw": 4.09,
+        "jockey": 1.87,
+        "trainer": 2.46,
+        "weight": 5.65,
+        "headToHead": 3.75,
+        "recencyMargin": 7.44
+      },
+      "knownRuns": 5,
+      "career": null,
+      "h2h": {
+        "record": "1-2",
+        "wins": 1,
+        "losses": 2,
+        "meetings": 3,
+        "smallSample": true,
+        "beats": [
+          "Rockanrollin"
+        ],
+        "losesTo": [
+          "Cedar Point",
+          "Red Dawn"
+        ]
+      },
+      "recentForm": [
+        "7th of 8 last start.",
+        "Won by 3.50L recently — has a telling turn of foot."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 44,
+        "wins": 7,
+        "places": 14,
+        "winPct": 16,
+        "placePct": 32,
+        "record": "7-44"
+      },
+      "trainerRec": {
+        "starts": 126,
+        "wins": 11,
+        "places": 37,
+        "winPct": 9,
+        "record": "11-126"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "7th of 8 last start.",
+        "Won by 3.50L recently — has a telling turn of foot.",
+        "Why it can win: well-in at the weights (54.5kg); strong recent form; 16%-strike jockey booked.",
+        "Against it: lower-rated (MR 73); stable out of form.",
+        "Has beaten Rockanrollin before (H2H 1-2 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "weight",
+        "form",
+        "jockey"
+      ],
+      "_concerns": [
+        "rating",
+        "trainer"
+      ],
+      "_strReasons": [
+        "well-in at the weights (54.5kg)",
+        "strong recent form",
+        "16%-strike jockey booked"
+      ],
+      "_conReasons": [
+        "lower-rated (MR 73)",
+        "stable out of form"
+      ],
+      "rank": 7,
+      "pWin": 0.0725,
+      "pPlace": 0.2329,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Diamond Rock",
+      "key": "DIAMOND ROCK",
+      "draw": 1,
+      "rating": 74,
+      "jockey": "Joshwin Solomons",
+      "trainer": "Des McLachlan",
+      "weight": 54,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 48.9,
+      "factors": {
+        "form": 0.292,
+        "rating": 0.481,
+        "distance": 0.647,
+        "going": 0.538,
+        "draw": 1,
+        "jockey": 0.462,
+        "trainer": 0.493,
+        "weight": 1,
+        "headToHead": 0.031,
+        "recencyMargin": 0.585
+      },
+      "contrib": {
+        "form": 5.25,
+        "rating": 7.7,
+        "distance": 6.47,
+        "going": 4.3,
+        "draw": 6,
+        "jockey": 1.38,
+        "trainer": 2.46,
+        "weight": 6,
+        "headToHead": 0.37,
+        "recencyMargin": 7.02
+      },
+      "knownRuns": 6,
+      "career": null,
+      "h2h": {
+        "record": "3-10",
+        "wins": 3,
+        "losses": 10,
+        "meetings": 13,
+        "smallSample": false,
+        "beats": [
+          "Groovejet",
+          "Noble Hero",
+          "Noble Hero"
+        ],
+        "losesTo": [
+          "Captains Alliance",
+          "Captains Alliance",
+          "Captains Alliance",
+          "Captains Alliance",
+          "Cedar Point",
+          "Cedar Point",
+          "Rockanrollin",
+          "Red Dawn",
+          "Bonelli",
+          "Caesar's Ransom"
+        ]
+      },
+      "recentForm": [
+        "Beaten only 1.50L into 3rd last start — right there."
+      ],
+      "combo": {
+        "starts": 2,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-2"
+      },
+      "jockeyRec": {
+        "starts": 16,
+        "wins": 1,
+        "places": 4,
+        "winPct": 6,
+        "placePct": 25,
+        "record": "1-16"
+      },
+      "trainerRec": {
+        "starts": 126,
+        "wins": 11,
+        "places": 37,
+        "winPct": 9,
+        "record": "11-126"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": null,
+      "reasoning": [
+        "Beaten only 1.50L into 3rd last start — right there.",
+        "Why it can win: drawn 1 — a handy low draw; well-in at the weights (54kg).",
+        "Against it: stable out of form; beaten by Captains Alliance, Cedar Point before.",
+        "Has beaten Groovejet, Noble Hero before (H2H 3-10)."
+      ],
+      "_strengths": [
+        "draw",
+        "weight"
+      ],
+      "_concerns": [
+        "trainer",
+        "headToHead"
+      ],
+      "_strReasons": [
+        "drawn 1 — a handy low draw",
+        "well-in at the weights (54kg)"
+      ],
+      "_conReasons": [
+        "stable out of form",
+        "beaten by Captains Alliance, Cedar Point before"
+      ],
+      "rank": 8,
+      "pWin": 0.0525,
+      "pPlace": 0.1726,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Ignite The Fire",
+      "key": "IGNITE THE FIRE",
+      "draw": 3,
+      "rating": 88,
+      "jockey": "A Mgudlwa",
+      "trainer": "Patrick Kruyer",
+      "weight": 62.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 48.7,
+      "factors": {
+        "form": 0.216,
+        "rating": 1,
+        "distance": 0.4,
+        "going": 0.501,
+        "draw": 0.909,
+        "jockey": 0.569,
+        "trainer": 0.56,
+        "weight": 0,
+        "headToHead": 0.37,
+        "recencyMargin": 0.374
+      },
+      "contrib": {
+        "form": 3.88,
+        "rating": 16,
+        "distance": 4,
+        "going": 4.01,
+        "draw": 5.45,
+        "jockey": 1.71,
+        "trainer": 2.8,
+        "weight": 0,
+        "headToHead": 4.45,
+        "recencyMargin": 4.49
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "8th of 9 last start."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 22,
+        "wins": 3,
+        "places": 8,
+        "winPct": 14,
+        "placePct": 36,
+        "record": "3-22"
+      },
+      "trainerRec": {
+        "starts": 40,
+        "wins": 5,
+        "places": 15,
+        "winPct": 13,
+        "record": "5-40"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "8th of 9 last start.",
+        "Why it can win: top-rated in the field (MR 88); drawn 3 — a handy low draw.",
+        "Against it: unproven at this trip; top-weight (62.5kg)."
+      ],
+      "_strengths": [
+        "rating",
+        "draw"
+      ],
+      "_concerns": [
+        "distance",
+        "weight"
+      ],
+      "_strReasons": [
+        "top-rated in the field (MR 88)",
+        "drawn 3 — a handy low draw"
+      ],
+      "_conReasons": [
+        "unproven at this trip",
+        "top-weight (62.5kg)"
+      ],
+      "rank": 9,
+      "pWin": 0.0519,
+      "pPlace": 0.1709,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Noble Hero",
+      "key": "NOBLE HERO",
+      "draw": 7,
+      "rating": 78,
+      "jockey": "Callan Murray",
+      "trainer": "Des McLachlan",
+      "weight": 57,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 40.2,
+      "factors": {
+        "form": 0.137,
+        "rating": 0.63,
+        "distance": 0.485,
+        "going": 0.37,
+        "draw": 0.727,
+        "jockey": 0.508,
+        "trainer": 0.493,
+        "weight": 0.647,
+        "headToHead": 0,
+        "recencyMargin": 0.499
+      },
+      "contrib": {
+        "form": 2.47,
+        "rating": 10.07,
+        "distance": 4.85,
+        "going": 2.96,
+        "draw": 4.36,
+        "jockey": 1.52,
+        "trainer": 2.46,
+        "weight": 3.88,
+        "headToHead": 0,
+        "recencyMargin": 5.99
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "1-8",
+        "wins": 1,
+        "losses": 8,
+        "meetings": 9,
+        "smallSample": false,
+        "beats": [
+          "Groovejet"
+        ],
+        "losesTo": [
+          "Diamond Rock",
+          "Diamond Rock",
+          "Captains Alliance",
+          "Captains Alliance",
+          "Cedar Point",
+          "Bonelli",
+          "Bonelli",
+          "Caesar's Ransom"
+        ]
+      },
+      "recentForm": [
+        "6th of 11 last start."
+      ],
+      "combo": {
+        "starts": 10,
+        "wins": 0,
+        "places": 4,
+        "winPct": 0,
+        "record": "0-10"
+      },
+      "jockeyRec": {
+        "starts": 116,
+        "wins": 11,
+        "places": 33,
+        "winPct": 9,
+        "placePct": 28,
+        "record": "11-116"
+      },
+      "trainerRec": {
+        "starts": 126,
+        "wins": 11,
+        "places": 37,
+        "winPct": 9,
+        "record": "11-126"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": null,
+      "reasoning": [
+        "6th of 11 last start.",
+        "Against it: patchy recent form; questions on the going.",
+        "Has beaten Groovejet before (H2H 1-8)."
+      ],
+      "_strengths": [],
+      "_concerns": [
+        "form",
+        "going"
+      ],
+      "_strReasons": [],
+      "_conReasons": [
+        "patchy recent form",
+        "questions on the going"
+      ],
+      "rank": 10,
+      "pWin": 0.0326,
+      "pPlace": 0.1096,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Groovejet",
+      "key": "GROOVEJET",
+      "draw": 10,
+      "rating": 61,
+      "jockey": "J V'd Merwe",
+      "trainer": "Justin Snaith",
+      "weight": 59,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 32.1,
+      "factors": {
+        "form": 0.167,
+        "rating": 0,
+        "distance": 0.48,
+        "going": 0.443,
+        "draw": 0.591,
+        "jockey": 0.545,
+        "trainer": 0.634,
+        "weight": 0.412,
+        "headToHead": 0.189,
+        "recencyMargin": 0.53
+      },
+      "contrib": {
+        "form": 3.01,
+        "rating": 0,
+        "distance": 4.8,
+        "going": 3.54,
+        "draw": 3.55,
+        "jockey": 1.63,
+        "trainer": 3.17,
+        "weight": 2.47,
+        "headToHead": 2.27,
+        "recencyMargin": 6.37
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "0-3",
+        "wins": 0,
+        "losses": 3,
+        "meetings": 3,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "Diamond Rock",
+          "Captains Alliance",
+          "Noble Hero"
+        ]
+      },
+      "recentForm": [
+        "9th of 11 last start."
+      ],
+      "combo": {
+        "starts": 64,
+        "wins": 9,
+        "places": 25,
+        "winPct": 14,
+        "record": "9-64"
+      },
+      "jockeyRec": {
+        "starts": 178,
+        "wins": 20,
+        "places": 69,
+        "winPct": 11,
+        "placePct": 39,
+        "record": "20-178"
+      },
+      "trainerRec": {
+        "starts": 312,
+        "wins": 48,
+        "places": 128,
+        "winPct": 15,
+        "record": "48-312"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "9th of 11 last start.",
+        "Against it: lower-rated (MR 61); patchy recent form.",
+        "Beaten by Diamond Rock, Captains Alliance, Noble Hero in the past (H2H 0-3 ⚠ small sample)."
+      ],
+      "_strengths": [],
+      "_concerns": [
+        "rating",
+        "form"
+      ],
+      "_strReasons": [],
+      "_conReasons": [
+        "lower-rated (MR 61)",
+        "patchy recent form"
+      ],
+      "rank": 11,
+      "pWin": 0.0209,
+      "pPlace": 0.0712,
+      "pMarket": null,
+      "edge": null
+    }
+  ],
+  "comparison": [
+    {
+      "no": null,
+      "name": "Bonelli",
+      "rank": 1,
+      "score": 73.8,
+      "rating": 86,
+      "draw": 6,
+      "weight": 61.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "A Domeyer",
+      "trainer": "Candice Bass",
+      "lastFive": "51",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.714,
+        "rating": 0.926,
+        "distance": 0.838,
+        "going": 0.783,
+        "draw": 0.773,
+        "jockey": 0.894,
+        "trainer": 0.645,
+        "weight": 0.118,
+        "headToHead": 0.579,
+        "recencyMargin": 0.858
+      }
+    },
+    {
+      "no": null,
+      "name": "Captains Alliance",
+      "rank": 2,
+      "score": 69.9,
+      "rating": 79,
+      "draw": 5,
+      "weight": 58,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "S Veale",
+      "trainer": "Vaughan Marshall",
+      "lastFive": "66432",
+      "runsKnown": 7,
+      "factors": {
+        "form": 0.529,
+        "rating": 0.667,
+        "distance": 0.818,
+        "going": 0.754,
+        "draw": 0.818,
+        "jockey": 0.545,
+        "trainer": 0.499,
+        "weight": 0.529,
+        "headToHead": 1,
+        "recencyMargin": 0.703
+      }
+    },
+    {
+      "no": null,
+      "name": "Cedar Point",
+      "rank": 3,
+      "score": 66.6,
+      "rating": 79,
+      "draw": 13,
+      "weight": 56.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Craig Zackey",
+      "trainer": "Justin Snaith",
+      "lastFive": "31725",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.693,
+        "rating": 0.667,
+        "distance": 0.752,
+        "going": 0.704,
+        "draw": 0.455,
+        "jockey": 0.693,
+        "trainer": 0.634,
+        "weight": 0.706,
+        "headToHead": 0.455,
+        "recencyMargin": 0.833
+      }
+    },
+    {
+      "no": null,
+      "name": "Caesar's Ransom",
+      "rank": 4,
+      "score": 60.6,
+      "rating": 79,
+      "draw": 4,
+      "weight": 58,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "K De Melo",
+      "trainer": "Piet / Steyn",
+      "lastFive": "6110",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.511,
+        "rating": 0.667,
+        "distance": 0.67,
+        "going": 0.651,
+        "draw": 0.864,
+        "jockey": 0.886,
+        "trainer": 0.492,
+        "weight": 0.529,
+        "headToHead": 0.431,
+        "recencyMargin": 0.644
+      }
+    },
+    {
+      "no": null,
+      "name": "Rockanrollin",
+      "rank": 5,
+      "score": 56.8,
+      "rating": 81,
+      "draw": 2,
+      "weight": 59,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "G Wright",
+      "trainer": "Willem Nel",
+      "lastFive": "837",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.363,
+        "rating": 0.741,
+        "distance": 0.629,
+        "going": 0.629,
+        "draw": 0.955,
+        "jockey": 0.444,
+        "trainer": 0.691,
+        "weight": 0.412,
+        "headToHead": 0.325,
+        "recencyMargin": 0.661
+      }
+    },
+    {
+      "no": null,
+      "name": "Red Dawn",
+      "rank": 6,
+      "score": 56.6,
+      "rating": 75,
+      "draw": 9,
+      "weight": 55,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Oswald Noach",
+      "trainer": "Candice Bass",
+      "lastFive": "77473",
+      "runsKnown": 6,
+      "factors": {
+        "form": 0.465,
+        "rating": 0.519,
+        "distance": 0.757,
+        "going": 0.743,
+        "draw": 0.636,
+        "jockey": 0.358,
+        "trainer": 0.645,
+        "weight": 0.882,
+        "headToHead": 0.382,
+        "recencyMargin": 0.513
+      }
+    },
+    {
+      "no": null,
+      "name": "District Master",
+      "rank": 7,
+      "score": 54.8,
+      "rating": 73,
+      "draw": 8,
+      "weight": 54.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Kabelo Matsunyane",
+      "trainer": "Des McLachlan",
+      "lastFive": "31667",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.617,
+        "rating": 0.444,
+        "distance": 0.489,
+        "going": 0.536,
+        "draw": 0.682,
+        "jockey": 0.622,
+        "trainer": 0.493,
+        "weight": 0.941,
+        "headToHead": 0.313,
+        "recencyMargin": 0.62
+      }
+    },
+    {
+      "no": null,
+      "name": "Diamond Rock",
+      "rank": 8,
+      "score": 48.9,
+      "rating": 74,
+      "draw": 1,
+      "weight": 54,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Joshwin Solomons",
+      "trainer": "Des McLachlan",
+      "lastFive": "912843",
+      "runsKnown": 6,
+      "factors": {
+        "form": 0.292,
+        "rating": 0.481,
+        "distance": 0.647,
+        "going": 0.538,
+        "draw": 1,
+        "jockey": 0.462,
+        "trainer": 0.493,
+        "weight": 1,
+        "headToHead": 0.031,
+        "recencyMargin": 0.585
+      }
+    },
+    {
+      "no": null,
+      "name": "Ignite The Fire",
+      "rank": 9,
+      "score": 48.7,
+      "rating": 88,
+      "draw": 3,
+      "weight": 62.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "A Mgudlwa",
+      "trainer": "Patrick Kruyer",
+      "lastFive": "848",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.216,
+        "rating": 1,
+        "distance": 0.4,
+        "going": 0.501,
+        "draw": 0.909,
+        "jockey": 0.569,
+        "trainer": 0.56,
+        "weight": 0,
+        "headToHead": 0.37,
+        "recencyMargin": 0.374
+      }
+    },
+    {
+      "no": null,
+      "name": "Noble Hero",
+      "rank": 10,
+      "score": 40.2,
+      "rating": 78,
+      "draw": 7,
+      "weight": 57,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Callan Murray",
+      "trainer": "Des McLachlan",
+      "lastFive": "9867",
+      "runsKnown": 4,
+      "factors": {
+        "form": 0.137,
+        "rating": 0.63,
+        "distance": 0.485,
+        "going": 0.37,
+        "draw": 0.727,
+        "jockey": 0.508,
+        "trainer": 0.493,
+        "weight": 0.647,
+        "headToHead": 0,
+        "recencyMargin": 0.499
+      }
+    },
+    {
+      "no": null,
+      "name": "Groovejet",
+      "rank": 11,
+      "score": 32.1,
+      "rating": 61,
+      "draw": 10,
+      "weight": 59,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "J V'd Merwe",
+      "trainer": "Justin Snaith",
+      "lastFive": "79",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.167,
+        "rating": 0,
+        "distance": 0.48,
+        "going": 0.443,
+        "draw": 0.591,
+        "jockey": 0.545,
+        "trainer": 0.634,
+        "weight": 0.412,
+        "headToHead": 0.189,
+        "recencyMargin": 0.53
+      }
+    }
+  ],
+  "headToHead": [
+    {
+      "name": "Captains Alliance",
+      "key": "CAPTAINS ALLIANCE",
+      "points": 13.707,
+      "wins": 13,
+      "losses": 0,
+      "meetings": 13,
+      "beats": [
+        "Diamond Rock",
+        "Diamond Rock",
+        "Diamond Rock",
+        "Diamond Rock",
+        "Cedar Point",
+        "Rockanrollin",
+        "Red Dawn",
+        "Red Dawn",
+        "Groovejet",
+        "Bonelli",
+        "Noble Hero",
+        "Noble Hero",
+        "Caesar's Ransom"
+      ],
+      "losesTo": [],
+      "record": "13-0",
+      "smallSample": false
+    },
+    {
+      "name": "Bonelli",
+      "key": "BONELLI",
+      "points": 4.535,
+      "wins": 5,
+      "losses": 1,
+      "meetings": 6,
+      "beats": [
+        "Diamond Rock",
+        "Cedar Point",
+        "Noble Hero",
+        "Noble Hero",
+        "Caesar's Ransom"
+      ],
+      "losesTo": [
+        "Captains Alliance"
+      ],
+      "record": "5-1",
+      "smallSample": false
+    },
+    {
+      "name": "Cedar Point",
+      "key": "CEDAR POINT",
+      "points": 1.838,
+      "wins": 4,
+      "losses": 3,
+      "meetings": 7,
+      "beats": [
+        "Diamond Rock",
+        "Diamond Rock",
+        "District Master",
+        "Noble Hero"
+      ],
+      "losesTo": [
+        "Captains Alliance",
+        "Bonelli",
+        "Caesar's Ransom"
+      ],
+      "record": "4-3",
+      "smallSample": false
+    },
+    {
+      "name": "Caesar's Ransom",
+      "key": "CAESARS RANSOM",
+      "points": 1.328,
+      "wins": 3,
+      "losses": 2,
+      "meetings": 5,
+      "beats": [
+        "Diamond Rock",
+        "Cedar Point",
+        "Noble Hero"
+      ],
+      "losesTo": [
+        "Captains Alliance",
+        "Bonelli"
+      ],
+      "record": "3-2",
+      "smallSample": false
+    },
+    {
+      "name": "Red Dawn",
+      "key": "RED DAWN",
+      "points": 0.255,
+      "wins": 2,
+      "losses": 2,
+      "meetings": 4,
+      "beats": [
+        "Diamond Rock",
+        "District Master"
+      ],
+      "losesTo": [
+        "Captains Alliance",
+        "Captains Alliance"
+      ],
+      "record": "2-2",
+      "smallSample": true
+    },
+    {
+      "name": "Ignite The Fire",
+      "key": "IGNITE THE FIRE",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Rockanrollin",
+      "key": "ROCKANROLLIN",
+      "points": -0.996,
+      "wins": 1,
+      "losses": 2,
+      "meetings": 3,
+      "beats": [
+        "Diamond Rock"
+      ],
+      "losesTo": [
+        "Captains Alliance",
+        "District Master"
+      ],
+      "record": "1-2",
+      "smallSample": true
+    },
+    {
+      "name": "District Master",
+      "key": "DISTRICT MASTER",
+      "points": -1.253,
+      "wins": 1,
+      "losses": 2,
+      "meetings": 3,
+      "beats": [
+        "Rockanrollin"
+      ],
+      "losesTo": [
+        "Cedar Point",
+        "Red Dawn"
+      ],
+      "record": "1-2",
+      "smallSample": true
+    },
+    {
+      "name": "Groovejet",
+      "key": "GROOVEJET",
+      "points": -3.948,
+      "wins": 0,
+      "losses": 3,
+      "meetings": 3,
+      "beats": [],
+      "losesTo": [
+        "Diamond Rock",
+        "Captains Alliance",
+        "Noble Hero"
+      ],
+      "record": "0-3",
+      "smallSample": true
+    },
+    {
+      "name": "Diamond Rock",
+      "key": "DIAMOND ROCK",
+      "points": -7.401,
+      "wins": 3,
+      "losses": 10,
+      "meetings": 13,
+      "beats": [
+        "Groovejet",
+        "Noble Hero",
+        "Noble Hero"
+      ],
+      "losesTo": [
+        "Captains Alliance",
+        "Captains Alliance",
+        "Captains Alliance",
+        "Captains Alliance",
+        "Cedar Point",
+        "Cedar Point",
+        "Rockanrollin",
+        "Red Dawn",
+        "Bonelli",
+        "Caesar's Ransom"
+      ],
+      "record": "3-10",
+      "smallSample": false
+    },
+    {
+      "name": "Noble Hero",
+      "key": "NOBLE HERO",
+      "points": -8.066,
+      "wins": 1,
+      "losses": 8,
+      "meetings": 9,
+      "beats": [
+        "Groovejet"
+      ],
+      "losesTo": [
+        "Diamond Rock",
+        "Diamond Rock",
+        "Captains Alliance",
+        "Captains Alliance",
+        "Cedar Point",
+        "Bonelli",
+        "Bonelli",
+        "Caesar's Ransom"
+      ],
+      "record": "1-8",
+      "smallSample": false
+    }
+  ],
+  "strongest": "Captains Alliance",
+  "places": 3,
+  "probTemp": 18.26
+}

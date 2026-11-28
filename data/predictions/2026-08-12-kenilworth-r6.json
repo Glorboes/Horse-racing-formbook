@@ -1,0 +1,1092 @@
+{
+  "id": "2026-08-12-kenilworth-r6",
+  "date": "2026-08-12",
+  "track": "Kenilworth",
+  "race": 6,
+  "time": "16:05",
+  "distance": 1200,
+  "going": "Good to Soft",
+  "surface": null,
+  "classLabel": "Stakes",
+  "source": "sportinglife",
+  "generated": "2026-11-28T09:20:49.905Z",
+  "settled": false,
+  "marketPriced": false,
+  "backfilled": true,
+  "ranked": [
+    {
+      "name": "Objet D' Art",
+      "key": "OBJET D ART",
+      "draw": 9,
+      "rating": 94,
+      "jockey": "K De Melo",
+      "trainer": "Adam Marcus",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 68.8,
+      "factors": {
+        "form": 0.637,
+        "rating": 0.625,
+        "distance": 0.783,
+        "going": 0.783,
+        "draw": 0.429,
+        "jockey": 0.678,
+        "trainer": 0.571,
+        "weight": 0,
+        "headToHead": 1,
+        "recencyMargin": 0.917
+      },
+      "contrib": {
+        "form": 11.46,
+        "rating": 10,
+        "distance": 7.83,
+        "going": 6.27,
+        "draw": 2.57,
+        "jockey": 2.03,
+        "trainer": 2.86,
+        "weight": 0,
+        "headToHead": 12,
+        "recencyMargin": 11.01
+      },
+      "knownRuns": 5,
+      "career": null,
+      "h2h": {
+        "record": "4-0",
+        "wins": 4,
+        "losses": 0,
+        "meetings": 4,
+        "smallSample": true,
+        "beats": [
+          "Churchillian",
+          "Churchillian",
+          "Shesgotclass",
+          "Shesgotclass"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "Won last start by a nose over 1250m at HOLLYWOODBETS DURBANVILLE.",
+        "In form — 2 wins from last 5.",
+        "Course-and-distance winner — has won here over 1200m."
+      ],
+      "combo": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-1"
+      },
+      "jockeyRec": {
+        "starts": 136,
+        "wins": 38,
+        "places": 72,
+        "winPct": 28,
+        "placePct": 53,
+        "record": "38-136"
+      },
+      "trainerRec": {
+        "starts": 80,
+        "wins": 16,
+        "places": 38,
+        "winPct": 20,
+        "record": "16-80"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "Won last start by a nose over 1250m at HOLLYWOODBETS DURBANVILLE.",
+        "In form — 2 wins from last 5.",
+        "Course-and-distance winner — has won here over 1200m.",
+        "Why it can win: has beaten Churchillian, Shesgotclass; hitting the line hard lately; has won at 1200m.",
+        "Against it: drawn wide (9); top-weight (60kg).",
+        "Jockey K De Melo in form (28% strike).",
+        "Has beaten Churchillian, Shesgotclass before (H2H 4-0 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "headToHead",
+        "recencyMargin",
+        "distance"
+      ],
+      "_concerns": [
+        "draw",
+        "weight"
+      ],
+      "_strReasons": [
+        "has beaten Churchillian, Shesgotclass",
+        "hitting the line hard lately",
+        "has won at 1200m"
+      ],
+      "_conReasons": [
+        "drawn wide (9)",
+        "top-weight (60kg)"
+      ],
+      "rank": 1,
+      "pWin": 0.2699,
+      "pPlace": 0.4981,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Churchillian",
+      "key": "CHURCHILLIAN",
+      "draw": 7,
+      "rating": 95,
+      "jockey": "A Domeyer",
+      "trainer": "Candice Bass",
+      "weight": 58.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 62.5,
+      "factors": {
+        "form": 0.605,
+        "rating": 0.75,
+        "distance": 0.919,
+        "going": 0.919,
+        "draw": 0.571,
+        "jockey": 0.685,
+        "trainer": 0.522,
+        "weight": 0.273,
+        "headToHead": 0.155,
+        "recencyMargin": 0.749
+      },
+      "contrib": {
+        "form": 10.89,
+        "rating": 12,
+        "distance": 9.19,
+        "going": 7.35,
+        "draw": 3.43,
+        "jockey": 2.06,
+        "trainer": 2.61,
+        "weight": 1.64,
+        "headToHead": 1.86,
+        "recencyMargin": 8.98
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "2-3",
+        "wins": 2,
+        "losses": 3,
+        "meetings": 5,
+        "smallSample": false,
+        "beats": [
+          "Black Cheetah",
+          "Shesgotclass"
+        ],
+        "losesTo": [
+          "Shesgotclass",
+          "Objet D' Art",
+          "Objet D' Art"
+        ]
+      },
+      "recentForm": [
+        "Beaten only a nose into 2nd last start — right there."
+      ],
+      "combo": {
+        "starts": 76,
+        "wins": 23,
+        "places": 47,
+        "winPct": 30,
+        "record": "23-76"
+      },
+      "jockeyRec": {
+        "starts": 97,
+        "wins": 28,
+        "places": 55,
+        "winPct": 29,
+        "placePct": 57,
+        "record": "28-97"
+      },
+      "trainerRec": {
+        "starts": 232,
+        "wins": 37,
+        "places": 92,
+        "winPct": 16,
+        "record": "37-232"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": null,
+      "reasoning": [
+        "Beaten only a nose into 2nd last start — right there.",
+        "Why it can win: placed at this trip before; handles the Good to Soft going; 29%-strike jockey booked.",
+        "Against it: beaten by Shesgotclass, Objet D' Art before.",
+        "Jockey A Domeyer in form (29% strike).",
+        "Has beaten Black Cheetah, Shesgotclass before (H2H 2-3)."
+      ],
+      "_strengths": [
+        "distance",
+        "going",
+        "jockey"
+      ],
+      "_concerns": [
+        "headToHead"
+      ],
+      "_strReasons": [
+        "placed at this trip before",
+        "handles the Good to Soft going",
+        "29%-strike jockey booked"
+      ],
+      "_conReasons": [
+        "beaten by Shesgotclass, Objet D' Art before"
+      ],
+      "rank": 2,
+      "pWin": 0.1912,
+      "pPlace": 0.3783,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Pomp It Up",
+      "key": "POMP IT UP",
+      "draw": 4,
+      "rating": 97,
+      "jockey": "Callan Murray",
+      "trainer": "Justin Snaith",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 58.1,
+      "factors": {
+        "form": 0.39,
+        "rating": 1,
+        "distance": 0.675,
+        "going": 0.648,
+        "draw": 0.786,
+        "jockey": 0.438,
+        "trainer": 0.515,
+        "weight": 0,
+        "headToHead": 0.297,
+        "recencyMargin": 0.722
+      },
+      "contrib": {
+        "form": 7.02,
+        "rating": 16,
+        "distance": 6.75,
+        "going": 5.18,
+        "draw": 4.71,
+        "jockey": 1.31,
+        "trainer": 2.57,
+        "weight": 0,
+        "headToHead": 3.57,
+        "recencyMargin": 8.66
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "4th of 8 last start."
+      ],
+      "combo": {
+        "starts": 5,
+        "wins": 1,
+        "places": 2,
+        "winPct": 20,
+        "record": "1-5"
+      },
+      "jockeyRec": {
+        "starts": 116,
+        "wins": 11,
+        "places": 33,
+        "winPct": 9,
+        "placePct": 28,
+        "record": "11-116"
+      },
+      "trainerRec": {
+        "starts": 312,
+        "wins": 48,
+        "places": 128,
+        "winPct": 15,
+        "record": "48-312"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "4th of 8 last start.",
+        "Why it can win: top-rated in the field (MR 97).",
+        "Against it: lightly-supported jockey booking; top-weight (60kg)."
+      ],
+      "_strengths": [
+        "rating"
+      ],
+      "_concerns": [
+        "jockey",
+        "weight"
+      ],
+      "_strReasons": [
+        "top-rated in the field (MR 97)"
+      ],
+      "_conReasons": [
+        "lightly-supported jockey booking",
+        "top-weight (60kg)"
+      ],
+      "rank": 3,
+      "pWin": 0.1502,
+      "pPlace": 0.3062,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Berry's Boogie",
+      "key": "BERRYS BOOGIE",
+      "draw": 5,
+      "rating": 91,
+      "jockey": "S Veale",
+      "trainer": "Willem Nel",
+      "weight": 56,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 54.1,
+      "factors": {
+        "form": 0.673,
+        "rating": 0.25,
+        "distance": 0.629,
+        "going": 0.629,
+        "draw": 0.714,
+        "jockey": 0.461,
+        "trainer": 0.582,
+        "weight": 0.727,
+        "headToHead": 0.297,
+        "recencyMargin": 0.669
+      },
+      "contrib": {
+        "form": 12.12,
+        "rating": 4,
+        "distance": 6.29,
+        "going": 5.03,
+        "draw": 4.29,
+        "jockey": 1.38,
+        "trainer": 2.91,
+        "weight": 4.36,
+        "headToHead": 3.57,
+        "recencyMargin": 8.03
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "5th of 8 last start."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 133,
+        "wins": 15,
+        "places": 56,
+        "winPct": 11,
+        "placePct": 42,
+        "record": "15-133"
+      },
+      "trainerRec": {
+        "starts": 12,
+        "wins": 3,
+        "places": 6,
+        "winPct": 25,
+        "record": "3-12"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "5th of 8 last start.",
+        "Why it can win: stable in form (25%); strong recent form; carries 56kg.",
+        "Against it: lower-rated (MR 91); lightly-supported jockey booking."
+      ],
+      "_strengths": [
+        "trainer",
+        "form",
+        "weight"
+      ],
+      "_concerns": [
+        "rating",
+        "jockey"
+      ],
+      "_strReasons": [
+        "stable in form (25%)",
+        "strong recent form",
+        "carries 56kg"
+      ],
+      "_conReasons": [
+        "lower-rated (MR 91)",
+        "lightly-supported jockey booking"
+      ],
+      "rank": 4,
+      "pWin": 0.1207,
+      "pPlace": 0.2508,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Tanneron",
+      "key": "TANNERON",
+      "draw": 3,
+      "rating": 96,
+      "jockey": "A Mgudlwa",
+      "trainer": "Candice Bass",
+      "weight": 57.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 51.5,
+      "factors": {
+        "form": 0.424,
+        "rating": 0.875,
+        "distance": 0.415,
+        "going": 0.5,
+        "draw": 0.857,
+        "jockey": 0.494,
+        "trainer": 0.522,
+        "weight": 0.455,
+        "headToHead": 0.164,
+        "recencyMargin": 0.48
+      },
+      "contrib": {
+        "form": 7.63,
+        "rating": 14,
+        "distance": 4.15,
+        "going": 4,
+        "draw": 5.14,
+        "jockey": 1.48,
+        "trainer": 2.61,
+        "weight": 2.73,
+        "headToHead": 1.96,
+        "recencyMargin": 5.76
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "0-1",
+        "wins": 0,
+        "losses": 1,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "Shesgotclass"
+        ]
+      },
+      "recentForm": [
+        "10th of 11 last start."
+      ],
+      "combo": {
+        "starts": 11,
+        "wins": 2,
+        "places": 5,
+        "winPct": 18,
+        "record": "2-11"
+      },
+      "jockeyRec": {
+        "starts": 22,
+        "wins": 3,
+        "places": 8,
+        "winPct": 14,
+        "placePct": 36,
+        "record": "3-22"
+      },
+      "trainerRec": {
+        "starts": 232,
+        "wins": 37,
+        "places": 92,
+        "winPct": 16,
+        "record": "37-232"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "10th of 11 last start.",
+        "Why it can win: well-rated (MR 96); drawn 3 — a handy low draw.",
+        "Against it: unproven at this trip; questions on the going.",
+        "Beaten by Shesgotclass in the past (H2H 0-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "rating",
+        "draw"
+      ],
+      "_concerns": [
+        "distance",
+        "going"
+      ],
+      "_strReasons": [
+        "well-rated (MR 96)",
+        "drawn 3 — a handy low draw"
+      ],
+      "_conReasons": [
+        "unproven at this trip",
+        "questions on the going"
+      ],
+      "rank": 5,
+      "pWin": 0.1047,
+      "pPlace": 0.2196,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Shesgotclass",
+      "key": "SHESGOTCLASS",
+      "draw": 8,
+      "rating": 89,
+      "jockey": "Kabelo Matsunyane",
+      "trainer": "Des McLachlan",
+      "weight": 54.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 48.4,
+      "factors": {
+        "form": 0.703,
+        "rating": 0,
+        "distance": 0.716,
+        "going": 0.716,
+        "draw": 0.5,
+        "jockey": 0.519,
+        "trainer": 0.428,
+        "weight": 1,
+        "headToHead": 0,
+        "recencyMargin": 0.687
+      },
+      "contrib": {
+        "form": 12.65,
+        "rating": 0,
+        "distance": 7.16,
+        "going": 5.72,
+        "draw": 3,
+        "jockey": 1.56,
+        "trainer": 2.14,
+        "weight": 6,
+        "headToHead": 0,
+        "recencyMargin": 8.24
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "2-3",
+        "wins": 2,
+        "losses": 3,
+        "meetings": 5,
+        "smallSample": false,
+        "beats": [
+          "Churchillian",
+          "Tanneron"
+        ],
+        "losesTo": [
+          "Churchillian",
+          "Objet D' Art",
+          "Objet D' Art"
+        ]
+      },
+      "recentForm": [
+        "6th of 9 last start."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 44,
+        "wins": 7,
+        "places": 14,
+        "winPct": 16,
+        "placePct": 32,
+        "record": "7-44"
+      },
+      "trainerRec": {
+        "starts": 126,
+        "wins": 11,
+        "places": 37,
+        "winPct": 9,
+        "record": "11-126"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "6th of 9 last start.",
+        "Why it can win: strong recent form; well-in at the weights (54.5kg).",
+        "Against it: lower-rated (MR 89); stable out of form.",
+        "Has beaten Churchillian, Tanneron before (H2H 2-3)."
+      ],
+      "_strengths": [
+        "form",
+        "weight"
+      ],
+      "_concerns": [
+        "rating",
+        "trainer"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "well-in at the weights (54.5kg)"
+      ],
+      "_conReasons": [
+        "lower-rated (MR 89)",
+        "stable out of form"
+      ],
+      "rank": 6,
+      "pWin": 0.0883,
+      "pPlace": 0.1871,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Black Cheetah",
+      "key": "BLACK CHEETAH",
+      "draw": 2,
+      "rating": 91,
+      "jockey": "Craig Zackey",
+      "trainer": "Justin Snaith",
+      "weight": 57,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 45.4,
+      "factors": {
+        "form": 0.389,
+        "rating": 0.25,
+        "distance": 0.512,
+        "going": 0.512,
+        "draw": 0.929,
+        "jockey": 0.554,
+        "trainer": 0.515,
+        "weight": 0.545,
+        "headToHead": 0.167,
+        "recencyMargin": 0.687
+      },
+      "contrib": {
+        "form": 7.01,
+        "rating": 4,
+        "distance": 5.13,
+        "going": 4.1,
+        "draw": 5.57,
+        "jockey": 1.66,
+        "trainer": 2.57,
+        "weight": 3.27,
+        "headToHead": 2,
+        "recencyMargin": 8.24
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "0-1",
+        "wins": 0,
+        "losses": 1,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "Churchillian"
+        ]
+      },
+      "recentForm": [
+        "5th of 10 last start."
+      ],
+      "combo": {
+        "starts": 37,
+        "wins": 11,
+        "places": 21,
+        "winPct": 30,
+        "record": "11-37"
+      },
+      "jockeyRec": {
+        "starts": 191,
+        "wins": 35,
+        "places": 88,
+        "winPct": 18,
+        "placePct": 46,
+        "record": "35-191"
+      },
+      "trainerRec": {
+        "starts": 312,
+        "wins": 48,
+        "places": 128,
+        "winPct": 15,
+        "record": "48-312"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": null,
+      "reasoning": [
+        "5th of 10 last start.",
+        "Why it can win: drawn 2 — a handy low draw.",
+        "Against it: patchy recent form; lower-rated (MR 91).",
+        "Jockey Craig Zackey in form (18% strike).",
+        "Beaten by Churchillian in the past (H2H 0-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "draw"
+      ],
+      "_concerns": [
+        "form",
+        "rating"
+      ],
+      "_strReasons": [
+        "drawn 2 — a handy low draw"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "lower-rated (MR 91)"
+      ],
+      "rank": 7,
+      "pWin": 0.0749,
+      "pPlace": 0.1599,
+      "pMarket": null,
+      "edge": null
+    }
+  ],
+  "comparison": [
+    {
+      "no": null,
+      "name": "Objet D' Art",
+      "rank": 1,
+      "score": 68.8,
+      "rating": 94,
+      "draw": 9,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "K De Melo",
+      "trainer": "Adam Marcus",
+      "lastFive": "72211",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.637,
+        "rating": 0.625,
+        "distance": 0.783,
+        "going": 0.783,
+        "draw": 0.429,
+        "jockey": 0.678,
+        "trainer": 0.571,
+        "weight": 0,
+        "headToHead": 1,
+        "recencyMargin": 0.917
+      }
+    },
+    {
+      "no": null,
+      "name": "Churchillian",
+      "rank": 2,
+      "score": 62.5,
+      "rating": 95,
+      "draw": 7,
+      "weight": 58.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "A Domeyer",
+      "trainer": "Candice Bass",
+      "lastFive": "3882",
+      "runsKnown": 4,
+      "factors": {
+        "form": 0.605,
+        "rating": 0.75,
+        "distance": 0.919,
+        "going": 0.919,
+        "draw": 0.571,
+        "jockey": 0.685,
+        "trainer": 0.522,
+        "weight": 0.273,
+        "headToHead": 0.155,
+        "recencyMargin": 0.749
+      }
+    },
+    {
+      "no": null,
+      "name": "Pomp It Up",
+      "rank": 3,
+      "score": 58.1,
+      "rating": 97,
+      "draw": 4,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Callan Murray",
+      "trainer": "Justin Snaith",
+      "lastFive": "54116",
+      "runsKnown": 4,
+      "factors": {
+        "form": 0.39,
+        "rating": 1,
+        "distance": 0.675,
+        "going": 0.648,
+        "draw": 0.786,
+        "jockey": 0.438,
+        "trainer": 0.515,
+        "weight": 0,
+        "headToHead": 0.297,
+        "recencyMargin": 0.722
+      }
+    },
+    {
+      "no": null,
+      "name": "Berry's Boogie",
+      "rank": 4,
+      "score": 54.1,
+      "rating": 91,
+      "draw": 5,
+      "weight": 56,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "S Veale",
+      "trainer": "Willem Nel",
+      "lastFive": "51",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.673,
+        "rating": 0.25,
+        "distance": 0.629,
+        "going": 0.629,
+        "draw": 0.714,
+        "jockey": 0.461,
+        "trainer": 0.582,
+        "weight": 0.727,
+        "headToHead": 0.297,
+        "recencyMargin": 0.669
+      }
+    },
+    {
+      "no": null,
+      "name": "Tanneron",
+      "rank": 5,
+      "score": 51.5,
+      "rating": 96,
+      "draw": 3,
+      "weight": 57.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "A Mgudlwa",
+      "trainer": "Candice Bass",
+      "lastFive": "310",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.424,
+        "rating": 0.875,
+        "distance": 0.415,
+        "going": 0.5,
+        "draw": 0.857,
+        "jockey": 0.494,
+        "trainer": 0.522,
+        "weight": 0.455,
+        "headToHead": 0.164,
+        "recencyMargin": 0.48
+      }
+    },
+    {
+      "no": null,
+      "name": "Shesgotclass",
+      "rank": 6,
+      "score": 48.4,
+      "rating": 89,
+      "draw": 8,
+      "weight": 54.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Kabelo Matsunyane",
+      "trainer": "Des McLachlan",
+      "lastFive": "1726",
+      "runsKnown": 4,
+      "factors": {
+        "form": 0.703,
+        "rating": 0,
+        "distance": 0.716,
+        "going": 0.716,
+        "draw": 0.5,
+        "jockey": 0.519,
+        "trainer": 0.428,
+        "weight": 1,
+        "headToHead": 0,
+        "recencyMargin": 0.687
+      }
+    },
+    {
+      "no": null,
+      "name": "Black Cheetah",
+      "rank": 7,
+      "score": 45.4,
+      "rating": 91,
+      "draw": 2,
+      "weight": 57,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Craig Zackey",
+      "trainer": "Justin Snaith",
+      "lastFive": "745",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.389,
+        "rating": 0.25,
+        "distance": 0.512,
+        "going": 0.512,
+        "draw": 0.929,
+        "jockey": 0.554,
+        "trainer": 0.515,
+        "weight": 0.545,
+        "headToHead": 0.167,
+        "recencyMargin": 0.687
+      }
+    }
+  ],
+  "headToHead": [
+    {
+      "name": "Objet D' Art",
+      "key": "OBJET D ART",
+      "points": 4.849,
+      "wins": 4,
+      "losses": 0,
+      "meetings": 4,
+      "beats": [
+        "Churchillian",
+        "Churchillian",
+        "Shesgotclass",
+        "Shesgotclass"
+      ],
+      "losesTo": [],
+      "record": "4-0",
+      "smallSample": true
+    },
+    {
+      "name": "Berry's Boogie",
+      "key": "BERRYS BOOGIE",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Pomp It Up",
+      "key": "POMP IT UP",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Black Cheetah",
+      "key": "BLACK CHEETAH",
+      "points": -0.898,
+      "wins": 0,
+      "losses": 1,
+      "meetings": 1,
+      "beats": [],
+      "losesTo": [
+        "Churchillian"
+      ],
+      "record": "0-1",
+      "smallSample": true
+    },
+    {
+      "name": "Tanneron",
+      "key": "TANNERON",
+      "points": -0.921,
+      "wins": 0,
+      "losses": 1,
+      "meetings": 1,
+      "beats": [],
+      "losesTo": [
+        "Shesgotclass"
+      ],
+      "record": "0-1",
+      "smallSample": true
+    },
+    {
+      "name": "Churchillian",
+      "key": "CHURCHILLIAN",
+      "points": -0.979,
+      "wins": 2,
+      "losses": 3,
+      "meetings": 5,
+      "beats": [
+        "Black Cheetah",
+        "Shesgotclass"
+      ],
+      "losesTo": [
+        "Shesgotclass",
+        "Objet D' Art",
+        "Objet D' Art"
+      ],
+      "record": "2-3",
+      "smallSample": false
+    },
+    {
+      "name": "Shesgotclass",
+      "key": "SHESGOTCLASS",
+      "points": -2.05,
+      "wins": 2,
+      "losses": 3,
+      "meetings": 5,
+      "beats": [
+        "Churchillian",
+        "Tanneron"
+      ],
+      "losesTo": [
+        "Churchillian",
+        "Objet D' Art",
+        "Objet D' Art"
+      ],
+      "record": "2-3",
+      "smallSample": false
+    }
+  ],
+  "strongest": "Objet D' Art",
+  "places": 2,
+  "probTemp": 18.26
+}

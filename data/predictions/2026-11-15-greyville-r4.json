@@ -1,0 +1,2237 @@
+{
+  "id": "2026-11-15-greyville-r4",
+  "date": "2026-11-15",
+  "track": "Greyville",
+  "race": 4,
+  "time": "14:55",
+  "distance": 2200,
+  "going": "Soft",
+  "surface": null,
+  "classLabel": "Stakes",
+  "source": "sportinglife",
+  "generated": "2026-11-28T09:34:10.218Z",
+  "settled": false,
+  "marketPriced": false,
+  "backfilled": true,
+  "ranked": [
+    {
+      "name": "Day Two",
+      "key": "DAY TWO",
+      "draw": 11,
+      "rating": null,
+      "jockey": "Calvin Habib",
+      "trainer": "Gareth (jnr)",
+      "weight": 58.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 74.9,
+      "factors": {
+        "form": 0.816,
+        "rating": 0.5,
+        "distance": 0.881,
+        "going": 0.93,
+        "draw": 0.643,
+        "jockey": 0.594,
+        "trainer": 0.627,
+        "weight": 0.2,
+        "headToHead": 1,
+        "recencyMargin": 0.914
+      },
+      "contrib": {
+        "form": 14.68,
+        "rating": 8,
+        "distance": 8.81,
+        "going": 7.44,
+        "draw": 3.86,
+        "jockey": 1.78,
+        "trainer": 3.13,
+        "weight": 1.2,
+        "headToHead": 12,
+        "recencyMargin": 10.97
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "6-2",
+        "wins": 6,
+        "losses": 2,
+        "meetings": 8,
+        "smallSample": false,
+        "beats": [
+          "Fine Wine",
+          "Reign On Impact",
+          "Reign On Impact",
+          "King Bavarian",
+          "Christmas Cactus",
+          "Takethegreenlight"
+        ],
+        "losesTo": [
+          "Red Cardinal",
+          "Tobacconist"
+        ]
+      },
+      "recentForm": [
+        "Beaten only 0.75L into 2nd last start — right there.",
+        "Consistent — placed in 2 of last 3."
+      ],
+      "combo": {
+        "starts": 52,
+        "wins": 7,
+        "places": 20,
+        "winPct": 13,
+        "record": "7-52"
+      },
+      "jockeyRec": {
+        "starts": 378,
+        "wins": 40,
+        "places": 142,
+        "winPct": 11,
+        "placePct": 38,
+        "record": "40-378"
+      },
+      "trainerRec": {
+        "starts": 116,
+        "wins": 14,
+        "places": 42,
+        "winPct": 12,
+        "record": "14-116"
+      },
+      "partnership": {
+        "starts": 2,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-2"
+      },
+      "classMove": null,
+      "reasoning": [
+        "Beaten only 0.75L into 2nd last start — right there.",
+        "Consistent — placed in 2 of last 3.",
+        "Why it can win: strong recent form; has beaten Fine Wine, Reign On Impact; hitting the line hard lately.",
+        "Against it: carries 58.5kg.",
+        "Has beaten Fine Wine, Reign On Impact, King Bavarian, Christmas Cactus, Takethegreenlight before (H2H 6-2)."
+      ],
+      "_strengths": [
+        "form",
+        "headToHead",
+        "recencyMargin"
+      ],
+      "_concerns": [
+        "weight"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "has beaten Fine Wine, Reign On Impact",
+        "hitting the line hard lately"
+      ],
+      "_conReasons": [
+        "carries 58.5kg"
+      ],
+      "rank": 1,
+      "pWin": 0.149,
+      "pPlace": 0.4141,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Red Cardinal",
+      "key": "RED CARDINAL",
+      "draw": 16,
+      "rating": null,
+      "jockey": "Serino Moodley",
+      "trainer": "Wendy Whitehead",
+      "weight": 54,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 70.2,
+      "factors": {
+        "form": 0.735,
+        "rating": 0.5,
+        "distance": 0.923,
+        "going": 0.527,
+        "draw": 0.464,
+        "jockey": 0.709,
+        "trainer": 0.402,
+        "weight": 0.8,
+        "headToHead": 0.976,
+        "recencyMargin": 0.771
+      },
+      "contrib": {
+        "form": 13.22,
+        "rating": 8,
+        "distance": 9.23,
+        "going": 4.22,
+        "draw": 2.79,
+        "jockey": 2.13,
+        "trainer": 2.01,
+        "weight": 4.8,
+        "headToHead": 11.71,
+        "recencyMargin": 9.25
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "5-0",
+        "wins": 5,
+        "losses": 0,
+        "meetings": 5,
+        "smallSample": false,
+        "beats": [
+          "Day Two",
+          "Fine Wine",
+          "Fine Wine",
+          "Hodgepodge",
+          "Takethegreenlight"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "Beaten only a head into 2nd last start — right there.",
+        "Consistent — placed in 2 of last 3."
+      ],
+      "combo": {
+        "starts": 6,
+        "wins": 1,
+        "places": 4,
+        "winPct": 17,
+        "record": "1-6"
+      },
+      "jockeyRec": {
+        "starts": 214,
+        "wins": 32,
+        "places": 87,
+        "winPct": 15,
+        "placePct": 41,
+        "record": "32-214"
+      },
+      "trainerRec": {
+        "starts": 120,
+        "wins": 4,
+        "places": 33,
+        "winPct": 3,
+        "record": "4-120"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "Beaten only a head into 2nd last start — right there.",
+        "Consistent — placed in 2 of last 3.",
+        "Why it can win: strong recent form; suited to this distance; has beaten Day Two, Fine Wine.",
+        "Against it: drawn wide (16); stable out of form.",
+        "Has beaten Day Two, Fine Wine, Hodgepodge, Takethegreenlight before (H2H 5-0)."
+      ],
+      "_strengths": [
+        "form",
+        "distance",
+        "headToHead"
+      ],
+      "_concerns": [
+        "draw",
+        "trainer"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "suited to this distance",
+        "has beaten Day Two, Fine Wine"
+      ],
+      "_conReasons": [
+        "drawn wide (16)",
+        "stable out of form"
+      ],
+      "rank": 2,
+      "pWin": 0.1152,
+      "pPlace": 0.3354,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Etzebeth",
+      "key": "ETZEBETH",
+      "draw": 8,
+      "rating": null,
+      "jockey": "Craig Zackey",
+      "trainer": "Dennis Bosch",
+      "weight": 57,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 68.1,
+      "factors": {
+        "form": 0.696,
+        "rating": 0.5,
+        "distance": 1,
+        "going": 1,
+        "draw": 0.75,
+        "jockey": 0.784,
+        "trainer": 0.47,
+        "weight": 0.4,
+        "headToHead": 0.703,
+        "recencyMargin": 0.571
+      },
+      "contrib": {
+        "form": 12.53,
+        "rating": 8,
+        "distance": 10,
+        "going": 8,
+        "draw": 4.5,
+        "jockey": 2.35,
+        "trainer": 2.35,
+        "weight": 2.4,
+        "headToHead": 8.43,
+        "recencyMargin": 6.86
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "Won last start by 6L over 2000m at Greyville.",
+        "Consistent — placed in 2 of last 3.",
+        "Won by 6L recently — has a telling turn of foot."
+      ],
+      "combo": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-1"
+      },
+      "jockeyRec": {
+        "starts": 521,
+        "wins": 91,
+        "places": 242,
+        "winPct": 17,
+        "placePct": 46,
+        "record": "91-521"
+      },
+      "trainerRec": {
+        "starts": 51,
+        "wins": 3,
+        "places": 15,
+        "winPct": 6,
+        "record": "3-51"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Stakes",
+        "direction": "up"
+      },
+      "reasoning": [
+        "Won last start by 6L over 2000m at Greyville.",
+        "Consistent — placed in 2 of last 3.",
+        "Won by 6L recently — has a telling turn of foot.",
+        "Why it can win: suited to this distance; handles the Soft going; 17%-strike jockey booked.",
+        "Rising in class: Maiden Plate → Stakes since last run."
+      ],
+      "_strengths": [
+        "distance",
+        "going",
+        "jockey"
+      ],
+      "_concerns": [],
+      "_strReasons": [
+        "suited to this distance",
+        "handles the Soft going",
+        "17%-strike jockey booked"
+      ],
+      "_conReasons": [],
+      "rank": 3,
+      "pWin": 0.1026,
+      "pPlace": 0.3039,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "King Bavarian",
+      "key": "KING BAVARIAN",
+      "draw": 9,
+      "rating": null,
+      "jockey": "Shalton Elrico Sesingi",
+      "trainer": "Alyson Wright",
+      "weight": 55.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 67.1,
+      "factors": {
+        "form": 0.716,
+        "rating": 0.5,
+        "distance": 0.871,
+        "going": 0.756,
+        "draw": 0.714,
+        "jockey": 0.565,
+        "trainer": 0.476,
+        "weight": 0.6,
+        "headToHead": 0.683,
+        "recencyMargin": 0.715
+      },
+      "contrib": {
+        "form": 12.9,
+        "rating": 8,
+        "distance": 8.71,
+        "going": 6.05,
+        "draw": 4.29,
+        "jockey": 1.69,
+        "trainer": 2.38,
+        "weight": 3.6,
+        "headToHead": 8.2,
+        "recencyMargin": 8.58
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "1-2",
+        "wins": 1,
+        "losses": 2,
+        "meetings": 3,
+        "smallSample": true,
+        "beats": [
+          "Reign On Impact"
+        ],
+        "losesTo": [
+          "Day Two",
+          "Tobacconist"
+        ]
+      },
+      "recentForm": [
+        "Won last start by half a length over 2000m at Greyville."
+      ],
+      "combo": {
+        "starts": 2,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-2"
+      },
+      "jockeyRec": {
+        "starts": 61,
+        "wins": 6,
+        "places": 19,
+        "winPct": 10,
+        "placePct": 31,
+        "record": "6-61"
+      },
+      "trainerRec": {
+        "starts": 65,
+        "wins": 4,
+        "places": 13,
+        "winPct": 6,
+        "record": "4-65"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "Won last start by half a length over 2000m at Greyville.",
+        "Why it can win: strong recent form; acts on the going; hitting the line hard lately.",
+        "Has beaten Reign On Impact before (H2H 1-2 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "form",
+        "going",
+        "recencyMargin"
+      ],
+      "_concerns": [],
+      "_strReasons": [
+        "strong recent form",
+        "acts on the going",
+        "hitting the line hard lately"
+      ],
+      "_conReasons": [],
+      "rank": 4,
+      "pWin": 0.0972,
+      "pPlace": 0.2897,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Preux Chavalier",
+      "key": "PREUX CHAVALIER",
+      "draw": 15,
+      "rating": null,
+      "jockey": "Kabelo Matsunyane",
+      "trainer": "Dean Kannemeyer",
+      "weight": 52.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 66.4,
+      "factors": {
+        "form": 0.653,
+        "rating": 0.5,
+        "distance": 0.783,
+        "going": 0.7,
+        "draw": 0.5,
+        "jockey": 0.676,
+        "trainer": 0.719,
+        "weight": 1,
+        "headToHead": 0.703,
+        "recencyMargin": 0.623
+      },
+      "contrib": {
+        "form": 11.75,
+        "rating": 8,
+        "distance": 7.83,
+        "going": 5.6,
+        "draw": 3,
+        "jockey": 2.03,
+        "trainer": 3.6,
+        "weight": 6,
+        "headToHead": 8.43,
+        "recencyMargin": 7.48
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "5th of 7 last start."
+      ],
+      "combo": {
+        "starts": 4,
+        "wins": 1,
+        "places": 2,
+        "winPct": 25,
+        "record": "1-4"
+      },
+      "jockeyRec": {
+        "starts": 345,
+        "wins": 47,
+        "places": 135,
+        "winPct": 14,
+        "placePct": 39,
+        "record": "47-345"
+      },
+      "trainerRec": {
+        "starts": 155,
+        "wins": 24,
+        "places": 71,
+        "winPct": 15,
+        "record": "24-155"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "5th of 7 last start.",
+        "Why it can win: stable in form (15%); well-in at the weights (52.5kg).",
+        "Against it: drawn wide (15)."
+      ],
+      "_strengths": [
+        "trainer",
+        "weight"
+      ],
+      "_concerns": [
+        "draw"
+      ],
+      "_strReasons": [
+        "stable in form (15%)",
+        "well-in at the weights (52.5kg)"
+      ],
+      "_conReasons": [
+        "drawn wide (15)"
+      ],
+      "rank": 5,
+      "pWin": 0.0935,
+      "pPlace": 0.2801,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Overnight",
+      "key": "OVERNIGHT",
+      "draw": 12,
+      "rating": null,
+      "jockey": "Mickaelle Michel",
+      "trainer": "Wendy Whitehead",
+      "weight": 55,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 66,
+      "factors": {
+        "form": 0.65,
+        "rating": 0.5,
+        "distance": 0.907,
+        "going": 0.746,
+        "draw": 0.607,
+        "jockey": 0.646,
+        "trainer": 0.402,
+        "weight": 0.667,
+        "headToHead": 0.75,
+        "recencyMargin": 0.669
+      },
+      "contrib": {
+        "form": 11.7,
+        "rating": 8,
+        "distance": 9.07,
+        "going": 5.97,
+        "draw": 3.64,
+        "jockey": 1.94,
+        "trainer": 2.01,
+        "weight": 4,
+        "headToHead": 8.99,
+        "recencyMargin": 8.03
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "1-0",
+        "wins": 1,
+        "losses": 0,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [
+          "Hodgepodge"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "7th of 11 last start.",
+        "Consistent — placed in 2 of last 3."
+      ],
+      "combo": {
+        "starts": 4,
+        "wins": 0,
+        "places": 2,
+        "winPct": 0,
+        "record": "0-4"
+      },
+      "jockeyRec": {
+        "starts": 109,
+        "wins": 14,
+        "places": 32,
+        "winPct": 13,
+        "placePct": 29,
+        "record": "14-109"
+      },
+      "trainerRec": {
+        "starts": 120,
+        "wins": 4,
+        "places": 33,
+        "winPct": 3,
+        "record": "4-120"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "7th of 11 last start.",
+        "Consistent — placed in 2 of last 3.",
+        "Why it can win: suited to this distance; acts on the going.",
+        "Against it: stable out of form.",
+        "Has beaten Hodgepodge before (H2H 1-0 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "distance",
+        "going"
+      ],
+      "_concerns": [
+        "trainer"
+      ],
+      "_strReasons": [
+        "suited to this distance",
+        "acts on the going"
+      ],
+      "_conReasons": [
+        "stable out of form"
+      ],
+      "rank": 6,
+      "pWin": 0.0915,
+      "pPlace": 0.2748,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Tobacconist",
+      "key": "TOBACCONIST",
+      "draw": 10,
+      "rating": null,
+      "jockey": "K De Melo",
+      "trainer": "Matthys Odendaal",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 62.8,
+      "factors": {
+        "form": 0.567,
+        "rating": 0.5,
+        "distance": 0.762,
+        "going": 0.735,
+        "draw": 0.679,
+        "jockey": 0.862,
+        "trainer": 0.478,
+        "weight": 0,
+        "headToHead": 0.919,
+        "recencyMargin": 0.708
+      },
+      "contrib": {
+        "form": 10.21,
+        "rating": 8,
+        "distance": 7.62,
+        "going": 5.88,
+        "draw": 4.07,
+        "jockey": 2.59,
+        "trainer": 2.39,
+        "weight": 0,
+        "headToHead": 11.03,
+        "recencyMargin": 8.5
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "5-2",
+        "wins": 5,
+        "losses": 2,
+        "meetings": 7,
+        "smallSample": false,
+        "beats": [
+          "Day Two",
+          "Reign On Impact",
+          "Reign On Impact",
+          "King Bavarian",
+          "Christmas Cactus"
+        ],
+        "losesTo": [
+          "Hodgepodge",
+          "Takethegreenlight"
+        ]
+      },
+      "recentForm": [
+        "12th of 16 last start.",
+        "Course-and-distance winner — has won here over 2200m."
+      ],
+      "combo": {
+        "starts": 3,
+        "wins": 1,
+        "places": 1,
+        "winPct": 33,
+        "record": "1-3"
+      },
+      "jockeyRec": {
+        "starts": 467,
+        "wins": 95,
+        "places": 225,
+        "winPct": 20,
+        "placePct": 48,
+        "record": "95-467"
+      },
+      "trainerRec": {
+        "starts": 80,
+        "wins": 5,
+        "places": 19,
+        "winPct": 6,
+        "record": "5-80"
+      },
+      "partnership": {
+        "starts": 2,
+        "wins": 1,
+        "places": 1,
+        "newPartnership": false,
+        "record": "1-2"
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "12th of 16 last start.",
+        "Course-and-distance winner — has won here over 2200m.",
+        "Why it can win: 20%-strike jockey booked; has beaten Day Two, Reign On Impact; hitting the line hard lately.",
+        "Against it: top-weight (60kg).",
+        "Winning partnership: K De Melo 1-2 on this horse.",
+        "Has beaten Day Two, Reign On Impact, King Bavarian, Christmas Cactus before (H2H 5-2)."
+      ],
+      "_strengths": [
+        "jockey",
+        "headToHead",
+        "recencyMargin"
+      ],
+      "_concerns": [
+        "weight"
+      ],
+      "_strReasons": [
+        "20%-strike jockey booked",
+        "has beaten Day Two, Reign On Impact",
+        "hitting the line hard lately"
+      ],
+      "_conReasons": [
+        "top-weight (60kg)"
+      ],
+      "rank": 7,
+      "pWin": 0.0768,
+      "pPlace": 0.2348,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Hodgepodge",
+      "key": "HODGEPODGE",
+      "draw": 4,
+      "rating": null,
+      "jockey": "Tristan Godden",
+      "trainer": "Stuart Ferrie",
+      "weight": 58,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 61.1,
+      "factors": {
+        "form": 0.522,
+        "rating": 0.5,
+        "distance": 0.662,
+        "going": 0.74,
+        "draw": 0.893,
+        "jockey": 0.744,
+        "trainer": 0.635,
+        "weight": 0.267,
+        "headToHead": 0.799,
+        "recencyMargin": 0.568
+      },
+      "contrib": {
+        "form": 9.39,
+        "rating": 8,
+        "distance": 6.62,
+        "going": 5.92,
+        "draw": 5.36,
+        "jockey": 2.23,
+        "trainer": 3.17,
+        "weight": 1.6,
+        "headToHead": 9.58,
+        "recencyMargin": 6.82
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "4-3",
+        "wins": 4,
+        "losses": 3,
+        "meetings": 7,
+        "smallSample": false,
+        "beats": [
+          "Reign On Impact",
+          "Tobacconist",
+          "Christmas Cactus",
+          "Takethegreenlight"
+        ],
+        "losesTo": [
+          "Fine Wine",
+          "Red Cardinal",
+          "Overnight"
+        ]
+      },
+      "recentForm": [
+        "7th of 16 last start."
+      ],
+      "combo": {
+        "starts": 19,
+        "wins": 3,
+        "places": 8,
+        "winPct": 16,
+        "record": "3-19"
+      },
+      "jockeyRec": {
+        "starts": 234,
+        "wins": 38,
+        "places": 97,
+        "winPct": 16,
+        "placePct": 41,
+        "record": "38-234"
+      },
+      "trainerRec": {
+        "starts": 88,
+        "wins": 11,
+        "places": 29,
+        "winPct": 13,
+        "record": "11-88"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "7th of 16 last start.",
+        "Why it can win: stable in form (13%); drawn 4 — a handy low draw; 16%-strike jockey booked.",
+        "Has beaten Reign On Impact, Tobacconist, Christmas Cactus, Takethegreenlight before (H2H 4-3)."
+      ],
+      "_strengths": [
+        "trainer",
+        "draw",
+        "jockey"
+      ],
+      "_concerns": [],
+      "_strReasons": [
+        "stable in form (13%)",
+        "drawn 4 — a handy low draw",
+        "16%-strike jockey booked"
+      ],
+      "_conReasons": [],
+      "rank": 8,
+      "pWin": 0.07,
+      "pPlace": 0.2157,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Christmas Cactus",
+      "key": "CHRISTMAS CACTUS",
+      "draw": 3,
+      "rating": null,
+      "jockey": "Philasande Mxoli",
+      "trainer": "Nathan Kotzen",
+      "weight": 52.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 57.1,
+      "factors": {
+        "form": 0.427,
+        "rating": 0.5,
+        "distance": 0.659,
+        "going": 0.659,
+        "draw": 0.929,
+        "jockey": 0.671,
+        "trainer": 0.446,
+        "weight": 1,
+        "headToHead": 0.569,
+        "recencyMargin": 0.387
+      },
+      "contrib": {
+        "form": 7.68,
+        "rating": 8,
+        "distance": 6.59,
+        "going": 5.27,
+        "draw": 5.57,
+        "jockey": 2.01,
+        "trainer": 2.23,
+        "weight": 6,
+        "headToHead": 6.83,
+        "recencyMargin": 4.65
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "2-4",
+        "wins": 2,
+        "losses": 4,
+        "meetings": 6,
+        "smallSample": false,
+        "beats": [
+          "Reign On Impact",
+          "Reign On Impact"
+        ],
+        "losesTo": [
+          "Day Two",
+          "Tobacconist",
+          "Hodgepodge",
+          "Takethegreenlight"
+        ]
+      },
+      "recentForm": [
+        "14th of 16 last start."
+      ],
+      "combo": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-1"
+      },
+      "jockeyRec": {
+        "starts": 184,
+        "wins": 25,
+        "places": 70,
+        "winPct": 14,
+        "placePct": 38,
+        "record": "25-184"
+      },
+      "trainerRec": {
+        "starts": 61,
+        "wins": 3,
+        "places": 14,
+        "winPct": 5,
+        "record": "3-61"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "14th of 16 last start.",
+        "Why it can win: drawn 3 — a handy low draw; well-in at the weights (52.5kg).",
+        "Against it: stable out of form; well beaten lately.",
+        "Has beaten Reign On Impact before (H2H 2-4)."
+      ],
+      "_strengths": [
+        "draw",
+        "weight"
+      ],
+      "_concerns": [
+        "trainer",
+        "recencyMargin"
+      ],
+      "_strReasons": [
+        "drawn 3 — a handy low draw",
+        "well-in at the weights (52.5kg)"
+      ],
+      "_conReasons": [
+        "stable out of form",
+        "well beaten lately"
+      ],
+      "rank": 9,
+      "pWin": 0.0562,
+      "pPlace": 0.1761,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Takethegreenlight",
+      "key": "TAKETHEGREENLIGHT",
+      "draw": 2,
+      "rating": null,
+      "jockey": "Chad Little",
+      "trainer": "Glen Kotzen",
+      "weight": 58.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 54.7,
+      "factors": {
+        "form": 0.373,
+        "rating": 0.5,
+        "distance": 0.531,
+        "going": 0.567,
+        "draw": 0.964,
+        "jockey": 0.489,
+        "trainer": 0.569,
+        "weight": 0.2,
+        "headToHead": 0.773,
+        "recencyMargin": 0.618
+      },
+      "contrib": {
+        "form": 6.72,
+        "rating": 8,
+        "distance": 5.31,
+        "going": 4.53,
+        "draw": 5.79,
+        "jockey": 1.47,
+        "trainer": 2.85,
+        "weight": 1.2,
+        "headToHead": 9.27,
+        "recencyMargin": 7.41
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "4-3",
+        "wins": 4,
+        "losses": 3,
+        "meetings": 7,
+        "smallSample": false,
+        "beats": [
+          "Fine Wine",
+          "Reign On Impact",
+          "Tobacconist",
+          "Christmas Cactus"
+        ],
+        "losesTo": [
+          "Day Two",
+          "Red Cardinal",
+          "Hodgepodge"
+        ]
+      },
+      "recentForm": [
+        "11th of 16 last start."
+      ],
+      "combo": {
+        "starts": 90,
+        "wins": 10,
+        "places": 29,
+        "winPct": 11,
+        "record": "10-90"
+      },
+      "jockeyRec": {
+        "starts": 252,
+        "wins": 17,
+        "places": 60,
+        "winPct": 7,
+        "placePct": 24,
+        "record": "17-252"
+      },
+      "trainerRec": {
+        "starts": 195,
+        "wins": 19,
+        "places": 54,
+        "winPct": 10,
+        "record": "19-195"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "11th of 16 last start.",
+        "Why it can win: drawn 2 — a handy low draw.",
+        "Against it: lightly-supported jockey booking; unproven at this trip.",
+        "Has beaten Fine Wine, Reign On Impact, Tobacconist, Christmas Cactus before (H2H 4-3)."
+      ],
+      "_strengths": [
+        "draw"
+      ],
+      "_concerns": [
+        "jockey",
+        "distance"
+      ],
+      "_strReasons": [
+        "drawn 2 — a handy low draw"
+      ],
+      "_conReasons": [
+        "lightly-supported jockey booking",
+        "unproven at this trip"
+      ],
+      "rank": 10,
+      "pWin": 0.0493,
+      "pPlace": 0.1556,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Fine Wine",
+      "key": "FINE WINE",
+      "draw": 13,
+      "rating": null,
+      "jockey": "Damyan Pillay",
+      "trainer": "Garth Puller",
+      "weight": 56.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 49.4,
+      "factors": {
+        "form": 0.327,
+        "rating": 0.5,
+        "distance": 0.63,
+        "going": 0.45,
+        "draw": 0.571,
+        "jockey": 0.615,
+        "trainer": 0.559,
+        "weight": 0.467,
+        "headToHead": 0.558,
+        "recencyMargin": 0.506
+      },
+      "contrib": {
+        "form": 5.88,
+        "rating": 8,
+        "distance": 6.3,
+        "going": 3.6,
+        "draw": 3.43,
+        "jockey": 1.84,
+        "trainer": 2.8,
+        "weight": 2.8,
+        "headToHead": 6.7,
+        "recencyMargin": 6.08
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "1-4",
+        "wins": 1,
+        "losses": 4,
+        "meetings": 5,
+        "smallSample": false,
+        "beats": [
+          "Hodgepodge"
+        ],
+        "losesTo": [
+          "Day Two",
+          "Red Cardinal",
+          "Red Cardinal",
+          "Takethegreenlight"
+        ]
+      },
+      "recentForm": [
+        "7th of 9 last start."
+      ],
+      "combo": {
+        "starts": 6,
+        "wins": 1,
+        "places": 3,
+        "winPct": 17,
+        "record": "1-6"
+      },
+      "jockeyRec": {
+        "starts": 121,
+        "wins": 14,
+        "places": 37,
+        "winPct": 12,
+        "placePct": 31,
+        "record": "14-121"
+      },
+      "trainerRec": {
+        "starts": 138,
+        "wins": 13,
+        "places": 36,
+        "winPct": 9,
+        "record": "13-138"
+      },
+      "partnership": {
+        "starts": 2,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-2"
+      },
+      "classMove": null,
+      "reasoning": [
+        "7th of 9 last start.",
+        "Against it: questions on the going; patchy recent form.",
+        "Has beaten Hodgepodge before (H2H 1-4)."
+      ],
+      "_strengths": [],
+      "_concerns": [
+        "going",
+        "form"
+      ],
+      "_strReasons": [],
+      "_conReasons": [
+        "questions on the going",
+        "patchy recent form"
+      ],
+      "rank": 11,
+      "pWin": 0.0369,
+      "pPlace": 0.1181,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Anatolian Silver",
+      "key": "ANATOLIAN SILVER",
+      "draw": 14,
+      "rating": null,
+      "jockey": "Callan Murray",
+      "trainer": "Kelly Mitchley",
+      "weight": 58.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 45.1,
+      "factors": {
+        "form": 0.208,
+        "rating": 0.5,
+        "distance": 0.536,
+        "going": 0.536,
+        "draw": 0.536,
+        "jockey": 0.616,
+        "trainer": 0.604,
+        "weight": 0.2,
+        "headToHead": 0.703,
+        "recencyMargin": 0.348
+      },
+      "contrib": {
+        "form": 3.75,
+        "rating": 8,
+        "distance": 5.36,
+        "going": 4.29,
+        "draw": 3.21,
+        "jockey": 1.85,
+        "trainer": 3.02,
+        "weight": 1.2,
+        "headToHead": 8.43,
+        "recencyMargin": 4.18
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "8th of 10 last start."
+      ],
+      "combo": {
+        "starts": 3,
+        "wins": 1,
+        "places": 1,
+        "winPct": 33,
+        "record": "1-3"
+      },
+      "jockeyRec": {
+        "starts": 422,
+        "wins": 48,
+        "places": 147,
+        "winPct": 11,
+        "placePct": 35,
+        "record": "48-422"
+      },
+      "trainerRec": {
+        "starts": 199,
+        "wins": 22,
+        "places": 67,
+        "winPct": 11,
+        "record": "22-199"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "8th of 10 last start.",
+        "Why it can win: stable in form (11%).",
+        "Against it: patchy recent form; drawn wide (14)."
+      ],
+      "_strengths": [
+        "trainer"
+      ],
+      "_concerns": [
+        "form",
+        "draw"
+      ],
+      "_strReasons": [
+        "stable in form (11%)"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "drawn wide (14)"
+      ],
+      "rank": 12,
+      "pWin": 0.0291,
+      "pPlace": 0.0941,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Mr Fixit",
+      "key": "MR FIXIT",
+      "draw": 5,
+      "rating": null,
+      "jockey": "Sifisokuhle Bungane",
+      "trainer": "Paul Lafferty",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 37.6,
+      "factors": {
+        "form": 0.063,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.45,
+        "draw": 0.857,
+        "jockey": 0.52,
+        "trainer": 0.413,
+        "weight": 0,
+        "headToHead": 0.703,
+        "recencyMargin": 0.177
+      },
+      "contrib": {
+        "form": 1.14,
+        "rating": 8,
+        "distance": 4,
+        "going": 3.6,
+        "draw": 5.14,
+        "jockey": 1.56,
+        "trainer": 2.07,
+        "weight": 0,
+        "headToHead": 8.43,
+        "recencyMargin": 2.13
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "9th of 10 last start."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 190,
+        "wins": 15,
+        "places": 52,
+        "winPct": 8,
+        "placePct": 27,
+        "record": "15-190"
+      },
+      "trainerRec": {
+        "starts": 57,
+        "wins": 2,
+        "places": 16,
+        "winPct": 4,
+        "record": "2-57"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "9th of 10 last start.",
+        "Why it can win: drawn 5 — a handy low draw.",
+        "Against it: top-weight (60kg); patchy recent form."
+      ],
+      "_strengths": [
+        "draw"
+      ],
+      "_concerns": [
+        "weight",
+        "form"
+      ],
+      "_strReasons": [
+        "drawn 5 — a handy low draw"
+      ],
+      "_conReasons": [
+        "top-weight (60kg)",
+        "patchy recent form"
+      ],
+      "rank": 13,
+      "pWin": 0.0193,
+      "pPlace": 0.063,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Reign On Impact",
+      "key": "REIGN ON IMPACT",
+      "draw": 6,
+      "rating": null,
+      "jockey": "Nicholas Patel",
+      "trainer": "Frikkie Greyling",
+      "weight": 54,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 31.1,
+      "factors": {
+        "form": 0.051,
+        "rating": 0.5,
+        "distance": 0.384,
+        "going": 0.384,
+        "draw": 0.821,
+        "jockey": 0.413,
+        "trainer": 0.481,
+        "weight": 0.8,
+        "headToHead": 0,
+        "recencyMargin": 0.056
+      },
+      "contrib": {
+        "form": 0.92,
+        "rating": 8,
+        "distance": 3.84,
+        "going": 3.07,
+        "draw": 4.93,
+        "jockey": 1.24,
+        "trainer": 2.4,
+        "weight": 4.8,
+        "headToHead": 0,
+        "recencyMargin": 0.68
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "0-9",
+        "wins": 0,
+        "losses": 9,
+        "meetings": 9,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": [
+          "Day Two",
+          "Day Two",
+          "Tobacconist",
+          "Tobacconist",
+          "Hodgepodge",
+          "King Bavarian",
+          "Christmas Cactus",
+          "Christmas Cactus",
+          "Takethegreenlight"
+        ]
+      },
+      "recentForm": [
+        "15th of 16 last start."
+      ],
+      "combo": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-1"
+      },
+      "jockeyRec": {
+        "starts": 57,
+        "wins": 2,
+        "places": 9,
+        "winPct": 4,
+        "placePct": 16,
+        "record": "2-57"
+      },
+      "trainerRec": {
+        "starts": 32,
+        "wins": 2,
+        "places": 6,
+        "winPct": 6,
+        "record": "2-32"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "15th of 16 last start.",
+        "Why it can win: carries 54kg.",
+        "Against it: patchy recent form; unproven at this trip.",
+        "Beaten by Day Two, Tobacconist, Hodgepodge, King Bavarian, Christmas Cactus, Takethegreenlight in the past (H2H 0-9)."
+      ],
+      "_strengths": [
+        "weight"
+      ],
+      "_concerns": [
+        "form",
+        "distance"
+      ],
+      "_strReasons": [
+        "carries 54kg"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "unproven at this trip"
+      ],
+      "rank": 14,
+      "pWin": 0.0135,
+      "pPlace": 0.0444,
+      "pMarket": null,
+      "edge": null
+    }
+  ],
+  "comparison": [
+    {
+      "no": null,
+      "name": "Day Two",
+      "rank": 1,
+      "score": 74.9,
+      "rating": null,
+      "draw": 11,
+      "weight": 58.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Calvin Habib",
+      "trainer": "Gareth (jnr)",
+      "lastFive": "242",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.816,
+        "rating": 0.5,
+        "distance": 0.881,
+        "going": 0.93,
+        "draw": 0.643,
+        "jockey": 0.594,
+        "trainer": 0.627,
+        "weight": 0.2,
+        "headToHead": 1,
+        "recencyMargin": 0.914
+      }
+    },
+    {
+      "no": null,
+      "name": "Red Cardinal",
+      "rank": 2,
+      "score": 70.2,
+      "rating": null,
+      "draw": 16,
+      "weight": 54,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Serino Moodley",
+      "trainer": "Wendy Whitehead",
+      "lastFive": "229",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.735,
+        "rating": 0.5,
+        "distance": 0.923,
+        "going": 0.527,
+        "draw": 0.464,
+        "jockey": 0.709,
+        "trainer": 0.402,
+        "weight": 0.8,
+        "headToHead": 0.976,
+        "recencyMargin": 0.771
+      }
+    },
+    {
+      "no": null,
+      "name": "Etzebeth",
+      "rank": 3,
+      "score": 68.1,
+      "rating": null,
+      "draw": 8,
+      "weight": 57,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Craig Zackey",
+      "trainer": "Dennis Bosch",
+      "lastFive": "173",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.696,
+        "rating": 0.5,
+        "distance": 1,
+        "going": 1,
+        "draw": 0.75,
+        "jockey": 0.784,
+        "trainer": 0.47,
+        "weight": 0.4,
+        "headToHead": 0.703,
+        "recencyMargin": 0.571
+      }
+    },
+    {
+      "no": null,
+      "name": "King Bavarian",
+      "rank": 4,
+      "score": 67.1,
+      "rating": null,
+      "draw": 9,
+      "weight": 55.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Shalton Elrico Sesingi",
+      "trainer": "Alyson Wright",
+      "lastFive": "1438",
+      "runsKnown": 4,
+      "factors": {
+        "form": 0.716,
+        "rating": 0.5,
+        "distance": 0.871,
+        "going": 0.756,
+        "draw": 0.714,
+        "jockey": 0.565,
+        "trainer": 0.476,
+        "weight": 0.6,
+        "headToHead": 0.683,
+        "recencyMargin": 0.715
+      }
+    },
+    {
+      "no": null,
+      "name": "Preux Chavalier",
+      "rank": 5,
+      "score": 66.4,
+      "rating": null,
+      "draw": 15,
+      "weight": 52.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Kabelo Matsunyane",
+      "trainer": "Dean Kannemeyer",
+      "lastFive": "1755",
+      "runsKnown": 4,
+      "factors": {
+        "form": 0.653,
+        "rating": 0.5,
+        "distance": 0.783,
+        "going": 0.7,
+        "draw": 0.5,
+        "jockey": 0.676,
+        "trainer": 0.719,
+        "weight": 1,
+        "headToHead": 0.703,
+        "recencyMargin": 0.623
+      }
+    },
+    {
+      "no": null,
+      "name": "Overnight",
+      "rank": 6,
+      "score": 66,
+      "rating": null,
+      "draw": 12,
+      "weight": 55,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Mickaelle Michel",
+      "trainer": "Wendy Whitehead",
+      "lastFive": "723",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.65,
+        "rating": 0.5,
+        "distance": 0.907,
+        "going": 0.746,
+        "draw": 0.607,
+        "jockey": 0.646,
+        "trainer": 0.402,
+        "weight": 0.667,
+        "headToHead": 0.75,
+        "recencyMargin": 0.669
+      }
+    },
+    {
+      "no": null,
+      "name": "Tobacconist",
+      "rank": 7,
+      "score": 62.8,
+      "rating": null,
+      "draw": 10,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "K De Melo",
+      "trainer": "Matthys Odendaal",
+      "lastFive": "12155",
+      "runsKnown": 4,
+      "factors": {
+        "form": 0.567,
+        "rating": 0.5,
+        "distance": 0.762,
+        "going": 0.735,
+        "draw": 0.679,
+        "jockey": 0.862,
+        "trainer": 0.478,
+        "weight": 0,
+        "headToHead": 0.919,
+        "recencyMargin": 0.708
+      }
+    },
+    {
+      "no": null,
+      "name": "Hodgepodge",
+      "rank": 8,
+      "score": 61.1,
+      "rating": null,
+      "draw": 4,
+      "weight": 58,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Tristan Godden",
+      "trainer": "Stuart Ferrie",
+      "lastFive": "738",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.522,
+        "rating": 0.5,
+        "distance": 0.662,
+        "going": 0.74,
+        "draw": 0.893,
+        "jockey": 0.744,
+        "trainer": 0.635,
+        "weight": 0.267,
+        "headToHead": 0.799,
+        "recencyMargin": 0.568
+      }
+    },
+    {
+      "no": null,
+      "name": "Christmas Cactus",
+      "rank": 9,
+      "score": 57.1,
+      "rating": null,
+      "draw": 3,
+      "weight": 52.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Philasande Mxoli",
+      "trainer": "Nathan Kotzen",
+      "lastFive": "143",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.427,
+        "rating": 0.5,
+        "distance": 0.659,
+        "going": 0.659,
+        "draw": 0.929,
+        "jockey": 0.671,
+        "trainer": 0.446,
+        "weight": 1,
+        "headToHead": 0.569,
+        "recencyMargin": 0.387
+      }
+    },
+    {
+      "no": null,
+      "name": "Takethegreenlight",
+      "rank": 10,
+      "score": 54.7,
+      "rating": null,
+      "draw": 2,
+      "weight": 58.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Chad Little",
+      "trainer": "Glen Kotzen",
+      "lastFive": "11844",
+      "runsKnown": 4,
+      "factors": {
+        "form": 0.373,
+        "rating": 0.5,
+        "distance": 0.531,
+        "going": 0.567,
+        "draw": 0.964,
+        "jockey": 0.489,
+        "trainer": 0.569,
+        "weight": 0.2,
+        "headToHead": 0.773,
+        "recencyMargin": 0.618
+      }
+    },
+    {
+      "no": null,
+      "name": "Fine Wine",
+      "rank": 11,
+      "score": 49.4,
+      "rating": null,
+      "draw": 13,
+      "weight": 56.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Damyan Pillay",
+      "trainer": "Garth Puller",
+      "lastFive": "793",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.327,
+        "rating": 0.5,
+        "distance": 0.63,
+        "going": 0.45,
+        "draw": 0.571,
+        "jockey": 0.615,
+        "trainer": 0.559,
+        "weight": 0.467,
+        "headToHead": 0.558,
+        "recencyMargin": 0.506
+      }
+    },
+    {
+      "no": null,
+      "name": "Anatolian Silver",
+      "rank": 12,
+      "score": 45.1,
+      "rating": null,
+      "draw": 14,
+      "weight": 58.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Callan Murray",
+      "trainer": "Kelly Mitchley",
+      "lastFive": "768",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.208,
+        "rating": 0.5,
+        "distance": 0.536,
+        "going": 0.536,
+        "draw": 0.536,
+        "jockey": 0.616,
+        "trainer": 0.604,
+        "weight": 0.2,
+        "headToHead": 0.703,
+        "recencyMargin": 0.348
+      }
+    },
+    {
+      "no": null,
+      "name": "Mr Fixit",
+      "rank": 13,
+      "score": 37.6,
+      "rating": null,
+      "draw": 5,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Sifisokuhle Bungane",
+      "trainer": "Paul Lafferty",
+      "lastFive": "97",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.063,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.45,
+        "draw": 0.857,
+        "jockey": 0.52,
+        "trainer": 0.413,
+        "weight": 0,
+        "headToHead": 0.703,
+        "recencyMargin": 0.177
+      }
+    },
+    {
+      "no": null,
+      "name": "Reign On Impact",
+      "rank": 14,
+      "score": 31.1,
+      "rating": null,
+      "draw": 6,
+      "weight": 54,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Nicholas Patel",
+      "trainer": "Frikkie Greyling",
+      "lastFive": "15911",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.051,
+        "rating": 0.5,
+        "distance": 0.384,
+        "going": 0.384,
+        "draw": 0.821,
+        "jockey": 0.413,
+        "trainer": 0.481,
+        "weight": 0.8,
+        "headToHead": 0,
+        "recencyMargin": 0.056
+      }
+    }
+  ],
+  "headToHead": [
+    {
+      "name": "Day Two",
+      "key": "DAY TWO",
+      "points": 5.871,
+      "wins": 6,
+      "losses": 2,
+      "meetings": 8,
+      "beats": [
+        "Fine Wine",
+        "Reign On Impact",
+        "Reign On Impact",
+        "King Bavarian",
+        "Christmas Cactus",
+        "Takethegreenlight"
+      ],
+      "losesTo": [
+        "Red Cardinal",
+        "Tobacconist"
+      ],
+      "record": "6-2",
+      "smallSample": false
+    },
+    {
+      "name": "Red Cardinal",
+      "key": "RED CARDINAL",
+      "points": 5.389,
+      "wins": 5,
+      "losses": 0,
+      "meetings": 5,
+      "beats": [
+        "Day Two",
+        "Fine Wine",
+        "Fine Wine",
+        "Hodgepodge",
+        "Takethegreenlight"
+      ],
+      "losesTo": [],
+      "record": "5-0",
+      "smallSample": false
+    },
+    {
+      "name": "Tobacconist",
+      "key": "TOBACCONIST",
+      "points": 4.281,
+      "wins": 5,
+      "losses": 2,
+      "meetings": 7,
+      "beats": [
+        "Day Two",
+        "Reign On Impact",
+        "Reign On Impact",
+        "King Bavarian",
+        "Christmas Cactus"
+      ],
+      "losesTo": [
+        "Hodgepodge",
+        "Takethegreenlight"
+      ],
+      "record": "5-2",
+      "smallSample": false
+    },
+    {
+      "name": "Hodgepodge",
+      "key": "HODGEPODGE",
+      "points": 1.893,
+      "wins": 4,
+      "losses": 3,
+      "meetings": 7,
+      "beats": [
+        "Reign On Impact",
+        "Tobacconist",
+        "Christmas Cactus",
+        "Takethegreenlight"
+      ],
+      "losesTo": [
+        "Fine Wine",
+        "Red Cardinal",
+        "Overnight"
+      ],
+      "record": "4-3",
+      "smallSample": false
+    },
+    {
+      "name": "Takethegreenlight",
+      "key": "TAKETHEGREENLIGHT",
+      "points": 1.383,
+      "wins": 4,
+      "losses": 3,
+      "meetings": 7,
+      "beats": [
+        "Fine Wine",
+        "Reign On Impact",
+        "Tobacconist",
+        "Christmas Cactus"
+      ],
+      "losesTo": [
+        "Day Two",
+        "Red Cardinal",
+        "Hodgepodge"
+      ],
+      "record": "4-3",
+      "smallSample": false
+    },
+    {
+      "name": "Overnight",
+      "key": "OVERNIGHT",
+      "points": 0.926,
+      "wins": 1,
+      "losses": 0,
+      "meetings": 1,
+      "beats": [
+        "Hodgepodge"
+      ],
+      "losesTo": [],
+      "record": "1-0",
+      "smallSample": true
+    },
+    {
+      "name": "Mr Fixit",
+      "key": "MR FIXIT",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Preux Chavalier",
+      "key": "PREUX CHAVALIER",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Anatolian Silver",
+      "key": "ANATOLIAN SILVER",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Etzebeth",
+      "key": "ETZEBETH",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "King Bavarian",
+      "key": "KING BAVARIAN",
+      "points": -0.386,
+      "wins": 1,
+      "losses": 2,
+      "meetings": 3,
+      "beats": [
+        "Reign On Impact"
+      ],
+      "losesTo": [
+        "Day Two",
+        "Tobacconist"
+      ],
+      "record": "1-2",
+      "smallSample": true
+    },
+    {
+      "name": "Christmas Cactus",
+      "key": "CHRISTMAS CACTUS",
+      "points": -2.631,
+      "wins": 2,
+      "losses": 4,
+      "meetings": 6,
+      "beats": [
+        "Reign On Impact",
+        "Reign On Impact"
+      ],
+      "losesTo": [
+        "Day Two",
+        "Tobacconist",
+        "Hodgepodge",
+        "Takethegreenlight"
+      ],
+      "record": "2-4",
+      "smallSample": false
+    },
+    {
+      "name": "Fine Wine",
+      "key": "FINE WINE",
+      "points": -2.854,
+      "wins": 1,
+      "losses": 4,
+      "meetings": 5,
+      "beats": [
+        "Hodgepodge"
+      ],
+      "losesTo": [
+        "Day Two",
+        "Red Cardinal",
+        "Red Cardinal",
+        "Takethegreenlight"
+      ],
+      "record": "1-4",
+      "smallSample": false
+    },
+    {
+      "name": "Reign On Impact",
+      "key": "REIGN ON IMPACT",
+      "points": -13.873,
+      "wins": 0,
+      "losses": 9,
+      "meetings": 9,
+      "beats": [],
+      "losesTo": [
+        "Day Two",
+        "Day Two",
+        "Tobacconist",
+        "Tobacconist",
+        "Hodgepodge",
+        "King Bavarian",
+        "Christmas Cactus",
+        "Christmas Cactus",
+        "Takethegreenlight"
+      ],
+      "record": "0-9",
+      "smallSample": false
+    }
+  ],
+  "strongest": "Day Two",
+  "places": 3,
+  "probTemp": 18.26
+}

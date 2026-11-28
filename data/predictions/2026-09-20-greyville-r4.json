@@ -1,0 +1,990 @@
+{
+  "id": "2026-09-20-greyville-r4",
+  "date": "2026-09-20",
+  "track": "Greyville",
+  "race": 4,
+  "time": "14:55",
+  "distance": 1400,
+  "going": "Standard",
+  "surface": null,
+  "classLabel": null,
+  "source": "sportinglife",
+  "generated": "2026-11-28T09:25:53.916Z",
+  "settled": false,
+  "marketPriced": false,
+  "backfilled": true,
+  "ranked": [
+    {
+      "name": "Zagreb",
+      "key": "ZAGREB",
+      "draw": 8,
+      "rating": 78,
+      "jockey": "Tristan Godden",
+      "trainer": "Ricky Maingard",
+      "weight": 57,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 62.6,
+      "factors": {
+        "form": 0.784,
+        "rating": 0.5,
+        "distance": 0.816,
+        "going": 0.45,
+        "draw": 0.5,
+        "jockey": 0.483,
+        "trainer": 0.539,
+        "weight": 0.5,
+        "headToHead": 0.5,
+        "recencyMargin": 0.836
+      },
+      "contrib": {
+        "form": 14.12,
+        "rating": 8,
+        "distance": 8.16,
+        "going": 3.6,
+        "draw": 3,
+        "jockey": 1.45,
+        "trainer": 2.7,
+        "weight": 3,
+        "headToHead": 6,
+        "recencyMargin": 10.03
+      },
+      "knownRuns": 5,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "3rd of 9 last start.",
+        "Consistent — placed in 4 of last 5."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 85,
+        "wins": 11,
+        "places": 31,
+        "winPct": 13,
+        "placePct": 36,
+        "record": "11-85"
+      },
+      "trainerRec": {
+        "starts": 51,
+        "wins": 9,
+        "places": 21,
+        "winPct": 18,
+        "record": "9-51"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "3rd of 9 last start.",
+        "Consistent — placed in 4 of last 5.",
+        "Why it can win: strong recent form; stable in form (18%); hitting the line hard lately."
+      ],
+      "_strengths": [
+        "form",
+        "trainer",
+        "recencyMargin"
+      ],
+      "_concerns": [],
+      "_strReasons": [
+        "strong recent form",
+        "stable in form (18%)",
+        "hitting the line hard lately"
+      ],
+      "_conReasons": [],
+      "rank": 1,
+      "pWin": 0.2224,
+      "pPlace": 0.4238,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Serpentine Fire",
+      "key": "SERPENTINE FIRE",
+      "draw": 7,
+      "rating": null,
+      "jockey": "Saleh Salem Al-marri",
+      "trainer": "Matthys Odendaal",
+      "weight": 57,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 60.6,
+      "factors": {
+        "form": 0.727,
+        "rating": 0.5,
+        "distance": 0.823,
+        "going": 0.45,
+        "draw": 0.571,
+        "jockey": 0.454,
+        "trainer": 0.409,
+        "weight": 0.5,
+        "headToHead": 0.5,
+        "recencyMargin": 0.783
+      },
+      "contrib": {
+        "form": 13.09,
+        "rating": 8,
+        "distance": 8.23,
+        "going": 3.6,
+        "draw": 3.43,
+        "jockey": 1.36,
+        "trainer": 2.05,
+        "weight": 3,
+        "headToHead": 6,
+        "recencyMargin": 9.4
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "4th of 12 last start."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 3,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "placePct": 0,
+        "record": "0-3"
+      },
+      "trainerRec": {
+        "starts": 34,
+        "wins": 2,
+        "places": 10,
+        "winPct": 6,
+        "record": "2-34"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "4th of 12 last start.",
+        "Why it can win: suited to this distance; strong recent form; hitting the line hard lately."
+      ],
+      "_strengths": [
+        "distance",
+        "form",
+        "recencyMargin"
+      ],
+      "_concerns": [],
+      "_strReasons": [
+        "suited to this distance",
+        "strong recent form",
+        "hitting the line hard lately"
+      ],
+      "_conReasons": [],
+      "rank": 2,
+      "pWin": 0.1993,
+      "pPlace": 0.3872,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Grand Appeal",
+      "key": "GRAND APPEAL",
+      "draw": 9,
+      "rating": null,
+      "jockey": "Nicholas Patel",
+      "trainer": "Matthys Odendaal",
+      "weight": 58.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 53.3,
+      "factors": {
+        "form": 0.571,
+        "rating": 0.5,
+        "distance": 0.689,
+        "going": 0.458,
+        "draw": 0.429,
+        "jockey": 0.403,
+        "trainer": 0.409,
+        "weight": 0.313,
+        "headToHead": 0.5,
+        "recencyMargin": 0.717
+      },
+      "contrib": {
+        "form": 10.29,
+        "rating": 8,
+        "distance": 6.89,
+        "going": 3.67,
+        "draw": 2.57,
+        "jockey": 1.21,
+        "trainer": 2.05,
+        "weight": 1.88,
+        "headToHead": 6,
+        "recencyMargin": 8.6
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "Beaten only a head into 2nd last start — right there."
+      ],
+      "combo": {
+        "starts": 12,
+        "wins": 1,
+        "places": 2,
+        "winPct": 8,
+        "record": "1-12"
+      },
+      "jockeyRec": {
+        "starts": 23,
+        "wins": 1,
+        "places": 3,
+        "winPct": 4,
+        "placePct": 13,
+        "record": "1-23"
+      },
+      "trainerRec": {
+        "starts": 34,
+        "wins": 2,
+        "places": 10,
+        "winPct": 6,
+        "record": "2-34"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": null,
+      "reasoning": [
+        "Beaten only a head into 2nd last start — right there.",
+        "Against it: lightly-supported jockey booking; drawn wide (9)."
+      ],
+      "_strengths": [],
+      "_concerns": [
+        "jockey",
+        "draw"
+      ],
+      "_strReasons": [],
+      "_conReasons": [
+        "lightly-supported jockey booking",
+        "drawn wide (9)"
+      ],
+      "rank": 3,
+      "pWin": 0.1336,
+      "pPlace": 0.2723,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Cardinal Chief",
+      "key": "CARDINAL CHIEF",
+      "draw": 1,
+      "rating": null,
+      "jockey": "Dezahn Louw",
+      "trainer": "Garth Puller",
+      "weight": 61,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 53.2,
+      "factors": {
+        "form": 0.5,
+        "rating": 0.5,
+        "distance": 0.675,
+        "going": 0.45,
+        "draw": 1,
+        "jockey": 0.479,
+        "trainer": 0.365,
+        "weight": 0,
+        "headToHead": 0.5,
+        "recencyMargin": 0.704
+      },
+      "contrib": {
+        "form": 9,
+        "rating": 8,
+        "distance": 6.75,
+        "going": 3.6,
+        "draw": 6,
+        "jockey": 1.44,
+        "trainer": 1.82,
+        "weight": 0,
+        "headToHead": 6,
+        "recencyMargin": 8.45
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "4th of 7 last start."
+      ],
+      "combo": {
+        "starts": 11,
+        "wins": 0,
+        "places": 4,
+        "winPct": 0,
+        "record": "0-11"
+      },
+      "jockeyRec": {
+        "starts": 87,
+        "wins": 11,
+        "places": 29,
+        "winPct": 13,
+        "placePct": 33,
+        "record": "11-87"
+      },
+      "trainerRec": {
+        "starts": 64,
+        "wins": 2,
+        "places": 13,
+        "winPct": 3,
+        "record": "2-64"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "4th of 7 last start.",
+        "Why it can win: drawn 1 — a handy low draw.",
+        "Against it: stable out of form; top-weight (61kg)."
+      ],
+      "_strengths": [
+        "draw"
+      ],
+      "_concerns": [
+        "trainer",
+        "weight"
+      ],
+      "_strReasons": [
+        "drawn 1 — a handy low draw"
+      ],
+      "_conReasons": [
+        "stable out of form",
+        "top-weight (61kg)"
+      ],
+      "rank": 4,
+      "pWin": 0.1329,
+      "pPlace": 0.2709,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Quest Of Valor",
+      "key": "QUEST OF VALOR",
+      "draw": 3,
+      "rating": null,
+      "jockey": "Anaas Mosaheb",
+      "trainer": "Doug Campbell",
+      "weight": 54,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 51.7,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.857,
+        "jockey": 0.564,
+        "trainer": 0.507,
+        "weight": 0.875,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 5.14,
+        "jockey": 1.69,
+        "trainer": 2.53,
+        "weight": 5.25,
+        "headToHead": 6,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 1,
+        "wins": 1,
+        "places": 1,
+        "winPct": 100,
+        "record": "1-1"
+      },
+      "jockeyRec": {
+        "starts": 56,
+        "wins": 11,
+        "places": 19,
+        "winPct": 20,
+        "placePct": 34,
+        "record": "11-56"
+      },
+      "trainerRec": {
+        "starts": 20,
+        "wins": 3,
+        "places": 7,
+        "winPct": 15,
+        "record": "3-20"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: 20%-strike jockey booked; drawn 3 — a handy low draw; stable in form (15%).",
+        "Against it: patchy recent form; unproven at this trip.",
+        "Jockey Anaas Mosaheb in form (20% strike).",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "jockey",
+        "draw",
+        "trainer"
+      ],
+      "_concerns": [
+        "form",
+        "distance"
+      ],
+      "_strReasons": [
+        "20%-strike jockey booked",
+        "drawn 3 — a handy low draw",
+        "stable in form (15%)"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "unproven at this trip"
+      ],
+      "rank": 5,
+      "pWin": 0.1224,
+      "pPlace": 0.2512,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "The Gliding Fish",
+      "key": "THE GLIDING FISH",
+      "draw": 6,
+      "rating": null,
+      "jockey": "A Mgudlwa",
+      "trainer": "Mark Dixon",
+      "weight": 53,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 50.1,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.643,
+        "jockey": 0.419,
+        "trainer": 0.395,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 3.86,
+        "jockey": 1.26,
+        "trainer": 1.98,
+        "weight": 6,
+        "headToHead": 6,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-1"
+      },
+      "jockeyRec": {
+        "starts": 54,
+        "wins": 4,
+        "places": 11,
+        "winPct": 7,
+        "placePct": 20,
+        "record": "4-54"
+      },
+      "trainerRec": {
+        "starts": 11,
+        "wins": 0,
+        "places": 2,
+        "winPct": 0,
+        "record": "0-11"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: well-in at the weights (53kg).",
+        "Against it: patchy recent form; unproven at this trip.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "weight"
+      ],
+      "_concerns": [
+        "form",
+        "distance"
+      ],
+      "_strReasons": [
+        "well-in at the weights (53kg)"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "unproven at this trip"
+      ],
+      "rank": 6,
+      "pWin": 0.1121,
+      "pPlace": 0.2316,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Plaza Accord",
+      "key": "PLAZA ACCORD",
+      "draw": 10,
+      "rating": null,
+      "jockey": "Calvin Habib",
+      "trainer": "Gareth (jnr)",
+      "weight": 59.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 43.3,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.357,
+        "jockey": 0.407,
+        "trainer": 0.423,
+        "weight": 0.188,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 2.14,
+        "jockey": 1.22,
+        "trainer": 2.11,
+        "weight": 1.13,
+        "headToHead": 6,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 18,
+        "wins": 2,
+        "places": 7,
+        "winPct": 11,
+        "record": "2-18"
+      },
+      "jockeyRec": {
+        "starts": 217,
+        "wins": 16,
+        "places": 77,
+        "winPct": 7,
+        "placePct": 35,
+        "record": "16-217"
+      },
+      "trainerRec": {
+        "starts": 52,
+        "wins": 4,
+        "places": 19,
+        "winPct": 8,
+        "record": "4-52"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "Against it: patchy recent form; unproven at this trip.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [],
+      "_concerns": [
+        "form",
+        "distance"
+      ],
+      "_strReasons": [],
+      "_conReasons": [
+        "patchy recent form",
+        "unproven at this trip"
+      ],
+      "rank": 7,
+      "pWin": 0.0773,
+      "pPlace": 0.1629,
+      "pMarket": null,
+      "edge": null
+    }
+  ],
+  "comparison": [
+    {
+      "no": null,
+      "name": "Zagreb",
+      "rank": 1,
+      "score": 62.6,
+      "rating": 78,
+      "draw": 8,
+      "weight": 57,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Tristan Godden",
+      "trainer": "Ricky Maingard",
+      "lastFive": "33235",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.784,
+        "rating": 0.5,
+        "distance": 0.816,
+        "going": 0.45,
+        "draw": 0.5,
+        "jockey": 0.483,
+        "trainer": 0.539,
+        "weight": 0.5,
+        "headToHead": 0.5,
+        "recencyMargin": 0.836
+      }
+    },
+    {
+      "no": null,
+      "name": "Serpentine Fire",
+      "rank": 2,
+      "score": 60.6,
+      "rating": null,
+      "draw": 7,
+      "weight": 57,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Saleh Salem Al-marri",
+      "trainer": "Matthys Odendaal",
+      "lastFive": "4",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.727,
+        "rating": 0.5,
+        "distance": 0.823,
+        "going": 0.45,
+        "draw": 0.571,
+        "jockey": 0.454,
+        "trainer": 0.409,
+        "weight": 0.5,
+        "headToHead": 0.5,
+        "recencyMargin": 0.783
+      }
+    },
+    {
+      "no": null,
+      "name": "Grand Appeal",
+      "rank": 3,
+      "score": 53.3,
+      "rating": null,
+      "draw": 9,
+      "weight": 58.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Nicholas Patel",
+      "trainer": "Matthys Odendaal",
+      "lastFive": "26",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.571,
+        "rating": 0.5,
+        "distance": 0.689,
+        "going": 0.458,
+        "draw": 0.429,
+        "jockey": 0.403,
+        "trainer": 0.409,
+        "weight": 0.313,
+        "headToHead": 0.5,
+        "recencyMargin": 0.717
+      }
+    },
+    {
+      "no": null,
+      "name": "Cardinal Chief",
+      "rank": 4,
+      "score": 53.2,
+      "rating": null,
+      "draw": 1,
+      "weight": 61,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Dezahn Louw",
+      "trainer": "Garth Puller",
+      "lastFive": "4",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.5,
+        "rating": 0.5,
+        "distance": 0.675,
+        "going": 0.45,
+        "draw": 1,
+        "jockey": 0.479,
+        "trainer": 0.365,
+        "weight": 0,
+        "headToHead": 0.5,
+        "recencyMargin": 0.704
+      }
+    },
+    {
+      "no": null,
+      "name": "Quest Of Valor",
+      "rank": 5,
+      "score": 51.7,
+      "rating": null,
+      "draw": 3,
+      "weight": 54,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Anaas Mosaheb",
+      "trainer": "Doug Campbell",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.857,
+        "jockey": 0.564,
+        "trainer": 0.507,
+        "weight": 0.875,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "The Gliding Fish",
+      "rank": 6,
+      "score": 50.1,
+      "rating": null,
+      "draw": 6,
+      "weight": 53,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "A Mgudlwa",
+      "trainer": "Mark Dixon",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.643,
+        "jockey": 0.419,
+        "trainer": 0.395,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Plaza Accord",
+      "rank": 7,
+      "score": 43.3,
+      "rating": null,
+      "draw": 10,
+      "weight": 59.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Calvin Habib",
+      "trainer": "Gareth (jnr)",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.357,
+        "jockey": 0.407,
+        "trainer": 0.423,
+        "weight": 0.188,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      }
+    }
+  ],
+  "headToHead": [
+    {
+      "name": "Zagreb",
+      "key": "ZAGREB",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Serpentine Fire",
+      "key": "SERPENTINE FIRE",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Plaza Accord",
+      "key": "PLAZA ACCORD",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Cardinal Chief",
+      "key": "CARDINAL CHIEF",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Grand Appeal",
+      "key": "GRAND APPEAL",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "The Gliding Fish",
+      "key": "THE GLIDING FISH",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Quest Of Valor",
+      "key": "QUEST OF VALOR",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    }
+  ],
+  "strongest": "Zagreb",
+  "places": 2,
+  "probTemp": 18.26
+}

@@ -1,0 +1,1289 @@
+{
+  "id": "2026-08-01-turffontein-r7",
+  "date": "2026-08-01",
+  "track": "Turffontein",
+  "race": 7,
+  "time": "16:10",
+  "distance": 1600,
+  "going": "Good",
+  "surface": null,
+  "classLabel": "MR 84 Handicap",
+  "source": "sportinglife",
+  "generated": "2026-11-28T09:19:29.784Z",
+  "settled": false,
+  "marketPriced": false,
+  "backfilled": true,
+  "ranked": [
+    {
+      "name": "Sky Pilot",
+      "key": "SKY PILOT",
+      "draw": 2,
+      "rating": null,
+      "jockey": "G Lerena",
+      "trainer": "Clinton Binda",
+      "weight": 59.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 78.7,
+      "factors": {
+        "form": 1,
+        "rating": 0.5,
+        "distance": 1,
+        "going": 0.5,
+        "draw": 0.944,
+        "jockey": 0.717,
+        "trainer": 0.65,
+        "weight": 0.077,
+        "headToHead": 1,
+        "recencyMargin": 1
+      },
+      "contrib": {
+        "form": 18,
+        "rating": 8,
+        "distance": 10,
+        "going": 4,
+        "draw": 5.67,
+        "jockey": 2.15,
+        "trainer": 3.25,
+        "weight": 0.46,
+        "headToHead": 12,
+        "recencyMargin": 12
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "2-0",
+        "wins": 2,
+        "losses": 0,
+        "meetings": 2,
+        "smallSample": true,
+        "beats": [
+          "After Hours",
+          "Harun Al Rashid"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "Won last start by 0.90L over 1600m at Turffontein.",
+        "Course-and-distance winner — has won here over 1600m."
+      ],
+      "combo": {
+        "starts": 2,
+        "wins": 1,
+        "places": 1,
+        "winPct": 50,
+        "record": "1-2"
+      },
+      "jockeyRec": {
+        "starts": 38,
+        "wins": 10,
+        "places": 20,
+        "winPct": 26,
+        "placePct": 53,
+        "record": "10-38"
+      },
+      "trainerRec": {
+        "starts": 6,
+        "wins": 2,
+        "places": 3,
+        "winPct": 33,
+        "record": "2-6"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 1,
+        "places": 1,
+        "newPartnership": false,
+        "record": "1-1"
+      },
+      "classMove": {
+        "from": "MR 80 Handicap",
+        "to": "MR 84 Handicap",
+        "direction": "up"
+      },
+      "reasoning": [
+        "Won last start by 0.90L over 1600m at Turffontein.",
+        "Course-and-distance winner — has won here over 1600m.",
+        "Why it can win: strong recent form; has won at 1600m; 26%-strike jockey booked.",
+        "Against it: top-weight (59.5kg).",
+        "Rising in class: MR 80 Handicap → MR 84 Handicap since last run.",
+        "Jockey G Lerena in form (26% strike).",
+        "Has beaten After Hours, Harun Al Rashid before (H2H 2-0 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "form",
+        "distance",
+        "jockey"
+      ],
+      "_concerns": [
+        "weight"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "has won at 1600m",
+        "26%-strike jockey booked"
+      ],
+      "_conReasons": [
+        "top-weight (59.5kg)"
+      ],
+      "rank": 1,
+      "pWin": 0.3463,
+      "pPlace": 0.7705,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Harun Al Rashid",
+      "key": "HARUN AL RASHID",
+      "draw": 3,
+      "rating": null,
+      "jockey": "Kobeli Lihaba",
+      "trainer": "Tony Peter",
+      "weight": 58,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 66.1,
+      "factors": {
+        "form": 0.8,
+        "rating": 0.5,
+        "distance": 0.87,
+        "going": 0.5,
+        "draw": 0.889,
+        "jockey": 0.443,
+        "trainer": 0.611,
+        "weight": 0.308,
+        "headToHead": 0.477,
+        "recencyMargin": 0.925
+      },
+      "contrib": {
+        "form": 14.4,
+        "rating": 8,
+        "distance": 8.7,
+        "going": 4,
+        "draw": 5.33,
+        "jockey": 1.33,
+        "trainer": 3.06,
+        "weight": 1.85,
+        "headToHead": 5.73,
+        "recencyMargin": 11.1
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "1-1",
+        "wins": 1,
+        "losses": 1,
+        "meetings": 2,
+        "smallSample": true,
+        "beats": [
+          "After Hours"
+        ],
+        "losesTo": [
+          "Sky Pilot"
+        ]
+      },
+      "recentForm": [
+        "Beaten only 0.90L into 2nd last start — right there."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 4,
+        "wins": 0,
+        "places": 3,
+        "winPct": 0,
+        "placePct": 75,
+        "record": "0-4"
+      },
+      "trainerRec": {
+        "starts": 8,
+        "wins": 2,
+        "places": 4,
+        "winPct": 25,
+        "record": "2-8"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "MR 80 Handicap",
+        "to": "MR 84 Handicap",
+        "direction": "up"
+      },
+      "reasoning": [
+        "Beaten only 0.90L into 2nd last start — right there.",
+        "Why it can win: strong recent form; placed at this trip before; stable in form (25%).",
+        "Against it: beaten by Sky Pilot before; lightly-supported jockey booking.",
+        "Rising in class: MR 80 Handicap → MR 84 Handicap since last run.",
+        "Has beaten After Hours before (H2H 1-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "form",
+        "distance",
+        "trainer"
+      ],
+      "_concerns": [
+        "headToHead",
+        "jockey"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "placed at this trip before",
+        "stable in form (25%)"
+      ],
+      "_conReasons": [
+        "beaten by Sky Pilot before",
+        "lightly-supported jockey booking"
+      ],
+      "rank": 2,
+      "pWin": 0.1737,
+      "pPlace": 0.5272,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "After Hours",
+      "key": "AFTER HOURS",
+      "draw": 6,
+      "rating": null,
+      "jockey": "Philasande Mxoli",
+      "trainer": "D Gray St John",
+      "weight": 56.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 54.6,
+      "factors": {
+        "form": 0.6,
+        "rating": 0.5,
+        "distance": 0.74,
+        "going": 0.5,
+        "draw": 0.722,
+        "jockey": 0.5,
+        "trainer": 0.454,
+        "weight": 0.538,
+        "headToHead": 0,
+        "recencyMargin": 0.904
+      },
+      "contrib": {
+        "form": 10.8,
+        "rating": 8,
+        "distance": 7.4,
+        "going": 4,
+        "draw": 4.33,
+        "jockey": 1.5,
+        "trainer": 2.27,
+        "weight": 3.23,
+        "headToHead": 0,
+        "recencyMargin": 10.85
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "0-2",
+        "wins": 0,
+        "losses": 2,
+        "meetings": 2,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "Sky Pilot",
+          "Harun Al Rashid"
+        ]
+      },
+      "recentForm": [
+        "Beaten only 1.15L into 3rd last start — right there."
+      ],
+      "combo": {
+        "starts": 2,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-2"
+      },
+      "jockeyRec": {
+        "starts": 18,
+        "wins": 2,
+        "places": 6,
+        "winPct": 11,
+        "placePct": 33,
+        "record": "2-18"
+      },
+      "trainerRec": {
+        "starts": 3,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-3"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "MR 80 Handicap",
+        "to": "MR 84 Handicap",
+        "direction": "up"
+      },
+      "reasoning": [
+        "Beaten only 1.15L into 3rd last start — right there.",
+        "Why it can win: 11%-strike jockey booked; strong recent form; placed at this trip before.",
+        "Against it: stable out of form; beaten by Sky Pilot, Harun Al Rashid before.",
+        "Rising in class: MR 80 Handicap → MR 84 Handicap since last run.",
+        "Beaten by Sky Pilot, Harun Al Rashid in the past (H2H 0-2 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "jockey",
+        "form",
+        "distance"
+      ],
+      "_concerns": [
+        "trainer",
+        "headToHead"
+      ],
+      "_strReasons": [
+        "11%-strike jockey booked",
+        "strong recent form",
+        "placed at this trip before"
+      ],
+      "_conReasons": [
+        "stable out of form",
+        "beaten by Sky Pilot, Harun Al Rashid before"
+      ],
+      "rank": 3,
+      "pWin": 0.0925,
+      "pPlace": 0.3188,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Arumugam",
+      "key": "ARUMUGAM",
+      "draw": 8,
+      "rating": null,
+      "jockey": "Girish Samo-burthia",
+      "trainer": "Kobus Roux",
+      "weight": 53.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 50.6,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.611,
+        "jockey": 0.49,
+        "trainer": 0.5,
+        "weight": 1,
+        "headToHead": 0.492,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 3.67,
+        "jockey": 1.47,
+        "trainer": 2.5,
+        "weight": 6,
+        "headToHead": 5.91,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 10,
+        "wins": 1,
+        "places": 2,
+        "winPct": 10,
+        "placePct": 20,
+        "record": "1-10"
+      },
+      "trainerRec": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: well-in at the weights (53.5kg); in-form stable.",
+        "Against it: patchy recent form; unproven at this trip.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "weight",
+        "trainer"
+      ],
+      "_concerns": [
+        "form",
+        "distance"
+      ],
+      "_strReasons": [
+        "well-in at the weights (53.5kg)",
+        "in-form stable"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "unproven at this trip"
+      ],
+      "rank": 4,
+      "pWin": 0.0743,
+      "pPlace": 0.2623,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Knowmore",
+      "key": "KNOWMORE",
+      "draw": 9,
+      "rating": null,
+      "jockey": "C Maujean",
+      "trainer": "Alec Laird",
+      "weight": 54.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 49.1,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.556,
+        "jockey": 0.481,
+        "trainer": 0.467,
+        "weight": 0.846,
+        "headToHead": 0.492,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 3.33,
+        "jockey": 1.44,
+        "trainer": 2.33,
+        "weight": 5.08,
+        "headToHead": 5.91,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 11,
+        "wins": 1,
+        "places": 4,
+        "winPct": 9,
+        "placePct": 36,
+        "record": "1-11"
+      },
+      "trainerRec": {
+        "starts": 2,
+        "wins": 0,
+        "places": 2,
+        "winPct": 0,
+        "record": "0-2"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: well-in at the weights (54.5kg).",
+        "Against it: patchy recent form; unproven at this trip.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "weight"
+      ],
+      "_concerns": [
+        "form",
+        "distance"
+      ],
+      "_strReasons": [
+        "well-in at the weights (54.5kg)"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "unproven at this trip"
+      ],
+      "rank": 5,
+      "pWin": 0.0685,
+      "pPlace": 0.2434,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Gimmethespotlight",
+      "key": "GIMMETHESPOTLIGHT",
+      "draw": 5,
+      "rating": null,
+      "jockey": "Callan Murray",
+      "trainer": "Dianne Stenger",
+      "weight": 56,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 49,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.778,
+        "jockey": 0.473,
+        "trainer": 0.467,
+        "weight": 0.615,
+        "headToHead": 0.492,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 4.67,
+        "jockey": 1.42,
+        "trainer": 2.33,
+        "weight": 3.69,
+        "headToHead": 5.91,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 85,
+        "wins": 8,
+        "places": 23,
+        "winPct": 9,
+        "placePct": 27,
+        "record": "8-85"
+      },
+      "trainerRec": {
+        "starts": 2,
+        "wins": 0,
+        "places": 2,
+        "winPct": 0,
+        "record": "0-2"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: carries 56kg.",
+        "Against it: patchy recent form; unproven at this trip.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "weight"
+      ],
+      "_concerns": [
+        "form",
+        "distance"
+      ],
+      "_strReasons": [
+        "carries 56kg"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "unproven at this trip"
+      ],
+      "rank": 6,
+      "pWin": 0.0681,
+      "pPlace": 0.2422,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Ideal Summer",
+      "key": "IDEAL SUMMER",
+      "draw": 1,
+      "rating": null,
+      "jockey": "Calvin Habib",
+      "trainer": "Alec Laird",
+      "weight": 58.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 47.8,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 1,
+        "jockey": 0.431,
+        "trainer": 0.467,
+        "weight": 0.231,
+        "headToHead": 0.492,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 6,
+        "jockey": 1.29,
+        "trainer": 2.33,
+        "weight": 1.38,
+        "headToHead": 5.91,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 74,
+        "wins": 5,
+        "places": 21,
+        "winPct": 7,
+        "placePct": 28,
+        "record": "5-74"
+      },
+      "trainerRec": {
+        "starts": 2,
+        "wins": 0,
+        "places": 2,
+        "winPct": 0,
+        "record": "0-2"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: drawn 1 — a handy low draw.",
+        "Against it: patchy recent form; unproven at this trip.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "draw"
+      ],
+      "_concerns": [
+        "form",
+        "distance"
+      ],
+      "_strReasons": [
+        "drawn 1 — a handy low draw"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "unproven at this trip"
+      ],
+      "rank": 7,
+      "pWin": 0.0638,
+      "pPlace": 0.228,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Winding Power",
+      "key": "WINDING POWER",
+      "draw": 4,
+      "rating": null,
+      "jockey": "Blaine Marx-jacobson",
+      "trainer": "Fabian Habib",
+      "weight": 58.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 46.7,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.833,
+        "jockey": 0.387,
+        "trainer": 0.467,
+        "weight": 0.231,
+        "headToHead": 0.492,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 5,
+        "jockey": 1.16,
+        "trainer": 2.33,
+        "weight": 1.38,
+        "headToHead": 5.91,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-1"
+      },
+      "jockeyRec": {
+        "starts": 13,
+        "wins": 0,
+        "places": 6,
+        "winPct": 0,
+        "placePct": 46,
+        "record": "0-13"
+      },
+      "trainerRec": {
+        "starts": 2,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-2"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Against it: patchy recent form; unproven at this trip.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [],
+      "_concerns": [
+        "form",
+        "distance"
+      ],
+      "_strReasons": [],
+      "_conReasons": [
+        "patchy recent form",
+        "unproven at this trip"
+      ],
+      "rank": 8,
+      "pWin": 0.06,
+      "pPlace": 0.2157,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Orange County",
+      "key": "ORANGE COUNTY",
+      "draw": 7,
+      "rating": null,
+      "jockey": "Jacey Botes",
+      "trainer": "Stuart Pettigrew",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 44.4,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.667,
+        "jockey": 0.443,
+        "trainer": 0.482,
+        "weight": 0,
+        "headToHead": 0.492,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 4,
+        "jockey": 1.33,
+        "trainer": 2.41,
+        "weight": 0,
+        "headToHead": 5.91,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 4,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "placePct": 0,
+        "record": "0-4"
+      },
+      "trainerRec": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-1"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Against it: patchy recent form; unproven at this trip.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [],
+      "_concerns": [
+        "form",
+        "distance"
+      ],
+      "_strReasons": [],
+      "_conReasons": [
+        "patchy recent form",
+        "unproven at this trip"
+      ],
+      "rank": 9,
+      "pWin": 0.0529,
+      "pPlace": 0.1918,
+      "pMarket": null,
+      "edge": null
+    }
+  ],
+  "comparison": [
+    {
+      "no": null,
+      "name": "Sky Pilot",
+      "rank": 1,
+      "score": 78.7,
+      "rating": null,
+      "draw": 2,
+      "weight": 59.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "G Lerena",
+      "trainer": "Clinton Binda",
+      "lastFive": "1",
+      "runsKnown": 1,
+      "factors": {
+        "form": 1,
+        "rating": 0.5,
+        "distance": 1,
+        "going": 0.5,
+        "draw": 0.944,
+        "jockey": 0.717,
+        "trainer": 0.65,
+        "weight": 0.077,
+        "headToHead": 1,
+        "recencyMargin": 1
+      }
+    },
+    {
+      "no": null,
+      "name": "Harun Al Rashid",
+      "rank": 2,
+      "score": 66.1,
+      "rating": null,
+      "draw": 3,
+      "weight": 58,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Kobeli Lihaba",
+      "trainer": "Tony Peter",
+      "lastFive": "2",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.8,
+        "rating": 0.5,
+        "distance": 0.87,
+        "going": 0.5,
+        "draw": 0.889,
+        "jockey": 0.443,
+        "trainer": 0.611,
+        "weight": 0.308,
+        "headToHead": 0.477,
+        "recencyMargin": 0.925
+      }
+    },
+    {
+      "no": null,
+      "name": "After Hours",
+      "rank": 3,
+      "score": 54.6,
+      "rating": null,
+      "draw": 6,
+      "weight": 56.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Philasande Mxoli",
+      "trainer": "D Gray St John",
+      "lastFive": "3",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.6,
+        "rating": 0.5,
+        "distance": 0.74,
+        "going": 0.5,
+        "draw": 0.722,
+        "jockey": 0.5,
+        "trainer": 0.454,
+        "weight": 0.538,
+        "headToHead": 0,
+        "recencyMargin": 0.904
+      }
+    },
+    {
+      "no": null,
+      "name": "Arumugam",
+      "rank": 4,
+      "score": 50.6,
+      "rating": null,
+      "draw": 8,
+      "weight": 53.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Girish Samo-burthia",
+      "trainer": "Kobus Roux",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.611,
+        "jockey": 0.49,
+        "trainer": 0.5,
+        "weight": 1,
+        "headToHead": 0.492,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Knowmore",
+      "rank": 5,
+      "score": 49.1,
+      "rating": null,
+      "draw": 9,
+      "weight": 54.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "C Maujean",
+      "trainer": "Alec Laird",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.556,
+        "jockey": 0.481,
+        "trainer": 0.467,
+        "weight": 0.846,
+        "headToHead": 0.492,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Gimmethespotlight",
+      "rank": 6,
+      "score": 49,
+      "rating": null,
+      "draw": 5,
+      "weight": 56,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Callan Murray",
+      "trainer": "Dianne Stenger",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.778,
+        "jockey": 0.473,
+        "trainer": 0.467,
+        "weight": 0.615,
+        "headToHead": 0.492,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Ideal Summer",
+      "rank": 7,
+      "score": 47.8,
+      "rating": null,
+      "draw": 1,
+      "weight": 58.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Calvin Habib",
+      "trainer": "Alec Laird",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 1,
+        "jockey": 0.431,
+        "trainer": 0.467,
+        "weight": 0.231,
+        "headToHead": 0.492,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Winding Power",
+      "rank": 8,
+      "score": 46.7,
+      "rating": null,
+      "draw": 4,
+      "weight": 58.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Blaine Marx-jacobson",
+      "trainer": "Fabian Habib",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.833,
+        "jockey": 0.387,
+        "trainer": 0.467,
+        "weight": 0.231,
+        "headToHead": 0.492,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Orange County",
+      "rank": 9,
+      "score": 44.4,
+      "rating": null,
+      "draw": 7,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Jacey Botes",
+      "trainer": "Stuart Pettigrew",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.667,
+        "jockey": 0.443,
+        "trainer": 0.482,
+        "weight": 0,
+        "headToHead": 0.492,
+        "recencyMargin": 0.4
+      }
+    }
+  ],
+  "headToHead": [
+    {
+      "name": "Sky Pilot",
+      "key": "SKY PILOT",
+      "points": 2.095,
+      "wins": 2,
+      "losses": 0,
+      "meetings": 2,
+      "beats": [
+        "After Hours",
+        "Harun Al Rashid"
+      ],
+      "losesTo": [],
+      "record": "2-0",
+      "smallSample": true
+    },
+    {
+      "name": "Winding Power",
+      "key": "WINDING POWER",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Knowmore",
+      "key": "KNOWMORE",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Ideal Summer",
+      "key": "IDEAL SUMMER",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Arumugam",
+      "key": "ARUMUGAM",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Orange County",
+      "key": "ORANGE COUNTY",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Gimmethespotlight",
+      "key": "GIMMETHESPOTLIGHT",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Harun Al Rashid",
+      "key": "HARUN AL RASHID",
+      "points": -0.062,
+      "wins": 1,
+      "losses": 1,
+      "meetings": 2,
+      "beats": [
+        "After Hours"
+      ],
+      "losesTo": [
+        "Sky Pilot"
+      ],
+      "record": "1-1",
+      "smallSample": true
+    },
+    {
+      "name": "After Hours",
+      "key": "AFTER HOURS",
+      "points": -2.033,
+      "wins": 0,
+      "losses": 2,
+      "meetings": 2,
+      "beats": [],
+      "losesTo": [
+        "Sky Pilot",
+        "Harun Al Rashid"
+      ],
+      "record": "0-2",
+      "smallSample": true
+    }
+  ],
+  "strongest": "Sky Pilot",
+  "places": 3,
+  "probTemp": 18.26
+}

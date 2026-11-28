@@ -1,0 +1,2047 @@
+{
+  "id": "2026-11-06-fairview-r1",
+  "date": "2026-11-06",
+  "track": "Fairview",
+  "race": 1,
+  "time": "12:15",
+  "distance": 1000,
+  "going": "Good to Soft",
+  "surface": null,
+  "classLabel": "Maiden",
+  "source": "sportinglife",
+  "generated": "2026-11-28T09:32:22.243Z",
+  "settled": false,
+  "marketPriced": false,
+  "backfilled": true,
+  "ranked": [
+    {
+      "name": "Chim Chim Cheree",
+      "key": "CHIM CHIM CHEREE",
+      "draw": 12,
+      "rating": null,
+      "jockey": "Stallone Naidoo",
+      "trainer": "Dean Smith",
+      "weight": 56,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 62,
+      "factors": {
+        "form": 0.497,
+        "rating": 0.5,
+        "distance": 0.637,
+        "going": 0.805,
+        "draw": 0.607,
+        "jockey": 0.519,
+        "trainer": 0.746,
+        "weight": 0.5,
+        "headToHead": 1,
+        "recencyMargin": 0.484
+      },
+      "contrib": {
+        "form": 8.95,
+        "rating": 8,
+        "distance": 6.37,
+        "going": 6.44,
+        "draw": 3.64,
+        "jockey": 1.56,
+        "trainer": 3.73,
+        "weight": 3,
+        "headToHead": 12,
+        "recencyMargin": 5.81
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "4-0",
+        "wins": 4,
+        "losses": 0,
+        "meetings": 4,
+        "smallSample": true,
+        "beats": [
+          "Norma Delphine",
+          "Norma Delphine",
+          "Cambiaso",
+          "Bossy Lady"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "4th of 9 last start."
+      ],
+      "combo": {
+        "starts": 40,
+        "wins": 4,
+        "places": 11,
+        "winPct": 10,
+        "record": "4-40"
+      },
+      "jockeyRec": {
+        "starts": 63,
+        "wins": 5,
+        "places": 13,
+        "winPct": 8,
+        "placePct": 21,
+        "record": "5-63"
+      },
+      "trainerRec": {
+        "starts": 233,
+        "wins": 38,
+        "places": 102,
+        "winPct": 16,
+        "record": "38-233"
+      },
+      "partnership": {
+        "starts": 2,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-2"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "4th of 9 last start.",
+        "Why it can win: suited to this distance; acts on the going; has beaten Norma Delphine, Cambiaso.",
+        "Moving in class: Maiden Plate → Maiden since last run.",
+        "Has beaten Norma Delphine, Cambiaso, Bossy Lady before (H2H 4-0 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "distance",
+        "going",
+        "headToHead"
+      ],
+      "_concerns": [],
+      "_strReasons": [
+        "suited to this distance",
+        "acts on the going",
+        "has beaten Norma Delphine, Cambiaso"
+      ],
+      "_conReasons": [],
+      "rank": 1,
+      "pWin": 0.1745,
+      "pPlace": 0.4637,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Bossy Lady",
+      "key": "BOSSY LADY",
+      "draw": 11,
+      "rating": null,
+      "jockey": "Varun Jodhee",
+      "trainer": "Emmanuel Kaknis",
+      "weight": 52,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 46.6,
+      "factors": {
+        "form": 0.339,
+        "rating": 0.5,
+        "distance": 0.553,
+        "going": 0.675,
+        "draw": 0.643,
+        "jockey": 0.48,
+        "trainer": 0.498,
+        "weight": 1,
+        "headToHead": 0.044,
+        "recencyMargin": 0.447
+      },
+      "contrib": {
+        "form": 6.11,
+        "rating": 8,
+        "distance": 5.53,
+        "going": 5.4,
+        "draw": 3.86,
+        "jockey": 1.44,
+        "trainer": 2.49,
+        "weight": 6,
+        "headToHead": 0.53,
+        "recencyMargin": 5.36
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "1-2",
+        "wins": 1,
+        "losses": 2,
+        "meetings": 3,
+        "smallSample": true,
+        "beats": [
+          "Looking Good"
+        ],
+        "losesTo": [
+          "Norma Delphine",
+          "Chim Chim Cheree"
+        ]
+      },
+      "recentForm": [
+        "9th of 17 last start."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 79,
+        "wins": 5,
+        "places": 19,
+        "winPct": 6,
+        "placePct": 24,
+        "record": "5-79"
+      },
+      "trainerRec": {
+        "starts": 85,
+        "wins": 6,
+        "places": 15,
+        "winPct": 7,
+        "record": "6-85"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "9th of 17 last start.",
+        "Why it can win: acts on the going; well-in at the weights (52kg); suited to this distance.",
+        "Against it: stable out of form; beaten by Norma Delphine, Chim Chim Cheree before.",
+        "Has beaten Looking Good before (H2H 1-2 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "going",
+        "weight",
+        "distance"
+      ],
+      "_concerns": [
+        "trainer",
+        "headToHead"
+      ],
+      "_strReasons": [
+        "acts on the going",
+        "well-in at the weights (52kg)",
+        "suited to this distance"
+      ],
+      "_conReasons": [
+        "stable out of form",
+        "beaten by Norma Delphine, Chim Chim Cheree before"
+      ],
+      "rank": 2,
+      "pWin": 0.0751,
+      "pPlace": 0.2282,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Norma Delphine",
+      "key": "NORMA DELPHINE",
+      "draw": 5,
+      "rating": null,
+      "jockey": "Malesela Katjedi",
+      "trainer": "Peter Wrensch",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 46.5,
+      "factors": {
+        "form": 0.386,
+        "rating": 0.5,
+        "distance": 0.602,
+        "going": 0.61,
+        "draw": 0.857,
+        "jockey": 0.449,
+        "trainer": 0.492,
+        "weight": 0,
+        "headToHead": 0.324,
+        "recencyMargin": 0.495
+      },
+      "contrib": {
+        "form": 6.94,
+        "rating": 8,
+        "distance": 6.02,
+        "going": 4.88,
+        "draw": 5.14,
+        "jockey": 1.35,
+        "trainer": 2.46,
+        "weight": 0,
+        "headToHead": 3.89,
+        "recencyMargin": 5.94
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "2-2",
+        "wins": 2,
+        "losses": 2,
+        "meetings": 4,
+        "smallSample": true,
+        "beats": [
+          "Cambiaso",
+          "Bossy Lady"
+        ],
+        "losesTo": [
+          "Chim Chim Cheree",
+          "Chim Chim Cheree"
+        ]
+      },
+      "recentForm": [
+        "6th of 9 last start."
+      ],
+      "combo": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-1"
+      },
+      "jockeyRec": {
+        "starts": 172,
+        "wins": 9,
+        "places": 40,
+        "winPct": 5,
+        "placePct": 23,
+        "record": "9-172"
+      },
+      "trainerRec": {
+        "starts": 15,
+        "wins": 1,
+        "places": 4,
+        "winPct": 7,
+        "record": "1-15"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "6th of 9 last start.",
+        "Why it can win: suited to this distance; acts on the going.",
+        "Against it: stable out of form; top-weight (60kg).",
+        "Moving in class: Maiden Plate → Maiden since last run.",
+        "Has beaten Cambiaso, Bossy Lady before (H2H 2-2 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "distance",
+        "going"
+      ],
+      "_concerns": [
+        "trainer",
+        "weight"
+      ],
+      "_strReasons": [
+        "suited to this distance",
+        "acts on the going"
+      ],
+      "_conReasons": [
+        "stable out of form",
+        "top-weight (60kg)"
+      ],
+      "rank": 3,
+      "pWin": 0.0747,
+      "pPlace": 0.2271,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Mediterraneanflame",
+      "key": "MEDITERRANEANFLAME",
+      "draw": 14,
+      "rating": null,
+      "jockey": "C Maujean",
+      "trainer": "Emmanuel Kaknis",
+      "weight": 53.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 46.4,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.536,
+        "jockey": 0.415,
+        "trainer": 0.498,
+        "weight": 0.813,
+        "headToHead": 0.307,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 3.21,
+        "jockey": 1.24,
+        "trainer": 2.49,
+        "weight": 4.88,
+        "headToHead": 3.69,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 2,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-2"
+      },
+      "jockeyRec": {
+        "starts": 178,
+        "wins": 7,
+        "places": 44,
+        "winPct": 4,
+        "placePct": 25,
+        "record": "7-178"
+      },
+      "trainerRec": {
+        "starts": 85,
+        "wins": 6,
+        "places": 15,
+        "winPct": 7,
+        "record": "6-85"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: carries 53.5kg.",
+        "Against it: drawn wide (14); stable out of form.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "weight"
+      ],
+      "_concerns": [
+        "draw",
+        "trainer"
+      ],
+      "_strReasons": [
+        "carries 53.5kg"
+      ],
+      "_conReasons": [
+        "drawn wide (14)",
+        "stable out of form"
+      ],
+      "rank": 4,
+      "pWin": 0.0743,
+      "pPlace": 0.2259,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Mme Huntress",
+      "key": "MME HUNTRESS",
+      "draw": 13,
+      "rating": null,
+      "jockey": "Gylann Sham",
+      "trainer": "Emmanuel Kaknis",
+      "weight": 54,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 46.3,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.571,
+        "jockey": 0.454,
+        "trainer": 0.498,
+        "weight": 0.75,
+        "headToHead": 0.307,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 3.43,
+        "jockey": 1.36,
+        "trainer": 2.49,
+        "weight": 4.5,
+        "headToHead": 3.69,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 3,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "placePct": 0,
+        "record": "0-3"
+      },
+      "trainerRec": {
+        "starts": 85,
+        "wins": 6,
+        "places": 15,
+        "winPct": 7,
+        "record": "6-85"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: carries 54kg.",
+        "Against it: stable out of form; questions on the going.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "weight"
+      ],
+      "_concerns": [
+        "trainer",
+        "going"
+      ],
+      "_strReasons": [
+        "carries 54kg"
+      ],
+      "_conReasons": [
+        "stable out of form",
+        "questions on the going"
+      ],
+      "rank": 5,
+      "pWin": 0.0739,
+      "pPlace": 0.2248,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Steal The Scene",
+      "key": "STEAL THE SCENE",
+      "draw": 7,
+      "rating": null,
+      "jockey": "R Fourie",
+      "trainer": "Alan Greeff",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 46.1,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.786,
+        "jockey": 0.87,
+        "trainer": 0.844,
+        "weight": 0,
+        "headToHead": 0.307,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 4.71,
+        "jockey": 2.61,
+        "trainer": 4.22,
+        "weight": 0,
+        "headToHead": 3.69,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 93,
+        "wins": 22,
+        "places": 50,
+        "winPct": 24,
+        "record": "22-93"
+      },
+      "jockeyRec": {
+        "starts": 377,
+        "wins": 78,
+        "places": 195,
+        "winPct": 21,
+        "placePct": 52,
+        "record": "78-377"
+      },
+      "trainerRec": {
+        "starts": 220,
+        "wins": 44,
+        "places": 98,
+        "winPct": 20,
+        "record": "44-220"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: 21%-strike jockey booked; stable in form (20%).",
+        "Against it: top-weight (60kg); questions on the going.",
+        "Jockey R Fourie in form (21% strike).",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "jockey",
+        "trainer"
+      ],
+      "_concerns": [
+        "weight",
+        "going"
+      ],
+      "_strReasons": [
+        "21%-strike jockey booked",
+        "stable in form (20%)"
+      ],
+      "_conReasons": [
+        "top-weight (60kg)",
+        "questions on the going"
+      ],
+      "rank": 6,
+      "pWin": 0.0731,
+      "pPlace": 0.2226,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Battle Dancer",
+      "key": "BATTLE DANCER",
+      "draw": 3,
+      "rating": null,
+      "jockey": "Yuzae Ramzan",
+      "trainer": "Dean Smith",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 45.1,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.929,
+        "jockey": 0.429,
+        "trainer": 0.746,
+        "weight": 0,
+        "headToHead": 0.307,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 5.57,
+        "jockey": 1.29,
+        "trainer": 3.73,
+        "weight": 0,
+        "headToHead": 3.69,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 40,
+        "wins": 2,
+        "places": 9,
+        "winPct": 5,
+        "record": "2-40"
+      },
+      "jockeyRec": {
+        "starts": 49,
+        "wins": 2,
+        "places": 9,
+        "winPct": 4,
+        "placePct": 18,
+        "record": "2-49"
+      },
+      "trainerRec": {
+        "starts": 233,
+        "wins": 38,
+        "places": 102,
+        "winPct": 16,
+        "record": "38-233"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: drawn 3 — a handy low draw.",
+        "Against it: top-weight (60kg); questions on the going.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "draw"
+      ],
+      "_concerns": [
+        "weight",
+        "going"
+      ],
+      "_strReasons": [
+        "drawn 3 — a handy low draw"
+      ],
+      "_conReasons": [
+        "top-weight (60kg)",
+        "questions on the going"
+      ],
+      "rank": 7,
+      "pWin": 0.0692,
+      "pPlace": 0.2117,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Looking Good",
+      "key": "LOOKING GOOD",
+      "draw": 4,
+      "rating": null,
+      "jockey": "Eldin Webber",
+      "trainer": "Emmanuel Kaknis",
+      "weight": 52,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 44.4,
+      "factors": {
+        "form": 0.18,
+        "rating": 0.5,
+        "distance": 0.449,
+        "going": 0.634,
+        "draw": 0.893,
+        "jockey": 0.455,
+        "trainer": 0.498,
+        "weight": 1,
+        "headToHead": 0.168,
+        "recencyMargin": 0.379
+      },
+      "contrib": {
+        "form": 3.24,
+        "rating": 8,
+        "distance": 4.49,
+        "going": 5.07,
+        "draw": 5.36,
+        "jockey": 1.36,
+        "trainer": 2.49,
+        "weight": 6,
+        "headToHead": 2.02,
+        "recencyMargin": 4.55
+      },
+      "knownRuns": 6,
+      "career": null,
+      "h2h": {
+        "record": "0-1",
+        "wins": 0,
+        "losses": 1,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "Bossy Lady"
+        ]
+      },
+      "recentForm": [
+        "10th of 17 last start."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 21,
+        "wins": 1,
+        "places": 3,
+        "winPct": 5,
+        "placePct": 14,
+        "record": "1-21"
+      },
+      "trainerRec": {
+        "starts": 85,
+        "wins": 6,
+        "places": 15,
+        "winPct": 7,
+        "record": "6-85"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "10th of 17 last start.",
+        "Why it can win: well-in at the weights (52kg); acts on the going; drawn 4 — a handy low draw.",
+        "Against it: stable out of form; patchy recent form.",
+        "Beaten by Bossy Lady in the past (H2H 0-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "weight",
+        "going",
+        "draw"
+      ],
+      "_concerns": [
+        "trainer",
+        "form"
+      ],
+      "_strReasons": [
+        "well-in at the weights (52kg)",
+        "acts on the going",
+        "drawn 4 — a handy low draw"
+      ],
+      "_conReasons": [
+        "stable out of form",
+        "patchy recent form"
+      ],
+      "rank": 8,
+      "pWin": 0.0666,
+      "pPlace": 0.2044,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Yours Forever",
+      "key": "YOURS FOREVER",
+      "draw": 10,
+      "rating": null,
+      "jockey": "Wilmien Fourie",
+      "trainer": "Dean Smith",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 43.5,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.679,
+        "jockey": 0.412,
+        "trainer": 0.746,
+        "weight": 0,
+        "headToHead": 0.307,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 4.07,
+        "jockey": 1.23,
+        "trainer": 3.73,
+        "weight": 0,
+        "headToHead": 3.69,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 9,
+        "wins": 1,
+        "places": 3,
+        "winPct": 11,
+        "record": "1-9"
+      },
+      "jockeyRec": {
+        "starts": 33,
+        "wins": 1,
+        "places": 5,
+        "winPct": 3,
+        "placePct": 15,
+        "record": "1-33"
+      },
+      "trainerRec": {
+        "starts": 233,
+        "wins": 38,
+        "places": 102,
+        "winPct": 16,
+        "record": "38-233"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Against it: lightly-supported jockey booking; top-weight (60kg).",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [],
+      "_concerns": [
+        "jockey",
+        "weight"
+      ],
+      "_strReasons": [],
+      "_conReasons": [
+        "lightly-supported jockey booking",
+        "top-weight (60kg)"
+      ],
+      "rank": 9,
+      "pWin": 0.0634,
+      "pPlace": 0.1953,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Texas Two Step",
+      "key": "TEXAS TWO STEP",
+      "draw": 6,
+      "rating": null,
+      "jockey": "G Wright",
+      "trainer": "Duncan McKenzie",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 43.4,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.821,
+        "jockey": 0.509,
+        "trainer": 0.506,
+        "weight": 0,
+        "headToHead": 0.307,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 4.93,
+        "jockey": 1.53,
+        "trainer": 2.53,
+        "weight": 0,
+        "headToHead": 3.69,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 2,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-2"
+      },
+      "jockeyRec": {
+        "starts": 147,
+        "wins": 11,
+        "places": 38,
+        "winPct": 7,
+        "placePct": 26,
+        "record": "11-147"
+      },
+      "trainerRec": {
+        "starts": 54,
+        "wins": 4,
+        "places": 14,
+        "winPct": 7,
+        "record": "4-54"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Against it: top-weight (60kg); questions on the going.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [],
+      "_concerns": [
+        "weight",
+        "going"
+      ],
+      "_strReasons": [],
+      "_conReasons": [
+        "top-weight (60kg)",
+        "questions on the going"
+      ],
+      "rank": 10,
+      "pWin": 0.063,
+      "pPlace": 0.1943,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Maggies Vision",
+      "key": "MAGGIES VISION",
+      "draw": 9,
+      "rating": null,
+      "jockey": "Wayne Agrella",
+      "trainer": "Duncan McKenzie",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 43.4,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.714,
+        "jockey": 0.705,
+        "trainer": 0.506,
+        "weight": 0,
+        "headToHead": 0.307,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 4.29,
+        "jockey": 2.12,
+        "trainer": 2.53,
+        "weight": 0,
+        "headToHead": 3.69,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 7,
+        "wins": 2,
+        "places": 4,
+        "winPct": 29,
+        "record": "2-7"
+      },
+      "jockeyRec": {
+        "starts": 64,
+        "wins": 10,
+        "places": 30,
+        "winPct": 16,
+        "placePct": 47,
+        "record": "10-64"
+      },
+      "trainerRec": {
+        "starts": 54,
+        "wins": 4,
+        "places": 14,
+        "winPct": 7,
+        "record": "4-54"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: 16%-strike jockey booked.",
+        "Against it: top-weight (60kg); questions on the going.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "jockey"
+      ],
+      "_concerns": [
+        "weight",
+        "going"
+      ],
+      "_strReasons": [
+        "16%-strike jockey booked"
+      ],
+      "_conReasons": [
+        "top-weight (60kg)",
+        "questions on the going"
+      ],
+      "rank": 11,
+      "pWin": 0.063,
+      "pPlace": 0.1943,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Nicolson Landing",
+      "key": "NICOLSON LANDING",
+      "draw": 1,
+      "rating": null,
+      "jockey": "Kyle Strydom",
+      "trainer": "Jacques Strydom",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 37.8,
+      "factors": {
+        "form": 0.167,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.458,
+        "draw": 1,
+        "jockey": 0.507,
+        "trainer": 0.498,
+        "weight": 0,
+        "headToHead": 0.307,
+        "recencyMargin": 0.329
+      },
+      "contrib": {
+        "form": 3,
+        "rating": 8,
+        "distance": 4,
+        "going": 3.67,
+        "draw": 6,
+        "jockey": 1.52,
+        "trainer": 2.49,
+        "weight": 0,
+        "headToHead": 3.69,
+        "recencyMargin": 3.95
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "6th of 7 last start."
+      ],
+      "combo": {
+        "starts": 39,
+        "wins": 6,
+        "places": 12,
+        "winPct": 15,
+        "record": "6-39"
+      },
+      "jockeyRec": {
+        "starts": 189,
+        "wins": 14,
+        "places": 43,
+        "winPct": 7,
+        "placePct": 23,
+        "record": "14-189"
+      },
+      "trainerRec": {
+        "starts": 99,
+        "wins": 7,
+        "places": 21,
+        "winPct": 7,
+        "record": "7-99"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "6th of 7 last start.",
+        "Why it can win: drawn 1 — a handy low draw.",
+        "Against it: unproven at this trip; top-weight (60kg).",
+        "Moving in class: Maiden Plate → Maiden since last run."
+      ],
+      "_strengths": [
+        "draw"
+      ],
+      "_concerns": [
+        "distance",
+        "weight"
+      ],
+      "_strReasons": [
+        "drawn 1 — a handy low draw"
+      ],
+      "_conReasons": [
+        "unproven at this trip",
+        "top-weight (60kg)"
+      ],
+      "rank": 12,
+      "pWin": 0.0464,
+      "pPlace": 0.1457,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Silver Arrow",
+      "key": "SILVER ARROW",
+      "draw": 8,
+      "rating": null,
+      "jockey": "Callan Murray",
+      "trainer": "Cliffie Miller",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 37.7,
+      "factors": {
+        "form": 0.333,
+        "rating": 0.5,
+        "distance": 0.567,
+        "going": 0.45,
+        "draw": 0.75,
+        "jockey": 0.615,
+        "trainer": 0.571,
+        "weight": 0,
+        "headToHead": 0.307,
+        "recencyMargin": 0
+      },
+      "contrib": {
+        "form": 6,
+        "rating": 8,
+        "distance": 5.67,
+        "going": 3.6,
+        "draw": 4.5,
+        "jockey": 1.84,
+        "trainer": 2.86,
+        "weight": 0,
+        "headToHead": 3.69,
+        "recencyMargin": 0
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "5th of 7 last start."
+      ],
+      "combo": {
+        "starts": 17,
+        "wins": 2,
+        "places": 7,
+        "winPct": 12,
+        "record": "2-17"
+      },
+      "jockeyRec": {
+        "starts": 379,
+        "wins": 43,
+        "places": 129,
+        "winPct": 11,
+        "placePct": 34,
+        "record": "43-379"
+      },
+      "trainerRec": {
+        "starts": 111,
+        "wins": 11,
+        "places": 51,
+        "winPct": 10,
+        "record": "11-111"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "5th of 7 last start.",
+        "Why it can win: suited to this distance; 11%-strike jockey booked.",
+        "Against it: questions on the going; top-weight (60kg).",
+        "Moving in class: Maiden Plate → Maiden since last run."
+      ],
+      "_strengths": [
+        "distance",
+        "jockey"
+      ],
+      "_concerns": [
+        "going",
+        "weight"
+      ],
+      "_strReasons": [
+        "suited to this distance",
+        "11%-strike jockey booked"
+      ],
+      "_conReasons": [
+        "questions on the going",
+        "top-weight (60kg)"
+      ],
+      "rank": 13,
+      "pWin": 0.0461,
+      "pPlace": 0.145,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Cambiaso",
+      "key": "CAMBIASO",
+      "draw": 2,
+      "rating": null,
+      "jockey": "Charles Ndlovu",
+      "trainer": "Alan Greeff",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 33.6,
+      "factors": {
+        "form": 0.129,
+        "rating": 0.5,
+        "distance": 0.448,
+        "going": 0.545,
+        "draw": 0.964,
+        "jockey": 0.412,
+        "trainer": 0.844,
+        "weight": 0,
+        "headToHead": 0,
+        "recencyMargin": 0.157
+      },
+      "contrib": {
+        "form": 2.31,
+        "rating": 8,
+        "distance": 4.47,
+        "going": 4.36,
+        "draw": 5.79,
+        "jockey": 1.23,
+        "trainer": 4.22,
+        "weight": 0,
+        "headToHead": 0,
+        "recencyMargin": 1.88
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "0-2",
+        "wins": 0,
+        "losses": 2,
+        "meetings": 2,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "Norma Delphine",
+          "Chim Chim Cheree"
+        ]
+      },
+      "recentForm": [
+        "9th of 9 last start."
+      ],
+      "combo": {
+        "starts": 23,
+        "wins": 1,
+        "places": 7,
+        "winPct": 4,
+        "record": "1-23"
+      },
+      "jockeyRec": {
+        "starts": 33,
+        "wins": 1,
+        "places": 10,
+        "winPct": 3,
+        "placePct": 30,
+        "record": "1-33"
+      },
+      "trainerRec": {
+        "starts": 220,
+        "wins": 44,
+        "places": 98,
+        "winPct": 20,
+        "record": "44-220"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "9th of 9 last start.",
+        "Why it can win: drawn 2 — a handy low draw; stable in form (20%).",
+        "Against it: patchy recent form; lightly-supported jockey booking.",
+        "Moving in class: Maiden Plate → Maiden since last run.",
+        "Beaten by Norma Delphine, Chim Chim Cheree in the past (H2H 0-2 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "draw",
+        "trainer"
+      ],
+      "_concerns": [
+        "form",
+        "jockey"
+      ],
+      "_strReasons": [
+        "drawn 2 — a handy low draw",
+        "stable in form (20%)"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "lightly-supported jockey booking"
+      ],
+      "rank": 14,
+      "pWin": 0.0368,
+      "pPlace": 0.117,
+      "pMarket": null,
+      "edge": null
+    }
+  ],
+  "comparison": [
+    {
+      "no": null,
+      "name": "Chim Chim Cheree",
+      "rank": 1,
+      "score": 62,
+      "rating": null,
+      "draw": 12,
+      "weight": 56,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Stallone Naidoo",
+      "trainer": "Dean Smith",
+      "lastFive": "448",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.497,
+        "rating": 0.5,
+        "distance": 0.637,
+        "going": 0.805,
+        "draw": 0.607,
+        "jockey": 0.519,
+        "trainer": 0.746,
+        "weight": 0.5,
+        "headToHead": 1,
+        "recencyMargin": 0.484
+      }
+    },
+    {
+      "no": null,
+      "name": "Bossy Lady",
+      "rank": 2,
+      "score": 46.6,
+      "rating": null,
+      "draw": 11,
+      "weight": 52,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Varun Jodhee",
+      "trainer": "Emmanuel Kaknis",
+      "lastFive": "98",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.339,
+        "rating": 0.5,
+        "distance": 0.553,
+        "going": 0.675,
+        "draw": 0.643,
+        "jockey": 0.48,
+        "trainer": 0.498,
+        "weight": 1,
+        "headToHead": 0.044,
+        "recencyMargin": 0.447
+      }
+    },
+    {
+      "no": null,
+      "name": "Norma Delphine",
+      "rank": 3,
+      "score": 46.5,
+      "rating": null,
+      "draw": 5,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Malesela Katjedi",
+      "trainer": "Peter Wrensch",
+      "lastFive": "67",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.386,
+        "rating": 0.5,
+        "distance": 0.602,
+        "going": 0.61,
+        "draw": 0.857,
+        "jockey": 0.449,
+        "trainer": 0.492,
+        "weight": 0,
+        "headToHead": 0.324,
+        "recencyMargin": 0.495
+      }
+    },
+    {
+      "no": null,
+      "name": "Mediterraneanflame",
+      "rank": 4,
+      "score": 46.4,
+      "rating": null,
+      "draw": 14,
+      "weight": 53.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "C Maujean",
+      "trainer": "Emmanuel Kaknis",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.536,
+        "jockey": 0.415,
+        "trainer": 0.498,
+        "weight": 0.813,
+        "headToHead": 0.307,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Mme Huntress",
+      "rank": 5,
+      "score": 46.3,
+      "rating": null,
+      "draw": 13,
+      "weight": 54,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Gylann Sham",
+      "trainer": "Emmanuel Kaknis",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.571,
+        "jockey": 0.454,
+        "trainer": 0.498,
+        "weight": 0.75,
+        "headToHead": 0.307,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Steal The Scene",
+      "rank": 6,
+      "score": 46.1,
+      "rating": null,
+      "draw": 7,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "R Fourie",
+      "trainer": "Alan Greeff",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.786,
+        "jockey": 0.87,
+        "trainer": 0.844,
+        "weight": 0,
+        "headToHead": 0.307,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Battle Dancer",
+      "rank": 7,
+      "score": 45.1,
+      "rating": null,
+      "draw": 3,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Yuzae Ramzan",
+      "trainer": "Dean Smith",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.929,
+        "jockey": 0.429,
+        "trainer": 0.746,
+        "weight": 0,
+        "headToHead": 0.307,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Looking Good",
+      "rank": 8,
+      "score": 44.4,
+      "rating": null,
+      "draw": 4,
+      "weight": 52,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Eldin Webber",
+      "trainer": "Emmanuel Kaknis",
+      "lastFive": "107858",
+      "runsKnown": 6,
+      "factors": {
+        "form": 0.18,
+        "rating": 0.5,
+        "distance": 0.449,
+        "going": 0.634,
+        "draw": 0.893,
+        "jockey": 0.455,
+        "trainer": 0.498,
+        "weight": 1,
+        "headToHead": 0.168,
+        "recencyMargin": 0.379
+      }
+    },
+    {
+      "no": null,
+      "name": "Yours Forever",
+      "rank": 9,
+      "score": 43.5,
+      "rating": null,
+      "draw": 10,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Wilmien Fourie",
+      "trainer": "Dean Smith",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.679,
+        "jockey": 0.412,
+        "trainer": 0.746,
+        "weight": 0,
+        "headToHead": 0.307,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Texas Two Step",
+      "rank": 10,
+      "score": 43.4,
+      "rating": null,
+      "draw": 6,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "G Wright",
+      "trainer": "Duncan McKenzie",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.821,
+        "jockey": 0.509,
+        "trainer": 0.506,
+        "weight": 0,
+        "headToHead": 0.307,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Maggies Vision",
+      "rank": 11,
+      "score": 43.4,
+      "rating": null,
+      "draw": 9,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Wayne Agrella",
+      "trainer": "Duncan McKenzie",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.714,
+        "jockey": 0.705,
+        "trainer": 0.506,
+        "weight": 0,
+        "headToHead": 0.307,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Nicolson Landing",
+      "rank": 12,
+      "score": 37.8,
+      "rating": null,
+      "draw": 1,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Kyle Strydom",
+      "trainer": "Jacques Strydom",
+      "lastFive": "6",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.167,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.458,
+        "draw": 1,
+        "jockey": 0.507,
+        "trainer": 0.498,
+        "weight": 0,
+        "headToHead": 0.307,
+        "recencyMargin": 0.329
+      }
+    },
+    {
+      "no": null,
+      "name": "Silver Arrow",
+      "rank": 13,
+      "score": 37.7,
+      "rating": null,
+      "draw": 8,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Callan Murray",
+      "trainer": "Cliffie Miller",
+      "lastFive": "5",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.333,
+        "rating": 0.5,
+        "distance": 0.567,
+        "going": 0.45,
+        "draw": 0.75,
+        "jockey": 0.615,
+        "trainer": 0.571,
+        "weight": 0,
+        "headToHead": 0.307,
+        "recencyMargin": 0
+      }
+    },
+    {
+      "no": null,
+      "name": "Cambiaso",
+      "rank": 14,
+      "score": 33.6,
+      "rating": null,
+      "draw": 2,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Charles Ndlovu",
+      "trainer": "Alan Greeff",
+      "lastFive": "98",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.129,
+        "rating": 0.5,
+        "distance": 0.448,
+        "going": 0.545,
+        "draw": 0.964,
+        "jockey": 0.412,
+        "trainer": 0.844,
+        "weight": 0,
+        "headToHead": 0,
+        "recencyMargin": 0.157
+      }
+    }
+  ],
+  "headToHead": [
+    {
+      "name": "Chim Chim Cheree",
+      "key": "CHIM CHIM CHEREE",
+      "points": 5.061,
+      "wins": 4,
+      "losses": 0,
+      "meetings": 4,
+      "beats": [
+        "Norma Delphine",
+        "Norma Delphine",
+        "Cambiaso",
+        "Bossy Lady"
+      ],
+      "losesTo": [],
+      "record": "4-0",
+      "smallSample": true
+    },
+    {
+      "name": "Norma Delphine",
+      "key": "NORMA DELPHINE",
+      "points": 0.122,
+      "wins": 2,
+      "losses": 2,
+      "meetings": 4,
+      "beats": [
+        "Cambiaso",
+        "Bossy Lady"
+      ],
+      "losesTo": [
+        "Chim Chim Cheree",
+        "Chim Chim Cheree"
+      ],
+      "record": "2-2",
+      "smallSample": true
+    },
+    {
+      "name": "Steal The Scene",
+      "key": "STEAL THE SCENE",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Silver Arrow",
+      "key": "SILVER ARROW",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Nicolson Landing",
+      "key": "NICOLSON LANDING",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Texas Two Step",
+      "key": "TEXAS TWO STEP",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Mediterraneanflame",
+      "key": "MEDITERRANEANFLAME",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Mme Huntress",
+      "key": "MME HUNTRESS",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Battle Dancer",
+      "key": "BATTLE DANCER",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Yours Forever",
+      "key": "YOURS FOREVER",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Maggies Vision",
+      "key": "MAGGIES VISION",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Looking Good",
+      "key": "LOOKING GOOD",
+      "points": -1.016,
+      "wins": 0,
+      "losses": 1,
+      "meetings": 1,
+      "beats": [],
+      "losesTo": [
+        "Bossy Lady"
+      ],
+      "record": "0-1",
+      "smallSample": true
+    },
+    {
+      "name": "Bossy Lady",
+      "key": "BOSSY LADY",
+      "points": -1.923,
+      "wins": 1,
+      "losses": 2,
+      "meetings": 3,
+      "beats": [
+        "Looking Good"
+      ],
+      "losesTo": [
+        "Norma Delphine",
+        "Chim Chim Cheree"
+      ],
+      "record": "1-2",
+      "smallSample": true
+    },
+    {
+      "name": "Cambiaso",
+      "key": "CAMBIASO",
+      "points": -2.243,
+      "wins": 0,
+      "losses": 2,
+      "meetings": 2,
+      "beats": [],
+      "losesTo": [
+        "Norma Delphine",
+        "Chim Chim Cheree"
+      ],
+      "record": "0-2",
+      "smallSample": true
+    }
+  ],
+  "strongest": "Chim Chim Cheree",
+  "places": 3,
+  "probTemp": 18.26
+}

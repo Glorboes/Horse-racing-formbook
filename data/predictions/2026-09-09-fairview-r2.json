@@ -1,0 +1,935 @@
+{
+  "id": "2026-09-09-fairview-r2",
+  "date": "2026-09-09",
+  "track": "Fairview",
+  "race": 2,
+  "time": "13:15",
+  "distance": 1300,
+  "going": "Standard",
+  "surface": null,
+  "classLabel": "Maiden",
+  "source": "sportinglife",
+  "generated": "2026-11-28T09:24:38.205Z",
+  "settled": false,
+  "marketPriced": false,
+  "backfilled": true,
+  "ranked": [
+    {
+      "name": "Alleyah's Rocket",
+      "key": "ALLEYAHS ROCKET",
+      "draw": 4,
+      "rating": null,
+      "jockey": "Craig Zackey",
+      "trainer": "Dean Smith",
+      "weight": 56,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 71.7,
+      "factors": {
+        "form": 0.857,
+        "rating": 0.5,
+        "distance": 0.907,
+        "going": 0.907,
+        "draw": 0.75,
+        "jockey": 0.511,
+        "trainer": 0.478,
+        "weight": 0.526,
+        "headToHead": 0.5,
+        "recencyMargin": 0.958
+      },
+      "contrib": {
+        "form": 15.43,
+        "rating": 8,
+        "distance": 9.07,
+        "going": 7.26,
+        "draw": 4.5,
+        "jockey": 1.53,
+        "trainer": 2.39,
+        "weight": 3.16,
+        "headToHead": 6,
+        "recencyMargin": 11.5
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "Beaten only half a length into 2nd last start — right there."
+      ],
+      "combo": {
+        "starts": 23,
+        "wins": 8,
+        "places": 17,
+        "winPct": 35,
+        "record": "8-23"
+      },
+      "jockeyRec": {
+        "starts": 255,
+        "wins": 45,
+        "places": 119,
+        "winPct": 18,
+        "placePct": 47,
+        "record": "45-255"
+      },
+      "trainerRec": {
+        "starts": 109,
+        "wins": 16,
+        "places": 45,
+        "winPct": 15,
+        "record": "16-109"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "Beaten only half a length into 2nd last start — right there.",
+        "Why it can win: strong recent form; placed at this trip before; handles the Standard going.",
+        "Against it: stable out of form; outclassed by this field.",
+        "Jockey Craig Zackey in form (18% strike)."
+      ],
+      "_strengths": [
+        "form",
+        "distance",
+        "going"
+      ],
+      "_concerns": [
+        "trainer",
+        "headToHead"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "placed at this trip before",
+        "handles the Standard going"
+      ],
+      "_conReasons": [
+        "stable out of form",
+        "outclassed by this field"
+      ],
+      "rank": 1,
+      "pWin": 0.3854,
+      "pPlace": 0.6582,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Among The Willows",
+      "key": "AMONG THE WILLOWS",
+      "draw": 2,
+      "rating": null,
+      "jockey": "R Fourie",
+      "trainer": "Alan Greeff",
+      "weight": 59,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 57,
+      "factors": {
+        "form": 0.667,
+        "rating": 0.5,
+        "distance": 0.783,
+        "going": 0.783,
+        "draw": 0.917,
+        "jockey": 0.521,
+        "trainer": 0.516,
+        "weight": 0.211,
+        "headToHead": 0.5,
+        "recencyMargin": 0.313
+      },
+      "contrib": {
+        "form": 12,
+        "rating": 8,
+        "distance": 7.83,
+        "going": 6.27,
+        "draw": 5.5,
+        "jockey": 1.56,
+        "trainer": 2.58,
+        "weight": 1.26,
+        "headToHead": 6,
+        "recencyMargin": 3.75
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "3rd of 7 last start."
+      ],
+      "combo": {
+        "starts": 24,
+        "wins": 4,
+        "places": 14,
+        "winPct": 17,
+        "record": "4-24"
+      },
+      "jockeyRec": {
+        "starts": 216,
+        "wins": 40,
+        "places": 115,
+        "winPct": 19,
+        "placePct": 53,
+        "record": "40-216"
+      },
+      "trainerRec": {
+        "starts": 88,
+        "wins": 16,
+        "places": 39,
+        "winPct": 18,
+        "record": "16-88"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "3rd of 7 last start.",
+        "Why it can win: 19%-strike jockey booked; drawn 2 — a handy low draw; stable in form (18%).",
+        "Against it: carries 59kg; outclassed by this field.",
+        "Moving in class: Maiden Plate → Maiden since last run.",
+        "Jockey R Fourie in form (19% strike)."
+      ],
+      "_strengths": [
+        "jockey",
+        "draw",
+        "trainer"
+      ],
+      "_concerns": [
+        "weight",
+        "headToHead"
+      ],
+      "_strReasons": [
+        "19%-strike jockey booked",
+        "drawn 2 — a handy low draw",
+        "stable in form (18%)"
+      ],
+      "_conReasons": [
+        "carries 59kg",
+        "outclassed by this field"
+      ],
+      "rank": 2,
+      "pWin": 0.1723,
+      "pPlace": 0.3665,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Silver Vision",
+      "key": "SILVER VISION",
+      "draw": 6,
+      "rating": null,
+      "jockey": "Kendall Minnie",
+      "trainer": "Alan Greeff",
+      "weight": 59,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 52.6,
+      "factors": {
+        "form": 0.667,
+        "rating": 0.5,
+        "distance": 0.783,
+        "going": 0.783,
+        "draw": 0.583,
+        "jockey": 0.377,
+        "trainer": 0.516,
+        "weight": 0.211,
+        "headToHead": 0.5,
+        "recencyMargin": 0.162
+      },
+      "contrib": {
+        "form": 12,
+        "rating": 8,
+        "distance": 7.83,
+        "going": 6.27,
+        "draw": 3.5,
+        "jockey": 1.13,
+        "trainer": 2.58,
+        "weight": 1.26,
+        "headToHead": 6,
+        "recencyMargin": 1.95
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "3rd of 7 last start."
+      ],
+      "combo": {
+        "starts": 13,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-13"
+      },
+      "jockeyRec": {
+        "starts": 16,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "placePct": 6,
+        "record": "0-16"
+      },
+      "trainerRec": {
+        "starts": 88,
+        "wins": 16,
+        "places": 39,
+        "winPct": 18,
+        "record": "16-88"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "3rd of 7 last start.",
+        "Why it can win: stable in form (18%).",
+        "Against it: well beaten lately; lightly-supported jockey booking.",
+        "Moving in class: Maiden Plate → Maiden since last run."
+      ],
+      "_strengths": [
+        "trainer"
+      ],
+      "_concerns": [
+        "recencyMargin",
+        "jockey"
+      ],
+      "_strReasons": [
+        "stable in form (18%)"
+      ],
+      "_conReasons": [
+        "well beaten lately",
+        "lightly-supported jockey booking"
+      ],
+      "rank": 3,
+      "pWin": 0.1354,
+      "pPlace": 0.295,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Queen Of Castille",
+      "key": "QUEEN OF CASTILLE",
+      "draw": 3,
+      "rating": null,
+      "jockey": "Ashton Arries",
+      "trainer": "Lunga Gila",
+      "weight": 61,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 51,
+      "factors": {
+        "form": 0.306,
+        "rating": 0.5,
+        "distance": 0.582,
+        "going": 0.582,
+        "draw": 0.833,
+        "jockey": 0.384,
+        "trainer": 0.411,
+        "weight": 0,
+        "headToHead": 1,
+        "recencyMargin": 0.399
+      },
+      "contrib": {
+        "form": 5.51,
+        "rating": 8,
+        "distance": 5.82,
+        "going": 4.66,
+        "draw": 5,
+        "jockey": 1.15,
+        "trainer": 2.06,
+        "weight": 0,
+        "headToHead": 12,
+        "recencyMargin": 4.78
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "1-0",
+        "wins": 1,
+        "losses": 0,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [
+          "Jazz Away"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "9th of 9 last start."
+      ],
+      "combo": {
+        "starts": 2,
+        "wins": 0,
+        "places": 2,
+        "winPct": 0,
+        "record": "0-2"
+      },
+      "jockeyRec": {
+        "starts": 28,
+        "wins": 1,
+        "places": 6,
+        "winPct": 4,
+        "placePct": 21,
+        "record": "1-28"
+      },
+      "trainerRec": {
+        "starts": 8,
+        "wins": 0,
+        "places": 2,
+        "winPct": 0,
+        "record": "0-8"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "9th of 9 last start.",
+        "Why it can win: has beaten Jazz Away.",
+        "Against it: stable out of form; top-weight (61kg).",
+        "Has beaten Jazz Away before (H2H 1-0 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "headToHead"
+      ],
+      "_concerns": [
+        "trainer",
+        "weight"
+      ],
+      "_strReasons": [
+        "has beaten Jazz Away"
+      ],
+      "_conReasons": [
+        "stable out of form",
+        "top-weight (61kg)"
+      ],
+      "rank": 4,
+      "pWin": 0.1241,
+      "pPlace": 0.2721,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Coco Beach",
+      "key": "COCO BEACH",
+      "draw": 1,
+      "rating": null,
+      "jockey": "M Yeni",
+      "trainer": "Justin Snaith",
+      "weight": 51.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 46.2,
+      "factors": {
+        "form": 0.143,
+        "rating": 0.5,
+        "distance": 0.567,
+        "going": 0.45,
+        "draw": 1,
+        "jockey": 0.428,
+        "trainer": 0.485,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.235
+      },
+      "contrib": {
+        "form": 2.57,
+        "rating": 8,
+        "distance": 5.67,
+        "going": 3.6,
+        "draw": 6,
+        "jockey": 1.28,
+        "trainer": 2.43,
+        "weight": 6,
+        "headToHead": 6,
+        "recencyMargin": 2.82
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "8th of 8 last start."
+      ],
+      "combo": {
+        "starts": 23,
+        "wins": 0,
+        "places": 4,
+        "winPct": 0,
+        "record": "0-23"
+      },
+      "jockeyRec": {
+        "starts": 156,
+        "wins": 16,
+        "places": 60,
+        "winPct": 10,
+        "placePct": 38,
+        "record": "16-156"
+      },
+      "trainerRec": {
+        "starts": 396,
+        "wins": 61,
+        "places": 166,
+        "winPct": 15,
+        "record": "61-396"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "8th of 8 last start.",
+        "Why it can win: drawn 1 — a handy low draw; well-in at the weights (51.5kg).",
+        "Against it: patchy recent form; questions on the going.",
+        "Moving in class: Maiden Plate → Maiden since last run."
+      ],
+      "_strengths": [
+        "draw",
+        "weight"
+      ],
+      "_concerns": [
+        "form",
+        "going"
+      ],
+      "_strReasons": [
+        "drawn 1 — a handy low draw",
+        "well-in at the weights (51.5kg)"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "questions on the going"
+      ],
+      "rank": 5,
+      "pWin": 0.0954,
+      "pPlace": 0.2126,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Jazz Away",
+      "key": "JAZZ AWAY",
+      "draw": 5,
+      "rating": null,
+      "jockey": "Girish Dookhit",
+      "trainer": "Dean Smith",
+      "weight": 56.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 44.6,
+      "factors": {
+        "form": 0.347,
+        "rating": 0.5,
+        "distance": 0.582,
+        "going": 0.629,
+        "draw": 0.667,
+        "jockey": 0.369,
+        "trainer": 0.478,
+        "weight": 0.474,
+        "headToHead": 0,
+        "recencyMargin": 0.614
+      },
+      "contrib": {
+        "form": 6.24,
+        "rating": 8,
+        "distance": 5.82,
+        "going": 5.03,
+        "draw": 4,
+        "jockey": 1.11,
+        "trainer": 2.39,
+        "weight": 2.84,
+        "headToHead": 0,
+        "recencyMargin": 7.37
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "0-1",
+        "wins": 0,
+        "losses": 1,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "Queen Of Castille"
+        ]
+      },
+      "recentForm": [
+        "6th of 8 last start."
+      ],
+      "combo": {
+        "starts": 4,
+        "wins": 0,
+        "places": 2,
+        "winPct": 0,
+        "record": "0-4"
+      },
+      "jockeyRec": {
+        "starts": 19,
+        "wins": 0,
+        "places": 4,
+        "winPct": 0,
+        "placePct": 21,
+        "record": "0-19"
+      },
+      "trainerRec": {
+        "starts": 109,
+        "wins": 16,
+        "places": 45,
+        "winPct": 15,
+        "record": "16-109"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "6th of 8 last start.",
+        "Why it can win: hitting the line hard lately.",
+        "Against it: lightly-supported jockey booking; beaten by Queen Of Castille before.",
+        "Beaten by Queen Of Castille in the past (H2H 0-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "recencyMargin"
+      ],
+      "_concerns": [
+        "jockey",
+        "headToHead"
+      ],
+      "_strReasons": [
+        "hitting the line hard lately"
+      ],
+      "_conReasons": [
+        "lightly-supported jockey booking",
+        "beaten by Queen Of Castille before"
+      ],
+      "rank": 6,
+      "pWin": 0.0874,
+      "pPlace": 0.1957,
+      "pMarket": null,
+      "edge": null
+    }
+  ],
+  "comparison": [
+    {
+      "no": null,
+      "name": "Alleyah's Rocket",
+      "rank": 1,
+      "score": 71.7,
+      "rating": null,
+      "draw": 4,
+      "weight": 56,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Craig Zackey",
+      "trainer": "Dean Smith",
+      "lastFive": "2",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.857,
+        "rating": 0.5,
+        "distance": 0.907,
+        "going": 0.907,
+        "draw": 0.75,
+        "jockey": 0.511,
+        "trainer": 0.478,
+        "weight": 0.526,
+        "headToHead": 0.5,
+        "recencyMargin": 0.958
+      }
+    },
+    {
+      "no": null,
+      "name": "Among The Willows",
+      "rank": 2,
+      "score": 57,
+      "rating": null,
+      "draw": 2,
+      "weight": 59,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "R Fourie",
+      "trainer": "Alan Greeff",
+      "lastFive": "3",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.667,
+        "rating": 0.5,
+        "distance": 0.783,
+        "going": 0.783,
+        "draw": 0.917,
+        "jockey": 0.521,
+        "trainer": 0.516,
+        "weight": 0.211,
+        "headToHead": 0.5,
+        "recencyMargin": 0.313
+      }
+    },
+    {
+      "no": null,
+      "name": "Silver Vision",
+      "rank": 3,
+      "score": 52.6,
+      "rating": null,
+      "draw": 6,
+      "weight": 59,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Kendall Minnie",
+      "trainer": "Alan Greeff",
+      "lastFive": "3",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.667,
+        "rating": 0.5,
+        "distance": 0.783,
+        "going": 0.783,
+        "draw": 0.583,
+        "jockey": 0.377,
+        "trainer": 0.516,
+        "weight": 0.211,
+        "headToHead": 0.5,
+        "recencyMargin": 0.162
+      }
+    },
+    {
+      "no": null,
+      "name": "Queen Of Castille",
+      "rank": 4,
+      "score": 51,
+      "rating": null,
+      "draw": 3,
+      "weight": 61,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Ashton Arries",
+      "trainer": "Lunga Gila",
+      "lastFive": "93",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.306,
+        "rating": 0.5,
+        "distance": 0.582,
+        "going": 0.582,
+        "draw": 0.833,
+        "jockey": 0.384,
+        "trainer": 0.411,
+        "weight": 0,
+        "headToHead": 1,
+        "recencyMargin": 0.399
+      }
+    },
+    {
+      "no": null,
+      "name": "Coco Beach",
+      "rank": 5,
+      "score": 46.2,
+      "rating": null,
+      "draw": 1,
+      "weight": 51.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "M Yeni",
+      "trainer": "Justin Snaith",
+      "lastFive": "89",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.143,
+        "rating": 0.5,
+        "distance": 0.567,
+        "going": 0.45,
+        "draw": 1,
+        "jockey": 0.428,
+        "trainer": 0.485,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.235
+      }
+    },
+    {
+      "no": null,
+      "name": "Jazz Away",
+      "rank": 6,
+      "score": 44.6,
+      "rating": null,
+      "draw": 5,
+      "weight": 56.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Girish Dookhit",
+      "trainer": "Dean Smith",
+      "lastFive": "65",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.347,
+        "rating": 0.5,
+        "distance": 0.582,
+        "going": 0.629,
+        "draw": 0.667,
+        "jockey": 0.369,
+        "trainer": 0.478,
+        "weight": 0.474,
+        "headToHead": 0,
+        "recencyMargin": 0.614
+      }
+    }
+  ],
+  "headToHead": [
+    {
+      "name": "Queen Of Castille",
+      "key": "QUEEN OF CASTILLE",
+      "points": 1.299,
+      "wins": 1,
+      "losses": 0,
+      "meetings": 1,
+      "beats": [
+        "Jazz Away"
+      ],
+      "losesTo": [],
+      "record": "1-0",
+      "smallSample": true
+    },
+    {
+      "name": "Alleyah's Rocket",
+      "key": "ALLEYAHS ROCKET",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Among The Willows",
+      "key": "AMONG THE WILLOWS",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Coco Beach",
+      "key": "COCO BEACH",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Silver Vision",
+      "key": "SILVER VISION",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Jazz Away",
+      "key": "JAZZ AWAY",
+      "points": -1.299,
+      "wins": 0,
+      "losses": 1,
+      "meetings": 1,
+      "beats": [],
+      "losesTo": [
+        "Queen Of Castille"
+      ],
+      "record": "0-1",
+      "smallSample": true
+    }
+  ],
+  "strongest": "Queen Of Castille",
+  "places": 2,
+  "probTemp": 18.26
+}

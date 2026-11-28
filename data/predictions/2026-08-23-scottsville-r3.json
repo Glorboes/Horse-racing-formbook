@@ -1,0 +1,1182 @@
+{
+  "id": "2026-08-23-scottsville-r3",
+  "date": "2026-08-23",
+  "track": "Scottsville",
+  "race": 3,
+  "time": "13:20",
+  "distance": 1400,
+  "going": "Good",
+  "surface": null,
+  "classLabel": "Maiden Plate",
+  "source": "sportinglife",
+  "generated": "2026-11-28T09:22:38.633Z",
+  "settled": false,
+  "marketPriced": false,
+  "backfilled": true,
+  "ranked": [
+    {
+      "name": "Periwinkle",
+      "key": "PERIWINKLE",
+      "draw": 6,
+      "rating": null,
+      "jockey": "Callan Murray",
+      "trainer": "Marthinus Nicolas Prinsloo",
+      "weight": 57,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 74.8,
+      "factors": {
+        "form": 0.714,
+        "rating": 0.5,
+        "distance": 0.814,
+        "going": 0.814,
+        "draw": 0.688,
+        "jockey": 0.443,
+        "trainer": 0.517,
+        "weight": 1,
+        "headToHead": 1,
+        "recencyMargin": 0.858
+      },
+      "contrib": {
+        "form": 12.86,
+        "rating": 8,
+        "distance": 8.14,
+        "going": 6.51,
+        "draw": 4.13,
+        "jockey": 1.33,
+        "trainer": 2.58,
+        "weight": 6,
+        "headToHead": 12,
+        "recencyMargin": 10.3
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "1-0",
+        "wins": 1,
+        "losses": 0,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [
+          "Lagertha The Queen"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "3rd of 8 last start."
+      ],
+      "combo": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-1"
+      },
+      "jockeyRec": {
+        "starts": 149,
+        "wins": 13,
+        "places": 43,
+        "winPct": 9,
+        "placePct": 29,
+        "record": "13-149"
+      },
+      "trainerRec": {
+        "starts": 14,
+        "wins": 2,
+        "places": 4,
+        "winPct": 14,
+        "record": "2-14"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "3rd of 8 last start.",
+        "Why it can win: strong recent form; suited to this distance; handles the Good going.",
+        "Has beaten Lagertha The Queen before (H2H 1-0 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "form",
+        "distance",
+        "going"
+      ],
+      "_concerns": [],
+      "_strReasons": [
+        "strong recent form",
+        "suited to this distance",
+        "handles the Good going"
+      ],
+      "_conReasons": [],
+      "rank": 1,
+      "pWin": 0.372,
+      "pPlace": 0.8,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Midnight Garden",
+      "key": "MIDNIGHT GARDEN",
+      "draw": 2,
+      "rating": null,
+      "jockey": "Nicholas Patel",
+      "trainer": "Doug Campbell",
+      "weight": 57,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 52.8,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.938,
+        "jockey": 0.377,
+        "trainer": 0.589,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 5.63,
+        "jockey": 1.13,
+        "trainer": 2.94,
+        "weight": 6,
+        "headToHead": 6,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-1"
+      },
+      "jockeyRec": {
+        "starts": 16,
+        "wins": 0,
+        "places": 2,
+        "winPct": 0,
+        "placePct": 13,
+        "record": "0-16"
+      },
+      "trainerRec": {
+        "starts": 8,
+        "wins": 2,
+        "places": 3,
+        "winPct": 25,
+        "record": "2-8"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: drawn 2 — a handy low draw; stable in form (25%).",
+        "Against it: well beaten lately; unproven at this trip.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "draw",
+        "trainer"
+      ],
+      "_concerns": [
+        "recencyMargin",
+        "distance"
+      ],
+      "_strReasons": [
+        "drawn 2 — a handy low draw",
+        "stable in form (25%)"
+      ],
+      "_conReasons": [
+        "well beaten lately",
+        "unproven at this trip"
+      ],
+      "rank": 2,
+      "pWin": 0.1115,
+      "pPlace": 0.3816,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Lady Jerome",
+      "key": "LADY JEROME",
+      "draw": 3,
+      "rating": null,
+      "jockey": "Rachel Venniker",
+      "trainer": "Michael Roberts",
+      "weight": 57,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 52.4,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.875,
+        "jockey": 0.547,
+        "trainer": 0.473,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 5.25,
+        "jockey": 1.64,
+        "trainer": 2.37,
+        "weight": 6,
+        "headToHead": 6,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 11,
+        "wins": 1,
+        "places": 3,
+        "winPct": 9,
+        "record": "1-11"
+      },
+      "jockeyRec": {
+        "starts": 37,
+        "wins": 6,
+        "places": 12,
+        "winPct": 16,
+        "placePct": 32,
+        "record": "6-37"
+      },
+      "trainerRec": {
+        "starts": 20,
+        "wins": 2,
+        "places": 5,
+        "winPct": 10,
+        "record": "2-20"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: drawn 3 — a handy low draw; 16%-strike jockey booked.",
+        "Against it: well beaten lately; unproven at this trip.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "draw",
+        "jockey"
+      ],
+      "_concerns": [
+        "recencyMargin",
+        "distance"
+      ],
+      "_strReasons": [
+        "drawn 3 — a handy low draw",
+        "16%-strike jockey booked"
+      ],
+      "_conReasons": [
+        "well beaten lately",
+        "unproven at this trip"
+      ],
+      "rank": 3,
+      "pWin": 0.1091,
+      "pPlace": 0.3746,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Vivien",
+      "key": "VIVIEN",
+      "draw": 5,
+      "rating": null,
+      "jockey": "Craig Zackey",
+      "trainer": "Sean Tarry",
+      "weight": 57,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 51.5,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.75,
+        "jockey": 0.578,
+        "trainer": 0.442,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 4.5,
+        "jockey": 1.74,
+        "trainer": 2.21,
+        "weight": 6,
+        "headToHead": 6,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 7,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-7"
+      },
+      "jockeyRec": {
+        "starts": 227,
+        "wins": 40,
+        "places": 107,
+        "winPct": 18,
+        "placePct": 47,
+        "record": "40-227"
+      },
+      "trainerRec": {
+        "starts": 49,
+        "wins": 4,
+        "places": 10,
+        "winPct": 8,
+        "record": "4-49"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: 18%-strike jockey booked.",
+        "Against it: well beaten lately; unproven at this trip.",
+        "Jockey Craig Zackey in form (18% strike).",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "jockey"
+      ],
+      "_concerns": [
+        "recencyMargin",
+        "distance"
+      ],
+      "_strReasons": [
+        "18%-strike jockey booked"
+      ],
+      "_conReasons": [
+        "well beaten lately",
+        "unproven at this trip"
+      ],
+      "rank": 4,
+      "pWin": 0.1038,
+      "pPlace": 0.3594,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Spot Me In The Sky",
+      "key": "SPOT ME IN THE SKY",
+      "draw": 8,
+      "rating": null,
+      "jockey": "Calvin Habib",
+      "trainer": "Wendy Whitehead",
+      "weight": 57,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 49.6,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.563,
+        "jockey": 0.428,
+        "trainer": 0.386,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 3.38,
+        "jockey": 1.28,
+        "trainer": 1.93,
+        "weight": 6,
+        "headToHead": 6,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 11,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-11"
+      },
+      "jockeyRec": {
+        "starts": 143,
+        "wins": 11,
+        "places": 51,
+        "winPct": 8,
+        "placePct": 36,
+        "record": "11-143"
+      },
+      "trainerRec": {
+        "starts": 32,
+        "wins": 1,
+        "places": 6,
+        "winPct": 3,
+        "record": "1-32"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "Against it: well beaten lately; unproven at this trip.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [],
+      "_concerns": [
+        "recencyMargin",
+        "distance"
+      ],
+      "_strReasons": [],
+      "_conReasons": [
+        "well beaten lately",
+        "unproven at this trip"
+      ],
+      "rank": 5,
+      "pWin": 0.0936,
+      "pPlace": 0.3286,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Pink Skies",
+      "key": "PINK SKIES",
+      "draw": 4,
+      "rating": null,
+      "jockey": "Tristan Godden",
+      "trainer": "Michael Miller",
+      "weight": 57,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 49.3,
+      "factors": {
+        "form": 0.25,
+        "rating": 0.5,
+        "distance": 0.512,
+        "going": 0.512,
+        "draw": 0.813,
+        "jockey": 0.595,
+        "trainer": 0.371,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.425
+      },
+      "contrib": {
+        "form": 4.5,
+        "rating": 8,
+        "distance": 5.13,
+        "going": 4.1,
+        "draw": 4.88,
+        "jockey": 1.79,
+        "trainer": 1.86,
+        "weight": 6,
+        "headToHead": 6,
+        "recencyMargin": 5.1
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "10th of 13 last start."
+      ],
+      "combo": {
+        "starts": 8,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-8"
+      },
+      "jockeyRec": {
+        "starts": 51,
+        "wins": 10,
+        "places": 20,
+        "winPct": 20,
+        "placePct": 39,
+        "record": "10-51"
+      },
+      "trainerRec": {
+        "starts": 18,
+        "wins": 0,
+        "places": 2,
+        "winPct": 0,
+        "record": "0-18"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "10th of 13 last start.",
+        "Why it can win: 20%-strike jockey booked; suited to this distance; acts on the going.",
+        "Against it: stable out of form; patchy recent form.",
+        "Jockey Tristan Godden in form (20% strike)."
+      ],
+      "_strengths": [
+        "jockey",
+        "distance",
+        "going"
+      ],
+      "_concerns": [
+        "trainer",
+        "form"
+      ],
+      "_strReasons": [
+        "20%-strike jockey booked",
+        "suited to this distance",
+        "acts on the going"
+      ],
+      "_conReasons": [
+        "stable out of form",
+        "patchy recent form"
+      ],
+      "rank": 6,
+      "pWin": 0.092,
+      "pPlace": 0.3239,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Lagertha The Queen",
+      "key": "LAGERTHA THE QUEEN",
+      "draw": 7,
+      "rating": null,
+      "jockey": "Kaidan Brewer",
+      "trainer": "Wendy Whitehead",
+      "weight": 57,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 44.9,
+      "factors": {
+        "form": 0.286,
+        "rating": 0.5,
+        "distance": 0.536,
+        "going": 0.536,
+        "draw": 0.625,
+        "jockey": 0.404,
+        "trainer": 0.386,
+        "weight": 1,
+        "headToHead": 0,
+        "recencyMargin": 0.621
+      },
+      "contrib": {
+        "form": 5.14,
+        "rating": 8,
+        "distance": 5.36,
+        "going": 4.29,
+        "draw": 3.75,
+        "jockey": 1.21,
+        "trainer": 1.93,
+        "weight": 6,
+        "headToHead": 0,
+        "recencyMargin": 7.45
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "0-1",
+        "wins": 0,
+        "losses": 1,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "Periwinkle"
+        ]
+      },
+      "recentForm": [
+        "6th of 8 last start."
+      ],
+      "combo": {
+        "starts": 9,
+        "wins": 0,
+        "places": 2,
+        "winPct": 0,
+        "record": "0-9"
+      },
+      "jockeyRec": {
+        "starts": 40,
+        "wins": 2,
+        "places": 6,
+        "winPct": 5,
+        "placePct": 15,
+        "record": "2-40"
+      },
+      "trainerRec": {
+        "starts": 32,
+        "wins": 1,
+        "places": 6,
+        "winPct": 3,
+        "record": "1-32"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "6th of 8 last start.",
+        "Why it can win: suited to this distance; acts on the going; hitting the line hard lately.",
+        "Against it: beaten by Periwinkle before; patchy recent form.",
+        "Beaten by Periwinkle in the past (H2H 0-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "distance",
+        "going",
+        "recencyMargin"
+      ],
+      "_concerns": [
+        "headToHead",
+        "form"
+      ],
+      "_strReasons": [
+        "suited to this distance",
+        "acts on the going",
+        "hitting the line hard lately"
+      ],
+      "_conReasons": [
+        "beaten by Periwinkle before",
+        "patchy recent form"
+      ],
+      "rank": 7,
+      "pWin": 0.0723,
+      "pPlace": 0.2614,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Jenny Darling",
+      "key": "JENNY DARLING",
+      "draw": 9,
+      "rating": null,
+      "jockey": "Siphesihle Hlengwa",
+      "trainer": "Garth Puller",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 36.5,
+      "factors": {
+        "form": 0.143,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.443,
+        "draw": 0.5,
+        "jockey": 0.369,
+        "trainer": 0.377,
+        "weight": 0,
+        "headToHead": 0.5,
+        "recencyMargin": 0.408
+      },
+      "contrib": {
+        "form": 2.57,
+        "rating": 8,
+        "distance": 4,
+        "going": 3.54,
+        "draw": 3,
+        "jockey": 1.11,
+        "trainer": 1.88,
+        "weight": 0,
+        "headToHead": 6,
+        "recencyMargin": 4.9
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "7th of 8 last start."
+      ],
+      "combo": {
+        "starts": 10,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-10"
+      },
+      "jockeyRec": {
+        "starts": 19,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "placePct": 5,
+        "record": "0-19"
+      },
+      "trainerRec": {
+        "starts": 37,
+        "wins": 1,
+        "places": 9,
+        "winPct": 3,
+        "record": "1-37"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "7th of 8 last start.",
+        "Against it: patchy recent form; unproven at this trip.",
+        "Moving in class: Maiden → Maiden Plate since last run."
+      ],
+      "_strengths": [],
+      "_concerns": [
+        "form",
+        "distance"
+      ],
+      "_strReasons": [],
+      "_conReasons": [
+        "patchy recent form",
+        "unproven at this trip"
+      ],
+      "rank": 8,
+      "pWin": 0.0457,
+      "pPlace": 0.1706,
+      "pMarket": null,
+      "edge": null
+    }
+  ],
+  "comparison": [
+    {
+      "no": null,
+      "name": "Periwinkle",
+      "rank": 1,
+      "score": 74.8,
+      "rating": null,
+      "draw": 6,
+      "weight": 57,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Callan Murray",
+      "trainer": "Marthinus Nicolas Prinsloo",
+      "lastFive": "3",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.714,
+        "rating": 0.5,
+        "distance": 0.814,
+        "going": 0.814,
+        "draw": 0.688,
+        "jockey": 0.443,
+        "trainer": 0.517,
+        "weight": 1,
+        "headToHead": 1,
+        "recencyMargin": 0.858
+      }
+    },
+    {
+      "no": null,
+      "name": "Midnight Garden",
+      "rank": 2,
+      "score": 52.8,
+      "rating": null,
+      "draw": 2,
+      "weight": 57,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Nicholas Patel",
+      "trainer": "Doug Campbell",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.938,
+        "jockey": 0.377,
+        "trainer": 0.589,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Lady Jerome",
+      "rank": 3,
+      "score": 52.4,
+      "rating": null,
+      "draw": 3,
+      "weight": 57,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Rachel Venniker",
+      "trainer": "Michael Roberts",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.875,
+        "jockey": 0.547,
+        "trainer": 0.473,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Vivien",
+      "rank": 4,
+      "score": 51.5,
+      "rating": null,
+      "draw": 5,
+      "weight": 57,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Craig Zackey",
+      "trainer": "Sean Tarry",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.75,
+        "jockey": 0.578,
+        "trainer": 0.442,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Spot Me In The Sky",
+      "rank": 5,
+      "score": 49.6,
+      "rating": null,
+      "draw": 8,
+      "weight": 57,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Calvin Habib",
+      "trainer": "Wendy Whitehead",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.563,
+        "jockey": 0.428,
+        "trainer": 0.386,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Pink Skies",
+      "rank": 6,
+      "score": 49.3,
+      "rating": null,
+      "draw": 4,
+      "weight": 57,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Tristan Godden",
+      "trainer": "Michael Miller",
+      "lastFive": "10",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.25,
+        "rating": 0.5,
+        "distance": 0.512,
+        "going": 0.512,
+        "draw": 0.813,
+        "jockey": 0.595,
+        "trainer": 0.371,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.425
+      }
+    },
+    {
+      "no": null,
+      "name": "Lagertha The Queen",
+      "rank": 7,
+      "score": 44.9,
+      "rating": null,
+      "draw": 7,
+      "weight": 57,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Kaidan Brewer",
+      "trainer": "Wendy Whitehead",
+      "lastFive": "6",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.286,
+        "rating": 0.5,
+        "distance": 0.536,
+        "going": 0.536,
+        "draw": 0.625,
+        "jockey": 0.404,
+        "trainer": 0.386,
+        "weight": 1,
+        "headToHead": 0,
+        "recencyMargin": 0.621
+      }
+    },
+    {
+      "no": null,
+      "name": "Jenny Darling",
+      "rank": 8,
+      "score": 36.5,
+      "rating": null,
+      "draw": 9,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Siphesihle Hlengwa",
+      "trainer": "Garth Puller",
+      "lastFive": "7",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.143,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.443,
+        "draw": 0.5,
+        "jockey": 0.369,
+        "trainer": 0.377,
+        "weight": 0,
+        "headToHead": 0.5,
+        "recencyMargin": 0.408
+      }
+    }
+  ],
+  "headToHead": [
+    {
+      "name": "Periwinkle",
+      "key": "PERIWINKLE",
+      "points": 1.247,
+      "wins": 1,
+      "losses": 0,
+      "meetings": 1,
+      "beats": [
+        "Lagertha The Queen"
+      ],
+      "losesTo": [],
+      "record": "1-0",
+      "smallSample": true
+    },
+    {
+      "name": "Spot Me In The Sky",
+      "key": "SPOT ME IN THE SKY",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Pink Skies",
+      "key": "PINK SKIES",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Jenny Darling",
+      "key": "JENNY DARLING",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Midnight Garden",
+      "key": "MIDNIGHT GARDEN",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Vivien",
+      "key": "VIVIEN",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Lady Jerome",
+      "key": "LADY JEROME",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Lagertha The Queen",
+      "key": "LAGERTHA THE QUEEN",
+      "points": -1.247,
+      "wins": 0,
+      "losses": 1,
+      "meetings": 1,
+      "beats": [],
+      "losesTo": [
+        "Periwinkle"
+      ],
+      "record": "0-1",
+      "smallSample": true
+    }
+  ],
+  "strongest": "Periwinkle",
+  "places": 3,
+  "probTemp": 18.26
+}

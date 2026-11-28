@@ -1,0 +1,1897 @@
+{
+  "id": "2026-11-12-vaal-r7",
+  "date": "2026-11-12",
+  "track": "Vaal",
+  "race": 7,
+  "time": "15:50",
+  "distance": 1450,
+  "going": "Good",
+  "surface": null,
+  "classLabel": "MR 108 Handicap",
+  "source": "sportinglife",
+  "generated": "2026-11-28T09:33:18.383Z",
+  "settled": false,
+  "marketPriced": false,
+  "backfilled": true,
+  "ranked": [
+    {
+      "name": "Secret Chord",
+      "key": "SECRET CHORD",
+      "draw": 10,
+      "rating": null,
+      "jockey": "Philasande Mxoli",
+      "trainer": "D Gray St John",
+      "weight": 58.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 80.7,
+      "factors": {
+        "form": 0.974,
+        "rating": 0.5,
+        "distance": 0.98,
+        "going": 0.988,
+        "draw": 0.625,
+        "jockey": 0.604,
+        "trainer": 0.786,
+        "weight": 0.188,
+        "headToHead": 1,
+        "recencyMargin": 0.969
+      },
+      "contrib": {
+        "form": 17.54,
+        "rating": 8,
+        "distance": 9.8,
+        "going": 7.91,
+        "draw": 3.75,
+        "jockey": 1.81,
+        "trainer": 3.93,
+        "weight": 1.13,
+        "headToHead": 12,
+        "recencyMargin": 11.63
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "4-0",
+        "wins": 4,
+        "losses": 0,
+        "meetings": 4,
+        "smallSample": true,
+        "beats": [
+          "Fire 'n Flames",
+          "Master Christmas",
+          "Master Christmas",
+          "Ariovistus"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "Won last start by 1L over 1500m at Vaal.",
+        "In form — 3 wins from last 4.",
+        "Course-and-distance winner — has won here over 1450m."
+      ],
+      "combo": {
+        "starts": 47,
+        "wins": 11,
+        "places": 26,
+        "winPct": 23,
+        "record": "11-47"
+      },
+      "jockeyRec": {
+        "starts": 170,
+        "wins": 22,
+        "places": 64,
+        "winPct": 13,
+        "placePct": 38,
+        "record": "22-170"
+      },
+      "trainerRec": {
+        "starts": 88,
+        "wins": 19,
+        "places": 49,
+        "winPct": 22,
+        "record": "19-88"
+      },
+      "partnership": {
+        "starts": 4,
+        "wins": 3,
+        "places": 4,
+        "newPartnership": false,
+        "record": "3-4"
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "MR 108 Handicap",
+        "direction": "change"
+      },
+      "reasoning": [
+        "Won last start by 1L over 1500m at Vaal.",
+        "In form — 3 wins from last 4.",
+        "Course-and-distance winner — has won here over 1450m.",
+        "Why it can win: strong recent form; has won at 1450m; handles the Good going.",
+        "Against it: carries 58.5kg.",
+        "Moving in class: Stakes → MR 108 Handicap since last run.",
+        "Winning partnership: Philasande Mxoli 3-4 on this horse.",
+        "Has beaten Fire 'n Flames, Master Christmas, Ariovistus before (H2H 4-0 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "form",
+        "distance",
+        "going"
+      ],
+      "_concerns": [
+        "weight"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "has won at 1450m",
+        "handles the Good going"
+      ],
+      "_conReasons": [
+        "carries 58.5kg"
+      ],
+      "rank": 1,
+      "pWin": 0.2641,
+      "pPlace": 0.6519,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Ariovistus",
+      "key": "ARIOVISTUS",
+      "draw": 5,
+      "rating": null,
+      "jockey": "Jason Gates",
+      "trainer": "Tony Peter",
+      "weight": 52,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 75.4,
+      "factors": {
+        "form": 0.818,
+        "rating": 0.5,
+        "distance": 0.882,
+        "going": 0.888,
+        "draw": 0.833,
+        "jockey": 0.621,
+        "trainer": 0.686,
+        "weight": 1,
+        "headToHead": 0.579,
+        "recencyMargin": 0.873
+      },
+      "contrib": {
+        "form": 14.72,
+        "rating": 8,
+        "distance": 8.82,
+        "going": 7.1,
+        "draw": 5,
+        "jockey": 1.86,
+        "trainer": 3.43,
+        "weight": 6,
+        "headToHead": 6.95,
+        "recencyMargin": 10.48
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "2-1",
+        "wins": 2,
+        "losses": 1,
+        "meetings": 3,
+        "smallSample": true,
+        "beats": [
+          "Trombolines",
+          "Master Christmas"
+        ],
+        "losesTo": [
+          "Secret Chord"
+        ]
+      },
+      "recentForm": [
+        "Beaten only 1L into 3rd last start — right there.",
+        "Consistent — placed in 3 of last 3."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 146,
+        "wins": 20,
+        "places": 50,
+        "winPct": 14,
+        "placePct": 34,
+        "record": "20-146"
+      },
+      "trainerRec": {
+        "starts": 163,
+        "wins": 27,
+        "places": 62,
+        "winPct": 17,
+        "record": "27-163"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "MR 108 Handicap",
+        "direction": "change"
+      },
+      "reasoning": [
+        "Beaten only 1L into 3rd last start — right there.",
+        "Consistent — placed in 3 of last 3.",
+        "Why it can win: strong recent form; placed at this trip before; handles the Good going.",
+        "Moving in class: Stakes → MR 108 Handicap since last run.",
+        "Has beaten Trombolines, Master Christmas before (H2H 2-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "form",
+        "distance",
+        "going"
+      ],
+      "_concerns": [],
+      "_strReasons": [
+        "strong recent form",
+        "placed at this trip before",
+        "handles the Good going"
+      ],
+      "_conReasons": [],
+      "rank": 2,
+      "pWin": 0.1976,
+      "pPlace": 0.5456,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Trombolines",
+      "key": "TROMBOLINES",
+      "draw": 4,
+      "rating": null,
+      "jockey": "Mickaelle Michel",
+      "trainer": "Mike/mathe Kock",
+      "weight": 52,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 62.5,
+      "factors": {
+        "form": 0.636,
+        "rating": 0.5,
+        "distance": 0.629,
+        "going": 0.773,
+        "draw": 0.875,
+        "jockey": 0.616,
+        "trainer": 0.704,
+        "weight": 1,
+        "headToHead": 0.217,
+        "recencyMargin": 0.742
+      },
+      "contrib": {
+        "form": 11.44,
+        "rating": 8,
+        "distance": 6.29,
+        "going": 6.18,
+        "draw": 5.25,
+        "jockey": 1.85,
+        "trainer": 3.52,
+        "weight": 6,
+        "headToHead": 2.6,
+        "recencyMargin": 8.9
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "1-2",
+        "wins": 1,
+        "losses": 2,
+        "meetings": 3,
+        "smallSample": true,
+        "beats": [
+          "Obsidian"
+        ],
+        "losesTo": [
+          "Master Christmas",
+          "Ariovistus"
+        ]
+      },
+      "recentForm": [
+        "3rd of 7 last start.",
+        "Consistent — placed in 2 of last 3."
+      ],
+      "combo": {
+        "starts": 4,
+        "wins": 1,
+        "places": 1,
+        "winPct": 25,
+        "record": "1-4"
+      },
+      "jockeyRec": {
+        "starts": 95,
+        "wins": 13,
+        "places": 27,
+        "winPct": 14,
+        "placePct": 28,
+        "record": "13-95"
+      },
+      "trainerRec": {
+        "starts": 185,
+        "wins": 32,
+        "places": 82,
+        "winPct": 17,
+        "record": "32-185"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Graduation",
+        "to": "MR 108 Handicap",
+        "direction": "change"
+      },
+      "reasoning": [
+        "3rd of 7 last start.",
+        "Consistent — placed in 2 of last 3.",
+        "Why it can win: stable in form (17%); well-in at the weights (52kg); strong recent form.",
+        "Moving in class: Graduation → MR 108 Handicap since last run.",
+        "Has beaten Obsidian before (H2H 1-2 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "trainer",
+        "weight",
+        "form"
+      ],
+      "_concerns": [],
+      "_strReasons": [
+        "stable in form (17%)",
+        "well-in at the weights (52kg)",
+        "strong recent form"
+      ],
+      "_conReasons": [],
+      "rank": 3,
+      "pWin": 0.0975,
+      "pPlace": 0.3131,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Master Christmas",
+      "key": "MASTER CHRISTMAS",
+      "draw": 6,
+      "rating": null,
+      "jockey": "Kobeli Lihaba",
+      "trainer": "Tony Peter",
+      "weight": 53,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 61.3,
+      "factors": {
+        "form": 0.691,
+        "rating": 0.5,
+        "distance": 0.803,
+        "going": 0.781,
+        "draw": 0.792,
+        "jockey": 0.488,
+        "trainer": 0.686,
+        "weight": 0.875,
+        "headToHead": 0,
+        "recencyMargin": 0.772
+      },
+      "contrib": {
+        "form": 12.43,
+        "rating": 8,
+        "distance": 8.03,
+        "going": 6.25,
+        "draw": 4.75,
+        "jockey": 1.46,
+        "trainer": 3.43,
+        "weight": 5.25,
+        "headToHead": 0,
+        "recencyMargin": 9.26
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "2-4",
+        "wins": 2,
+        "losses": 4,
+        "meetings": 6,
+        "smallSample": false,
+        "beats": [
+          "Trombolines",
+          "Paul Revere"
+        ],
+        "losesTo": [
+          "Secret Chord",
+          "Secret Chord",
+          "Fire 'n Flames",
+          "Ariovistus"
+        ]
+      },
+      "recentForm": [
+        "4th of 10 last start."
+      ],
+      "combo": {
+        "starts": 5,
+        "wins": 1,
+        "places": 1,
+        "winPct": 20,
+        "record": "1-5"
+      },
+      "jockeyRec": {
+        "starts": 39,
+        "wins": 3,
+        "places": 9,
+        "winPct": 8,
+        "placePct": 23,
+        "record": "3-39"
+      },
+      "trainerRec": {
+        "starts": 163,
+        "wins": 27,
+        "places": 62,
+        "winPct": 17,
+        "record": "27-163"
+      },
+      "partnership": {
+        "starts": 2,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-2"
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "MR 108 Handicap",
+        "direction": "change"
+      },
+      "reasoning": [
+        "4th of 10 last start.",
+        "Why it can win: strong recent form; placed at this trip before; hitting the line hard lately.",
+        "Against it: lightly-supported jockey booking; beaten by Secret Chord, Fire 'n Flames before.",
+        "Moving in class: Stakes → MR 108 Handicap since last run.",
+        "Has beaten Trombolines, Paul Revere before (H2H 2-4)."
+      ],
+      "_strengths": [
+        "form",
+        "distance",
+        "recencyMargin"
+      ],
+      "_concerns": [
+        "jockey",
+        "headToHead"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "placed at this trip before",
+        "hitting the line hard lately"
+      ],
+      "_conReasons": [
+        "lightly-supported jockey booking",
+        "beaten by Secret Chord, Fire 'n Flames before"
+      ],
+      "rank": 4,
+      "pWin": 0.0913,
+      "pPlace": 0.2956,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Paul Revere",
+      "key": "PAUL REVERE",
+      "draw": 2,
+      "rating": null,
+      "jockey": "Anaas Mosaheb",
+      "trainer": "Coerie Lensley",
+      "weight": 52,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 54.8,
+      "factors": {
+        "form": 0.412,
+        "rating": 0.5,
+        "distance": 0.601,
+        "going": 0.45,
+        "draw": 0.958,
+        "jockey": 0.579,
+        "trainer": 0.351,
+        "weight": 1,
+        "headToHead": 0.371,
+        "recencyMargin": 0.654
+      },
+      "contrib": {
+        "form": 7.42,
+        "rating": 8,
+        "distance": 6.01,
+        "going": 3.6,
+        "draw": 5.75,
+        "jockey": 1.74,
+        "trainer": 1.76,
+        "weight": 6,
+        "headToHead": 4.45,
+        "recencyMargin": 7.85
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "1-1",
+        "wins": 1,
+        "losses": 1,
+        "meetings": 2,
+        "smallSample": true,
+        "beats": [
+          "Fire 'n Flames"
+        ],
+        "losesTo": [
+          "Master Christmas"
+        ]
+      },
+      "recentForm": [
+        "4th of 8 last start."
+      ],
+      "combo": {
+        "starts": 3,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-3"
+      },
+      "jockeyRec": {
+        "starts": 169,
+        "wins": 20,
+        "places": 57,
+        "winPct": 12,
+        "placePct": 34,
+        "record": "20-169"
+      },
+      "trainerRec": {
+        "starts": 29,
+        "wins": 0,
+        "places": 3,
+        "winPct": 0,
+        "record": "0-29"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "MR 108 Handicap",
+        "direction": "change"
+      },
+      "reasoning": [
+        "4th of 8 last start.",
+        "Why it can win: drawn 2 — a handy low draw; well-in at the weights (52kg).",
+        "Against it: stable out of form; questions on the going.",
+        "Moving in class: Stakes → MR 108 Handicap since last run.",
+        "Has beaten Fire 'n Flames before (H2H 1-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "draw",
+        "weight"
+      ],
+      "_concerns": [
+        "trainer",
+        "going"
+      ],
+      "_strReasons": [
+        "drawn 2 — a handy low draw",
+        "well-in at the weights (52kg)"
+      ],
+      "_conReasons": [
+        "stable out of form",
+        "questions on the going"
+      ],
+      "rank": 5,
+      "pWin": 0.0639,
+      "pPlace": 0.2143,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Fire 'n Flames",
+      "key": "FIRE N FLAMES",
+      "draw": 11,
+      "rating": null,
+      "jockey": "Calvin Habib",
+      "trainer": "Kobus Roux",
+      "weight": 55,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 53.7,
+      "factors": {
+        "form": 0.562,
+        "rating": 0.5,
+        "distance": 0.742,
+        "going": 0.786,
+        "draw": 0.583,
+        "jockey": 0.553,
+        "trainer": 0.367,
+        "weight": 0.625,
+        "headToHead": 0.186,
+        "recencyMargin": 0.565
+      },
+      "contrib": {
+        "form": 10.12,
+        "rating": 8,
+        "distance": 7.42,
+        "going": 6.29,
+        "draw": 3.5,
+        "jockey": 1.66,
+        "trainer": 1.83,
+        "weight": 3.75,
+        "headToHead": 2.23,
+        "recencyMargin": 6.78
+      },
+      "knownRuns": 5,
+      "career": null,
+      "h2h": {
+        "record": "1-2",
+        "wins": 1,
+        "losses": 2,
+        "meetings": 3,
+        "smallSample": true,
+        "beats": [
+          "Master Christmas"
+        ],
+        "losesTo": [
+          "Secret Chord",
+          "Paul Revere"
+        ]
+      },
+      "recentForm": [
+        "5th of 8 last start."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 358,
+        "wins": 38,
+        "places": 132,
+        "winPct": 11,
+        "placePct": 37,
+        "record": "38-358"
+      },
+      "trainerRec": {
+        "starts": 20,
+        "wins": 0,
+        "places": 3,
+        "winPct": 0,
+        "record": "0-20"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "MR 108 Handicap",
+        "direction": "change"
+      },
+      "reasoning": [
+        "5th of 8 last start.",
+        "Why it can win: handles the Good going; placed at this trip before.",
+        "Against it: stable out of form; beaten by Secret Chord, Paul Revere before.",
+        "Moving in class: Stakes → MR 108 Handicap since last run.",
+        "Has beaten Master Christmas before (H2H 1-2 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "going",
+        "distance"
+      ],
+      "_concerns": [
+        "trainer",
+        "headToHead"
+      ],
+      "_strReasons": [
+        "handles the Good going",
+        "placed at this trip before"
+      ],
+      "_conReasons": [
+        "stable out of form",
+        "beaten by Secret Chord, Paul Revere before"
+      ],
+      "rank": 6,
+      "pWin": 0.0602,
+      "pPlace": 0.2026,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Obsidian",
+      "key": "OBSIDIAN",
+      "draw": 9,
+      "rating": null,
+      "jockey": "K De Melo",
+      "trainer": "Johan J Vuuren",
+      "weight": 54.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 50.8,
+      "factors": {
+        "form": 0.429,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.629,
+        "draw": 0.667,
+        "jockey": 0.771,
+        "trainer": 0.7,
+        "weight": 0.688,
+        "headToHead": 0.178,
+        "recencyMargin": 0.663
+      },
+      "contrib": {
+        "form": 7.71,
+        "rating": 8,
+        "distance": 4,
+        "going": 5.03,
+        "draw": 4,
+        "jockey": 2.31,
+        "trainer": 3.5,
+        "weight": 4.13,
+        "headToHead": 2.14,
+        "recencyMargin": 7.95
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "0-1",
+        "wins": 0,
+        "losses": 1,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "Trombolines"
+        ]
+      },
+      "recentForm": [
+        "5th of 8 last start."
+      ],
+      "combo": {
+        "starts": 30,
+        "wins": 8,
+        "places": 15,
+        "winPct": 27,
+        "record": "8-30"
+      },
+      "jockeyRec": {
+        "starts": 453,
+        "wins": 90,
+        "places": 217,
+        "winPct": 20,
+        "placePct": 48,
+        "record": "90-453"
+      },
+      "trainerRec": {
+        "starts": 55,
+        "wins": 10,
+        "places": 20,
+        "winPct": 18,
+        "record": "10-55"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "MR 108 Handicap",
+        "direction": "change"
+      },
+      "reasoning": [
+        "5th of 8 last start.",
+        "Why it can win: 20%-strike jockey booked; stable in form (18%).",
+        "Against it: unproven at this trip; beaten by Trombolines before.",
+        "Moving in class: Stakes → MR 108 Handicap since last run.",
+        "Jockey K De Melo in form (20% strike).",
+        "Beaten by Trombolines in the past (H2H 0-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "jockey",
+        "trainer"
+      ],
+      "_concerns": [
+        "distance",
+        "headToHead"
+      ],
+      "_strReasons": [
+        "20%-strike jockey booked",
+        "stable in form (18%)"
+      ],
+      "_conReasons": [
+        "unproven at this trip",
+        "beaten by Trombolines before"
+      ],
+      "rank": 7,
+      "pWin": 0.0514,
+      "pPlace": 0.1747,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Tintin",
+      "key": "TINTIN",
+      "draw": 12,
+      "rating": null,
+      "jockey": "Girish Samo-burthia",
+      "trainer": "Sean Tarry",
+      "weight": 52.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 48.3,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.542,
+        "jockey": 0.51,
+        "trainer": 0.518,
+        "weight": 0.938,
+        "headToHead": 0.362,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 3.25,
+        "jockey": 1.53,
+        "trainer": 2.59,
+        "weight": 5.63,
+        "headToHead": 4.34,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 5,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-5"
+      },
+      "jockeyRec": {
+        "starts": 68,
+        "wins": 6,
+        "places": 15,
+        "winPct": 9,
+        "placePct": 22,
+        "record": "6-68"
+      },
+      "trainerRec": {
+        "starts": 230,
+        "wins": 21,
+        "places": 65,
+        "winPct": 9,
+        "record": "21-230"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: well-in at the weights (52.5kg).",
+        "Against it: drawn wide (12); lightly-supported jockey booking.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "weight"
+      ],
+      "_concerns": [
+        "draw",
+        "jockey"
+      ],
+      "_strReasons": [
+        "well-in at the weights (52.5kg)"
+      ],
+      "_conReasons": [
+        "drawn wide (12)",
+        "lightly-supported jockey booking"
+      ],
+      "rank": 8,
+      "pWin": 0.0448,
+      "pPlace": 0.1535,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Immediate Edge",
+      "key": "IMMEDIATE EDGE",
+      "draw": 7,
+      "rating": null,
+      "jockey": "Callan Murray",
+      "trainer": "Mike/mathe Kock",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 46.5,
+      "factors": {
+        "form": 0.2,
+        "rating": 0.5,
+        "distance": 0.48,
+        "going": 0.48,
+        "draw": 0.75,
+        "jockey": 0.573,
+        "trainer": 0.704,
+        "weight": 0,
+        "headToHead": 0.572,
+        "recencyMargin": 0.646
+      },
+      "contrib": {
+        "form": 3.6,
+        "rating": 8,
+        "distance": 4.8,
+        "going": 3.84,
+        "draw": 4.5,
+        "jockey": 1.72,
+        "trainer": 3.52,
+        "weight": 0,
+        "headToHead": 6.86,
+        "recencyMargin": 7.75
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "1-0",
+        "wins": 1,
+        "losses": 0,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [
+          "Bob's Your Uncle"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "9th of 11 last start."
+      ],
+      "combo": {
+        "starts": 73,
+        "wins": 12,
+        "places": 34,
+        "winPct": 16,
+        "record": "12-73"
+      },
+      "jockeyRec": {
+        "starts": 401,
+        "wins": 46,
+        "places": 140,
+        "winPct": 11,
+        "placePct": 35,
+        "record": "46-401"
+      },
+      "trainerRec": {
+        "starts": 185,
+        "wins": 32,
+        "places": 82,
+        "winPct": 17,
+        "record": "32-185"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Handicap",
+        "to": "MR 108 Handicap",
+        "direction": "change"
+      },
+      "reasoning": [
+        "9th of 11 last start.",
+        "Why it can win: stable in form (17%); has beaten Bob's Your Uncle.",
+        "Against it: top-weight (60kg); patchy recent form.",
+        "Moving in class: Handicap → MR 108 Handicap since last run.",
+        "Has beaten Bob's Your Uncle before (H2H 1-0 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "trainer",
+        "headToHead"
+      ],
+      "_concerns": [
+        "weight",
+        "form"
+      ],
+      "_strReasons": [
+        "stable in form (17%)",
+        "has beaten Bob's Your Uncle"
+      ],
+      "_conReasons": [
+        "top-weight (60kg)",
+        "patchy recent form"
+      ],
+      "rank": 9,
+      "pWin": 0.0406,
+      "pPlace": 0.1397,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Bob's Your Uncle",
+      "key": "BOBS YOUR UNCLE",
+      "draw": 3,
+      "rating": null,
+      "jockey": "Craig Zackey",
+      "trainer": "Michael Nicholas Houdalakis",
+      "weight": 57,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 44.7,
+      "factors": {
+        "form": 0.294,
+        "rating": 0.5,
+        "distance": 0.415,
+        "going": 0.559,
+        "draw": 0.917,
+        "jockey": 0.703,
+        "trainer": 0.619,
+        "weight": 0.375,
+        "headToHead": 0.314,
+        "recencyMargin": 0.358
+      },
+      "contrib": {
+        "form": 5.29,
+        "rating": 8,
+        "distance": 4.15,
+        "going": 4.47,
+        "draw": 5.5,
+        "jockey": 2.11,
+        "trainer": 3.09,
+        "weight": 2.25,
+        "headToHead": 3.76,
+        "recencyMargin": 4.3
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "1-1",
+        "wins": 1,
+        "losses": 1,
+        "meetings": 2,
+        "smallSample": true,
+        "beats": [
+          "Meu Capitano"
+        ],
+        "losesTo": [
+          "Immediate Edge"
+        ]
+      },
+      "recentForm": [
+        "10th of 11 last start."
+      ],
+      "combo": {
+        "starts": 25,
+        "wins": 4,
+        "places": 8,
+        "winPct": 16,
+        "record": "4-25"
+      },
+      "jockeyRec": {
+        "starts": 501,
+        "wins": 85,
+        "places": 225,
+        "winPct": 17,
+        "placePct": 45,
+        "record": "85-501"
+      },
+      "trainerRec": {
+        "starts": 64,
+        "wins": 9,
+        "places": 21,
+        "winPct": 14,
+        "record": "9-64"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Handicap",
+        "to": "MR 108 Handicap",
+        "direction": "change"
+      },
+      "reasoning": [
+        "10th of 11 last start.",
+        "Why it can win: 17%-strike jockey booked; drawn 3 — a handy low draw.",
+        "Against it: well beaten lately; patchy recent form.",
+        "Moving in class: Handicap → MR 108 Handicap since last run.",
+        "Has beaten Meu Capitano before (H2H 1-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "jockey",
+        "draw"
+      ],
+      "_concerns": [
+        "recencyMargin",
+        "form"
+      ],
+      "_strReasons": [
+        "17%-strike jockey booked",
+        "drawn 3 — a handy low draw"
+      ],
+      "_conReasons": [
+        "well beaten lately",
+        "patchy recent form"
+      ],
+      "rank": 10,
+      "pWin": 0.0368,
+      "pPlace": 0.1272,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Meu Capitano",
+      "key": "MEU CAPITANO",
+      "draw": 8,
+      "rating": 112,
+      "jockey": "Kabelo Matsunyane",
+      "trainer": "Fabian Habib",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 39.8,
+      "factors": {
+        "form": 0.242,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.514,
+        "draw": 0.708,
+        "jockey": 0.635,
+        "trainer": 0.682,
+        "weight": 0,
+        "headToHead": 0.199,
+        "recencyMargin": 0.484
+      },
+      "contrib": {
+        "form": 4.36,
+        "rating": 8,
+        "distance": 4,
+        "going": 4.12,
+        "draw": 4.25,
+        "jockey": 1.9,
+        "trainer": 3.41,
+        "weight": 0,
+        "headToHead": 2.39,
+        "recencyMargin": 5.81
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "0-1",
+        "wins": 0,
+        "losses": 1,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "Bob's Your Uncle"
+        ]
+      },
+      "recentForm": [
+        "9th of 11 last start."
+      ],
+      "combo": {
+        "starts": 13,
+        "wins": 5,
+        "places": 11,
+        "winPct": 38,
+        "record": "5-13"
+      },
+      "jockeyRec": {
+        "starts": 333,
+        "wins": 47,
+        "places": 134,
+        "winPct": 14,
+        "placePct": 40,
+        "record": "47-333"
+      },
+      "trainerRec": {
+        "starts": 77,
+        "wins": 13,
+        "places": 41,
+        "winPct": 17,
+        "record": "13-77"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Pinnacle Stakes",
+        "to": "MR 108 Handicap",
+        "direction": "change"
+      },
+      "reasoning": [
+        "9th of 11 last start.",
+        "Why it can win: 14%-strike jockey booked.",
+        "Against it: unproven at this trip; top-weight (60kg).",
+        "Moving in class: Pinnacle Stakes → MR 108 Handicap since last run.",
+        "Beaten by Bob's Your Uncle in the past (H2H 0-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "jockey"
+      ],
+      "_concerns": [
+        "distance",
+        "weight"
+      ],
+      "_strReasons": [
+        "14%-strike jockey booked"
+      ],
+      "_conReasons": [
+        "unproven at this trip",
+        "top-weight (60kg)"
+      ],
+      "rank": 11,
+      "pWin": 0.0281,
+      "pPlace": 0.0982,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Kamensky",
+      "key": "KAMENSKY",
+      "draw": 1,
+      "rating": null,
+      "jockey": "Tristan Godden",
+      "trainer": "Roy Magner",
+      "weight": 59.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 36.8,
+      "factors": {
+        "form": 0,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.35,
+        "draw": 1,
+        "jockey": 0.659,
+        "trainer": 0.541,
+        "weight": 0.063,
+        "headToHead": 0.362,
+        "recencyMargin": 0.429
+      },
+      "contrib": {
+        "form": 0,
+        "rating": 8,
+        "distance": 4,
+        "going": 2.8,
+        "draw": 6,
+        "jockey": 1.98,
+        "trainer": 2.71,
+        "weight": 0.38,
+        "headToHead": 4.34,
+        "recencyMargin": 5.15
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "8th of 8 last start."
+      ],
+      "combo": {
+        "starts": 1,
+        "wins": 1,
+        "places": 1,
+        "winPct": 100,
+        "record": "1-1"
+      },
+      "jockeyRec": {
+        "starts": 216,
+        "wins": 33,
+        "places": 89,
+        "winPct": 15,
+        "placePct": 41,
+        "record": "33-216"
+      },
+      "trainerRec": {
+        "starts": 68,
+        "wins": 7,
+        "places": 32,
+        "winPct": 10,
+        "record": "7-68"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "MR 108 Handicap",
+        "direction": "change"
+      },
+      "reasoning": [
+        "8th of 8 last start.",
+        "Why it can win: drawn 1 — a handy low draw; 15%-strike jockey booked.",
+        "Against it: patchy recent form; unproven at this trip.",
+        "Moving in class: Stakes → MR 108 Handicap since last run."
+      ],
+      "_strengths": [
+        "draw",
+        "jockey"
+      ],
+      "_concerns": [
+        "form",
+        "distance"
+      ],
+      "_strReasons": [
+        "drawn 1 — a handy low draw",
+        "15%-strike jockey booked"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "unproven at this trip"
+      ],
+      "rank": 12,
+      "pWin": 0.0239,
+      "pPlace": 0.0837,
+      "pMarket": null,
+      "edge": null
+    }
+  ],
+  "comparison": [
+    {
+      "no": null,
+      "name": "Secret Chord",
+      "rank": 1,
+      "score": 80.7,
+      "rating": null,
+      "draw": 10,
+      "weight": 58.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Philasande Mxoli",
+      "trainer": "D Gray St John",
+      "lastFive": "1121",
+      "runsKnown": 4,
+      "factors": {
+        "form": 0.974,
+        "rating": 0.5,
+        "distance": 0.98,
+        "going": 0.988,
+        "draw": 0.625,
+        "jockey": 0.604,
+        "trainer": 0.786,
+        "weight": 0.188,
+        "headToHead": 1,
+        "recencyMargin": 0.969
+      }
+    },
+    {
+      "no": null,
+      "name": "Ariovistus",
+      "rank": 2,
+      "score": 75.4,
+      "rating": null,
+      "draw": 5,
+      "weight": 52,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Jason Gates",
+      "trainer": "Tony Peter",
+      "lastFive": "332",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.818,
+        "rating": 0.5,
+        "distance": 0.882,
+        "going": 0.888,
+        "draw": 0.833,
+        "jockey": 0.621,
+        "trainer": 0.686,
+        "weight": 1,
+        "headToHead": 0.579,
+        "recencyMargin": 0.873
+      }
+    },
+    {
+      "no": null,
+      "name": "Trombolines",
+      "rank": 3,
+      "score": 62.5,
+      "rating": null,
+      "draw": 4,
+      "weight": 52,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Mickaelle Michel",
+      "trainer": "Mike/mathe Kock",
+      "lastFive": "352",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.636,
+        "rating": 0.5,
+        "distance": 0.629,
+        "going": 0.773,
+        "draw": 0.875,
+        "jockey": 0.616,
+        "trainer": 0.704,
+        "weight": 1,
+        "headToHead": 0.217,
+        "recencyMargin": 0.742
+      }
+    },
+    {
+      "no": null,
+      "name": "Master Christmas",
+      "rank": 4,
+      "score": 61.3,
+      "rating": null,
+      "draw": 6,
+      "weight": 53,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Kobeli Lihaba",
+      "trainer": "Tony Peter",
+      "lastFive": "4242",
+      "runsKnown": 4,
+      "factors": {
+        "form": 0.691,
+        "rating": 0.5,
+        "distance": 0.803,
+        "going": 0.781,
+        "draw": 0.792,
+        "jockey": 0.488,
+        "trainer": 0.686,
+        "weight": 0.875,
+        "headToHead": 0,
+        "recencyMargin": 0.772
+      }
+    },
+    {
+      "no": null,
+      "name": "Paul Revere",
+      "rank": 5,
+      "score": 54.8,
+      "rating": null,
+      "draw": 2,
+      "weight": 52,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Anaas Mosaheb",
+      "trainer": "Coerie Lensley",
+      "lastFive": "45",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.412,
+        "rating": 0.5,
+        "distance": 0.601,
+        "going": 0.45,
+        "draw": 0.958,
+        "jockey": 0.579,
+        "trainer": 0.351,
+        "weight": 1,
+        "headToHead": 0.371,
+        "recencyMargin": 0.654
+      }
+    },
+    {
+      "no": null,
+      "name": "Fire 'n Flames",
+      "rank": 6,
+      "score": 53.7,
+      "rating": null,
+      "draw": 11,
+      "weight": 55,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Calvin Habib",
+      "trainer": "Kobus Roux",
+      "lastFive": "53424",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.562,
+        "rating": 0.5,
+        "distance": 0.742,
+        "going": 0.786,
+        "draw": 0.583,
+        "jockey": 0.553,
+        "trainer": 0.367,
+        "weight": 0.625,
+        "headToHead": 0.186,
+        "recencyMargin": 0.565
+      }
+    },
+    {
+      "no": null,
+      "name": "Obsidian",
+      "rank": 7,
+      "score": 50.8,
+      "rating": null,
+      "draw": 9,
+      "weight": 54.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "K De Melo",
+      "trainer": "Johan J Vuuren",
+      "lastFive": "5",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.429,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.629,
+        "draw": 0.667,
+        "jockey": 0.771,
+        "trainer": 0.7,
+        "weight": 0.688,
+        "headToHead": 0.178,
+        "recencyMargin": 0.663
+      }
+    },
+    {
+      "no": null,
+      "name": "Tintin",
+      "rank": 8,
+      "score": 48.3,
+      "rating": null,
+      "draw": 12,
+      "weight": 52.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Girish Samo-burthia",
+      "trainer": "Sean Tarry",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.542,
+        "jockey": 0.51,
+        "trainer": 0.518,
+        "weight": 0.938,
+        "headToHead": 0.362,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Immediate Edge",
+      "rank": 9,
+      "score": 46.5,
+      "rating": null,
+      "draw": 7,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Callan Murray",
+      "trainer": "Mike/mathe Kock",
+      "lastFive": "9",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.2,
+        "rating": 0.5,
+        "distance": 0.48,
+        "going": 0.48,
+        "draw": 0.75,
+        "jockey": 0.573,
+        "trainer": 0.704,
+        "weight": 0,
+        "headToHead": 0.572,
+        "recencyMargin": 0.646
+      }
+    },
+    {
+      "no": null,
+      "name": "Bob's Your Uncle",
+      "rank": 10,
+      "score": 44.7,
+      "rating": null,
+      "draw": 3,
+      "weight": 57,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Craig Zackey",
+      "trainer": "Michael Nicholas Houdalakis",
+      "lastFive": "1068",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.294,
+        "rating": 0.5,
+        "distance": 0.415,
+        "going": 0.559,
+        "draw": 0.917,
+        "jockey": 0.703,
+        "trainer": 0.619,
+        "weight": 0.375,
+        "headToHead": 0.314,
+        "recencyMargin": 0.358
+      }
+    },
+    {
+      "no": null,
+      "name": "Meu Capitano",
+      "rank": 11,
+      "score": 39.8,
+      "rating": 112,
+      "draw": 8,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Kabelo Matsunyane",
+      "trainer": "Fabian Habib",
+      "lastFive": "9710",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.242,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.514,
+        "draw": 0.708,
+        "jockey": 0.635,
+        "trainer": 0.682,
+        "weight": 0,
+        "headToHead": 0.199,
+        "recencyMargin": 0.484
+      }
+    },
+    {
+      "no": null,
+      "name": "Kamensky",
+      "rank": 12,
+      "score": 36.8,
+      "rating": null,
+      "draw": 1,
+      "weight": 59.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Tristan Godden",
+      "trainer": "Roy Magner",
+      "lastFive": "8",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.35,
+        "draw": 1,
+        "jockey": 0.659,
+        "trainer": 0.541,
+        "weight": 0.063,
+        "headToHead": 0.362,
+        "recencyMargin": 0.429
+      }
+    }
+  ],
+  "headToHead": [
+    {
+      "name": "Secret Chord",
+      "key": "SECRET CHORD",
+      "points": 4.298,
+      "wins": 4,
+      "losses": 0,
+      "meetings": 4,
+      "beats": [
+        "Fire 'n Flames",
+        "Master Christmas",
+        "Master Christmas",
+        "Ariovistus"
+      ],
+      "losesTo": [],
+      "record": "4-0",
+      "smallSample": true
+    },
+    {
+      "name": "Ariovistus",
+      "key": "ARIOVISTUS",
+      "points": 1.467,
+      "wins": 2,
+      "losses": 1,
+      "meetings": 3,
+      "beats": [
+        "Trombolines",
+        "Master Christmas"
+      ],
+      "losesTo": [
+        "Secret Chord"
+      ],
+      "record": "2-1",
+      "smallSample": true
+    },
+    {
+      "name": "Immediate Edge",
+      "key": "IMMEDIATE EDGE",
+      "points": 1.417,
+      "wins": 1,
+      "losses": 0,
+      "meetings": 1,
+      "beats": [
+        "Bob's Your Uncle"
+      ],
+      "losesTo": [],
+      "record": "1-0",
+      "smallSample": true
+    },
+    {
+      "name": "Paul Revere",
+      "key": "PAUL REVERE",
+      "points": 0.061,
+      "wins": 1,
+      "losses": 1,
+      "meetings": 2,
+      "beats": [
+        "Fire 'n Flames"
+      ],
+      "losesTo": [
+        "Master Christmas"
+      ],
+      "record": "1-1",
+      "smallSample": true
+    },
+    {
+      "name": "Tintin",
+      "key": "TINTIN",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Kamensky",
+      "key": "KAMENSKY",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Bob's Your Uncle",
+      "key": "BOBS YOUR UNCLE",
+      "points": -0.323,
+      "wins": 1,
+      "losses": 1,
+      "meetings": 2,
+      "beats": [
+        "Meu Capitano"
+      ],
+      "losesTo": [
+        "Immediate Edge"
+      ],
+      "record": "1-1",
+      "smallSample": true
+    },
+    {
+      "name": "Trombolines",
+      "key": "TROMBOLINES",
+      "points": -0.975,
+      "wins": 1,
+      "losses": 2,
+      "meetings": 3,
+      "beats": [
+        "Obsidian"
+      ],
+      "losesTo": [
+        "Master Christmas",
+        "Ariovistus"
+      ],
+      "record": "1-2",
+      "smallSample": true
+    },
+    {
+      "name": "Meu Capitano",
+      "key": "MEU CAPITANO",
+      "points": -1.095,
+      "wins": 0,
+      "losses": 1,
+      "meetings": 1,
+      "beats": [],
+      "losesTo": [
+        "Bob's Your Uncle"
+      ],
+      "record": "0-1",
+      "smallSample": true
+    },
+    {
+      "name": "Fire 'n Flames",
+      "key": "FIRE N FLAMES",
+      "points": -1.185,
+      "wins": 1,
+      "losses": 2,
+      "meetings": 3,
+      "beats": [
+        "Master Christmas"
+      ],
+      "losesTo": [
+        "Secret Chord",
+        "Paul Revere"
+      ],
+      "record": "1-2",
+      "smallSample": true
+    },
+    {
+      "name": "Obsidian",
+      "key": "OBSIDIAN",
+      "points": -1.234,
+      "wins": 0,
+      "losses": 1,
+      "meetings": 1,
+      "beats": [],
+      "losesTo": [
+        "Trombolines"
+      ],
+      "record": "0-1",
+      "smallSample": true
+    },
+    {
+      "name": "Master Christmas",
+      "key": "MASTER CHRISTMAS",
+      "points": -2.434,
+      "wins": 2,
+      "losses": 4,
+      "meetings": 6,
+      "beats": [
+        "Trombolines",
+        "Paul Revere"
+      ],
+      "losesTo": [
+        "Secret Chord",
+        "Secret Chord",
+        "Fire 'n Flames",
+        "Ariovistus"
+      ],
+      "record": "2-4",
+      "smallSample": false
+    }
+  ],
+  "strongest": "Secret Chord",
+  "places": 3,
+  "probTemp": 18.26
+}

@@ -1,0 +1,2116 @@
+{
+  "id": "2026-11-10-kenilworth-r1",
+  "date": "2026-11-10",
+  "track": "Kenilworth",
+  "race": 1,
+  "time": "12:37",
+  "distance": 1000,
+  "going": "Good",
+  "surface": null,
+  "classLabel": "Maiden",
+  "source": "sportinglife",
+  "generated": "2026-11-28T09:32:56.017Z",
+  "settled": false,
+  "marketPriced": false,
+  "backfilled": true,
+  "ranked": [
+    {
+      "name": "Peach Cobbler",
+      "key": "PEACH COBBLER",
+      "draw": 12,
+      "rating": 35,
+      "jockey": "A Domeyer",
+      "trainer": "Candice Bass",
+      "weight": 61,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 68.5,
+      "factors": {
+        "form": 0.685,
+        "rating": 0.358,
+        "distance": 0.946,
+        "going": 0.946,
+        "draw": 0.577,
+        "jockey": 0.997,
+        "trainer": 0.694,
+        "weight": 0,
+        "headToHead": 1,
+        "recencyMargin": 0.732
+      },
+      "contrib": {
+        "form": 12.33,
+        "rating": 5.74,
+        "distance": 9.46,
+        "going": 7.57,
+        "draw": 3.46,
+        "jockey": 2.99,
+        "trainer": 3.47,
+        "weight": 0,
+        "headToHead": 12,
+        "recencyMargin": 8.78
+      },
+      "knownRuns": 5,
+      "career": null,
+      "h2h": {
+        "record": "10-0",
+        "wins": 10,
+        "losses": 0,
+        "meetings": 10,
+        "smallSample": false,
+        "beats": [
+          "Bursturbubble",
+          "Bursturbubble",
+          "Cape Town Deern",
+          "Mac D",
+          "Kim Chanel",
+          "Making Millions",
+          "Leonista",
+          "Lila Kendy",
+          "Lila Kendy",
+          "Miss Smiley"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "Beaten only a nose into 2nd last start — right there.",
+        "Consistent — placed in 3 of last 5."
+      ],
+      "combo": {
+        "starts": 104,
+        "wins": 29,
+        "places": 61,
+        "winPct": 28,
+        "record": "29-104"
+      },
+      "jockeyRec": {
+        "starts": 142,
+        "wins": 40,
+        "places": 78,
+        "winPct": 28,
+        "placePct": 55,
+        "record": "40-142"
+      },
+      "trainerRec": {
+        "starts": 378,
+        "wins": 58,
+        "places": 142,
+        "winPct": 15,
+        "record": "58-378"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "Beaten only a nose into 2nd last start — right there.",
+        "Consistent — placed in 3 of last 5.",
+        "Why it can win: strong recent form; placed at this trip before; handles the Good going.",
+        "Against it: top-weight (61kg); lower-rated (MR 35).",
+        "Moving in class: Maiden Plate → Maiden since last run.",
+        "Jockey A Domeyer in form (28% strike).",
+        "Has beaten Bursturbubble, Cape Town Deern, Mac D, Kim Chanel, Making Millions, Leonista, Lila Kendy, Miss Smiley before (H2H 10-0)."
+      ],
+      "_strengths": [
+        "form",
+        "distance",
+        "going"
+      ],
+      "_concerns": [
+        "weight",
+        "rating"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "placed at this trip before",
+        "handles the Good going"
+      ],
+      "_conReasons": [
+        "top-weight (61kg)",
+        "lower-rated (MR 35)"
+      ],
+      "rank": 1,
+      "pWin": 0.1757,
+      "pPlace": 0.4734,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Kim Chanel",
+      "key": "KIM CHANEL",
+      "draw": 9,
+      "rating": 65,
+      "jockey": "J V'd Merwe",
+      "trainer": "Michelle Rix",
+      "weight": 58,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 63.2,
+      "factors": {
+        "form": 0.632,
+        "rating": 0.925,
+        "distance": 0.687,
+        "going": 0.636,
+        "draw": 0.692,
+        "jockey": 0.607,
+        "trainer": 0.489,
+        "weight": 0.353,
+        "headToHead": 0.466,
+        "recencyMargin": 0.537
+      },
+      "contrib": {
+        "form": 11.38,
+        "rating": 14.79,
+        "distance": 6.87,
+        "going": 5.08,
+        "draw": 4.15,
+        "jockey": 1.82,
+        "trainer": 2.44,
+        "weight": 2.12,
+        "headToHead": 5.59,
+        "recencyMargin": 6.44
+      },
+      "knownRuns": 8,
+      "career": null,
+      "h2h": {
+        "record": "4-3",
+        "wins": 4,
+        "losses": 3,
+        "meetings": 7,
+        "smallSample": false,
+        "beats": [
+          "Bursturbubble",
+          "Mac D",
+          "Lila Kendy",
+          "Lila Kendy"
+        ],
+        "losesTo": [
+          "Peach Cobbler",
+          "Addicted To You",
+          "Miss Smiley"
+        ]
+      },
+      "recentForm": [
+        "4th of 10 last start."
+      ],
+      "combo": {
+        "starts": 4,
+        "wins": 2,
+        "places": 4,
+        "winPct": 50,
+        "record": "2-4"
+      },
+      "jockeyRec": {
+        "starts": 276,
+        "wins": 33,
+        "places": 102,
+        "winPct": 12,
+        "placePct": 37,
+        "record": "33-276"
+      },
+      "trainerRec": {
+        "starts": 152,
+        "wins": 11,
+        "places": 50,
+        "winPct": 7,
+        "record": "11-152"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "4th of 10 last start.",
+        "Why it can win: strong recent form; well-rated (MR 65); hitting the line hard lately.",
+        "Against it: stable out of form.",
+        "Moving in class: Maiden Plate → Maiden since last run.",
+        "Has beaten Bursturbubble, Mac D, Lila Kendy before (H2H 4-3)."
+      ],
+      "_strengths": [
+        "form",
+        "rating",
+        "recencyMargin"
+      ],
+      "_concerns": [
+        "trainer"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "well-rated (MR 65)",
+        "hitting the line hard lately"
+      ],
+      "_conReasons": [
+        "stable out of form"
+      ],
+      "rank": 2,
+      "pWin": 0.1314,
+      "pPlace": 0.3775,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Miss Smiley",
+      "key": "MISS SMILEY",
+      "draw": 10,
+      "rating": 69,
+      "jockey": "Mickaelle Michel",
+      "trainer": "Greg Ennion",
+      "weight": 59.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 59.2,
+      "factors": {
+        "form": 0.539,
+        "rating": 1,
+        "distance": 0.745,
+        "going": 0.788,
+        "draw": 0.654,
+        "jockey": 0.622,
+        "trainer": 0.514,
+        "weight": 0.176,
+        "headToHead": 0.081,
+        "recencyMargin": 0.58
+      },
+      "contrib": {
+        "form": 9.71,
+        "rating": 16,
+        "distance": 7.45,
+        "going": 6.3,
+        "draw": 3.92,
+        "jockey": 1.87,
+        "trainer": 2.57,
+        "weight": 1.06,
+        "headToHead": 0.98,
+        "recencyMargin": 6.96
+      },
+      "knownRuns": 7,
+      "career": null,
+      "h2h": {
+        "record": "1-5",
+        "wins": 1,
+        "losses": 5,
+        "meetings": 6,
+        "smallSample": false,
+        "beats": [
+          "Kim Chanel"
+        ],
+        "losesTo": [
+          "Peach Cobbler",
+          "Cape Town Deern",
+          "Making Millions",
+          "Leonista",
+          "Lila Kendy"
+        ]
+      },
+      "recentForm": [
+        "Beaten only 0.80L into 3rd last start — right there."
+      ],
+      "combo": {
+        "starts": 4,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-4"
+      },
+      "jockeyRec": {
+        "starts": 85,
+        "wins": 11,
+        "places": 24,
+        "winPct": 13,
+        "placePct": 28,
+        "record": "11-85"
+      },
+      "trainerRec": {
+        "starts": 182,
+        "wins": 15,
+        "places": 53,
+        "winPct": 8,
+        "record": "15-182"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Maiden",
+        "direction": "down"
+      },
+      "reasoning": [
+        "Beaten only 0.80L into 3rd last start — right there.",
+        "Why it can win: top-rated in the field (MR 69); handles the Good going; strong recent form.",
+        "Against it: carries 59.5kg; beaten by Peach Cobbler, Cape Town Deern before.",
+        "Dropping in class: Stakes → Maiden since last run.",
+        "Has beaten Kim Chanel before (H2H 1-5)."
+      ],
+      "_strengths": [
+        "rating",
+        "going",
+        "form"
+      ],
+      "_concerns": [
+        "weight",
+        "headToHead"
+      ],
+      "_strReasons": [
+        "top-rated in the field (MR 69)",
+        "handles the Good going",
+        "strong recent form"
+      ],
+      "_conReasons": [
+        "carries 59.5kg",
+        "beaten by Peach Cobbler, Cape Town Deern before"
+      ],
+      "rank": 3,
+      "pWin": 0.1056,
+      "pPlace": 0.314,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Mac D",
+      "key": "MAC D",
+      "draw": 4,
+      "rating": null,
+      "jockey": "Eduan Muller",
+      "trainer": "Andries Steyn",
+      "weight": 53.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 59,
+      "factors": {
+        "form": 0.53,
+        "rating": 0.5,
+        "distance": 0.799,
+        "going": 0.687,
+        "draw": 0.885,
+        "jockey": 0.436,
+        "trainer": 0.429,
+        "weight": 0.882,
+        "headToHead": 0.382,
+        "recencyMargin": 0.585
+      },
+      "contrib": {
+        "form": 9.54,
+        "rating": 8,
+        "distance": 7.99,
+        "going": 5.5,
+        "draw": 5.31,
+        "jockey": 1.31,
+        "trainer": 2.14,
+        "weight": 5.29,
+        "headToHead": 4.58,
+        "recencyMargin": 7.02
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "2-2",
+        "wins": 2,
+        "losses": 2,
+        "meetings": 4,
+        "smallSample": true,
+        "beats": [
+          "Bursturbubble",
+          "Fun Run"
+        ],
+        "losesTo": [
+          "Peach Cobbler",
+          "Kim Chanel"
+        ]
+      },
+      "recentForm": [
+        "3rd of 8 last start."
+      ],
+      "combo": {
+        "starts": 8,
+        "wins": 0,
+        "places": 2,
+        "winPct": 0,
+        "record": "0-8"
+      },
+      "jockeyRec": {
+        "starts": 81,
+        "wins": 4,
+        "places": 20,
+        "winPct": 5,
+        "placePct": 25,
+        "record": "4-81"
+      },
+      "trainerRec": {
+        "starts": 46,
+        "wins": 2,
+        "places": 10,
+        "winPct": 4,
+        "record": "2-46"
+      },
+      "partnership": {
+        "starts": 3,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-3"
+      },
+      "classMove": {
+        "from": "Maiden",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "3rd of 8 last start.",
+        "Why it can win: placed at this trip before; hitting the line hard lately; drawn 4 — a handy low draw.",
+        "Against it: stable out of form; up in class.",
+        "Has beaten Bursturbubble, Fun Run before (H2H 2-2 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "distance",
+        "recencyMargin",
+        "draw"
+      ],
+      "_concerns": [
+        "trainer",
+        "rating"
+      ],
+      "_strReasons": [
+        "placed at this trip before",
+        "hitting the line hard lately",
+        "drawn 4 — a handy low draw"
+      ],
+      "_conReasons": [
+        "stable out of form",
+        "up in class"
+      ],
+      "rank": 4,
+      "pWin": 0.1044,
+      "pPlace": 0.311,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Leonista",
+      "key": "LEONISTA",
+      "draw": 13,
+      "rating": null,
+      "jockey": "R Fourie",
+      "trainer": "Justin Snaith",
+      "weight": 56,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 52.8,
+      "factors": {
+        "form": 0.506,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.703,
+        "draw": 0.538,
+        "jockey": 0.836,
+        "trainer": 0.709,
+        "weight": 0.588,
+        "headToHead": 0.463,
+        "recencyMargin": 0.462
+      },
+      "contrib": {
+        "form": 9.11,
+        "rating": 8,
+        "distance": 4,
+        "going": 5.62,
+        "draw": 3.23,
+        "jockey": 2.51,
+        "trainer": 3.54,
+        "weight": 3.53,
+        "headToHead": 5.56,
+        "recencyMargin": 5.54
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "3-2",
+        "wins": 3,
+        "losses": 2,
+        "meetings": 5,
+        "smallSample": false,
+        "beats": [
+          "Making Millions",
+          "Lila Kendy",
+          "Miss Smiley"
+        ],
+        "losesTo": [
+          "Peach Cobbler",
+          "Cape Town Deern"
+        ]
+      },
+      "recentForm": [
+        "5th of 11 last start."
+      ],
+      "combo": {
+        "starts": 103,
+        "wins": 25,
+        "places": 58,
+        "winPct": 24,
+        "record": "25-103"
+      },
+      "jockeyRec": {
+        "starts": 396,
+        "wins": 83,
+        "places": 202,
+        "winPct": 21,
+        "placePct": 51,
+        "record": "83-396"
+      },
+      "trainerRec": {
+        "starts": 593,
+        "wins": 94,
+        "places": 252,
+        "winPct": 16,
+        "record": "94-593"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "5th of 11 last start.",
+        "Why it can win: 21%-strike jockey booked; stable in form (16%); acts on the going.",
+        "Against it: unproven at this trip; drawn wide (13).",
+        "Moving in class: Maiden Plate → Maiden since last run.",
+        "Jockey R Fourie in form (21% strike).",
+        "Has beaten Making Millions, Lila Kendy, Miss Smiley before (H2H 3-2)."
+      ],
+      "_strengths": [
+        "jockey",
+        "trainer",
+        "going"
+      ],
+      "_concerns": [
+        "distance",
+        "draw"
+      ],
+      "_strReasons": [
+        "21%-strike jockey booked",
+        "stable in form (16%)",
+        "acts on the going"
+      ],
+      "_conReasons": [
+        "unproven at this trip",
+        "drawn wide (13)"
+      ],
+      "rank": 5,
+      "pWin": 0.0743,
+      "pPlace": 0.23,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Cape Town Deern",
+      "key": "CAPE TOWN DEERN",
+      "draw": 11,
+      "rating": null,
+      "jockey": "G Wright",
+      "trainer": "Robert Barrett",
+      "weight": 54,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 50.8,
+      "factors": {
+        "form": 0.341,
+        "rating": 0.5,
+        "distance": 0.645,
+        "going": 0.534,
+        "draw": 0.615,
+        "jockey": 0.484,
+        "trainer": 0.738,
+        "weight": 0.824,
+        "headToHead": 0.57,
+        "recencyMargin": 0.275
+      },
+      "contrib": {
+        "form": 6.15,
+        "rating": 8,
+        "distance": 6.45,
+        "going": 4.27,
+        "draw": 3.69,
+        "jockey": 1.45,
+        "trainer": 3.69,
+        "weight": 4.94,
+        "headToHead": 6.84,
+        "recencyMargin": 3.3
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "4-1",
+        "wins": 4,
+        "losses": 1,
+        "meetings": 5,
+        "smallSample": false,
+        "beats": [
+          "Making Millions",
+          "Leonista",
+          "Lila Kendy",
+          "Miss Smiley"
+        ],
+        "losesTo": [
+          "Peach Cobbler"
+        ]
+      },
+      "recentForm": [
+        "9th of 10 last start."
+      ],
+      "combo": {
+        "starts": 15,
+        "wins": 2,
+        "places": 5,
+        "winPct": 13,
+        "record": "2-15"
+      },
+      "jockeyRec": {
+        "starts": 156,
+        "wins": 11,
+        "places": 41,
+        "winPct": 7,
+        "placePct": 26,
+        "record": "11-156"
+      },
+      "trainerRec": {
+        "starts": 48,
+        "wins": 9,
+        "places": 17,
+        "winPct": 19,
+        "record": "9-48"
+      },
+      "partnership": {
+        "starts": 3,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-3"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "9th of 10 last start.",
+        "Why it can win: stable in form (19%); has beaten Making Millions, Leonista.",
+        "Against it: up in class; patchy recent form.",
+        "Moving in class: Maiden Plate → Maiden since last run.",
+        "Has beaten Making Millions, Leonista, Lila Kendy, Miss Smiley before (H2H 4-1)."
+      ],
+      "_strengths": [
+        "trainer",
+        "headToHead"
+      ],
+      "_concerns": [
+        "rating",
+        "form"
+      ],
+      "_strReasons": [
+        "stable in form (19%)",
+        "has beaten Making Millions, Leonista"
+      ],
+      "_conReasons": [
+        "up in class",
+        "patchy recent form"
+      ],
+      "rank": 6,
+      "pWin": 0.0666,
+      "pPlace": 0.2081,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Addicted To You",
+      "key": "ADDICTED TO YOU",
+      "draw": 7,
+      "rating": null,
+      "jockey": "Chad Little",
+      "trainer": "Glen Kotzen",
+      "weight": 58.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 50.2,
+      "factors": {
+        "form": 0.479,
+        "rating": 0.5,
+        "distance": 0.641,
+        "going": 0.641,
+        "draw": 0.769,
+        "jockey": 0.477,
+        "trainer": 0.532,
+        "weight": 0.294,
+        "headToHead": 0.448,
+        "recencyMargin": 0.346
+      },
+      "contrib": {
+        "form": 8.62,
+        "rating": 8,
+        "distance": 6.41,
+        "going": 5.13,
+        "draw": 4.62,
+        "jockey": 1.43,
+        "trainer": 2.66,
+        "weight": 1.76,
+        "headToHead": 5.38,
+        "recencyMargin": 4.15
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "2-1",
+        "wins": 2,
+        "losses": 1,
+        "meetings": 3,
+        "smallSample": true,
+        "beats": [
+          "Kim Chanel",
+          "Lila Kendy"
+        ],
+        "losesTo": [
+          "Bursturbubble"
+        ]
+      },
+      "recentForm": [
+        "Beaten only 1.25L into 2nd last start — right there."
+      ],
+      "combo": {
+        "starts": 83,
+        "wins": 9,
+        "places": 28,
+        "winPct": 11,
+        "record": "9-83"
+      },
+      "jockeyRec": {
+        "starts": 236,
+        "wins": 16,
+        "places": 57,
+        "winPct": 7,
+        "placePct": 24,
+        "record": "16-236"
+      },
+      "trainerRec": {
+        "starts": 178,
+        "wins": 16,
+        "places": 49,
+        "winPct": 9,
+        "record": "16-178"
+      },
+      "partnership": {
+        "starts": 3,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-3"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "Beaten only 1.25L into 2nd last start — right there.",
+        "Against it: up in class.",
+        "Moving in class: Maiden Plate → Maiden since last run.",
+        "Has beaten Kim Chanel, Lila Kendy before (H2H 2-1 ⚠ small sample)."
+      ],
+      "_strengths": [],
+      "_concerns": [
+        "rating"
+      ],
+      "_strReasons": [],
+      "_conReasons": [
+        "up in class"
+      ],
+      "rank": 7,
+      "pWin": 0.0645,
+      "pPlace": 0.2019,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Bursturbubble",
+      "key": "BURSTURBUBBLE",
+      "draw": 2,
+      "rating": 16,
+      "jockey": "Sifisokuhle Bungane",
+      "trainer": "Michelle Rix",
+      "weight": 52.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 49.6,
+      "factors": {
+        "form": 0.53,
+        "rating": 0,
+        "distance": 0.714,
+        "going": 0.751,
+        "draw": 0.962,
+        "jockey": 0.503,
+        "trainer": 0.489,
+        "weight": 1,
+        "headToHead": 0.357,
+        "recencyMargin": 0.413
+      },
+      "contrib": {
+        "form": 9.53,
+        "rating": 0,
+        "distance": 7.14,
+        "going": 6.01,
+        "draw": 5.77,
+        "jockey": 1.51,
+        "trainer": 2.44,
+        "weight": 6,
+        "headToHead": 4.28,
+        "recencyMargin": 4.95
+      },
+      "knownRuns": 5,
+      "career": null,
+      "h2h": {
+        "record": "3-4",
+        "wins": 3,
+        "losses": 4,
+        "meetings": 7,
+        "smallSample": false,
+        "beats": [
+          "Fun Run",
+          "Addicted To You",
+          "Lila Kendy"
+        ],
+        "losesTo": [
+          "Peach Cobbler",
+          "Peach Cobbler",
+          "Mac D",
+          "Kim Chanel"
+        ]
+      },
+      "recentForm": [
+        "4th of 8 last start."
+      ],
+      "combo": {
+        "starts": 35,
+        "wins": 2,
+        "places": 11,
+        "winPct": 6,
+        "record": "2-35"
+      },
+      "jockeyRec": {
+        "starts": 179,
+        "wins": 14,
+        "places": 49,
+        "winPct": 8,
+        "placePct": 27,
+        "record": "14-179"
+      },
+      "trainerRec": {
+        "starts": 152,
+        "wins": 11,
+        "places": 50,
+        "winPct": 7,
+        "record": "11-152"
+      },
+      "partnership": {
+        "starts": 2,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-2"
+      },
+      "classMove": {
+        "from": "Maiden",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "4th of 8 last start.",
+        "Why it can win: drawn 2 — a handy low draw; acts on the going; well-in at the weights (52.5kg).",
+        "Against it: lower-rated (MR 16); stable out of form.",
+        "Has beaten Fun Run, Addicted To You, Lila Kendy before (H2H 3-4)."
+      ],
+      "_strengths": [
+        "draw",
+        "going",
+        "weight"
+      ],
+      "_concerns": [
+        "rating",
+        "trainer"
+      ],
+      "_strReasons": [
+        "drawn 2 — a handy low draw",
+        "acts on the going",
+        "well-in at the weights (52.5kg)"
+      ],
+      "_conReasons": [
+        "lower-rated (MR 16)",
+        "stable out of form"
+      ],
+      "rank": 8,
+      "pWin": 0.0624,
+      "pPlace": 0.1958,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Impedimenta",
+      "key": "IMPEDIMENTA",
+      "draw": 5,
+      "rating": null,
+      "jockey": "Craig Zackey",
+      "trainer": "Justin Snaith",
+      "weight": 59,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 47.8,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.846,
+        "jockey": 0.745,
+        "trainer": 0.709,
+        "weight": 0.235,
+        "headToHead": 0.384,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 5.08,
+        "jockey": 2.24,
+        "trainer": 3.54,
+        "weight": 1.41,
+        "headToHead": 4.61,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 52,
+        "wins": 14,
+        "places": 30,
+        "winPct": 27,
+        "record": "14-52"
+      },
+      "jockeyRec": {
+        "starts": 491,
+        "wins": 85,
+        "places": 222,
+        "winPct": 17,
+        "placePct": 45,
+        "record": "85-491"
+      },
+      "trainerRec": {
+        "starts": 593,
+        "wins": 94,
+        "places": 252,
+        "winPct": 16,
+        "record": "94-593"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: 17%-strike jockey booked; stable in form (16%).",
+        "Against it: questions on the going; up in class.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "jockey",
+        "trainer"
+      ],
+      "_concerns": [
+        "going",
+        "rating"
+      ],
+      "_strReasons": [
+        "17%-strike jockey booked",
+        "stable in form (16%)"
+      ],
+      "_conReasons": [
+        "questions on the going",
+        "up in class"
+      ],
+      "rank": 9,
+      "pWin": 0.0565,
+      "pPlace": 0.1786,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "One Power",
+      "key": "ONE POWER",
+      "draw": 6,
+      "rating": null,
+      "jockey": "Keanen Steyn",
+      "trainer": "Glen Kotzen",
+      "weight": 59,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 45.3,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.808,
+        "jockey": 0.33,
+        "trainer": 0.532,
+        "weight": 0.235,
+        "headToHead": 0.384,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 4.85,
+        "jockey": 0.99,
+        "trainer": 2.66,
+        "weight": 1.41,
+        "headToHead": 4.61,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 3,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-3"
+      },
+      "jockeyRec": {
+        "starts": 56,
+        "wins": 0,
+        "places": 3,
+        "winPct": 0,
+        "placePct": 5,
+        "record": "0-56"
+      },
+      "trainerRec": {
+        "starts": 178,
+        "wins": 16,
+        "places": 49,
+        "winPct": 9,
+        "record": "16-178"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Against it: lightly-supported jockey booking; questions on the going.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [],
+      "_concerns": [
+        "jockey",
+        "going"
+      ],
+      "_strReasons": [],
+      "_conReasons": [
+        "lightly-supported jockey booking",
+        "questions on the going"
+      ],
+      "rank": 10,
+      "pWin": 0.0493,
+      "pPlace": 0.1571,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Fun Run",
+      "key": "FUN RUN",
+      "draw": 3,
+      "rating": null,
+      "jockey": "Oswald Noach",
+      "trainer": "Piet Botha",
+      "weight": 52.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 43,
+      "factors": {
+        "form": 0.181,
+        "rating": 0.5,
+        "distance": 0.497,
+        "going": 0.461,
+        "draw": 0.923,
+        "jockey": 0.395,
+        "trainer": 0.521,
+        "weight": 1,
+        "headToHead": 0.285,
+        "recencyMargin": 0.217
+      },
+      "contrib": {
+        "form": 3.26,
+        "rating": 8,
+        "distance": 4.97,
+        "going": 3.68,
+        "draw": 5.54,
+        "jockey": 1.19,
+        "trainer": 2.6,
+        "weight": 6,
+        "headToHead": 3.41,
+        "recencyMargin": 2.61
+      },
+      "knownRuns": 5,
+      "career": null,
+      "h2h": {
+        "record": "0-2",
+        "wins": 0,
+        "losses": 2,
+        "meetings": 2,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "Bursturbubble",
+          "Mac D"
+        ]
+      },
+      "recentForm": [
+        "6th of 8 last start."
+      ],
+      "combo": {
+        "starts": 2,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-2"
+      },
+      "jockeyRec": {
+        "starts": 120,
+        "wins": 4,
+        "places": 14,
+        "winPct": 3,
+        "placePct": 12,
+        "record": "4-120"
+      },
+      "trainerRec": {
+        "starts": 164,
+        "wins": 14,
+        "places": 39,
+        "winPct": 9,
+        "record": "14-164"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "6th of 8 last start.",
+        "Why it can win: drawn 3 — a handy low draw; well-in at the weights (52.5kg).",
+        "Against it: questions on the going; patchy recent form.",
+        "Beaten by Bursturbubble, Mac D in the past (H2H 0-2 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "draw",
+        "weight"
+      ],
+      "_concerns": [
+        "going",
+        "form"
+      ],
+      "_strReasons": [
+        "drawn 3 — a handy low draw",
+        "well-in at the weights (52.5kg)"
+      ],
+      "_conReasons": [
+        "questions on the going",
+        "patchy recent form"
+      ],
+      "rank": 11,
+      "pWin": 0.0435,
+      "pPlace": 0.1394,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Lila Kendy",
+      "key": "LILA KENDY",
+      "draw": 8,
+      "rating": null,
+      "jockey": "Petra Porffy",
+      "trainer": "Vaughan Marshall",
+      "weight": 52.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 41.8,
+      "factors": {
+        "form": 0.325,
+        "rating": 0.5,
+        "distance": 0.567,
+        "going": 0.567,
+        "draw": 0.731,
+        "jockey": 0.405,
+        "trainer": 0.495,
+        "weight": 1,
+        "headToHead": 0,
+        "recencyMargin": 0.17
+      },
+      "contrib": {
+        "form": 5.85,
+        "rating": 8,
+        "distance": 5.67,
+        "going": 4.53,
+        "draw": 4.38,
+        "jockey": 1.22,
+        "trainer": 2.47,
+        "weight": 6,
+        "headToHead": 0,
+        "recencyMargin": 2.05
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "2-8",
+        "wins": 2,
+        "losses": 8,
+        "meetings": 10,
+        "smallSample": false,
+        "beats": [
+          "Making Millions",
+          "Miss Smiley"
+        ],
+        "losesTo": [
+          "Peach Cobbler",
+          "Peach Cobbler",
+          "Bursturbubble",
+          "Cape Town Deern",
+          "Kim Chanel",
+          "Kim Chanel",
+          "Leonista",
+          "Addicted To You"
+        ]
+      },
+      "recentForm": [
+        "7th of 10 last start."
+      ],
+      "combo": {
+        "starts": 5,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-5"
+      },
+      "jockeyRec": {
+        "starts": 9,
+        "wins": 0,
+        "places": 2,
+        "winPct": 0,
+        "placePct": 22,
+        "record": "0-9"
+      },
+      "trainerRec": {
+        "starts": 294,
+        "wins": 22,
+        "places": 96,
+        "winPct": 7,
+        "record": "22-294"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "7th of 10 last start.",
+        "Why it can win: well-in at the weights (52.5kg).",
+        "Against it: beaten by Peach Cobbler, Bursturbubble before; well beaten lately.",
+        "Moving in class: Maiden Plate → Maiden since last run.",
+        "Has beaten Making Millions, Miss Smiley before (H2H 2-8)."
+      ],
+      "_strengths": [
+        "weight"
+      ],
+      "_concerns": [
+        "headToHead",
+        "recencyMargin"
+      ],
+      "_strReasons": [
+        "well-in at the weights (52.5kg)"
+      ],
+      "_conReasons": [
+        "beaten by Peach Cobbler, Bursturbubble before",
+        "well beaten lately"
+      ],
+      "rank": 12,
+      "pWin": 0.0407,
+      "pPlace": 0.1309,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Making Millions",
+      "key": "MAKING MILLIONS",
+      "draw": 1,
+      "rating": null,
+      "jockey": "Anaas Mosaheb",
+      "trainer": "Piet / Steyn",
+      "weight": 59,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 33,
+      "factors": {
+        "form": 0.1,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.5,
+        "draw": 1,
+        "jockey": 0.614,
+        "trainer": 0.491,
+        "weight": 0.235,
+        "headToHead": 0.177,
+        "recencyMargin": 0
+      },
+      "contrib": {
+        "form": 1.8,
+        "rating": 8,
+        "distance": 4,
+        "going": 4,
+        "draw": 6,
+        "jockey": 1.84,
+        "trainer": 2.45,
+        "weight": 1.41,
+        "headToHead": 2.13,
+        "recencyMargin": 0
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "1-4",
+        "wins": 1,
+        "losses": 4,
+        "meetings": 5,
+        "smallSample": false,
+        "beats": [
+          "Miss Smiley"
+        ],
+        "losesTo": [
+          "Peach Cobbler",
+          "Cape Town Deern",
+          "Leonista",
+          "Lila Kendy"
+        ]
+      },
+      "recentForm": [
+        "10th of 11 last start."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 162,
+        "wins": 20,
+        "places": 57,
+        "winPct": 12,
+        "placePct": 35,
+        "record": "20-162"
+      },
+      "trainerRec": {
+        "starts": 96,
+        "wins": 7,
+        "places": 25,
+        "winPct": 7,
+        "record": "7-96"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "10th of 11 last start.",
+        "Why it can win: drawn 1 — a handy low draw.",
+        "Against it: patchy recent form; unproven at this trip.",
+        "Has beaten Miss Smiley before (H2H 1-4)."
+      ],
+      "_strengths": [
+        "draw"
+      ],
+      "_concerns": [
+        "form",
+        "distance"
+      ],
+      "_strReasons": [
+        "drawn 1 — a handy low draw"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "unproven at this trip"
+      ],
+      "rank": 13,
+      "pWin": 0.0251,
+      "pPlace": 0.0823,
+      "pMarket": null,
+      "edge": null
+    }
+  ],
+  "comparison": [
+    {
+      "no": null,
+      "name": "Peach Cobbler",
+      "rank": 1,
+      "score": 68.5,
+      "rating": 35,
+      "draw": 12,
+      "weight": 61,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "A Domeyer",
+      "trainer": "Candice Bass",
+      "lastFive": "231224",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.685,
+        "rating": 0.358,
+        "distance": 0.946,
+        "going": 0.946,
+        "draw": 0.577,
+        "jockey": 0.997,
+        "trainer": 0.694,
+        "weight": 0,
+        "headToHead": 1,
+        "recencyMargin": 0.732
+      }
+    },
+    {
+      "no": null,
+      "name": "Kim Chanel",
+      "rank": 2,
+      "score": 63.2,
+      "rating": 65,
+      "draw": 9,
+      "weight": 58,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "J V'd Merwe",
+      "trainer": "Michelle Rix",
+      "lastFive": "433611",
+      "runsKnown": 8,
+      "factors": {
+        "form": 0.632,
+        "rating": 0.925,
+        "distance": 0.687,
+        "going": 0.636,
+        "draw": 0.692,
+        "jockey": 0.607,
+        "trainer": 0.489,
+        "weight": 0.353,
+        "headToHead": 0.466,
+        "recencyMargin": 0.537
+      }
+    },
+    {
+      "no": null,
+      "name": "Miss Smiley",
+      "rank": 3,
+      "score": 59.2,
+      "rating": 69,
+      "draw": 10,
+      "weight": 59.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Mickaelle Michel",
+      "trainer": "Greg Ennion",
+      "lastFive": "347511",
+      "runsKnown": 7,
+      "factors": {
+        "form": 0.539,
+        "rating": 1,
+        "distance": 0.745,
+        "going": 0.788,
+        "draw": 0.654,
+        "jockey": 0.622,
+        "trainer": 0.514,
+        "weight": 0.176,
+        "headToHead": 0.081,
+        "recencyMargin": 0.58
+      }
+    },
+    {
+      "no": null,
+      "name": "Mac D",
+      "rank": 4,
+      "score": 59,
+      "rating": null,
+      "draw": 4,
+      "weight": 53.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Eduan Muller",
+      "trainer": "Andries Steyn",
+      "lastFive": "3478",
+      "runsKnown": 4,
+      "factors": {
+        "form": 0.53,
+        "rating": 0.5,
+        "distance": 0.799,
+        "going": 0.687,
+        "draw": 0.885,
+        "jockey": 0.436,
+        "trainer": 0.429,
+        "weight": 0.882,
+        "headToHead": 0.382,
+        "recencyMargin": 0.585
+      }
+    },
+    {
+      "no": null,
+      "name": "Leonista",
+      "rank": 5,
+      "score": 52.8,
+      "rating": null,
+      "draw": 13,
+      "weight": 56,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "R Fourie",
+      "trainer": "Justin Snaith",
+      "lastFive": "5565",
+      "runsKnown": 4,
+      "factors": {
+        "form": 0.506,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.703,
+        "draw": 0.538,
+        "jockey": 0.836,
+        "trainer": 0.709,
+        "weight": 0.588,
+        "headToHead": 0.463,
+        "recencyMargin": 0.462
+      }
+    },
+    {
+      "no": null,
+      "name": "Cape Town Deern",
+      "rank": 6,
+      "score": 50.8,
+      "rating": null,
+      "draw": 11,
+      "weight": 54,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "G Wright",
+      "trainer": "Robert Barrett",
+      "lastFive": "975",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.341,
+        "rating": 0.5,
+        "distance": 0.645,
+        "going": 0.534,
+        "draw": 0.615,
+        "jockey": 0.484,
+        "trainer": 0.738,
+        "weight": 0.824,
+        "headToHead": 0.57,
+        "recencyMargin": 0.275
+      }
+    },
+    {
+      "no": null,
+      "name": "Addicted To You",
+      "rank": 7,
+      "score": 50.2,
+      "rating": null,
+      "draw": 7,
+      "weight": 58.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Chad Little",
+      "trainer": "Glen Kotzen",
+      "lastFive": "27712",
+      "runsKnown": 4,
+      "factors": {
+        "form": 0.479,
+        "rating": 0.5,
+        "distance": 0.641,
+        "going": 0.641,
+        "draw": 0.769,
+        "jockey": 0.477,
+        "trainer": 0.532,
+        "weight": 0.294,
+        "headToHead": 0.448,
+        "recencyMargin": 0.346
+      }
+    },
+    {
+      "no": null,
+      "name": "Bursturbubble",
+      "rank": 8,
+      "score": 49.6,
+      "rating": 16,
+      "draw": 2,
+      "weight": 52.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Sifisokuhle Bungane",
+      "trainer": "Michelle Rix",
+      "lastFive": "45658",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.53,
+        "rating": 0,
+        "distance": 0.714,
+        "going": 0.751,
+        "draw": 0.962,
+        "jockey": 0.503,
+        "trainer": 0.489,
+        "weight": 1,
+        "headToHead": 0.357,
+        "recencyMargin": 0.413
+      }
+    },
+    {
+      "no": null,
+      "name": "Impedimenta",
+      "rank": 9,
+      "score": 47.8,
+      "rating": null,
+      "draw": 5,
+      "weight": 59,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Craig Zackey",
+      "trainer": "Justin Snaith",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.846,
+        "jockey": 0.745,
+        "trainer": 0.709,
+        "weight": 0.235,
+        "headToHead": 0.384,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "One Power",
+      "rank": 10,
+      "score": 45.3,
+      "rating": null,
+      "draw": 6,
+      "weight": 59,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Keanen Steyn",
+      "trainer": "Glen Kotzen",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.808,
+        "jockey": 0.33,
+        "trainer": 0.532,
+        "weight": 0.235,
+        "headToHead": 0.384,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Fun Run",
+      "rank": 11,
+      "score": 43,
+      "rating": null,
+      "draw": 3,
+      "weight": 52.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Oswald Noach",
+      "trainer": "Piet Botha",
+      "lastFive": "613666",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.181,
+        "rating": 0.5,
+        "distance": 0.497,
+        "going": 0.461,
+        "draw": 0.923,
+        "jockey": 0.395,
+        "trainer": 0.521,
+        "weight": 1,
+        "headToHead": 0.285,
+        "recencyMargin": 0.217
+      }
+    },
+    {
+      "no": null,
+      "name": "Lila Kendy",
+      "rank": 12,
+      "score": 41.8,
+      "rating": null,
+      "draw": 8,
+      "weight": 52.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Petra Porffy",
+      "trainer": "Vaughan Marshall",
+      "lastFive": "798",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.325,
+        "rating": 0.5,
+        "distance": 0.567,
+        "going": 0.567,
+        "draw": 0.731,
+        "jockey": 0.405,
+        "trainer": 0.495,
+        "weight": 1,
+        "headToHead": 0,
+        "recencyMargin": 0.17
+      }
+    },
+    {
+      "no": null,
+      "name": "Making Millions",
+      "rank": 13,
+      "score": 33,
+      "rating": null,
+      "draw": 1,
+      "weight": 59,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Anaas Mosaheb",
+      "trainer": "Piet / Steyn",
+      "lastFive": "10",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.1,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.5,
+        "draw": 1,
+        "jockey": 0.614,
+        "trainer": 0.491,
+        "weight": 0.235,
+        "headToHead": 0.177,
+        "recencyMargin": 0
+      }
+    }
+  ],
+  "headToHead": [
+    {
+      "name": "Peach Cobbler",
+      "key": "PEACH COBBLER",
+      "points": 13.661,
+      "wins": 10,
+      "losses": 0,
+      "meetings": 10,
+      "beats": [
+        "Bursturbubble",
+        "Bursturbubble",
+        "Cape Town Deern",
+        "Mac D",
+        "Kim Chanel",
+        "Making Millions",
+        "Leonista",
+        "Lila Kendy",
+        "Lila Kendy",
+        "Miss Smiley"
+      ],
+      "losesTo": [],
+      "record": "10-0",
+      "smallSample": false
+    },
+    {
+      "name": "Cape Town Deern",
+      "key": "CAPE TOWN DEERN",
+      "points": 4.12,
+      "wins": 4,
+      "losses": 1,
+      "meetings": 5,
+      "beats": [
+        "Making Millions",
+        "Leonista",
+        "Lila Kendy",
+        "Miss Smiley"
+      ],
+      "losesTo": [
+        "Peach Cobbler"
+      ],
+      "record": "4-1",
+      "smallSample": false
+    },
+    {
+      "name": "Kim Chanel",
+      "key": "KIM CHANEL",
+      "points": 1.806,
+      "wins": 4,
+      "losses": 3,
+      "meetings": 7,
+      "beats": [
+        "Bursturbubble",
+        "Mac D",
+        "Lila Kendy",
+        "Lila Kendy"
+      ],
+      "losesTo": [
+        "Peach Cobbler",
+        "Addicted To You",
+        "Miss Smiley"
+      ],
+      "record": "4-3",
+      "smallSample": false
+    },
+    {
+      "name": "Leonista",
+      "key": "LEONISTA",
+      "points": 1.744,
+      "wins": 3,
+      "losses": 2,
+      "meetings": 5,
+      "beats": [
+        "Making Millions",
+        "Lila Kendy",
+        "Miss Smiley"
+      ],
+      "losesTo": [
+        "Peach Cobbler",
+        "Cape Town Deern"
+      ],
+      "record": "3-2",
+      "smallSample": false
+    },
+    {
+      "name": "Addicted To You",
+      "key": "ADDICTED TO YOU",
+      "points": 1.415,
+      "wins": 2,
+      "losses": 1,
+      "meetings": 3,
+      "beats": [
+        "Kim Chanel",
+        "Lila Kendy"
+      ],
+      "losesTo": [
+        "Bursturbubble"
+      ],
+      "record": "2-1",
+      "smallSample": true
+    },
+    {
+      "name": "Impedimenta",
+      "key": "IMPEDIMENTA",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "One Power",
+      "key": "ONE POWER",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Mac D",
+      "key": "MAC D",
+      "points": -0.065,
+      "wins": 2,
+      "losses": 2,
+      "meetings": 4,
+      "beats": [
+        "Bursturbubble",
+        "Fun Run"
+      ],
+      "losesTo": [
+        "Peach Cobbler",
+        "Kim Chanel"
+      ],
+      "record": "2-2",
+      "smallSample": true
+    },
+    {
+      "name": "Bursturbubble",
+      "key": "BURSTURBUBBLE",
+      "points": -0.609,
+      "wins": 3,
+      "losses": 4,
+      "meetings": 7,
+      "beats": [
+        "Fun Run",
+        "Addicted To You",
+        "Lila Kendy"
+      ],
+      "losesTo": [
+        "Peach Cobbler",
+        "Peach Cobbler",
+        "Mac D",
+        "Kim Chanel"
+      ],
+      "record": "3-4",
+      "smallSample": false
+    },
+    {
+      "name": "Fun Run",
+      "key": "FUN RUN",
+      "points": -2.218,
+      "wins": 0,
+      "losses": 2,
+      "meetings": 2,
+      "beats": [],
+      "losesTo": [
+        "Bursturbubble",
+        "Mac D"
+      ],
+      "record": "0-2",
+      "smallSample": true
+    },
+    {
+      "name": "Making Millions",
+      "key": "MAKING MILLIONS",
+      "points": -4.599,
+      "wins": 1,
+      "losses": 4,
+      "meetings": 5,
+      "beats": [
+        "Miss Smiley"
+      ],
+      "losesTo": [
+        "Peach Cobbler",
+        "Cape Town Deern",
+        "Leonista",
+        "Lila Kendy"
+      ],
+      "record": "1-4",
+      "smallSample": false
+    },
+    {
+      "name": "Miss Smiley",
+      "key": "MISS SMILEY",
+      "points": -6.724,
+      "wins": 1,
+      "losses": 5,
+      "meetings": 6,
+      "beats": [
+        "Kim Chanel"
+      ],
+      "losesTo": [
+        "Peach Cobbler",
+        "Cape Town Deern",
+        "Making Millions",
+        "Leonista",
+        "Lila Kendy"
+      ],
+      "record": "1-5",
+      "smallSample": false
+    },
+    {
+      "name": "Lila Kendy",
+      "key": "LILA KENDY",
+      "points": -8.532,
+      "wins": 2,
+      "losses": 8,
+      "meetings": 10,
+      "beats": [
+        "Making Millions",
+        "Miss Smiley"
+      ],
+      "losesTo": [
+        "Peach Cobbler",
+        "Peach Cobbler",
+        "Bursturbubble",
+        "Cape Town Deern",
+        "Kim Chanel",
+        "Kim Chanel",
+        "Leonista",
+        "Addicted To You"
+      ],
+      "record": "2-8",
+      "smallSample": false
+    }
+  ],
+  "strongest": "Peach Cobbler",
+  "places": 3,
+  "probTemp": 18.26
+}

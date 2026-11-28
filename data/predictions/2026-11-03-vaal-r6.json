@@ -1,0 +1,1826 @@
+{
+  "id": "2026-11-03-vaal-r6",
+  "date": "2026-11-03",
+  "track": "Vaal",
+  "race": 6,
+  "time": "15:20",
+  "distance": 1600,
+  "going": "Good",
+  "surface": null,
+  "classLabel": "Stakes",
+  "source": "sportinglife",
+  "generated": "2026-11-28T09:31:51.512Z",
+  "settled": false,
+  "marketPriced": false,
+  "backfilled": true,
+  "ranked": [
+    {
+      "name": "Xtatic",
+      "key": "XTATIC",
+      "draw": 7,
+      "rating": null,
+      "jockey": "Philasande Mxoli",
+      "trainer": "D Gray St John",
+      "weight": 59.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 68.2,
+      "factors": {
+        "form": 0.728,
+        "rating": 0.5,
+        "distance": 0.806,
+        "going": 0.795,
+        "draw": 0.727,
+        "jockey": 0.596,
+        "trainer": 0.787,
+        "weight": 0.211,
+        "headToHead": 0.952,
+        "recencyMargin": 0.599
+      },
+      "contrib": {
+        "form": 13.11,
+        "rating": 8,
+        "distance": 8.06,
+        "going": 6.36,
+        "draw": 4.36,
+        "jockey": 1.79,
+        "trainer": 3.93,
+        "weight": 1.26,
+        "headToHead": 11.42,
+        "recencyMargin": 7.19
+      },
+      "knownRuns": 5,
+      "career": null,
+      "h2h": {
+        "record": "2-0",
+        "wins": 2,
+        "losses": 0,
+        "meetings": 2,
+        "smallSample": true,
+        "beats": [
+          "Hopscotch",
+          "Bold Action"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "3rd of 9 last start.",
+        "Consistent — placed in 3 of last 5.",
+        "Course-and-distance winner — has won here over 1600m."
+      ],
+      "combo": {
+        "starts": 42,
+        "wins": 11,
+        "places": 26,
+        "winPct": 26,
+        "record": "11-42"
+      },
+      "jockeyRec": {
+        "starts": 153,
+        "wins": 21,
+        "places": 62,
+        "winPct": 14,
+        "placePct": 41,
+        "record": "21-153"
+      },
+      "trainerRec": {
+        "starts": 80,
+        "wins": 19,
+        "places": 48,
+        "winPct": 24,
+        "record": "19-80"
+      },
+      "partnership": {
+        "starts": 5,
+        "wins": 1,
+        "places": 3,
+        "newPartnership": false,
+        "record": "1-5"
+      },
+      "classMove": {
+        "from": "Handicap",
+        "to": "Stakes",
+        "direction": "up"
+      },
+      "reasoning": [
+        "3rd of 9 last start.",
+        "Consistent — placed in 3 of last 5.",
+        "Course-and-distance winner — has won here over 1600m.",
+        "Why it can win: strong recent form; has won at 1600m; handles the Good going.",
+        "Rising in class: Handicap → Stakes since last run.",
+        "Winning partnership: Philasande Mxoli 1-5 on this horse.",
+        "Has beaten Hopscotch, Bold Action before (H2H 2-0 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "form",
+        "distance",
+        "going"
+      ],
+      "_concerns": [],
+      "_strReasons": [
+        "strong recent form",
+        "has won at 1600m",
+        "handles the Good going"
+      ],
+      "_conReasons": [],
+      "rank": 1,
+      "pWin": 0.1764,
+      "pPlace": 0.4817,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Late Bloomer",
+      "key": "LATE BLOOMER",
+      "draw": 1,
+      "rating": null,
+      "jockey": "Blaine Marx-jacobson",
+      "trainer": "Tony Peter",
+      "weight": 61.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 61.4,
+      "factors": {
+        "form": 0.588,
+        "rating": 0.5,
+        "distance": 0.74,
+        "going": 0.731,
+        "draw": 1,
+        "jockey": 0.491,
+        "trainer": 0.668,
+        "weight": 0,
+        "headToHead": 0.852,
+        "recencyMargin": 0.51
+      },
+      "contrib": {
+        "form": 10.58,
+        "rating": 8,
+        "distance": 7.4,
+        "going": 5.85,
+        "draw": 6,
+        "jockey": 1.47,
+        "trainer": 3.34,
+        "weight": 0,
+        "headToHead": 10.22,
+        "recencyMargin": 6.12
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "1-0",
+        "wins": 1,
+        "losses": 0,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [
+          "King Bluetooth"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "5th of 11 last start."
+      ],
+      "combo": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-1"
+      },
+      "jockeyRec": {
+        "starts": 150,
+        "wins": 13,
+        "places": 59,
+        "winPct": 9,
+        "placePct": 39,
+        "record": "13-150"
+      },
+      "trainerRec": {
+        "starts": 145,
+        "wins": 25,
+        "places": 58,
+        "winPct": 17,
+        "record": "25-145"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Handicap",
+        "to": "Stakes",
+        "direction": "up"
+      },
+      "reasoning": [
+        "5th of 11 last start.",
+        "Why it can win: drawn 1 — a handy low draw; suited to this distance; acts on the going.",
+        "Against it: top-weight (61.5kg).",
+        "Rising in class: Handicap → Stakes since last run.",
+        "Has beaten King Bluetooth before (H2H 1-0 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "draw",
+        "distance",
+        "going"
+      ],
+      "_concerns": [
+        "weight"
+      ],
+      "_strReasons": [
+        "drawn 1 — a handy low draw",
+        "suited to this distance",
+        "acts on the going"
+      ],
+      "_conReasons": [
+        "top-weight (61.5kg)"
+      ],
+      "rank": 2,
+      "pWin": 0.1216,
+      "pPlace": 0.3592,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Sail The Sky",
+      "key": "SAIL THE SKY",
+      "draw": 2,
+      "rating": null,
+      "jockey": "Kobeli Lihaba",
+      "trainer": "Chris Jonker",
+      "weight": 58.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 61.3,
+      "factors": {
+        "form": 0.497,
+        "rating": 0.5,
+        "distance": 0.698,
+        "going": 0.678,
+        "draw": 0.955,
+        "jockey": 0.449,
+        "trainer": 0.437,
+        "weight": 0.316,
+        "headToHead": 0.964,
+        "recencyMargin": 0.563
+      },
+      "contrib": {
+        "form": 8.95,
+        "rating": 8,
+        "distance": 6.98,
+        "going": 5.42,
+        "draw": 5.73,
+        "jockey": 1.35,
+        "trainer": 2.18,
+        "weight": 1.89,
+        "headToHead": 11.57,
+        "recencyMargin": 6.75
+      },
+      "knownRuns": 5,
+      "career": null,
+      "h2h": {
+        "record": "5-4",
+        "wins": 5,
+        "losses": 4,
+        "meetings": 9,
+        "smallSample": false,
+        "beats": [
+          "Commander Of All",
+          "Ubermensch",
+          "King Bluetooth",
+          "Bold Action",
+          "Bold Action"
+        ],
+        "losesTo": [
+          "Gunboat",
+          "Commander Of All",
+          "King Bluetooth",
+          "Thambi"
+        ]
+      },
+      "recentForm": [
+        "2nd of 11 last start.",
+        "Consistent — placed in 3 of last 5."
+      ],
+      "combo": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-1"
+      },
+      "jockeyRec": {
+        "starts": 33,
+        "wins": 2,
+        "places": 8,
+        "winPct": 6,
+        "placePct": 24,
+        "record": "2-33"
+      },
+      "trainerRec": {
+        "starts": 53,
+        "wins": 3,
+        "places": 16,
+        "winPct": 6,
+        "record": "3-53"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "MR 66 Handicap",
+        "to": "Stakes",
+        "direction": "change"
+      },
+      "reasoning": [
+        "2nd of 11 last start.",
+        "Consistent — placed in 3 of last 5.",
+        "Why it can win: drawn 2 — a handy low draw; has beaten Commander Of All, Ubermensch; handles the Good going.",
+        "Against it: lightly-supported jockey booking; stable out of form.",
+        "Moving in class: MR 66 Handicap → Stakes since last run.",
+        "Has beaten Commander Of All, Ubermensch, King Bluetooth, Bold Action before (H2H 5-4)."
+      ],
+      "_strengths": [
+        "draw",
+        "headToHead",
+        "going"
+      ],
+      "_concerns": [
+        "jockey",
+        "trainer"
+      ],
+      "_strReasons": [
+        "drawn 2 — a handy low draw",
+        "has beaten Commander Of All, Ubermensch",
+        "handles the Good going"
+      ],
+      "_conReasons": [
+        "lightly-supported jockey booking",
+        "stable out of form"
+      ],
+      "rank": 3,
+      "pWin": 0.1209,
+      "pPlace": 0.3576,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Commander Of All",
+      "key": "COMMANDER OF ALL",
+      "draw": 11,
+      "rating": null,
+      "jockey": "Calvin Habib",
+      "trainer": "Brett Webber",
+      "weight": 57,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 60.9,
+      "factors": {
+        "form": 0.633,
+        "rating": 0.5,
+        "distance": 0.707,
+        "going": 0.675,
+        "draw": 0.545,
+        "jockey": 0.508,
+        "trainer": 0.482,
+        "weight": 0.474,
+        "headToHead": 0.917,
+        "recencyMargin": 0.462
+      },
+      "contrib": {
+        "form": 11.4,
+        "rating": 8,
+        "distance": 7.07,
+        "going": 5.4,
+        "draw": 3.27,
+        "jockey": 1.52,
+        "trainer": 2.41,
+        "weight": 2.84,
+        "headToHead": 11.01,
+        "recencyMargin": 5.55
+      },
+      "knownRuns": 5,
+      "career": null,
+      "h2h": {
+        "record": "4-3",
+        "wins": 4,
+        "losses": 3,
+        "meetings": 7,
+        "smallSample": false,
+        "beats": [
+          "World Order",
+          "Ubermensch",
+          "Sail The Sky",
+          "Bold Action"
+        ],
+        "losesTo": [
+          "King Bluetooth",
+          "King Bluetooth",
+          "Sail The Sky"
+        ]
+      },
+      "recentForm": [
+        "5th of 11 last start."
+      ],
+      "combo": {
+        "starts": 12,
+        "wins": 0,
+        "places": 5,
+        "winPct": 0,
+        "record": "0-12"
+      },
+      "jockeyRec": {
+        "starts": 328,
+        "wins": 31,
+        "places": 117,
+        "winPct": 9,
+        "placePct": 36,
+        "record": "31-328"
+      },
+      "trainerRec": {
+        "starts": 110,
+        "wins": 9,
+        "places": 29,
+        "winPct": 8,
+        "record": "9-110"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "MR 66 Handicap",
+        "to": "Stakes",
+        "direction": "change"
+      },
+      "reasoning": [
+        "5th of 11 last start.",
+        "Why it can win: strong recent form; suited to this distance; handles the Good going.",
+        "Against it: drawn wide (11).",
+        "Moving in class: MR 66 Handicap → Stakes since last run.",
+        "Has beaten World Order, Ubermensch, Sail The Sky, Bold Action before (H2H 4-3)."
+      ],
+      "_strengths": [
+        "form",
+        "distance",
+        "going"
+      ],
+      "_concerns": [
+        "draw"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "suited to this distance",
+        "handles the Good going"
+      ],
+      "_conReasons": [
+        "drawn wide (11)"
+      ],
+      "rank": 4,
+      "pWin": 0.1183,
+      "pPlace": 0.3511,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "King Bluetooth",
+      "key": "KING BLUETOOTH",
+      "draw": 6,
+      "rating": null,
+      "jockey": "Jarryd Penny",
+      "trainer": "Chris Jonker",
+      "weight": 55.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 57.5,
+      "factors": {
+        "form": 0.347,
+        "rating": 0.5,
+        "distance": 0.68,
+        "going": 0.606,
+        "draw": 0.773,
+        "jockey": 0.334,
+        "trainer": 0.437,
+        "weight": 0.632,
+        "headToHead": 1,
+        "recencyMargin": 0.471
+      },
+      "contrib": {
+        "form": 6.25,
+        "rating": 8,
+        "distance": 6.8,
+        "going": 4.85,
+        "draw": 4.64,
+        "jockey": 1,
+        "trainer": 2.18,
+        "weight": 3.79,
+        "headToHead": 12,
+        "recencyMargin": 5.66
+      },
+      "knownRuns": 6,
+      "career": null,
+      "h2h": {
+        "record": "6-4",
+        "wins": 6,
+        "losses": 4,
+        "meetings": 10,
+        "smallSample": false,
+        "beats": [
+          "Commander Of All",
+          "Commander Of All",
+          "World Order",
+          "Ubermensch",
+          "Sail The Sky",
+          "Bold Action"
+        ],
+        "losesTo": [
+          "Gunboat",
+          "Late Bloomer",
+          "Thambi",
+          "Sail The Sky"
+        ]
+      },
+      "recentForm": [
+        "4th of 11 last start."
+      ],
+      "combo": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-1"
+      },
+      "jockeyRec": {
+        "starts": 48,
+        "wins": 0,
+        "places": 3,
+        "winPct": 0,
+        "placePct": 6,
+        "record": "0-48"
+      },
+      "trainerRec": {
+        "starts": 53,
+        "wins": 3,
+        "places": 16,
+        "winPct": 6,
+        "record": "3-53"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "MR 66 Handicap",
+        "to": "Stakes",
+        "direction": "change"
+      },
+      "reasoning": [
+        "4th of 11 last start.",
+        "Why it can win: has beaten Commander Of All, World Order; carries 55.5kg.",
+        "Against it: lightly-supported jockey booking; patchy recent form.",
+        "Moving in class: MR 66 Handicap → Stakes since last run.",
+        "Has beaten Commander Of All, World Order, Ubermensch, Sail The Sky, Bold Action before (H2H 6-4)."
+      ],
+      "_strengths": [
+        "headToHead",
+        "weight"
+      ],
+      "_concerns": [
+        "jockey",
+        "form"
+      ],
+      "_strReasons": [
+        "has beaten Commander Of All, World Order",
+        "carries 55.5kg"
+      ],
+      "_conReasons": [
+        "lightly-supported jockey booking",
+        "patchy recent form"
+      ],
+      "rank": 5,
+      "pWin": 0.0982,
+      "pPlace": 0.2993,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Hopscotch",
+      "key": "HOPSCOTCH",
+      "draw": 9,
+      "rating": null,
+      "jockey": "Jason Gates",
+      "trainer": "D Gray St John",
+      "weight": 52,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 56.5,
+      "factors": {
+        "form": 0.443,
+        "rating": 0.5,
+        "distance": 0.48,
+        "going": 0.638,
+        "draw": 0.636,
+        "jockey": 0.608,
+        "trainer": 0.787,
+        "weight": 1,
+        "headToHead": 0.719,
+        "recencyMargin": 0.345
+      },
+      "contrib": {
+        "form": 7.98,
+        "rating": 8,
+        "distance": 4.8,
+        "going": 5.1,
+        "draw": 3.82,
+        "jockey": 1.83,
+        "trainer": 3.93,
+        "weight": 6,
+        "headToHead": 8.62,
+        "recencyMargin": 4.14
+      },
+      "knownRuns": 5,
+      "career": null,
+      "h2h": {
+        "record": "2-2",
+        "wins": 2,
+        "losses": 2,
+        "meetings": 4,
+        "smallSample": true,
+        "beats": [
+          "Thambi",
+          "Bold Action"
+        ],
+        "losesTo": [
+          "Xtatic",
+          "Bold Action"
+        ]
+      },
+      "recentForm": [
+        "9th of 11 last start."
+      ],
+      "combo": {
+        "starts": 28,
+        "wins": 8,
+        "places": 19,
+        "winPct": 29,
+        "record": "8-28"
+      },
+      "jockeyRec": {
+        "starts": 132,
+        "wins": 19,
+        "places": 46,
+        "winPct": 14,
+        "placePct": 35,
+        "record": "19-132"
+      },
+      "trainerRec": {
+        "starts": 80,
+        "wins": 19,
+        "places": 48,
+        "winPct": 24,
+        "record": "19-80"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Handicap",
+        "to": "Stakes",
+        "direction": "up"
+      },
+      "reasoning": [
+        "9th of 11 last start.",
+        "Why it can win: well-in at the weights (52kg); stable in form (24%); 14%-strike jockey booked.",
+        "Against it: unproven at this trip; well beaten lately.",
+        "Rising in class: Handicap → Stakes since last run.",
+        "Has beaten Thambi, Bold Action before (H2H 2-2 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "weight",
+        "trainer",
+        "jockey"
+      ],
+      "_concerns": [
+        "distance",
+        "recencyMargin"
+      ],
+      "_strReasons": [
+        "well-in at the weights (52kg)",
+        "stable in form (24%)",
+        "14%-strike jockey booked"
+      ],
+      "_conReasons": [
+        "unproven at this trip",
+        "well beaten lately"
+      ],
+      "rank": 6,
+      "pWin": 0.093,
+      "pPlace": 0.2852,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Gunboat",
+      "key": "GUNBOAT",
+      "draw": 10,
+      "rating": null,
+      "jockey": "Mickaelle Michel",
+      "trainer": "Warrick/we Marwing",
+      "weight": 61.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 52,
+      "factors": {
+        "form": 0.408,
+        "rating": 0.5,
+        "distance": 0.647,
+        "going": 0.564,
+        "draw": 0.591,
+        "jockey": 0.572,
+        "trainer": 0.481,
+        "weight": 0,
+        "headToHead": 0.868,
+        "recencyMargin": 0.461
+      },
+      "contrib": {
+        "form": 7.34,
+        "rating": 8,
+        "distance": 6.47,
+        "going": 4.51,
+        "draw": 3.55,
+        "jockey": 1.72,
+        "trainer": 2.41,
+        "weight": 0,
+        "headToHead": 10.41,
+        "recencyMargin": 5.54
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "3-1",
+        "wins": 3,
+        "losses": 1,
+        "meetings": 4,
+        "smallSample": true,
+        "beats": [
+          "King Bluetooth",
+          "Thambi",
+          "Sail The Sky"
+        ],
+        "losesTo": [
+          "Bold Action"
+        ]
+      },
+      "recentForm": [
+        "5th of 12 last start."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 54,
+        "wins": 7,
+        "places": 13,
+        "winPct": 13,
+        "placePct": 24,
+        "record": "7-54"
+      },
+      "trainerRec": {
+        "starts": 98,
+        "wins": 8,
+        "places": 24,
+        "winPct": 8,
+        "record": "8-98"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "MR 66 Handicap",
+        "to": "Stakes",
+        "direction": "change"
+      },
+      "reasoning": [
+        "5th of 12 last start.",
+        "Against it: top-weight (61.5kg).",
+        "Moving in class: MR 66 Handicap → Stakes since last run.",
+        "Has beaten King Bluetooth, Thambi, Sail The Sky before (H2H 3-1 ⚠ small sample)."
+      ],
+      "_strengths": [],
+      "_concerns": [
+        "weight"
+      ],
+      "_strReasons": [],
+      "_conReasons": [
+        "top-weight (61.5kg)"
+      ],
+      "rank": 7,
+      "pWin": 0.0726,
+      "pPlace": 0.2286,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Ubermensch",
+      "key": "UBERMENSCH",
+      "draw": 8,
+      "rating": null,
+      "jockey": "K De Melo",
+      "trainer": "Sean Tarry",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 51.4,
+      "factors": {
+        "form": 0.387,
+        "rating": 0.5,
+        "distance": 0.625,
+        "going": 0.595,
+        "draw": 0.682,
+        "jockey": 0.749,
+        "trainer": 0.512,
+        "weight": 0.158,
+        "headToHead": 0.448,
+        "recencyMargin": 0.681
+      },
+      "contrib": {
+        "form": 6.96,
+        "rating": 8,
+        "distance": 6.25,
+        "going": 4.76,
+        "draw": 4.09,
+        "jockey": 2.25,
+        "trainer": 2.56,
+        "weight": 0.95,
+        "headToHead": 5.38,
+        "recencyMargin": 8.17
+      },
+      "knownRuns": 6,
+      "career": null,
+      "h2h": {
+        "record": "1-3",
+        "wins": 1,
+        "losses": 3,
+        "meetings": 4,
+        "smallSample": true,
+        "beats": [
+          "Bold Action"
+        ],
+        "losesTo": [
+          "Commander Of All",
+          "King Bluetooth",
+          "Sail The Sky"
+        ]
+      },
+      "recentForm": [
+        "5th of 7 last start."
+      ],
+      "combo": {
+        "starts": 51,
+        "wins": 8,
+        "places": 18,
+        "winPct": 16,
+        "record": "8-51"
+      },
+      "jockeyRec": {
+        "starts": 416,
+        "wins": 86,
+        "places": 198,
+        "winPct": 21,
+        "placePct": 48,
+        "record": "86-416"
+      },
+      "trainerRec": {
+        "starts": 207,
+        "wins": 20,
+        "places": 59,
+        "winPct": 10,
+        "record": "20-207"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "MR 66 Handicap",
+        "to": "Stakes",
+        "direction": "change"
+      },
+      "reasoning": [
+        "5th of 7 last start.",
+        "Why it can win: 21%-strike jockey booked; hitting the line hard lately; stable in form (10%).",
+        "Against it: beaten by Commander Of All, King Bluetooth before; carries 60kg.",
+        "Moving in class: MR 66 Handicap → Stakes since last run.",
+        "Jockey K De Melo in form (21% strike).",
+        "Has beaten Bold Action before (H2H 1-3 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "jockey",
+        "recencyMargin",
+        "trainer"
+      ],
+      "_concerns": [
+        "headToHead",
+        "weight"
+      ],
+      "_strReasons": [
+        "21%-strike jockey booked",
+        "hitting the line hard lately",
+        "stable in form (10%)"
+      ],
+      "_conReasons": [
+        "beaten by Commander Of All, King Bluetooth before",
+        "carries 60kg"
+      ],
+      "rank": 8,
+      "pWin": 0.0703,
+      "pPlace": 0.2219,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Thambi",
+      "key": "THAMBI",
+      "draw": 4,
+      "rating": null,
+      "jockey": "Trent Mayhew",
+      "trainer": "Mano Pandaram",
+      "weight": 54,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 51.3,
+      "factors": {
+        "form": 0.352,
+        "rating": 0.5,
+        "distance": 0.586,
+        "going": 0.595,
+        "draw": 0.864,
+        "jockey": 0.466,
+        "trainer": 0.465,
+        "weight": 0.789,
+        "headToHead": 0.631,
+        "recencyMargin": 0.255
+      },
+      "contrib": {
+        "form": 6.33,
+        "rating": 8,
+        "distance": 5.86,
+        "going": 4.76,
+        "draw": 5.18,
+        "jockey": 1.4,
+        "trainer": 2.33,
+        "weight": 4.74,
+        "headToHead": 7.57,
+        "recencyMargin": 3.05
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "2-2",
+        "wins": 2,
+        "losses": 2,
+        "meetings": 4,
+        "smallSample": true,
+        "beats": [
+          "King Bluetooth",
+          "Sail The Sky"
+        ],
+        "losesTo": [
+          "Gunboat",
+          "Hopscotch"
+        ]
+      },
+      "recentForm": [
+        "8th of 12 last start."
+      ],
+      "combo": {
+        "starts": 2,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-2"
+      },
+      "jockeyRec": {
+        "starts": 55,
+        "wins": 4,
+        "places": 11,
+        "winPct": 7,
+        "placePct": 20,
+        "record": "4-55"
+      },
+      "trainerRec": {
+        "starts": 42,
+        "wins": 3,
+        "places": 9,
+        "winPct": 7,
+        "record": "3-42"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "MR 66 Handicap",
+        "to": "Stakes",
+        "direction": "change"
+      },
+      "reasoning": [
+        "8th of 12 last start.",
+        "Why it can win: carries 54kg; drawn 4 — a handy low draw.",
+        "Against it: well beaten lately; patchy recent form.",
+        "Moving in class: MR 66 Handicap → Stakes since last run.",
+        "Has beaten King Bluetooth, Sail The Sky before (H2H 2-2 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "weight",
+        "draw"
+      ],
+      "_concerns": [
+        "recencyMargin",
+        "form"
+      ],
+      "_strReasons": [
+        "carries 54kg",
+        "drawn 4 — a handy low draw"
+      ],
+      "_conReasons": [
+        "well beaten lately",
+        "patchy recent form"
+      ],
+      "rank": 9,
+      "pWin": 0.0699,
+      "pPlace": 0.2207,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Bold Action",
+      "key": "BOLD ACTION",
+      "draw": 3,
+      "rating": null,
+      "jockey": "C Maujean",
+      "trainer": "Fanie Bronkhorst",
+      "weight": 59.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 35.7,
+      "factors": {
+        "form": 0.307,
+        "rating": 0.5,
+        "distance": 0.485,
+        "going": 0.527,
+        "draw": 0.909,
+        "jockey": 0.396,
+        "trainer": 0.349,
+        "weight": 0.211,
+        "headToHead": 0,
+        "recencyMargin": 0.171
+      },
+      "contrib": {
+        "form": 5.53,
+        "rating": 8,
+        "distance": 4.85,
+        "going": 4.21,
+        "draw": 5.45,
+        "jockey": 1.19,
+        "trainer": 1.74,
+        "weight": 1.26,
+        "headToHead": 0,
+        "recencyMargin": 2.05
+      },
+      "knownRuns": 5,
+      "career": null,
+      "h2h": {
+        "record": "2-7",
+        "wins": 2,
+        "losses": 7,
+        "meetings": 9,
+        "smallSample": false,
+        "beats": [
+          "Gunboat",
+          "Hopscotch"
+        ],
+        "losesTo": [
+          "Hopscotch",
+          "Commander Of All",
+          "Xtatic",
+          "Ubermensch",
+          "King Bluetooth",
+          "Sail The Sky",
+          "Sail The Sky"
+        ]
+      },
+      "recentForm": [
+        "8th of 11 last start."
+      ],
+      "combo": {
+        "starts": 33,
+        "wins": 1,
+        "places": 5,
+        "winPct": 3,
+        "record": "1-33"
+      },
+      "jockeyRec": {
+        "starts": 172,
+        "wins": 7,
+        "places": 43,
+        "winPct": 4,
+        "placePct": 25,
+        "record": "7-172"
+      },
+      "trainerRec": {
+        "starts": 121,
+        "wins": 2,
+        "places": 25,
+        "winPct": 2,
+        "record": "2-121"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "MR 66 Handicap",
+        "to": "Stakes",
+        "direction": "change"
+      },
+      "reasoning": [
+        "8th of 11 last start.",
+        "Why it can win: drawn 3 — a handy low draw.",
+        "Against it: stable out of form; beaten by Hopscotch, Commander Of All before.",
+        "Moving in class: MR 66 Handicap → Stakes since last run.",
+        "Has beaten Gunboat, Hopscotch before (H2H 2-7)."
+      ],
+      "_strengths": [
+        "draw"
+      ],
+      "_concerns": [
+        "trainer",
+        "headToHead"
+      ],
+      "_strReasons": [
+        "drawn 3 — a handy low draw"
+      ],
+      "_conReasons": [
+        "stable out of form",
+        "beaten by Hopscotch, Commander Of All before"
+      ],
+      "rank": 10,
+      "pWin": 0.0298,
+      "pPlace": 0.0983,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "World Order",
+      "key": "WORLD ORDER",
+      "draw": 5,
+      "rating": null,
+      "jockey": "Tristan Godden",
+      "trainer": "Fanie Bronkhorst",
+      "weight": 61.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 35.3,
+      "factors": {
+        "form": 0.17,
+        "rating": 0.5,
+        "distance": 0.473,
+        "going": 0.449,
+        "draw": 0.818,
+        "jockey": 0.61,
+        "trainer": 0.349,
+        "weight": 0,
+        "headToHead": 0.34,
+        "recencyMargin": 0.162
+      },
+      "contrib": {
+        "form": 3.06,
+        "rating": 8,
+        "distance": 4.73,
+        "going": 3.59,
+        "draw": 4.91,
+        "jockey": 1.83,
+        "trainer": 1.74,
+        "weight": 0,
+        "headToHead": 4.08,
+        "recencyMargin": 1.94
+      },
+      "knownRuns": 5,
+      "career": null,
+      "h2h": {
+        "record": "0-2",
+        "wins": 0,
+        "losses": 2,
+        "meetings": 2,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "Commander Of All",
+          "King Bluetooth"
+        ]
+      },
+      "recentForm": [
+        "10th of 11 last start."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 188,
+        "wins": 27,
+        "places": 76,
+        "winPct": 14,
+        "placePct": 40,
+        "record": "27-188"
+      },
+      "trainerRec": {
+        "starts": 121,
+        "wins": 2,
+        "places": 25,
+        "winPct": 2,
+        "record": "2-121"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "MR 74 Handicap",
+        "to": "Stakes",
+        "direction": "change"
+      },
+      "reasoning": [
+        "10th of 11 last start.",
+        "Why it can win: 14%-strike jockey booked.",
+        "Against it: patchy recent form; unproven at this trip.",
+        "Moving in class: MR 74 Handicap → Stakes since last run.",
+        "Beaten by Commander Of All, King Bluetooth in the past (H2H 0-2 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "jockey"
+      ],
+      "_concerns": [
+        "form",
+        "distance"
+      ],
+      "_strReasons": [
+        "14%-strike jockey booked"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "unproven at this trip"
+      ],
+      "rank": 11,
+      "pWin": 0.0291,
+      "pPlace": 0.0963,
+      "pMarket": null,
+      "edge": null
+    }
+  ],
+  "comparison": [
+    {
+      "no": null,
+      "name": "Xtatic",
+      "rank": 1,
+      "score": 68.2,
+      "rating": null,
+      "draw": 7,
+      "weight": 59.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Philasande Mxoli",
+      "trainer": "D Gray St John",
+      "lastFive": "31672",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.728,
+        "rating": 0.5,
+        "distance": 0.806,
+        "going": 0.795,
+        "draw": 0.727,
+        "jockey": 0.596,
+        "trainer": 0.787,
+        "weight": 0.211,
+        "headToHead": 0.952,
+        "recencyMargin": 0.599
+      }
+    },
+    {
+      "no": null,
+      "name": "Late Bloomer",
+      "rank": 2,
+      "score": 61.4,
+      "rating": null,
+      "draw": 1,
+      "weight": 61.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Blaine Marx-jacobson",
+      "trainer": "Tony Peter",
+      "lastFive": "54",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.588,
+        "rating": 0.5,
+        "distance": 0.74,
+        "going": 0.731,
+        "draw": 1,
+        "jockey": 0.491,
+        "trainer": 0.668,
+        "weight": 0,
+        "headToHead": 0.852,
+        "recencyMargin": 0.51
+      }
+    },
+    {
+      "no": null,
+      "name": "Sail The Sky",
+      "rank": 3,
+      "score": 61.3,
+      "rating": null,
+      "draw": 2,
+      "weight": 58.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Kobeli Lihaba",
+      "trainer": "Chris Jonker",
+      "lastFive": "103382",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.497,
+        "rating": 0.5,
+        "distance": 0.698,
+        "going": 0.678,
+        "draw": 0.955,
+        "jockey": 0.449,
+        "trainer": 0.437,
+        "weight": 0.316,
+        "headToHead": 0.964,
+        "recencyMargin": 0.563
+      }
+    },
+    {
+      "no": null,
+      "name": "Commander Of All",
+      "rank": 4,
+      "score": 60.9,
+      "rating": null,
+      "draw": 11,
+      "weight": 57,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Calvin Habib",
+      "trainer": "Brett Webber",
+      "lastFive": "16957",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.633,
+        "rating": 0.5,
+        "distance": 0.707,
+        "going": 0.675,
+        "draw": 0.545,
+        "jockey": 0.508,
+        "trainer": 0.482,
+        "weight": 0.474,
+        "headToHead": 0.917,
+        "recencyMargin": 0.462
+      }
+    },
+    {
+      "no": null,
+      "name": "King Bluetooth",
+      "rank": 5,
+      "score": 57.5,
+      "rating": null,
+      "draw": 6,
+      "weight": 55.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Jarryd Penny",
+      "trainer": "Chris Jonker",
+      "lastFive": "96874",
+      "runsKnown": 6,
+      "factors": {
+        "form": 0.347,
+        "rating": 0.5,
+        "distance": 0.68,
+        "going": 0.606,
+        "draw": 0.773,
+        "jockey": 0.334,
+        "trainer": 0.437,
+        "weight": 0.632,
+        "headToHead": 1,
+        "recencyMargin": 0.471
+      }
+    },
+    {
+      "no": null,
+      "name": "Hopscotch",
+      "rank": 6,
+      "score": 56.5,
+      "rating": null,
+      "draw": 9,
+      "weight": 52,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Jason Gates",
+      "trainer": "D Gray St John",
+      "lastFive": "76469",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.443,
+        "rating": 0.5,
+        "distance": 0.48,
+        "going": 0.638,
+        "draw": 0.636,
+        "jockey": 0.608,
+        "trainer": 0.787,
+        "weight": 1,
+        "headToHead": 0.719,
+        "recencyMargin": 0.345
+      }
+    },
+    {
+      "no": null,
+      "name": "Gunboat",
+      "rank": 7,
+      "score": 52,
+      "rating": null,
+      "draw": 10,
+      "weight": 61.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Mickaelle Michel",
+      "trainer": "Warrick/we Marwing",
+      "lastFive": "510610",
+      "runsKnown": 4,
+      "factors": {
+        "form": 0.408,
+        "rating": 0.5,
+        "distance": 0.647,
+        "going": 0.564,
+        "draw": 0.591,
+        "jockey": 0.572,
+        "trainer": 0.481,
+        "weight": 0,
+        "headToHead": 0.868,
+        "recencyMargin": 0.461
+      }
+    },
+    {
+      "no": null,
+      "name": "Ubermensch",
+      "rank": 8,
+      "score": 51.4,
+      "rating": null,
+      "draw": 8,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "K De Melo",
+      "trainer": "Sean Tarry",
+      "lastFive": "57533",
+      "runsKnown": 6,
+      "factors": {
+        "form": 0.387,
+        "rating": 0.5,
+        "distance": 0.625,
+        "going": 0.595,
+        "draw": 0.682,
+        "jockey": 0.749,
+        "trainer": 0.512,
+        "weight": 0.158,
+        "headToHead": 0.448,
+        "recencyMargin": 0.681
+      }
+    },
+    {
+      "no": null,
+      "name": "Thambi",
+      "rank": 9,
+      "score": 51.3,
+      "rating": null,
+      "draw": 4,
+      "weight": 54,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Trent Mayhew",
+      "trainer": "Mano Pandaram",
+      "lastFive": "8104",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.352,
+        "rating": 0.5,
+        "distance": 0.586,
+        "going": 0.595,
+        "draw": 0.864,
+        "jockey": 0.466,
+        "trainer": 0.465,
+        "weight": 0.789,
+        "headToHead": 0.631,
+        "recencyMargin": 0.255
+      }
+    },
+    {
+      "no": null,
+      "name": "Bold Action",
+      "rank": 10,
+      "score": 35.7,
+      "rating": null,
+      "draw": 3,
+      "weight": 59.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "C Maujean",
+      "trainer": "Fanie Bronkhorst",
+      "lastFive": "848109",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.307,
+        "rating": 0.5,
+        "distance": 0.485,
+        "going": 0.527,
+        "draw": 0.909,
+        "jockey": 0.396,
+        "trainer": 0.349,
+        "weight": 0.211,
+        "headToHead": 0,
+        "recencyMargin": 0.171
+      }
+    },
+    {
+      "no": null,
+      "name": "World Order",
+      "rank": 11,
+      "score": 35.3,
+      "rating": null,
+      "draw": 5,
+      "weight": 61.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Tristan Godden",
+      "trainer": "Fanie Bronkhorst",
+      "lastFive": "10511117",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.17,
+        "rating": 0.5,
+        "distance": 0.473,
+        "going": 0.449,
+        "draw": 0.818,
+        "jockey": 0.61,
+        "trainer": 0.349,
+        "weight": 0,
+        "headToHead": 0.34,
+        "recencyMargin": 0.162
+      }
+    }
+  ],
+  "headToHead": [
+    {
+      "name": "King Bluetooth",
+      "key": "KING BLUETOOTH",
+      "points": 2.905,
+      "wins": 6,
+      "losses": 4,
+      "meetings": 10,
+      "beats": [
+        "Commander Of All",
+        "Commander Of All",
+        "World Order",
+        "Ubermensch",
+        "Sail The Sky",
+        "Bold Action"
+      ],
+      "losesTo": [
+        "Gunboat",
+        "Late Bloomer",
+        "Thambi",
+        "Sail The Sky"
+      ],
+      "record": "6-4",
+      "smallSample": false
+    },
+    {
+      "name": "Sail The Sky",
+      "key": "SAIL THE SKY",
+      "points": 2.56,
+      "wins": 5,
+      "losses": 4,
+      "meetings": 9,
+      "beats": [
+        "Commander Of All",
+        "Ubermensch",
+        "King Bluetooth",
+        "Bold Action",
+        "Bold Action"
+      ],
+      "losesTo": [
+        "Gunboat",
+        "Commander Of All",
+        "King Bluetooth",
+        "Thambi"
+      ],
+      "record": "5-4",
+      "smallSample": false
+    },
+    {
+      "name": "Xtatic",
+      "key": "XTATIC",
+      "points": 2.442,
+      "wins": 2,
+      "losses": 0,
+      "meetings": 2,
+      "beats": [
+        "Hopscotch",
+        "Bold Action"
+      ],
+      "losesTo": [],
+      "record": "2-0",
+      "smallSample": true
+    },
+    {
+      "name": "Commander Of All",
+      "key": "COMMANDER OF ALL",
+      "points": 2.108,
+      "wins": 4,
+      "losses": 3,
+      "meetings": 7,
+      "beats": [
+        "World Order",
+        "Ubermensch",
+        "Sail The Sky",
+        "Bold Action"
+      ],
+      "losesTo": [
+        "King Bluetooth",
+        "King Bluetooth",
+        "Sail The Sky"
+      ],
+      "record": "4-3",
+      "smallSample": false
+    },
+    {
+      "name": "Gunboat",
+      "key": "GUNBOAT",
+      "points": 1.629,
+      "wins": 3,
+      "losses": 1,
+      "meetings": 4,
+      "beats": [
+        "King Bluetooth",
+        "Thambi",
+        "Sail The Sky"
+      ],
+      "losesTo": [
+        "Bold Action"
+      ],
+      "record": "3-1",
+      "smallSample": true
+    },
+    {
+      "name": "Late Bloomer",
+      "key": "LATE BLOOMER",
+      "points": 1.476,
+      "wins": 1,
+      "losses": 0,
+      "meetings": 1,
+      "beats": [
+        "King Bluetooth"
+      ],
+      "losesTo": [],
+      "record": "1-0",
+      "smallSample": true
+    },
+    {
+      "name": "Hopscotch",
+      "key": "HOPSCOTCH",
+      "points": 0.188,
+      "wins": 2,
+      "losses": 2,
+      "meetings": 4,
+      "beats": [
+        "Thambi",
+        "Bold Action"
+      ],
+      "losesTo": [
+        "Xtatic",
+        "Bold Action"
+      ],
+      "record": "2-2",
+      "smallSample": true
+    },
+    {
+      "name": "Thambi",
+      "key": "THAMBI",
+      "points": -0.661,
+      "wins": 2,
+      "losses": 2,
+      "meetings": 4,
+      "beats": [
+        "King Bluetooth",
+        "Sail The Sky"
+      ],
+      "losesTo": [
+        "Gunboat",
+        "Hopscotch"
+      ],
+      "record": "2-2",
+      "smallSample": true
+    },
+    {
+      "name": "Ubermensch",
+      "key": "UBERMENSCH",
+      "points": -2.424,
+      "wins": 1,
+      "losses": 3,
+      "meetings": 4,
+      "beats": [
+        "Bold Action"
+      ],
+      "losesTo": [
+        "Commander Of All",
+        "King Bluetooth",
+        "Sail The Sky"
+      ],
+      "record": "1-3",
+      "smallSample": true
+    },
+    {
+      "name": "World Order",
+      "key": "WORLD ORDER",
+      "points": -3.469,
+      "wins": 0,
+      "losses": 2,
+      "meetings": 2,
+      "beats": [],
+      "losesTo": [
+        "Commander Of All",
+        "King Bluetooth"
+      ],
+      "record": "0-2",
+      "smallSample": true
+    },
+    {
+      "name": "Bold Action",
+      "key": "BOLD ACTION",
+      "points": -6.754,
+      "wins": 2,
+      "losses": 7,
+      "meetings": 9,
+      "beats": [
+        "Gunboat",
+        "Hopscotch"
+      ],
+      "losesTo": [
+        "Hopscotch",
+        "Commander Of All",
+        "Xtatic",
+        "Ubermensch",
+        "King Bluetooth",
+        "Sail The Sky",
+        "Sail The Sky"
+      ],
+      "record": "2-7",
+      "smallSample": false
+    }
+  ],
+  "strongest": "King Bluetooth",
+  "places": 3,
+  "probTemp": 18.26
+}

@@ -1,0 +1,760 @@
+{
+  "id": "2026-08-26-fairview-r1",
+  "date": "2026-08-26",
+  "track": "Fairview",
+  "race": 1,
+  "time": "12:30",
+  "distance": 1300,
+  "going": "Standard",
+  "surface": null,
+  "classLabel": "Maiden Plate",
+  "source": "sportinglife",
+  "generated": "2026-11-28T09:22:51.904Z",
+  "settled": false,
+  "marketPriced": false,
+  "backfilled": true,
+  "ranked": [
+    {
+      "name": "J Lordi",
+      "key": "J LORDI",
+      "draw": 6,
+      "rating": null,
+      "jockey": "Bongani Makhubo",
+      "trainer": "Kelly Mitchley",
+      "weight": 58,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 64.5,
+      "factors": {
+        "form": 0.626,
+        "rating": 0.5,
+        "distance": 0.783,
+        "going": 0.721,
+        "draw": 0.5,
+        "jockey": 0.407,
+        "trainer": 0.438,
+        "weight": 0.444,
+        "headToHead": 1,
+        "recencyMargin": 0.665
+      },
+      "contrib": {
+        "form": 11.27,
+        "rating": 8,
+        "distance": 7.83,
+        "going": 5.77,
+        "draw": 3,
+        "jockey": 1.22,
+        "trainer": 2.19,
+        "weight": 2.67,
+        "headToHead": 12,
+        "recencyMargin": 7.98
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "2-0",
+        "wins": 2,
+        "losses": 0,
+        "meetings": 2,
+        "smallSample": true,
+        "beats": [
+          "Norse Warrior",
+          "American Gem"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "4th of 10 last start."
+      ],
+      "combo": {
+        "starts": 2,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-2"
+      },
+      "jockeyRec": {
+        "starts": 20,
+        "wins": 1,
+        "places": 3,
+        "winPct": 5,
+        "placePct": 15,
+        "record": "1-20"
+      },
+      "trainerRec": {
+        "starts": 48,
+        "wins": 5,
+        "places": 12,
+        "winPct": 10,
+        "record": "5-48"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "4th of 10 last start.",
+        "Why it can win: strong recent form; suited to this distance; acts on the going.",
+        "Against it: drawn wide (6); carries 58kg.",
+        "Moving in class: Maiden → Maiden Plate since last run.",
+        "Has beaten Norse Warrior, American Gem before (H2H 2-0 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "form",
+        "distance",
+        "going"
+      ],
+      "_concerns": [
+        "draw",
+        "weight"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "suited to this distance",
+        "acts on the going"
+      ],
+      "_conReasons": [
+        "drawn wide (6)",
+        "carries 58kg"
+      ],
+      "rank": 1,
+      "pWin": 0.4606,
+      "pPlace": 0.7573,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Rungstedland",
+      "key": "RUNGSTEDLAND",
+      "draw": 4,
+      "rating": null,
+      "jockey": "G Wright",
+      "trainer": "Dean Smith",
+      "weight": 55.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 49.2,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.7,
+        "jockey": 0.392,
+        "trainer": 0.479,
+        "weight": 1,
+        "headToHead": 0.371,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 4.2,
+        "jockey": 1.18,
+        "trainer": 2.39,
+        "weight": 6,
+        "headToHead": 4.46,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 90,
+        "wins": 6,
+        "places": 24,
+        "winPct": 7,
+        "placePct": 27,
+        "record": "6-90"
+      },
+      "trainerRec": {
+        "starts": 75,
+        "wins": 11,
+        "places": 31,
+        "winPct": 15,
+        "record": "11-75"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: well-in at the weights (55.5kg).",
+        "Against it: lightly-supported jockey booking; well beaten lately.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "weight"
+      ],
+      "_concerns": [
+        "jockey",
+        "recencyMargin"
+      ],
+      "_strReasons": [
+        "well-in at the weights (55.5kg)"
+      ],
+      "_conReasons": [
+        "lightly-supported jockey booking",
+        "well beaten lately"
+      ],
+      "rank": 2,
+      "pWin": 0.1993,
+      "pPlace": 0.4482,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Rocking In Rio",
+      "key": "ROCKING IN RIO",
+      "draw": 2,
+      "rating": null,
+      "jockey": "R Fourie",
+      "trainer": "Alan Greeff",
+      "weight": 58,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 47.6,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.9,
+        "jockey": 0.504,
+        "trainer": 0.53,
+        "weight": 0.444,
+        "headToHead": 0.371,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 5.4,
+        "jockey": 1.51,
+        "trainer": 2.65,
+        "weight": 2.67,
+        "headToHead": 4.46,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 11,
+        "wins": 0,
+        "places": 5,
+        "winPct": 0,
+        "record": "0-11"
+      },
+      "jockeyRec": {
+        "starts": 182,
+        "wins": 31,
+        "places": 94,
+        "winPct": 17,
+        "placePct": 52,
+        "record": "31-182"
+      },
+      "trainerRec": {
+        "starts": 56,
+        "wins": 11,
+        "places": 24,
+        "winPct": 20,
+        "record": "11-56"
+      },
+      "partnership": null,
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: drawn 2 — a handy low draw; 17%-strike jockey booked.",
+        "Against it: carries 58kg; well beaten lately.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "draw",
+        "jockey"
+      ],
+      "_concerns": [
+        "weight",
+        "recencyMargin"
+      ],
+      "_strReasons": [
+        "drawn 2 — a handy low draw",
+        "17%-strike jockey booked"
+      ],
+      "_conReasons": [
+        "carries 58kg",
+        "well beaten lately"
+      ],
+      "rank": 3,
+      "pWin": 0.1825,
+      "pPlace": 0.4153,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "American Gem",
+      "key": "AMERICAN GEM",
+      "draw": 5,
+      "rating": null,
+      "jockey": "C Maujean",
+      "trainer": "Kelly Mitchley",
+      "weight": 57.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 36.4,
+      "factors": {
+        "form": 0.143,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.443,
+        "draw": 0.6,
+        "jockey": 0.39,
+        "trainer": 0.438,
+        "weight": 0.556,
+        "headToHead": 0.114,
+        "recencyMargin": 0.429
+      },
+      "contrib": {
+        "form": 2.57,
+        "rating": 8,
+        "distance": 4,
+        "going": 3.54,
+        "draw": 3.6,
+        "jockey": 1.17,
+        "trainer": 2.19,
+        "weight": 3.33,
+        "headToHead": 1.37,
+        "recencyMargin": 5.15
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "0-1",
+        "wins": 0,
+        "losses": 1,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "J Lordi"
+        ]
+      },
+      "recentForm": [
+        "7th of 8 last start."
+      ],
+      "combo": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-1"
+      },
+      "jockeyRec": {
+        "starts": 52,
+        "wins": 3,
+        "places": 17,
+        "winPct": 6,
+        "placePct": 33,
+        "record": "3-52"
+      },
+      "trainerRec": {
+        "starts": 48,
+        "wins": 5,
+        "places": 12,
+        "winPct": 10,
+        "record": "5-48"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "7th of 8 last start.",
+        "Why it can win: carries 57.5kg.",
+        "Against it: questions on the going; lightly-supported jockey booking.",
+        "Beaten by J Lordi in the past (H2H 0-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "weight"
+      ],
+      "_concerns": [
+        "going",
+        "jockey"
+      ],
+      "_strReasons": [
+        "carries 57.5kg"
+      ],
+      "_conReasons": [
+        "questions on the going",
+        "lightly-supported jockey booking"
+      ],
+      "rank": 4,
+      "pWin": 0.0989,
+      "pPlace": 0.2361,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Norse Warrior",
+      "key": "NORSE WARRIOR",
+      "draw": 3,
+      "rating": null,
+      "jockey": "Jason Gates",
+      "trainer": "Emmanuel Kaknis",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 26.9,
+      "factors": {
+        "form": 0.048,
+        "rating": 0.5,
+        "distance": 0.386,
+        "going": 0.45,
+        "draw": 0.8,
+        "jockey": 0.567,
+        "trainer": 0.507,
+        "weight": 0,
+        "headToHead": 0,
+        "recencyMargin": 0.042
+      },
+      "contrib": {
+        "form": 0.86,
+        "rating": 8,
+        "distance": 3.86,
+        "going": 3.6,
+        "draw": 4.8,
+        "jockey": 1.7,
+        "trainer": 2.54,
+        "weight": 0,
+        "headToHead": 0,
+        "recencyMargin": 0.5
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "0-1",
+        "wins": 0,
+        "losses": 1,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "J Lordi"
+        ]
+      },
+      "recentForm": [
+        "6th of 6 last start."
+      ],
+      "combo": {
+        "starts": 10,
+        "wins": 3,
+        "places": 4,
+        "winPct": 30,
+        "record": "3-10"
+      },
+      "jockeyRec": {
+        "starts": 20,
+        "wins": 5,
+        "places": 10,
+        "winPct": 25,
+        "placePct": 50,
+        "record": "5-20"
+      },
+      "trainerRec": {
+        "starts": 17,
+        "wins": 3,
+        "places": 5,
+        "winPct": 18,
+        "record": "3-17"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "6th of 6 last start.",
+        "Why it can win: 25%-strike jockey booked; drawn 3.",
+        "Against it: patchy recent form; unproven at this trip.",
+        "Jockey Jason Gates in form (25% strike).",
+        "Beaten by J Lordi in the past (H2H 0-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "jockey",
+        "draw"
+      ],
+      "_concerns": [
+        "form",
+        "distance"
+      ],
+      "_strReasons": [
+        "25%-strike jockey booked",
+        "drawn 3"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "unproven at this trip"
+      ],
+      "rank": 5,
+      "pWin": 0.0588,
+      "pPlace": 0.1431,
+      "pMarket": null,
+      "edge": null
+    }
+  ],
+  "comparison": [
+    {
+      "no": null,
+      "name": "J Lordi",
+      "rank": 1,
+      "score": 64.5,
+      "rating": null,
+      "draw": 6,
+      "weight": 58,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Bongani Makhubo",
+      "trainer": "Kelly Mitchley",
+      "lastFive": "44",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.626,
+        "rating": 0.5,
+        "distance": 0.783,
+        "going": 0.721,
+        "draw": 0.5,
+        "jockey": 0.407,
+        "trainer": 0.438,
+        "weight": 0.444,
+        "headToHead": 1,
+        "recencyMargin": 0.665
+      }
+    },
+    {
+      "no": null,
+      "name": "Rungstedland",
+      "rank": 2,
+      "score": 49.2,
+      "rating": null,
+      "draw": 4,
+      "weight": 55.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "G Wright",
+      "trainer": "Dean Smith",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.7,
+        "jockey": 0.392,
+        "trainer": 0.479,
+        "weight": 1,
+        "headToHead": 0.371,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Rocking In Rio",
+      "rank": 3,
+      "score": 47.6,
+      "rating": null,
+      "draw": 2,
+      "weight": 58,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "R Fourie",
+      "trainer": "Alan Greeff",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.9,
+        "jockey": 0.504,
+        "trainer": 0.53,
+        "weight": 0.444,
+        "headToHead": 0.371,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "American Gem",
+      "rank": 4,
+      "score": 36.4,
+      "rating": null,
+      "draw": 5,
+      "weight": 57.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "C Maujean",
+      "trainer": "Kelly Mitchley",
+      "lastFive": "7",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.143,
+        "rating": 0.5,
+        "distance": 0.4,
+        "going": 0.443,
+        "draw": 0.6,
+        "jockey": 0.39,
+        "trainer": 0.438,
+        "weight": 0.556,
+        "headToHead": 0.114,
+        "recencyMargin": 0.429
+      }
+    },
+    {
+      "no": null,
+      "name": "Norse Warrior",
+      "rank": 5,
+      "score": 26.9,
+      "rating": null,
+      "draw": 3,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Jason Gates",
+      "trainer": "Emmanuel Kaknis",
+      "lastFive": "69",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.048,
+        "rating": 0.5,
+        "distance": 0.386,
+        "going": 0.45,
+        "draw": 0.8,
+        "jockey": 0.567,
+        "trainer": 0.507,
+        "weight": 0,
+        "headToHead": 0,
+        "recencyMargin": 0.042
+      }
+    }
+  ],
+  "headToHead": [
+    {
+      "name": "J Lordi",
+      "key": "J LORDI",
+      "points": 2.979,
+      "wins": 2,
+      "losses": 0,
+      "meetings": 2,
+      "beats": [
+        "Norse Warrior",
+        "American Gem"
+      ],
+      "losesTo": [],
+      "record": "2-0",
+      "smallSample": true
+    },
+    {
+      "name": "Rocking In Rio",
+      "key": "ROCKING IN RIO",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Rungstedland",
+      "key": "RUNGSTEDLAND",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "American Gem",
+      "key": "AMERICAN GEM",
+      "points": -1.218,
+      "wins": 0,
+      "losses": 1,
+      "meetings": 1,
+      "beats": [],
+      "losesTo": [
+        "J Lordi"
+      ],
+      "record": "0-1",
+      "smallSample": true
+    },
+    {
+      "name": "Norse Warrior",
+      "key": "NORSE WARRIOR",
+      "points": -1.76,
+      "wins": 0,
+      "losses": 1,
+      "meetings": 1,
+      "beats": [],
+      "losesTo": [
+        "J Lordi"
+      ],
+      "record": "0-1",
+      "smallSample": true
+    }
+  ],
+  "strongest": "J Lordi",
+  "places": 2,
+  "probTemp": 18.26
+}

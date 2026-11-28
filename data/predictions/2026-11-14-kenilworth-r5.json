@@ -1,0 +1,1152 @@
+{
+  "id": "2026-11-14-kenilworth-r5",
+  "date": "2026-11-14",
+  "track": "Kenilworth",
+  "race": 5,
+  "time": "15:30",
+  "distance": 1600,
+  "going": "Good",
+  "surface": null,
+  "classLabel": "MR 84 Handicap",
+  "source": "sportinglife",
+  "generated": "2026-11-28T09:33:47.338Z",
+  "settled": false,
+  "marketPriced": false,
+  "backfilled": true,
+  "ranked": [
+    {
+      "name": "Cedar Point",
+      "key": "CEDAR POINT",
+      "draw": 5,
+      "rating": 79,
+      "jockey": "R Fourie",
+      "trainer": "Justin Snaith",
+      "weight": 57.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 80.4,
+      "factors": {
+        "form": 0.801,
+        "rating": 0.952,
+        "distance": 0.813,
+        "going": 0.826,
+        "draw": 0.714,
+        "jockey": 0.593,
+        "trainer": 0.521,
+        "weight": 0.313,
+        "headToHead": 1,
+        "recencyMargin": 0.856
+      },
+      "contrib": {
+        "form": 14.42,
+        "rating": 15.23,
+        "distance": 8.13,
+        "going": 6.61,
+        "draw": 4.29,
+        "jockey": 1.78,
+        "trainer": 2.6,
+        "weight": 1.88,
+        "headToHead": 12,
+        "recencyMargin": 10.27
+      },
+      "knownRuns": 8,
+      "career": null,
+      "h2h": {
+        "record": "5-1",
+        "wins": 5,
+        "losses": 1,
+        "meetings": 6,
+        "smallSample": false,
+        "beats": [
+          "Diamond Rock",
+          "Diamond Rock",
+          "Noble Hero",
+          "Noble Hero",
+          "Noble Hero"
+        ],
+        "losesTo": [
+          "Diamond Rock"
+        ]
+      },
+      "recentForm": [
+        "3rd of 10 last start.",
+        "Consistent — placed in 4 of last 6."
+      ],
+      "combo": {
+        "starts": 109,
+        "wins": 26,
+        "places": 62,
+        "winPct": 24,
+        "record": "26-109"
+      },
+      "jockeyRec": {
+        "starts": 418,
+        "wins": 88,
+        "places": 213,
+        "winPct": 21,
+        "placePct": 51,
+        "record": "88-418"
+      },
+      "trainerRec": {
+        "starts": 614,
+        "wins": 97,
+        "places": 261,
+        "winPct": 16,
+        "record": "97-614"
+      },
+      "partnership": {
+        "starts": 3,
+        "wins": 2,
+        "places": 3,
+        "newPartnership": false,
+        "record": "2-3"
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "MR 84 Handicap",
+        "direction": "change"
+      },
+      "reasoning": [
+        "3rd of 10 last start.",
+        "Consistent — placed in 4 of last 6.",
+        "Why it can win: strong recent form; handles the Good going; 21%-strike jockey booked.",
+        "Against it: carries 57.5kg.",
+        "Moving in class: Stakes → MR 84 Handicap since last run.",
+        "Winning partnership: R Fourie 2-3 on this horse.",
+        "Has beaten Diamond Rock, Noble Hero before (H2H 5-1)."
+      ],
+      "_strengths": [
+        "form",
+        "going",
+        "jockey"
+      ],
+      "_concerns": [
+        "weight"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "handles the Good going",
+        "21%-strike jockey booked"
+      ],
+      "_conReasons": [
+        "carries 57.5kg"
+      ],
+      "rank": 1,
+      "pWin": 0.3084,
+      "pPlace": 0.5528,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Diamond Rock",
+      "key": "DIAMOND ROCK",
+      "draw": 4,
+      "rating": 74,
+      "jockey": "Joshwin Solomons",
+      "trainer": "Des McLachlan",
+      "weight": 56,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 70.8,
+      "factors": {
+        "form": 0.659,
+        "rating": 0.871,
+        "distance": 0.72,
+        "going": 0.691,
+        "draw": 0.786,
+        "jockey": 0.404,
+        "trainer": 0.422,
+        "weight": 0.5,
+        "headToHead": 0.828,
+        "recencyMargin": 0.709
+      },
+      "contrib": {
+        "form": 11.85,
+        "rating": 13.94,
+        "distance": 7.2,
+        "going": 5.53,
+        "draw": 4.71,
+        "jockey": 1.21,
+        "trainer": 2.11,
+        "weight": 3,
+        "headToHead": 9.93,
+        "recencyMargin": 8.51
+      },
+      "knownRuns": 10,
+      "career": null,
+      "h2h": {
+        "record": "4-2",
+        "wins": 4,
+        "losses": 2,
+        "meetings": 6,
+        "smallSample": false,
+        "beats": [
+          "Cedar Point",
+          "Noble Hero",
+          "Noble Hero",
+          "Noble Hero"
+        ],
+        "losesTo": [
+          "Cedar Point",
+          "Cedar Point"
+        ]
+      },
+      "recentForm": [
+        "Beaten only half a length into 2nd last start — right there.",
+        "Consistent — placed in 4 of last 6.",
+        "Course-and-distance winner — has won here over 1600m."
+      ],
+      "combo": {
+        "starts": 8,
+        "wins": 1,
+        "places": 4,
+        "winPct": 13,
+        "record": "1-8"
+      },
+      "jockeyRec": {
+        "starts": 36,
+        "wins": 2,
+        "places": 9,
+        "winPct": 6,
+        "placePct": 25,
+        "record": "2-36"
+      },
+      "trainerRec": {
+        "starts": 213,
+        "wins": 18,
+        "places": 56,
+        "winPct": 8,
+        "record": "18-213"
+      },
+      "partnership": {
+        "starts": 5,
+        "wins": 1,
+        "places": 4,
+        "newPartnership": false,
+        "record": "1-5"
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "MR 84 Handicap",
+        "direction": "change"
+      },
+      "reasoning": [
+        "Beaten only half a length into 2nd last start — right there.",
+        "Consistent — placed in 4 of last 6.",
+        "Course-and-distance winner — has won here over 1600m.",
+        "Why it can win: has beaten Cedar Point, Noble Hero; hitting the line hard lately.",
+        "Against it: lightly-supported jockey booking.",
+        "Moving in class: Stakes → MR 84 Handicap since last run.",
+        "Winning partnership: Joshwin Solomons 1-5 on this horse.",
+        "Has beaten Cedar Point, Noble Hero before (H2H 4-2)."
+      ],
+      "_strengths": [
+        "headToHead",
+        "recencyMargin"
+      ],
+      "_concerns": [
+        "jockey"
+      ],
+      "_strReasons": [
+        "has beaten Cedar Point, Noble Hero",
+        "hitting the line hard lately"
+      ],
+      "_conReasons": [
+        "lightly-supported jockey booking"
+      ],
+      "rank": 2,
+      "pWin": 0.1823,
+      "pPlace": 0.3674,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Baton Rouge",
+      "key": "BATON ROUGE",
+      "draw": 3,
+      "rating": 66,
+      "jockey": "Grant Behr",
+      "trainer": "Piet Botha",
+      "weight": 56.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 64.7,
+      "factors": {
+        "form": 0.548,
+        "rating": 0.742,
+        "distance": 0.892,
+        "going": 0.684,
+        "draw": 0.857,
+        "jockey": 0.339,
+        "trainer": 0.423,
+        "weight": 0.438,
+        "headToHead": 0.576,
+        "recencyMargin": 0.679
+      },
+      "contrib": {
+        "form": 9.86,
+        "rating": 11.87,
+        "distance": 8.92,
+        "going": 5.47,
+        "draw": 5.14,
+        "jockey": 1.02,
+        "trainer": 2.12,
+        "weight": 2.63,
+        "headToHead": 6.91,
+        "recencyMargin": 8.15
+      },
+      "knownRuns": 8,
+      "career": null,
+      "h2h": {
+        "record": "1-1",
+        "wins": 1,
+        "losses": 1,
+        "meetings": 2,
+        "smallSample": true,
+        "beats": [
+          "Dubbelosix"
+        ],
+        "losesTo": [
+          "Havoc"
+        ]
+      },
+      "recentForm": [
+        "4th of 7 last start.",
+        "In form — 2 wins from last 6."
+      ],
+      "combo": {
+        "starts": 4,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-4"
+      },
+      "jockeyRec": {
+        "starts": 77,
+        "wins": 1,
+        "places": 12,
+        "winPct": 1,
+        "placePct": 16,
+        "record": "1-77"
+      },
+      "trainerRec": {
+        "starts": 165,
+        "wins": 14,
+        "places": 39,
+        "winPct": 8,
+        "record": "14-165"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "MR 84 Handicap",
+        "direction": "change"
+      },
+      "reasoning": [
+        "4th of 7 last start.",
+        "In form — 2 wins from last 6.",
+        "Why it can win: has won at 1600m.",
+        "Against it: lightly-supported jockey booking; patchy recent form.",
+        "Moving in class: Stakes → MR 84 Handicap since last run.",
+        "Has beaten Dubbelosix before (H2H 1-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "distance"
+      ],
+      "_concerns": [
+        "jockey",
+        "form"
+      ],
+      "_strReasons": [
+        "has won at 1600m"
+      ],
+      "_conReasons": [
+        "lightly-supported jockey booking",
+        "patchy recent form"
+      ],
+      "rank": 3,
+      "pWin": 0.1305,
+      "pPlace": 0.2726,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Dubbelosix",
+      "key": "DUBBELOSIX",
+      "draw": 7,
+      "rating": 82,
+      "jockey": "K De Melo",
+      "trainer": "James Crawford",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 61.1,
+      "factors": {
+        "form": 0.56,
+        "rating": 1,
+        "distance": 0.621,
+        "going": 0.69,
+        "draw": 0.571,
+        "jockey": 0.581,
+        "trainer": 0.473,
+        "weight": 0,
+        "headToHead": 0.496,
+        "recencyMargin": 0.612
+      },
+      "contrib": {
+        "form": 10.07,
+        "rating": 16,
+        "distance": 6.21,
+        "going": 5.52,
+        "draw": 3.43,
+        "jockey": 1.74,
+        "trainer": 2.37,
+        "weight": 0,
+        "headToHead": 5.95,
+        "recencyMargin": 7.35
+      },
+      "knownRuns": 6,
+      "career": null,
+      "h2h": {
+        "record": "0-1",
+        "wins": 0,
+        "losses": 1,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "Baton Rouge"
+        ]
+      },
+      "recentForm": [
+        "Won last start by a head over 1600m at Durbanville."
+      ],
+      "combo": {
+        "starts": 6,
+        "wins": 0,
+        "places": 2,
+        "winPct": 0,
+        "record": "0-6"
+      },
+      "jockeyRec": {
+        "starts": 460,
+        "wins": 93,
+        "places": 221,
+        "winPct": 20,
+        "placePct": 48,
+        "record": "93-460"
+      },
+      "trainerRec": {
+        "starts": 220,
+        "wins": 27,
+        "places": 80,
+        "winPct": 12,
+        "record": "27-220"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": null,
+      "reasoning": [
+        "Won last start by a head over 1600m at Durbanville.",
+        "Why it can win: top-rated in the field (MR 82); 20%-strike jockey booked.",
+        "Against it: top-weight (60kg); beaten by Baton Rouge before.",
+        "Jockey K De Melo in form (20% strike).",
+        "Beaten by Baton Rouge in the past (H2H 0-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "rating",
+        "jockey"
+      ],
+      "_concerns": [
+        "weight",
+        "headToHead"
+      ],
+      "_strReasons": [
+        "top-rated in the field (MR 82)",
+        "20%-strike jockey booked"
+      ],
+      "_conReasons": [
+        "top-weight (60kg)",
+        "beaten by Baton Rouge before"
+      ],
+      "rank": 4,
+      "pWin": 0.1072,
+      "pPlace": 0.227,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Old Harry Rocks",
+      "key": "OLD HARRY ROCKS",
+      "draw": 2,
+      "rating": null,
+      "jockey": "A Mgudlwa",
+      "trainer": "Glen Kotzen",
+      "weight": 52,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 60.5,
+      "factors": {
+        "form": 0.571,
+        "rating": 0.5,
+        "distance": 0.675,
+        "going": 0.675,
+        "draw": 0.929,
+        "jockey": 0.456,
+        "trainer": 0.442,
+        "weight": 1,
+        "headToHead": 0.609,
+        "recencyMargin": 0.431
+      },
+      "contrib": {
+        "form": 10.29,
+        "rating": 8,
+        "distance": 6.75,
+        "going": 5.4,
+        "draw": 5.57,
+        "jockey": 1.37,
+        "trainer": 2.21,
+        "weight": 6,
+        "headToHead": 7.31,
+        "recencyMargin": 5.17
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "9th of 9 last start."
+      ],
+      "combo": {
+        "starts": 4,
+        "wins": 2,
+        "places": 2,
+        "winPct": 50,
+        "record": "2-4"
+      },
+      "jockeyRec": {
+        "starts": 137,
+        "wins": 15,
+        "places": 38,
+        "winPct": 11,
+        "placePct": 28,
+        "record": "15-137"
+      },
+      "trainerRec": {
+        "starts": 192,
+        "wins": 19,
+        "places": 54,
+        "winPct": 10,
+        "record": "19-192"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "MR 84 Handicap",
+        "direction": "change"
+      },
+      "reasoning": [
+        "9th of 9 last start.",
+        "Why it can win: well-in at the weights (52kg); drawn 2 — a handy low draw.",
+        "Against it: well beaten lately; up in class.",
+        "Moving in class: Stakes → MR 84 Handicap since last run."
+      ],
+      "_strengths": [
+        "weight",
+        "draw"
+      ],
+      "_concerns": [
+        "recencyMargin",
+        "rating"
+      ],
+      "_strReasons": [
+        "well-in at the weights (52kg)",
+        "drawn 2 — a handy low draw"
+      ],
+      "_conReasons": [
+        "well beaten lately",
+        "up in class"
+      ],
+      "rank": 5,
+      "pWin": 0.1037,
+      "pPlace": 0.2201,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Havoc",
+      "key": "HAVOC",
+      "draw": 1,
+      "rating": 20,
+      "jockey": "Craig Zackey",
+      "trainer": "Greg Ennion",
+      "weight": 57,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 59.4,
+      "factors": {
+        "form": 0.735,
+        "rating": 0,
+        "distance": 0.915,
+        "going": 0.717,
+        "draw": 1,
+        "jockey": 0.542,
+        "trainer": 0.424,
+        "weight": 0.375,
+        "headToHead": 0.756,
+        "recencyMargin": 0.656
+      },
+      "contrib": {
+        "form": 13.23,
+        "rating": 0,
+        "distance": 9.15,
+        "going": 5.74,
+        "draw": 6,
+        "jockey": 1.63,
+        "trainer": 2.12,
+        "weight": 2.25,
+        "headToHead": 9.07,
+        "recencyMargin": 7.88
+      },
+      "knownRuns": 8,
+      "career": null,
+      "h2h": {
+        "record": "1-0",
+        "wins": 1,
+        "losses": 0,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [
+          "Baton Rouge"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "Won last start by 1.50L over 1600m at Durbanville.",
+        "In form — 2 wins from last 6."
+      ],
+      "combo": {
+        "starts": 11,
+        "wins": 1,
+        "places": 1,
+        "winPct": 9,
+        "record": "1-11"
+      },
+      "jockeyRec": {
+        "starts": 513,
+        "wins": 89,
+        "places": 235,
+        "winPct": 17,
+        "placePct": 46,
+        "record": "89-513"
+      },
+      "trainerRec": {
+        "starts": 187,
+        "wins": 16,
+        "places": 55,
+        "winPct": 9,
+        "record": "16-187"
+      },
+      "partnership": {
+        "starts": 2,
+        "wins": 1,
+        "places": 1,
+        "newPartnership": false,
+        "record": "1-2"
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "MR 84 Handicap",
+        "direction": "change"
+      },
+      "reasoning": [
+        "Won last start by 1.50L over 1600m at Durbanville.",
+        "In form — 2 wins from last 6.",
+        "Why it can win: has won at 1600m; drawn 1 — a handy low draw; strong recent form.",
+        "Against it: lower-rated (MR 20).",
+        "Moving in class: Stakes → MR 84 Handicap since last run.",
+        "Winning partnership: Craig Zackey 1-2 on this horse.",
+        "Has beaten Baton Rouge before (H2H 1-0 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "distance",
+        "draw",
+        "form"
+      ],
+      "_concerns": [
+        "rating"
+      ],
+      "_strReasons": [
+        "has won at 1600m",
+        "drawn 1 — a handy low draw",
+        "strong recent form"
+      ],
+      "_conReasons": [
+        "lower-rated (MR 20)"
+      ],
+      "rank": 6,
+      "pWin": 0.0976,
+      "pPlace": 0.208,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Noble Hero",
+      "key": "NOBLE HERO",
+      "draw": 6,
+      "rating": 78,
+      "jockey": "Kabelo Matsunyane",
+      "trainer": "Des McLachlan",
+      "weight": 55.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 53.4,
+      "factors": {
+        "form": 0.459,
+        "rating": 0.935,
+        "distance": 0.59,
+        "going": 0.557,
+        "draw": 0.643,
+        "jockey": 0.495,
+        "trainer": 0.422,
+        "weight": 0.563,
+        "headToHead": 0,
+        "recencyMargin": 0.574
+      },
+      "contrib": {
+        "form": 8.26,
+        "rating": 14.97,
+        "distance": 5.9,
+        "going": 4.46,
+        "draw": 3.86,
+        "jockey": 1.48,
+        "trainer": 2.11,
+        "weight": 3.38,
+        "headToHead": 0,
+        "recencyMargin": 6.89
+      },
+      "knownRuns": 8,
+      "career": null,
+      "h2h": {
+        "record": "0-6",
+        "wins": 0,
+        "losses": 6,
+        "meetings": 6,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": [
+          "Cedar Point",
+          "Cedar Point",
+          "Cedar Point",
+          "Diamond Rock",
+          "Diamond Rock",
+          "Diamond Rock"
+        ]
+      },
+      "recentForm": [
+        "3rd of 6 last start."
+      ],
+      "combo": {
+        "starts": 15,
+        "wins": 2,
+        "places": 4,
+        "winPct": 13,
+        "record": "2-15"
+      },
+      "jockeyRec": {
+        "starts": 338,
+        "wins": 47,
+        "places": 134,
+        "winPct": 14,
+        "placePct": 40,
+        "record": "47-338"
+      },
+      "trainerRec": {
+        "starts": 213,
+        "wins": 18,
+        "places": 56,
+        "winPct": 8,
+        "record": "18-213"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "MR 84 Handicap",
+        "direction": "change"
+      },
+      "reasoning": [
+        "3rd of 6 last start.",
+        "Why it can win: carries 55.5kg.",
+        "Against it: patchy recent form; beaten by Cedar Point, Diamond Rock before.",
+        "Moving in class: Stakes → MR 84 Handicap since last run.",
+        "Beaten by Cedar Point, Diamond Rock in the past (H2H 0-6)."
+      ],
+      "_strengths": [
+        "weight"
+      ],
+      "_concerns": [
+        "form",
+        "headToHead"
+      ],
+      "_strReasons": [
+        "carries 55.5kg"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "beaten by Cedar Point, Diamond Rock before"
+      ],
+      "rank": 7,
+      "pWin": 0.0703,
+      "pPlace": 0.152,
+      "pMarket": null,
+      "edge": null
+    }
+  ],
+  "comparison": [
+    {
+      "no": null,
+      "name": "Cedar Point",
+      "rank": 1,
+      "score": 80.4,
+      "rating": 79,
+      "draw": 5,
+      "weight": 57.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "R Fourie",
+      "trainer": "Justin Snaith",
+      "lastFive": "31331",
+      "runsKnown": 8,
+      "factors": {
+        "form": 0.801,
+        "rating": 0.952,
+        "distance": 0.813,
+        "going": 0.826,
+        "draw": 0.714,
+        "jockey": 0.593,
+        "trainer": 0.521,
+        "weight": 0.313,
+        "headToHead": 1,
+        "recencyMargin": 0.856
+      }
+    },
+    {
+      "no": null,
+      "name": "Diamond Rock",
+      "rank": 2,
+      "score": 70.8,
+      "rating": 74,
+      "draw": 4,
+      "weight": 56,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Joshwin Solomons",
+      "trainer": "Des McLachlan",
+      "lastFive": "21379",
+      "runsKnown": 10,
+      "factors": {
+        "form": 0.659,
+        "rating": 0.871,
+        "distance": 0.72,
+        "going": 0.691,
+        "draw": 0.786,
+        "jockey": 0.404,
+        "trainer": 0.422,
+        "weight": 0.5,
+        "headToHead": 0.828,
+        "recencyMargin": 0.709
+      }
+    },
+    {
+      "no": null,
+      "name": "Baton Rouge",
+      "rank": 3,
+      "score": 64.7,
+      "rating": 66,
+      "draw": 3,
+      "weight": 56.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Grant Behr",
+      "trainer": "Piet Botha",
+      "lastFive": "71456",
+      "runsKnown": 8,
+      "factors": {
+        "form": 0.548,
+        "rating": 0.742,
+        "distance": 0.892,
+        "going": 0.684,
+        "draw": 0.857,
+        "jockey": 0.339,
+        "trainer": 0.423,
+        "weight": 0.438,
+        "headToHead": 0.576,
+        "recencyMargin": 0.679
+      }
+    },
+    {
+      "no": null,
+      "name": "Dubbelosix",
+      "rank": 4,
+      "score": 61.1,
+      "rating": 82,
+      "draw": 7,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "K De Melo",
+      "trainer": "James Crawford",
+      "lastFive": "145127",
+      "runsKnown": 6,
+      "factors": {
+        "form": 0.56,
+        "rating": 1,
+        "distance": 0.621,
+        "going": 0.69,
+        "draw": 0.571,
+        "jockey": 0.581,
+        "trainer": 0.473,
+        "weight": 0,
+        "headToHead": 0.496,
+        "recencyMargin": 0.612
+      }
+    },
+    {
+      "no": null,
+      "name": "Old Harry Rocks",
+      "rank": 5,
+      "score": 60.5,
+      "rating": null,
+      "draw": 2,
+      "weight": 52,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "A Mgudlwa",
+      "trainer": "Glen Kotzen",
+      "lastFive": "19",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.571,
+        "rating": 0.5,
+        "distance": 0.675,
+        "going": 0.675,
+        "draw": 0.929,
+        "jockey": 0.456,
+        "trainer": 0.442,
+        "weight": 1,
+        "headToHead": 0.609,
+        "recencyMargin": 0.431
+      }
+    },
+    {
+      "no": null,
+      "name": "Havoc",
+      "rank": 6,
+      "score": 59.4,
+      "rating": 20,
+      "draw": 1,
+      "weight": 57,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Craig Zackey",
+      "trainer": "Greg Ennion",
+      "lastFive": "115510",
+      "runsKnown": 8,
+      "factors": {
+        "form": 0.735,
+        "rating": 0,
+        "distance": 0.915,
+        "going": 0.717,
+        "draw": 1,
+        "jockey": 0.542,
+        "trainer": 0.424,
+        "weight": 0.375,
+        "headToHead": 0.756,
+        "recencyMargin": 0.656
+      }
+    },
+    {
+      "no": null,
+      "name": "Noble Hero",
+      "rank": 7,
+      "score": 53.4,
+      "rating": 78,
+      "draw": 6,
+      "weight": 55.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Kabelo Matsunyane",
+      "trainer": "Des McLachlan",
+      "lastFive": "345109",
+      "runsKnown": 8,
+      "factors": {
+        "form": 0.459,
+        "rating": 0.935,
+        "distance": 0.59,
+        "going": 0.557,
+        "draw": 0.643,
+        "jockey": 0.495,
+        "trainer": 0.422,
+        "weight": 0.563,
+        "headToHead": 0,
+        "recencyMargin": 0.574
+      }
+    }
+  ],
+  "headToHead": [
+    {
+      "name": "Cedar Point",
+      "key": "CEDAR POINT",
+      "points": 4.572,
+      "wins": 5,
+      "losses": 1,
+      "meetings": 6,
+      "beats": [
+        "Diamond Rock",
+        "Diamond Rock",
+        "Noble Hero",
+        "Noble Hero",
+        "Noble Hero"
+      ],
+      "losesTo": [
+        "Diamond Rock"
+      ],
+      "record": "5-1",
+      "smallSample": false
+    },
+    {
+      "name": "Diamond Rock",
+      "key": "DIAMOND ROCK",
+      "points": 2.557,
+      "wins": 4,
+      "losses": 2,
+      "meetings": 6,
+      "beats": [
+        "Cedar Point",
+        "Noble Hero",
+        "Noble Hero",
+        "Noble Hero"
+      ],
+      "losesTo": [
+        "Cedar Point",
+        "Cedar Point"
+      ],
+      "record": "4-2",
+      "smallSample": false
+    },
+    {
+      "name": "Havoc",
+      "key": "HAVOC",
+      "points": 1.719,
+      "wins": 1,
+      "losses": 0,
+      "meetings": 1,
+      "beats": [
+        "Baton Rouge"
+      ],
+      "losesTo": [],
+      "record": "1-0",
+      "smallSample": true
+    },
+    {
+      "name": "Old Harry Rocks",
+      "key": "OLD HARRY ROCKS",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "Baton Rouge",
+      "key": "BATON ROUGE",
+      "points": -0.389,
+      "wins": 1,
+      "losses": 1,
+      "meetings": 2,
+      "beats": [
+        "Dubbelosix"
+      ],
+      "losesTo": [
+        "Havoc"
+      ],
+      "record": "1-1",
+      "smallSample": true
+    },
+    {
+      "name": "Dubbelosix",
+      "key": "DUBBELOSIX",
+      "points": -1.329,
+      "wins": 0,
+      "losses": 1,
+      "meetings": 1,
+      "beats": [],
+      "losesTo": [
+        "Baton Rouge"
+      ],
+      "record": "0-1",
+      "smallSample": true
+    },
+    {
+      "name": "Noble Hero",
+      "key": "NOBLE HERO",
+      "points": -7.128,
+      "wins": 0,
+      "losses": 6,
+      "meetings": 6,
+      "beats": [],
+      "losesTo": [
+        "Cedar Point",
+        "Cedar Point",
+        "Cedar Point",
+        "Diamond Rock",
+        "Diamond Rock",
+        "Diamond Rock"
+      ],
+      "record": "0-6",
+      "smallSample": false
+    }
+  ],
+  "strongest": "Cedar Point",
+  "places": 2,
+  "probTemp": 18.26
+}
