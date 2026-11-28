@@ -9,7 +9,7 @@
   "surface": null,
   "classLabel": "Maiden Plate",
   "source": "sportinglife",
-  "generated": "2026-11-28T09:30:06.507Z",
+  "generated": "2026-11-28T11:37:28.376Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
@@ -24,15 +24,15 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 76.8,
+      "score": 76.7,
       "factors": {
         "form": 0.7,
         "rating": 0.5,
         "distance": 0.805,
         "going": 0.805,
         "draw": 0.85,
-        "jockey": 0.687,
-        "trainer": 0.609,
+        "jockey": 0.683,
+        "trainer": 0.601,
         "weight": 1,
         "headToHead": 1,
         "recencyMargin": 0.867
@@ -43,8 +43,8 @@
         "distance": 8.05,
         "going": 6.44,
         "draw": 5.1,
-        "jockey": 2.06,
-        "trainer": 3.05,
+        "jockey": 2.05,
+        "trainer": 3.01,
         "weight": 6,
         "headToHead": 12,
         "recencyMargin": 10.4
@@ -66,26 +66,26 @@
         "4th of 11 last start."
       ],
       "combo": {
-        "starts": 76,
-        "wins": 17,
-        "places": 43,
-        "winPct": 22,
-        "record": "17-76"
+        "starts": 75,
+        "wins": 16,
+        "places": 42,
+        "winPct": 21,
+        "record": "16-75"
       },
       "jockeyRec": {
-        "starts": 326,
-        "wins": 64,
-        "places": 166,
+        "starts": 230,
+        "wins": 45,
+        "places": 124,
         "winPct": 20,
-        "placePct": 51,
-        "record": "64-326"
+        "placePct": 54,
+        "record": "45-230"
       },
       "trainerRec": {
-        "starts": 520,
-        "wins": 81,
-        "places": 218,
-        "winPct": 16,
-        "record": "81-520"
+        "starts": 508,
+        "wins": 77,
+        "places": 210,
+        "winPct": 15,
+        "record": "77-508"
       },
       "partnership": {
         "starts": 0,
@@ -100,25 +100,25 @@
       },
       "reasoning": [
         "4th of 11 last start.",
-        "Why it can win: 20%-strike jockey booked; has beaten Grey Knight; hitting the line hard lately.",
+        "Why it can win: has beaten Grey Knight; hitting the line hard lately; strong recent form.",
         "Jockey R Fourie in form (20% strike).",
         "Has beaten Grey Knight before (H2H 1-0 ⚠ small sample)."
       ],
       "_strengths": [
-        "jockey",
         "headToHead",
-        "recencyMargin"
+        "recencyMargin",
+        "form"
       ],
       "_concerns": [],
       "_strReasons": [
-        "20%-strike jockey booked",
         "has beaten Grey Knight",
-        "hitting the line hard lately"
+        "hitting the line hard lately",
+        "strong recent form"
       ],
       "_conReasons": [],
       "rank": 1,
-      "pWin": 0.3144,
-      "pPlace": 0.7511,
+      "pWin": 0.3153,
+      "pPlace": 0.7518,
       "pMarket": null,
       "edge": null
     },
@@ -132,15 +132,15 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 72.4,
+      "score": 72.2,
       "factors": {
         "form": 0.8,
         "rating": 0.5,
         "distance": 0.87,
         "going": 0.87,
         "draw": 1,
-        "jockey": 0.611,
-        "trainer": 0.551,
+        "jockey": 0.555,
+        "trainer": 0.543,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.742
@@ -151,8 +151,8 @@
         "distance": 8.7,
         "going": 6.96,
         "draw": 6,
-        "jockey": 1.83,
-        "trainer": 2.76,
+        "jockey": 1.66,
+        "trainer": 2.71,
         "weight": 6,
         "headToHead": 6,
         "recencyMargin": 8.9
@@ -179,19 +179,19 @@
         "record": "0-12"
       },
       "jockeyRec": {
-        "starts": 254,
-        "wins": 40,
-        "places": 100,
-        "winPct": 16,
-        "placePct": 39,
-        "record": "40-254"
+        "starts": 100,
+        "wins": 13,
+        "places": 33,
+        "winPct": 13,
+        "placePct": 33,
+        "record": "13-100"
       },
       "trainerRec": {
-        "starts": 197,
-        "wins": 25,
-        "places": 75,
-        "winPct": 13,
-        "record": "25-197"
+        "starts": 196,
+        "wins": 24,
+        "places": 74,
+        "winPct": 12,
+        "record": "24-196"
       },
       "partnership": {
         "starts": 0,
@@ -221,13 +221,13 @@
       ],
       "_conReasons": [],
       "rank": 2,
-      "pWin": 0.2471,
-      "pPlace": 0.6692,
+      "pWin": 0.2462,
+      "pPlace": 0.6678,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Cannon Bolt",
+      "name": "CANNON BOLT",
       "key": "CANNON BOLT",
       "draw": 9,
       "rating": null,
@@ -236,15 +236,15 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 59.9,
+      "score": 59.6,
       "factors": {
         "form": 0.411,
         "rating": 0.5,
         "distance": 0.617,
         "going": 0.602,
         "draw": 0.6,
-        "jockey": 0.661,
-        "trainer": 0.597,
+        "jockey": 0.687,
+        "trainer": 0.522,
         "weight": 1,
         "headToHead": 0.895,
         "recencyMargin": 0.486
@@ -255,8 +255,8 @@
         "distance": 6.17,
         "going": 4.82,
         "draw": 3.6,
-        "jockey": 1.98,
-        "trainer": 2.98,
+        "jockey": 2.06,
+        "trainer": 2.61,
         "weight": 6,
         "headToHead": 10.74,
         "recencyMargin": 5.83
@@ -278,26 +278,26 @@
         "9th of 12 last start."
       ],
       "combo": {
-        "starts": 64,
-        "wins": 8,
-        "places": 24,
-        "winPct": 13,
-        "record": "8-64"
+        "starts": 57,
+        "wins": 7,
+        "places": 22,
+        "winPct": 12,
+        "record": "7-57"
       },
       "jockeyRec": {
-        "starts": 411,
-        "wins": 75,
-        "places": 192,
-        "winPct": 18,
-        "placePct": 47,
-        "record": "75-411"
+        "starts": 228,
+        "wins": 45,
+        "places": 109,
+        "winPct": 20,
+        "placePct": 48,
+        "record": "45-228"
       },
       "trainerRec": {
-        "starts": 118,
-        "wins": 18,
-        "places": 53,
-        "winPct": 15,
-        "record": "18-118"
+        "starts": 80,
+        "wins": 9,
+        "places": 34,
+        "winPct": 11,
+        "record": "9-80"
       },
       "partnership": {
         "starts": 2,
@@ -313,8 +313,8 @@
       },
       "reasoning": [
         "9th of 12 last start.",
-        "Why it can win: 18%-strike jockey booked; has beaten War Hawk; suited to this distance.",
-        "Jockey Craig Zackey in form (18% strike).",
+        "Why it can win: 20%-strike jockey booked; has beaten War Hawk; suited to this distance.",
+        "Jockey Craig Zackey in form (20% strike).",
         "Has beaten War Hawk before (H2H 1-0 ⚠ small sample)."
       ],
       "_strengths": [
@@ -324,14 +324,14 @@
       ],
       "_concerns": [],
       "_strReasons": [
-        "18%-strike jockey booked",
+        "20%-strike jockey booked",
         "has beaten War Hawk",
         "suited to this distance"
       ],
       "_conReasons": [],
       "rank": 3,
-      "pWin": 0.1246,
-      "pPlace": 0.4194,
+      "pWin": 0.1233,
+      "pPlace": 0.4157,
       "pMarket": null,
       "edge": null
     },
@@ -352,8 +352,8 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.9,
-        "jockey": 0.543,
-        "trainer": 0.609,
+        "jockey": 0.548,
+        "trainer": 0.601,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -364,8 +364,8 @@
         "distance": 5,
         "going": 4,
         "draw": 5.4,
-        "jockey": 1.63,
-        "trainer": 3.05,
+        "jockey": 1.64,
+        "trainer": 3.01,
         "weight": 6,
         "headToHead": 6,
         "recencyMargin": 4.8
@@ -390,19 +390,19 @@
         "record": "17-105"
       },
       "jockeyRec": {
-        "starts": 253,
+        "starts": 248,
         "wins": 31,
-        "places": 95,
-        "winPct": 12,
+        "places": 93,
+        "winPct": 13,
         "placePct": 38,
-        "record": "31-253"
+        "record": "31-248"
       },
       "trainerRec": {
-        "starts": 520,
-        "wins": 81,
-        "places": 218,
-        "winPct": 16,
-        "record": "81-520"
+        "starts": 508,
+        "wins": 77,
+        "places": 210,
+        "winPct": 15,
+        "record": "77-508"
       },
       "partnership": {
         "starts": 0,
@@ -412,7 +412,7 @@
       },
       "classMove": null,
       "reasoning": [
-        "Why it can win: drawn 3 — a handy low draw; stable in form (16%).",
+        "Why it can win: drawn 3 — a handy low draw; stable in form (15%).",
         "No form data — scored on today's racecard only."
       ],
       "_strengths": [
@@ -422,12 +422,12 @@
       "_concerns": [],
       "_strReasons": [
         "drawn 3 — a handy low draw",
-        "stable in form (16%)"
+        "stable in form (15%)"
       ],
       "_conReasons": [],
       "rank": 4,
-      "pWin": 0.0863,
-      "pPlace": 0.3064,
+      "pWin": 0.0867,
+      "pPlace": 0.3077,
       "pMarket": null,
       "edge": null
     },
@@ -537,8 +537,8 @@
         "well beaten lately"
       ],
       "rank": 5,
-      "pWin": 0.0502,
-      "pPlace": 0.1863,
+      "pWin": 0.0504,
+      "pPlace": 0.1868,
       "pMarket": null,
       "edge": null
     },
@@ -552,7 +552,7 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 43.2,
+      "score": 43.1,
       "factors": {
         "form": 0.111,
         "rating": 0.5,
@@ -560,7 +560,7 @@
         "going": 0.422,
         "draw": 0.65,
         "jockey": 0.366,
-        "trainer": 0.581,
+        "trainer": 0.563,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.333
@@ -572,7 +572,7 @@
         "going": 3.38,
         "draw": 3.9,
         "jockey": 1.1,
-        "trainer": 2.9,
+        "trainer": 2.82,
         "weight": 6,
         "headToHead": 6,
         "recencyMargin": 4
@@ -607,11 +607,11 @@
         "record": "3-112"
       },
       "trainerRec": {
-        "starts": 161,
-        "wins": 23,
-        "places": 60,
-        "winPct": 14,
-        "record": "23-161"
+        "starts": 157,
+        "wins": 21,
+        "places": 57,
+        "winPct": 13,
+        "record": "21-157"
       },
       "partnership": {
         "starts": 1,
@@ -638,8 +638,8 @@
         "lightly-supported jockey booking"
       ],
       "rank": 6,
-      "pWin": 0.0499,
-      "pPlace": 0.1853,
+      "pWin": 0.0498,
+      "pPlace": 0.1849,
       "pMarket": null,
       "edge": null
     },
@@ -653,15 +653,15 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 40,
+      "score": 39.9,
       "factors": {
         "form": 0.22,
         "rating": 0.5,
         "distance": 0.475,
         "going": 0.517,
         "draw": 0.75,
-        "jockey": 0.521,
-        "trainer": 0.609,
+        "jockey": 0.498,
+        "trainer": 0.601,
         "weight": 1,
         "headToHead": 0,
         "recencyMargin": 0.202
@@ -672,8 +672,8 @@
         "distance": 4.75,
         "going": 4.13,
         "draw": 4.5,
-        "jockey": 1.56,
-        "trainer": 3.05,
+        "jockey": 1.49,
+        "trainer": 3.01,
         "weight": 6,
         "headToHead": 0,
         "recencyMargin": 2.43
@@ -702,19 +702,19 @@
         "record": "1-11"
       },
       "jockeyRec": {
-        "starts": 316,
-        "wins": 35,
-        "places": 109,
-        "winPct": 11,
-        "placePct": 34,
-        "record": "35-316"
+        "starts": 192,
+        "wins": 19,
+        "places": 58,
+        "winPct": 10,
+        "placePct": 30,
+        "record": "19-192"
       },
       "trainerRec": {
-        "starts": 520,
-        "wins": 81,
-        "places": 218,
-        "winPct": 16,
-        "record": "81-520"
+        "starts": 508,
+        "wins": 77,
+        "places": 210,
+        "winPct": 15,
+        "record": "77-508"
       },
       "partnership": {
         "starts": 0,
@@ -729,7 +729,7 @@
       },
       "reasoning": [
         "9th of 14 last start.",
-        "Why it can win: stable in form (16%).",
+        "Why it can win: stable in form (15%).",
         "Against it: beaten by Rain In France before.",
         "Beaten by Rain In France in the past (H2H 0-1 ⚠ small sample)."
       ],
@@ -740,14 +740,14 @@
         "headToHead"
       ],
       "_strReasons": [
-        "stable in form (16%)"
+        "stable in form (15%)"
       ],
       "_conReasons": [
         "beaten by Rain In France before"
       ],
       "rank": 7,
-      "pWin": 0.0419,
-      "pPlace": 0.157,
+      "pWin": 0.0418,
+      "pPlace": 0.1565,
       "pMarket": null,
       "edge": null
     },
@@ -849,7 +849,7 @@
       ],
       "rank": 8,
       "pWin": 0.0326,
-      "pPlace": 0.1233,
+      "pPlace": 0.1235,
       "pMarket": null,
       "edge": null
     },
@@ -863,14 +863,14 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 33,
+      "score": 33.5,
       "factors": {
         "form": 0,
         "rating": 0.5,
         "distance": 0.35,
         "going": 0.35,
         "draw": 0.95,
-        "jockey": 0.5,
+        "jockey": 0.633,
         "trainer": 0.457,
         "weight": 1,
         "headToHead": 0.161,
@@ -882,7 +882,7 @@
         "distance": 3.5,
         "going": 2.8,
         "draw": 5.7,
-        "jockey": 1.5,
+        "jockey": 1.9,
         "trainer": 2.29,
         "weight": 6,
         "headToHead": 1.94,
@@ -912,12 +912,12 @@
         "record": "0-1"
       },
       "jockeyRec": {
-        "starts": 100,
-        "wins": 10,
-        "places": 28,
-        "winPct": 10,
-        "placePct": 28,
-        "record": "10-100"
+        "starts": 38,
+        "wins": 7,
+        "places": 17,
+        "winPct": 18,
+        "placePct": 45,
+        "record": "7-38"
       },
       "trainerRec": {
         "starts": 168,
@@ -939,27 +939,30 @@
       },
       "reasoning": [
         "12th of 12 last start.",
-        "Why it can win: drawn 2 — a handy low draw.",
+        "Why it can win: drawn 2 — a handy low draw; 18%-strike jockey booked.",
         "Against it: patchy recent form; unproven at this trip.",
+        "Jockey A Mgudlwa in form (18% strike).",
         "Beaten by Two Stripe in the past (H2H 0-1 ⚠ small sample)."
       ],
       "_strengths": [
-        "draw"
+        "draw",
+        "jockey"
       ],
       "_concerns": [
         "form",
         "distance"
       ],
       "_strReasons": [
-        "drawn 2 — a handy low draw"
+        "drawn 2 — a handy low draw",
+        "18%-strike jockey booked"
       ],
       "_conReasons": [
         "patchy recent form",
         "unproven at this trip"
       ],
       "rank": 9,
-      "pWin": 0.0286,
-      "pPlace": 0.1086,
+      "pWin": 0.0294,
+      "pPlace": 0.1117,
       "pMarket": null,
       "edge": null
     },
@@ -1008,7 +1011,7 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Cannon Bolt"
+          "CANNON BOLT"
         ]
       },
       "recentForm": [
@@ -1051,7 +1054,7 @@
       "reasoning": [
         "12th of 12 last start.",
         "Against it: drawn wide (10); top-weight (60kg).",
-        "Beaten by Cannon Bolt in the past (H2H 0-1 ⚠ small sample)."
+        "Beaten by CANNON BOLT in the past (H2H 0-1 ⚠ small sample)."
       ],
       "_strengths": [],
       "_concerns": [
@@ -1065,7 +1068,7 @@
       ],
       "rank": 10,
       "pWin": 0.0245,
-      "pPlace": 0.0935,
+      "pPlace": 0.0936,
       "pMarket": null,
       "edge": null
     }
@@ -1075,7 +1078,7 @@
       "no": null,
       "name": "Rain In France",
       "rank": 1,
-      "score": 76.8,
+      "score": 76.7,
       "rating": null,
       "draw": 4,
       "weight": 58,
@@ -1092,8 +1095,8 @@
         "distance": 0.805,
         "going": 0.805,
         "draw": 0.85,
-        "jockey": 0.687,
-        "trainer": 0.609,
+        "jockey": 0.683,
+        "trainer": 0.601,
         "weight": 1,
         "headToHead": 1,
         "recencyMargin": 0.867
@@ -1103,7 +1106,7 @@
       "no": null,
       "name": "Dark Passenger",
       "rank": 2,
-      "score": 72.4,
+      "score": 72.2,
       "rating": null,
       "draw": 1,
       "weight": 58,
@@ -1120,8 +1123,8 @@
         "distance": 0.87,
         "going": 0.87,
         "draw": 1,
-        "jockey": 0.611,
-        "trainer": 0.551,
+        "jockey": 0.555,
+        "trainer": 0.543,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.742
@@ -1129,9 +1132,9 @@
     },
     {
       "no": null,
-      "name": "Cannon Bolt",
+      "name": "CANNON BOLT",
       "rank": 3,
-      "score": 59.9,
+      "score": 59.6,
       "rating": null,
       "draw": 9,
       "weight": 58,
@@ -1148,8 +1151,8 @@
         "distance": 0.617,
         "going": 0.602,
         "draw": 0.6,
-        "jockey": 0.661,
-        "trainer": 0.597,
+        "jockey": 0.687,
+        "trainer": 0.522,
         "weight": 1,
         "headToHead": 0.895,
         "recencyMargin": 0.486
@@ -1176,8 +1179,8 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.9,
-        "jockey": 0.543,
-        "trainer": 0.609,
+        "jockey": 0.548,
+        "trainer": 0.601,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -1215,7 +1218,7 @@
       "no": null,
       "name": "Fiery Dragon",
       "rank": 6,
-      "score": 43.2,
+      "score": 43.1,
       "rating": null,
       "draw": 8,
       "weight": 58,
@@ -1233,7 +1236,7 @@
         "going": 0.422,
         "draw": 0.65,
         "jockey": 0.366,
-        "trainer": 0.581,
+        "trainer": 0.563,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.333
@@ -1243,7 +1246,7 @@
       "no": null,
       "name": "Grey Knight",
       "rank": 7,
-      "score": 40,
+      "score": 39.9,
       "rating": null,
       "draw": 6,
       "weight": 58,
@@ -1260,8 +1263,8 @@
         "distance": 0.475,
         "going": 0.517,
         "draw": 0.75,
-        "jockey": 0.521,
-        "trainer": 0.609,
+        "jockey": 0.498,
+        "trainer": 0.601,
         "weight": 1,
         "headToHead": 0,
         "recencyMargin": 0.202
@@ -1299,7 +1302,7 @@
       "no": null,
       "name": "Gunsandsteel",
       "rank": 9,
-      "score": 33,
+      "score": 33.5,
       "rating": null,
       "draw": 2,
       "weight": 58,
@@ -1316,7 +1319,7 @@
         "distance": 0.35,
         "going": 0.35,
         "draw": 0.95,
-        "jockey": 0.5,
+        "jockey": 0.633,
         "trainer": 0.457,
         "weight": 1,
         "headToHead": 0.161,
@@ -1368,7 +1371,7 @@
       "smallSample": true
     },
     {
-      "name": "Cannon Bolt",
+      "name": "CANNON BOLT",
       "key": "CANNON BOLT",
       "points": 1.383,
       "wins": 1,
@@ -1466,7 +1469,7 @@
       "meetings": 1,
       "beats": [],
       "losesTo": [
-        "Cannon Bolt"
+        "CANNON BOLT"
       ],
       "record": "0-1",
       "smallSample": true
@@ -1488,5 +1491,5 @@
   ],
   "strongest": "Rain In France",
   "places": 3,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

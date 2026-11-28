@@ -9,47 +9,47 @@
   "surface": null,
   "classLabel": null,
   "source": "sportinglife",
-  "generated": "2026-11-28T09:01:16.431Z",
+  "generated": "2026-11-28T11:37:27.390Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
   "ranked": [
     {
-      "name": "Final Call",
-      "key": "FINAL CALL",
-      "draw": 6,
-      "rating": 73,
-      "jockey": "Sifisokuhle Bungane",
-      "trainer": "Candice Bass",
-      "weight": 62.5,
+      "name": "Ulez Camera",
+      "key": "ULEZ CAMERA",
+      "draw": 7,
+      "rating": null,
+      "jockey": "Damyan Pillay",
+      "trainer": "Patrick Kruyer",
+      "weight": 58.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 67,
+      "score": 75.6,
       "factors": {
-        "form": 0.659,
-        "rating": 0.778,
-        "distance": 0.775,
+        "form": 1,
+        "rating": 0.5,
+        "distance": 1,
         "going": 1,
-        "draw": 0.643,
-        "jockey": 0.427,
-        "trainer": 0.53,
-        "weight": 0,
+        "draw": 0.571,
+        "jockey": 0.492,
+        "trainer": 0.476,
+        "weight": 0.381,
         "headToHead": 0.586,
-        "recencyMargin": 0.791
+        "recencyMargin": 1
       },
       "contrib": {
-        "form": 11.86,
-        "rating": 12.44,
-        "distance": 7.75,
+        "form": 18,
+        "rating": 8,
+        "distance": 10,
         "going": 8,
-        "draw": 3.86,
-        "jockey": 1.28,
-        "trainer": 2.65,
-        "weight": 0,
+        "draw": 3.43,
+        "jockey": 1.48,
+        "trainer": 2.38,
+        "weight": 2.29,
         "headToHead": 7.03,
-        "recencyMargin": 9.49
+        "recencyMargin": 12
       },
-      "knownRuns": 4,
+      "knownRuns": 1,
       "career": null,
       "h2h": {
         "record": "0-0",
@@ -61,71 +61,166 @@
         "losesTo": []
       },
       "recentForm": [
-        "Won last start by a head over 1250m at HOLLYWOODBETS DURBANVILLE.",
-        "Consistent — placed in 3 of last 4.",
-        "Course-and-distance winner — has won here over 1250m."
+        "Won last start by a head over 1200m at Kenilworth."
       ],
-      "combo": {
-        "starts": 27,
-        "wins": 2,
-        "places": 7,
-        "winPct": 7,
-        "record": "2-27"
-      },
+      "combo": null,
       "jockeyRec": {
-        "starts": 116,
-        "wins": 10,
-        "places": 32,
-        "winPct": 9,
-        "placePct": 28,
-        "record": "10-116"
+        "starts": 15,
+        "wins": 2,
+        "places": 6,
+        "winPct": 13,
+        "placePct": 40,
+        "record": "2-15"
       },
       "trainerRec": {
-        "starts": 224,
-        "wins": 37,
-        "places": 88,
-        "winPct": 17,
-        "record": "37-224"
+        "starts": 49,
+        "wins": 6,
+        "places": 19,
+        "winPct": 12,
+        "record": "6-49"
       },
       "partnership": {
-        "starts": 1,
-        "wins": 1,
-        "places": 1,
-        "newPartnership": false,
-        "record": "1-1"
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
       },
       "classMove": null,
       "reasoning": [
-        "Won last start by a head over 1250m at HOLLYWOODBETS DURBANVILLE.",
-        "Consistent — placed in 3 of last 4.",
-        "Course-and-distance winner — has won here over 1250m.",
-        "Why it can win: strong recent form; has won at 1250m; handles the Good going.",
-        "Against it: top-weight (62.5kg)."
+        "Won last start by a head over 1200m at Kenilworth.",
+        "Why it can win: strong recent form; has won at 1250m; handles the Good going."
       ],
       "_strengths": [
         "form",
         "distance",
         "going"
       ],
-      "_concerns": [
-        "weight"
-      ],
+      "_concerns": [],
       "_strReasons": [
         "strong recent form",
         "has won at 1250m",
         "handles the Good going"
       ],
-      "_conReasons": [
-        "top-weight (62.5kg)"
-      ],
+      "_conReasons": [],
       "rank": 1,
-      "pWin": 0.2572,
-      "pPlace": 0.4819,
+      "pWin": 0.3063,
+      "pPlace": 0.5548,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Ozark",
+      "name": "FINAL CALL",
+      "key": "FINAL CALL",
+      "draw": 6,
+      "rating": 73,
+      "jockey": "Sifisokuhle Bungane",
+      "trainer": "Candice Bass",
+      "weight": 62.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 68.3,
+      "factors": {
+        "form": 0.716,
+        "rating": 0.778,
+        "distance": 0.814,
+        "going": 0.946,
+        "draw": 0.643,
+        "jockey": 0.431,
+        "trainer": 0.527,
+        "weight": 0,
+        "headToHead": 0.586,
+        "recencyMargin": 0.813
+      },
+      "contrib": {
+        "form": 12.89,
+        "rating": 12.44,
+        "distance": 8.14,
+        "going": 7.57,
+        "draw": 3.86,
+        "jockey": 1.29,
+        "trainer": 2.64,
+        "weight": 0,
+        "headToHead": 7.03,
+        "recencyMargin": 9.76
+      },
+      "knownRuns": 5,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "Beaten only 1.50L into 2nd last start — right there.",
+        "Consistent — placed in 4 of last 5.",
+        "Course-and-distance winner — has won here over 1250m."
+      ],
+      "combo": {
+        "starts": 30,
+        "wins": 2,
+        "places": 9,
+        "winPct": 7,
+        "record": "2-30"
+      },
+      "jockeyRec": {
+        "starts": 134,
+        "wins": 12,
+        "places": 38,
+        "winPct": 9,
+        "placePct": 28,
+        "record": "12-134"
+      },
+      "trainerRec": {
+        "starts": 276,
+        "wins": 45,
+        "places": 107,
+        "winPct": 16,
+        "record": "45-276"
+      },
+      "partnership": {
+        "starts": 2,
+        "wins": 1,
+        "places": 2,
+        "newPartnership": false,
+        "record": "1-2"
+      },
+      "classMove": null,
+      "reasoning": [
+        "Beaten only 1.50L into 2nd last start — right there.",
+        "Consistent — placed in 4 of last 5.",
+        "Course-and-distance winner — has won here over 1250m.",
+        "Why it can win: strong recent form; well-rated (MR 73); has won at 1250m.",
+        "Against it: top-weight (62.5kg).",
+        "Winning partnership: Sifisokuhle Bungane 1-2 on this horse."
+      ],
+      "_strengths": [
+        "form",
+        "rating",
+        "distance"
+      ],
+      "_concerns": [
+        "weight"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "well-rated (MR 73)",
+        "has won at 1250m"
+      ],
+      "_conReasons": [
+        "top-weight (62.5kg)"
+      ],
+      "rank": 2,
+      "pWin": 0.2051,
+      "pPlace": 0.4092,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "OZARK",
       "key": "OZARK",
       "draw": 3,
       "rating": 62,
@@ -134,15 +229,15 @@
       "weight": 54.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 62,
+      "score": 62.1,
       "factors": {
         "form": 0.443,
         "rating": 0.37,
         "distance": 0.689,
         "going": 0.725,
         "draw": 0.857,
-        "jockey": 0.436,
-        "trainer": 0.398,
+        "jockey": 0.479,
+        "trainer": 0.387,
         "weight": 0.762,
         "headToHead": 1,
         "recencyMargin": 0.66
@@ -153,8 +248,8 @@
         "distance": 6.89,
         "going": 5.8,
         "draw": 5.14,
-        "jockey": 1.31,
-        "trainer": 1.99,
+        "jockey": 1.44,
+        "trainer": 1.94,
         "weight": 4.57,
         "headToHead": 12,
         "recencyMargin": 7.92
@@ -168,15 +263,15 @@
         "meetings": 7,
         "smallSample": false,
         "beats": [
-          "Shifting Path",
-          "Shifting Path",
-          "Typically French",
-          "Wave Of Glory"
+          "SHIFTING PATH",
+          "SHIFTING PATH",
+          "TYPICALLY FRENCH",
+          "WAVE OF GLORY"
         ],
         "losesTo": [
-          "Shifting Path",
-          "Shifting Path",
-          "Typically French"
+          "SHIFTING PATH",
+          "SHIFTING PATH",
+          "TYPICALLY FRENCH"
         ]
       },
       "recentForm": [
@@ -190,19 +285,19 @@
         "record": "0-1"
       },
       "jockeyRec": {
-        "starts": 15,
+        "starts": 9,
         "wins": 1,
         "places": 2,
-        "winPct": 7,
-        "placePct": 13,
-        "record": "1-15"
+        "winPct": 11,
+        "placePct": 22,
+        "record": "1-9"
       },
       "trainerRec": {
-        "starts": 82,
+        "starts": 93,
         "wins": 5,
-        "places": 29,
-        "winPct": 6,
-        "record": "5-82"
+        "places": 30,
+        "winPct": 5,
+        "record": "5-93"
       },
       "partnership": {
         "starts": 0,
@@ -213,34 +308,30 @@
       "classMove": null,
       "reasoning": [
         "10th of 12 last start.",
-        "Why it can win: has beaten Shifting Path, Typically French; handles the Good going; hitting the line hard lately.",
+        "Why it can win: has beaten SHIFTING PATH, TYPICALLY FRENCH.",
         "Against it: stable out of form.",
-        "Has beaten Shifting Path, Typically French, Wave Of Glory before (H2H 4-3)."
+        "Has beaten SHIFTING PATH, TYPICALLY FRENCH, WAVE OF GLORY before (H2H 4-3)."
       ],
       "_strengths": [
-        "headToHead",
-        "going",
-        "recencyMargin"
+        "headToHead"
       ],
       "_concerns": [
         "trainer"
       ],
       "_strReasons": [
-        "has beaten Shifting Path, Typically French",
-        "handles the Good going",
-        "hitting the line hard lately"
+        "has beaten SHIFTING PATH, TYPICALLY FRENCH"
       ],
       "_conReasons": [
         "stable out of form"
       ],
-      "rank": 2,
-      "pWin": 0.1956,
-      "pPlace": 0.3866,
+      "rank": 3,
+      "pWin": 0.1459,
+      "pPlace": 0.3038,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Shifting Path",
+      "name": "SHIFTING PATH",
       "key": "SHIFTING PATH",
       "draw": 5,
       "rating": 59,
@@ -249,32 +340,32 @@
       "weight": 53.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 61.3,
+      "score": 61.6,
       "factors": {
-        "form": 0.618,
+        "form": 0.623,
         "rating": 0.259,
-        "distance": 0.764,
-        "going": 0.703,
+        "distance": 0.758,
+        "going": 0.713,
         "draw": 0.714,
-        "jockey": 0.441,
-        "trainer": 0.403,
+        "jockey": 0.487,
+        "trainer": 0.429,
         "weight": 0.857,
         "headToHead": 0.852,
-        "recencyMargin": 0.609
+        "recencyMargin": 0.605
       },
       "contrib": {
-        "form": 11.13,
+        "form": 11.21,
         "rating": 4.15,
-        "distance": 7.64,
-        "going": 5.62,
+        "distance": 7.58,
+        "going": 5.71,
         "draw": 4.29,
-        "jockey": 1.32,
-        "trainer": 2.02,
+        "jockey": 1.46,
+        "trainer": 2.14,
         "weight": 5.14,
         "headToHead": 10.23,
-        "recencyMargin": 7.31
+        "recencyMargin": 7.26
       },
-      "knownRuns": 7,
+      "knownRuns": 8,
       "career": null,
       "h2h": {
         "record": "3-2",
@@ -283,39 +374,39 @@
         "meetings": 5,
         "smallSample": false,
         "beats": [
-          "Ozark",
-          "Ozark",
-          "Wave Of Glory"
+          "OZARK",
+          "OZARK",
+          "WAVE OF GLORY"
         ],
         "losesTo": [
-          "Ozark",
-          "Ozark"
+          "OZARK",
+          "OZARK"
         ]
       },
       "recentForm": [
-        "3rd of 8 last start."
+        "3rd of 6 last start."
       ],
       "combo": {
-        "starts": 15,
-        "wins": 1,
-        "places": 7,
-        "winPct": 7,
-        "record": "1-15"
+        "starts": 25,
+        "wins": 4,
+        "places": 10,
+        "winPct": 16,
+        "record": "4-25"
       },
       "jockeyRec": {
-        "starts": 24,
-        "wins": 2,
-        "places": 8,
-        "winPct": 8,
-        "placePct": 33,
-        "record": "2-24"
+        "starts": 38,
+        "wins": 5,
+        "places": 14,
+        "winPct": 13,
+        "placePct": 37,
+        "record": "5-38"
       },
       "trainerRec": {
-        "starts": 118,
-        "wins": 8,
-        "places": 24,
-        "winPct": 7,
-        "record": "8-118"
+        "starts": 136,
+        "wins": 12,
+        "places": 29,
+        "winPct": 9,
+        "record": "12-136"
       },
       "partnership": {
         "starts": 1,
@@ -326,35 +417,33 @@
       },
       "classMove": null,
       "reasoning": [
-        "3rd of 8 last start.",
-        "Why it can win: strong recent form; placed at this trip before; carries 53.5kg.",
+        "3rd of 6 last start.",
+        "Why it can win: carries 53.5kg; has beaten OZARK, WAVE OF GLORY.",
         "Against it: lower-rated (MR 59).",
-        "Has beaten Ozark, Wave Of Glory before (H2H 3-2)."
+        "Has beaten OZARK, WAVE OF GLORY before (H2H 3-2)."
       ],
       "_strengths": [
-        "form",
-        "distance",
-        "weight"
+        "weight",
+        "headToHead"
       ],
       "_concerns": [
         "rating"
       ],
       "_strReasons": [
-        "strong recent form",
-        "placed at this trip before",
-        "carries 53.5kg"
+        "carries 53.5kg",
+        "has beaten OZARK, WAVE OF GLORY"
       ],
       "_conReasons": [
         "lower-rated (MR 59)"
       ],
-      "rank": 3,
-      "pWin": 0.1882,
-      "pPlace": 0.3742,
+      "rank": 4,
+      "pWin": 0.142,
+      "pPlace": 0.2964,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Kliptown",
+      "name": "KLIPTOWN",
       "key": "KLIPTOWN",
       "draw": 4,
       "rating": 79,
@@ -363,15 +452,15 @@
       "weight": 62,
       "odds": null,
       "oddsDecimal": null,
-      "score": 55.3,
+      "score": 55.1,
       "factors": {
         "form": 0.333,
         "rating": 1,
         "distance": 0.491,
         "going": 0.443,
         "draw": 0.786,
-        "jockey": 0.488,
-        "trainer": 0.53,
+        "jockey": 0.4,
+        "trainer": 0.527,
         "weight": 0.048,
         "headToHead": 0.586,
         "recencyMargin": 0.544
@@ -382,8 +471,8 @@
         "distance": 4.91,
         "going": 3.54,
         "draw": 4.71,
-        "jockey": 1.46,
-        "trainer": 2.65,
+        "jockey": 1.2,
+        "trainer": 2.64,
         "weight": 0.29,
         "headToHead": 7.03,
         "recencyMargin": 6.53
@@ -410,19 +499,19 @@
         "record": "0-1"
       },
       "jockeyRec": {
-        "starts": 23,
-        "wins": 3,
-        "places": 13,
-        "winPct": 13,
-        "placePct": 57,
-        "record": "3-23"
+        "starts": 10,
+        "wins": 0,
+        "places": 4,
+        "winPct": 0,
+        "placePct": 40,
+        "record": "0-10"
       },
       "trainerRec": {
-        "starts": 224,
-        "wins": 37,
-        "places": 88,
-        "winPct": 17,
-        "record": "37-224"
+        "starts": 276,
+        "wins": 45,
+        "places": 107,
+        "winPct": 16,
+        "record": "45-276"
       },
       "partnership": {
         "starts": 0,
@@ -433,7 +522,7 @@
       "classMove": null,
       "reasoning": [
         "5th of 8 last start.",
-        "Why it can win: top-rated in the field (MR 79); stable in form (17%).",
+        "Why it can win: top-rated in the field (MR 79); stable in form (16%).",
         "Against it: unproven at this trip; questions on the going."
       ],
       "_strengths": [
@@ -446,105 +535,20 @@
       ],
       "_strReasons": [
         "top-rated in the field (MR 79)",
-        "stable in form (17%)"
+        "stable in form (16%)"
       ],
       "_conReasons": [
         "unproven at this trip",
         "questions on the going"
       ],
-      "rank": 4,
-      "pWin": 0.1355,
-      "pPlace": 0.2796,
-      "pMarket": null,
-      "edge": null
-    },
-    {
-      "name": "Ulez Camera",
-      "key": "ULEZ CAMERA",
-      "draw": 7,
-      "rating": null,
-      "jockey": "Damyan Pillay",
-      "trainer": "Patrick Kruyer",
-      "weight": 58.5,
-      "odds": null,
-      "oddsDecimal": null,
-      "score": 47.2,
-      "factors": {
-        "form": 0.4,
-        "rating": 0.5,
-        "distance": 0.5,
-        "going": 0.5,
-        "draw": 0.571,
-        "jockey": 0.445,
-        "trainer": 0.449,
-        "weight": 0.381,
-        "headToHead": 0.586,
-        "recencyMargin": 0.4
-      },
-      "contrib": {
-        "form": 7.2,
-        "rating": 8,
-        "distance": 5,
-        "going": 4,
-        "draw": 3.43,
-        "jockey": 1.34,
-        "trainer": 2.25,
-        "weight": 2.29,
-        "headToHead": 7.03,
-        "recencyMargin": 4.8
-      },
-      "knownRuns": 0,
-      "career": null,
-      "h2h": {
-        "record": "0-0",
-        "wins": 0,
-        "losses": 0,
-        "meetings": 0,
-        "smallSample": false,
-        "beats": [],
-        "losesTo": []
-      },
-      "recentForm": [],
-      "combo": null,
-      "jockeyRec": {
-        "starts": 23,
-        "wins": 2,
-        "places": 10,
-        "winPct": 9,
-        "placePct": 43,
-        "record": "2-23"
-      },
-      "trainerRec": {
-        "starts": 41,
-        "wins": 4,
-        "places": 14,
-        "winPct": 10,
-        "record": "4-41"
-      },
-      "partnership": null,
-      "classMove": null,
-      "reasoning": [
-        "Against it: well beaten lately; unproven at this trip.",
-        "No form data — scored on today's racecard only."
-      ],
-      "_strengths": [],
-      "_concerns": [
-        "recencyMargin",
-        "distance"
-      ],
-      "_strReasons": [],
-      "_conReasons": [
-        "well beaten lately",
-        "unproven at this trip"
-      ],
       "rank": 5,
-      "pWin": 0.087,
-      "pPlace": 0.1848,
+      "pWin": 0.0994,
+      "pPlace": 0.2129,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Wave Of Glory",
+      "name": "WAVE OF GLORY",
       "key": "WAVE OF GLORY",
       "draw": 2,
       "rating": 71,
@@ -553,15 +557,15 @@
       "weight": 60.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 43.8,
+      "score": 44,
       "factors": {
         "form": 0.286,
         "rating": 0.704,
         "distance": 0.536,
         "going": 0.536,
         "draw": 0.929,
-        "jockey": 0.393,
-        "trainer": 0.381,
+        "jockey": 0.397,
+        "trainer": 0.407,
         "weight": 0.19,
         "headToHead": 0,
         "recencyMargin": 0.521
@@ -572,8 +576,8 @@
         "distance": 5.36,
         "going": 4.29,
         "draw": 5.57,
-        "jockey": 1.18,
-        "trainer": 1.9,
+        "jockey": 1.19,
+        "trainer": 2.03,
         "weight": 1.14,
         "headToHead": 0,
         "recencyMargin": 6.25
@@ -588,34 +592,34 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Shifting Path",
-          "Ozark"
+          "SHIFTING PATH",
+          "OZARK"
         ]
       },
       "recentForm": [
         "6th of 8 last start."
       ],
       "combo": {
-        "starts": 7,
-        "wins": 0,
-        "places": 2,
-        "winPct": 0,
-        "record": "0-7"
+        "starts": 9,
+        "wins": 1,
+        "places": 3,
+        "winPct": 11,
+        "record": "1-9"
       },
       "jockeyRec": {
-        "starts": 57,
-        "wins": 3,
-        "places": 14,
-        "winPct": 5,
-        "placePct": 25,
-        "record": "3-57"
+        "starts": 68,
+        "wins": 4,
+        "places": 16,
+        "winPct": 6,
+        "placePct": 24,
+        "record": "4-68"
       },
       "trainerRec": {
-        "starts": 32,
-        "wins": 1,
-        "places": 6,
-        "winPct": 3,
-        "record": "1-32"
+        "starts": 35,
+        "wins": 2,
+        "places": 7,
+        "winPct": 6,
+        "record": "2-35"
       },
       "partnership": {
         "starts": 1,
@@ -628,31 +632,31 @@
       "reasoning": [
         "6th of 8 last start.",
         "Why it can win: drawn 2 — a handy low draw.",
-        "Against it: stable out of form; beaten by Shifting Path, Ozark before.",
-        "Beaten by Shifting Path, Ozark in the past (H2H 0-2 ⚠ small sample)."
+        "Against it: beaten by SHIFTING PATH, OZARK before; patchy recent form.",
+        "Beaten by SHIFTING PATH, OZARK in the past (H2H 0-2 ⚠ small sample)."
       ],
       "_strengths": [
         "draw"
       ],
       "_concerns": [
-        "trainer",
-        "headToHead"
+        "headToHead",
+        "form"
       ],
       "_strReasons": [
         "drawn 2 — a handy low draw"
       ],
       "_conReasons": [
-        "stable out of form",
-        "beaten by Shifting Path, Ozark before"
+        "beaten by SHIFTING PATH, OZARK before",
+        "patchy recent form"
       ],
       "rank": 6,
-      "pWin": 0.0722,
-      "pPlace": 0.1546,
+      "pWin": 0.054,
+      "pPlace": 0.1186,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Typically French",
+      "name": "TYPICALLY FRENCH",
       "key": "TYPICALLY FRENCH",
       "draw": 1,
       "rating": 52,
@@ -661,15 +665,15 @@
       "weight": 52,
       "odds": null,
       "oddsDecimal": null,
-      "score": 41.7,
+      "score": 41.6,
       "factors": {
         "form": 0.266,
         "rating": 0,
         "distance": 0.54,
         "going": 0.377,
         "draw": 1,
-        "jockey": 0.403,
-        "trainer": 0.398,
+        "jockey": 0.389,
+        "trainer": 0.387,
         "weight": 1,
         "headToHead": 0.492,
         "recencyMargin": 0.474
@@ -680,8 +684,8 @@
         "distance": 5.4,
         "going": 3.02,
         "draw": 6,
-        "jockey": 1.21,
-        "trainer": 1.99,
+        "jockey": 1.17,
+        "trainer": 1.94,
         "weight": 6,
         "headToHead": 5.9,
         "recencyMargin": 5.69
@@ -695,10 +699,10 @@
         "meetings": 2,
         "smallSample": true,
         "beats": [
-          "Ozark"
+          "OZARK"
         ],
         "losesTo": [
-          "Ozark"
+          "OZARK"
         ]
       },
       "recentForm": [
@@ -712,19 +716,19 @@
         "record": "0-6"
       },
       "jockeyRec": {
-        "starts": 50,
+        "starts": 60,
         "wins": 3,
-        "places": 16,
-        "winPct": 6,
-        "placePct": 32,
-        "record": "3-50"
+        "places": 17,
+        "winPct": 5,
+        "placePct": 28,
+        "record": "3-60"
       },
       "trainerRec": {
-        "starts": 82,
+        "starts": 93,
         "wins": 5,
-        "places": 29,
-        "winPct": 6,
-        "record": "5-82"
+        "places": 30,
+        "winPct": 5,
+        "record": "5-93"
       },
       "partnership": {
         "starts": 2,
@@ -738,7 +742,7 @@
         "12th of 12 last start.",
         "Why it can win: drawn 1 — a handy low draw; well-in at the weights (52kg).",
         "Against it: patchy recent form; lower-rated (MR 52).",
-        "Has beaten Ozark before (H2H 1-1 ⚠ small sample)."
+        "Has beaten OZARK before (H2H 1-1 ⚠ small sample)."
       ],
       "_strengths": [
         "draw",
@@ -757,8 +761,8 @@
         "lower-rated (MR 52)"
       ],
       "rank": 7,
-      "pWin": 0.0643,
-      "pPlace": 0.1384,
+      "pWin": 0.0473,
+      "pPlace": 0.1043,
       "pMarket": null,
       "edge": null
     }
@@ -766,9 +770,37 @@
   "comparison": [
     {
       "no": null,
-      "name": "Final Call",
+      "name": "Ulez Camera",
       "rank": 1,
-      "score": 67,
+      "score": 75.6,
+      "rating": null,
+      "draw": 7,
+      "weight": 58.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Damyan Pillay",
+      "trainer": "Patrick Kruyer",
+      "lastFive": "1",
+      "runsKnown": 1,
+      "factors": {
+        "form": 1,
+        "rating": 0.5,
+        "distance": 1,
+        "going": 1,
+        "draw": 0.571,
+        "jockey": 0.492,
+        "trainer": 0.476,
+        "weight": 0.381,
+        "headToHead": 0.586,
+        "recencyMargin": 1
+      }
+    },
+    {
+      "no": null,
+      "name": "FINAL CALL",
+      "rank": 2,
+      "score": 68.3,
       "rating": 73,
       "draw": 6,
       "weight": 62.5,
@@ -777,26 +809,26 @@
       "marketDisagree": false,
       "jockey": "Sifisokuhle Bungane",
       "trainer": "Candice Bass",
-      "lastFive": "31021",
-      "runsKnown": 4,
+      "lastFive": "231021",
+      "runsKnown": 5,
       "factors": {
-        "form": 0.659,
+        "form": 0.716,
         "rating": 0.778,
-        "distance": 0.775,
-        "going": 1,
+        "distance": 0.814,
+        "going": 0.946,
         "draw": 0.643,
-        "jockey": 0.427,
-        "trainer": 0.53,
+        "jockey": 0.431,
+        "trainer": 0.527,
         "weight": 0,
         "headToHead": 0.586,
-        "recencyMargin": 0.791
+        "recencyMargin": 0.813
       }
     },
     {
       "no": null,
-      "name": "Ozark",
-      "rank": 2,
-      "score": 62,
+      "name": "OZARK",
+      "rank": 3,
+      "score": 62.1,
       "rating": 62,
       "draw": 3,
       "weight": 54.5,
@@ -813,8 +845,8 @@
         "distance": 0.689,
         "going": 0.725,
         "draw": 0.857,
-        "jockey": 0.436,
-        "trainer": 0.398,
+        "jockey": 0.479,
+        "trainer": 0.387,
         "weight": 0.762,
         "headToHead": 1,
         "recencyMargin": 0.66
@@ -822,9 +854,9 @@
     },
     {
       "no": null,
-      "name": "Shifting Path",
-      "rank": 3,
-      "score": 61.3,
+      "name": "SHIFTING PATH",
+      "rank": 4,
+      "score": 61.6,
       "rating": 59,
       "draw": 5,
       "weight": 53.5,
@@ -833,26 +865,26 @@
       "marketDisagree": false,
       "jockey": "Dezahn Louw",
       "trainer": "Piet Botha",
-      "lastFive": "34446",
-      "runsKnown": 7,
+      "lastFive": "33444",
+      "runsKnown": 8,
       "factors": {
-        "form": 0.618,
+        "form": 0.623,
         "rating": 0.259,
-        "distance": 0.764,
-        "going": 0.703,
+        "distance": 0.758,
+        "going": 0.713,
         "draw": 0.714,
-        "jockey": 0.441,
-        "trainer": 0.403,
+        "jockey": 0.487,
+        "trainer": 0.429,
         "weight": 0.857,
         "headToHead": 0.852,
-        "recencyMargin": 0.609
+        "recencyMargin": 0.605
       }
     },
     {
       "no": null,
-      "name": "Kliptown",
-      "rank": 4,
-      "score": 55.3,
+      "name": "KLIPTOWN",
+      "rank": 5,
+      "score": 55.1,
       "rating": 79,
       "draw": 4,
       "weight": 62,
@@ -869,8 +901,8 @@
         "distance": 0.491,
         "going": 0.443,
         "draw": 0.786,
-        "jockey": 0.488,
-        "trainer": 0.53,
+        "jockey": 0.4,
+        "trainer": 0.527,
         "weight": 0.048,
         "headToHead": 0.586,
         "recencyMargin": 0.544
@@ -878,37 +910,9 @@
     },
     {
       "no": null,
-      "name": "Ulez Camera",
-      "rank": 5,
-      "score": 47.2,
-      "rating": null,
-      "draw": 7,
-      "weight": 58.5,
-      "odds": null,
-      "marketRank": null,
-      "marketDisagree": false,
-      "jockey": "Damyan Pillay",
-      "trainer": "Patrick Kruyer",
-      "lastFive": "—",
-      "runsKnown": 0,
-      "factors": {
-        "form": 0.4,
-        "rating": 0.5,
-        "distance": 0.5,
-        "going": 0.5,
-        "draw": 0.571,
-        "jockey": 0.445,
-        "trainer": 0.449,
-        "weight": 0.381,
-        "headToHead": 0.586,
-        "recencyMargin": 0.4
-      }
-    },
-    {
-      "no": null,
-      "name": "Wave Of Glory",
+      "name": "WAVE OF GLORY",
       "rank": 6,
-      "score": 43.8,
+      "score": 44,
       "rating": 71,
       "draw": 2,
       "weight": 60.5,
@@ -925,8 +929,8 @@
         "distance": 0.536,
         "going": 0.536,
         "draw": 0.929,
-        "jockey": 0.393,
-        "trainer": 0.381,
+        "jockey": 0.397,
+        "trainer": 0.407,
         "weight": 0.19,
         "headToHead": 0,
         "recencyMargin": 0.521
@@ -934,9 +938,9 @@
     },
     {
       "no": null,
-      "name": "Typically French",
+      "name": "TYPICALLY FRENCH",
       "rank": 7,
-      "score": 41.7,
+      "score": 41.6,
       "rating": 52,
       "draw": 1,
       "weight": 52,
@@ -953,8 +957,8 @@
         "distance": 0.54,
         "going": 0.377,
         "draw": 1,
-        "jockey": 0.403,
-        "trainer": 0.398,
+        "jockey": 0.389,
+        "trainer": 0.387,
         "weight": 1,
         "headToHead": 0.492,
         "recencyMargin": 0.474
@@ -963,41 +967,41 @@
   ],
   "headToHead": [
     {
-      "name": "Ozark",
+      "name": "OZARK",
       "key": "OZARK",
       "points": 1.325,
       "wins": 4,
       "losses": 3,
       "meetings": 7,
       "beats": [
-        "Shifting Path",
-        "Shifting Path",
-        "Typically French",
-        "Wave Of Glory"
+        "SHIFTING PATH",
+        "SHIFTING PATH",
+        "TYPICALLY FRENCH",
+        "WAVE OF GLORY"
       ],
       "losesTo": [
-        "Shifting Path",
-        "Shifting Path",
-        "Typically French"
+        "SHIFTING PATH",
+        "SHIFTING PATH",
+        "TYPICALLY FRENCH"
       ],
       "record": "4-3",
       "smallSample": false
     },
     {
-      "name": "Shifting Path",
+      "name": "SHIFTING PATH",
       "key": "SHIFTING PATH",
       "points": 0.852,
       "wins": 3,
       "losses": 2,
       "meetings": 5,
       "beats": [
-        "Ozark",
-        "Ozark",
-        "Wave Of Glory"
+        "OZARK",
+        "OZARK",
+        "WAVE OF GLORY"
       ],
       "losesTo": [
-        "Ozark",
-        "Ozark"
+        "OZARK",
+        "OZARK"
       ],
       "record": "3-2",
       "smallSample": false
@@ -1015,7 +1019,7 @@
       "smallSample": false
     },
     {
-      "name": "Final Call",
+      "name": "FINAL CALL",
       "key": "FINAL CALL",
       "points": 0,
       "wins": 0,
@@ -1027,7 +1031,7 @@
       "smallSample": false
     },
     {
-      "name": "Kliptown",
+      "name": "KLIPTOWN",
       "key": "KLIPTOWN",
       "points": 0,
       "wins": 0,
@@ -1039,23 +1043,23 @@
       "smallSample": false
     },
     {
-      "name": "Typically French",
+      "name": "TYPICALLY FRENCH",
       "key": "TYPICALLY FRENCH",
       "points": -0.302,
       "wins": 1,
       "losses": 1,
       "meetings": 2,
       "beats": [
-        "Ozark"
+        "OZARK"
       ],
       "losesTo": [
-        "Ozark"
+        "OZARK"
       ],
       "record": "1-1",
       "smallSample": true
     },
     {
-      "name": "Wave Of Glory",
+      "name": "WAVE OF GLORY",
       "key": "WAVE OF GLORY",
       "points": -1.875,
       "wins": 0,
@@ -1063,14 +1067,14 @@
       "meetings": 2,
       "beats": [],
       "losesTo": [
-        "Shifting Path",
-        "Ozark"
+        "SHIFTING PATH",
+        "OZARK"
       ],
       "record": "0-2",
       "smallSample": true
     }
   ],
-  "strongest": "Ozark",
+  "strongest": "OZARK",
   "places": 2,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

@@ -9,13 +9,13 @@
   "surface": null,
   "classLabel": null,
   "source": "sportinglife",
-  "generated": "2026-11-28T09:25:14.156Z",
+  "generated": "2026-11-28T11:37:27.224Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
   "ranked": [
     {
-      "name": "Easy Money",
+      "name": "EASY MONEY",
       "key": "EASY MONEY",
       "draw": 8,
       "rating": 56,
@@ -24,14 +24,14 @@
       "weight": 57,
       "odds": null,
       "oddsDecimal": null,
-      "score": 73.2,
+      "score": 73.3,
       "factors": {
         "form": 0.604,
         "rating": 0.652,
         "distance": 1,
         "going": 1,
         "draw": 0.5,
-        "jockey": 0.489,
+        "jockey": 0.514,
         "trainer": 0.434,
         "weight": 0.438,
         "headToHead": 1,
@@ -43,7 +43,7 @@
         "distance": 10,
         "going": 8,
         "draw": 3,
-        "jockey": 1.47,
+        "jockey": 1.54,
         "trainer": 2.17,
         "weight": 2.63,
         "headToHead": 12,
@@ -58,11 +58,11 @@
         "meetings": 5,
         "smallSample": false,
         "beats": [
-          "Ruby Rex",
-          "Take It As Red",
-          "True Horizon",
-          "True Horizon",
-          "True Horizon"
+          "RUBY REX",
+          "TAKE IT AS RED",
+          "TRUE HORIZON",
+          "TRUE HORIZON",
+          "TRUE HORIZON"
         ],
         "losesTo": []
       },
@@ -79,12 +79,12 @@
         "record": "4-20"
       },
       "jockeyRec": {
-        "starts": 82,
-        "wins": 11,
-        "places": 29,
-        "winPct": 13,
-        "placePct": 35,
-        "record": "11-82"
+        "starts": 32,
+        "wins": 5,
+        "places": 14,
+        "winPct": 16,
+        "placePct": 44,
+        "record": "5-32"
       },
       "trainerRec": {
         "starts": 130,
@@ -105,9 +105,9 @@
         "Won last start by 3.75L over 1000m at Kenilworth.",
         "In form — 2 wins from last 5.",
         "Won by 3.75L recently — has a telling turn of foot.",
-        "Why it can win: has won at 1250m; handles the Good to Soft going; has beaten Ruby Rex, Take It As Red.",
+        "Why it can win: has won at 1250m; handles the Good to Soft going; has beaten RUBY REX, TAKE IT AS RED.",
         "Against it: drawn wide (8).",
-        "Has beaten Ruby Rex, Take It As Red, True Horizon before (H2H 5-0)."
+        "Has beaten RUBY REX, TAKE IT AS RED, TRUE HORIZON before (H2H 5-0)."
       ],
       "_strengths": [
         "distance",
@@ -120,19 +120,19 @@
       "_strReasons": [
         "has won at 1250m",
         "handles the Good to Soft going",
-        "has beaten Ruby Rex, Take It As Red"
+        "has beaten RUBY REX, TAKE IT AS RED"
       ],
       "_conReasons": [
         "drawn wide (8)"
       ],
       "rank": 1,
-      "pWin": 0.222,
-      "pPlace": 0.4261,
+      "pWin": 0.2233,
+      "pPlace": 0.4282,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Meg's Legacy",
+      "name": "MEG'S LEGACY",
       "key": "MEGS LEGACY",
       "draw": 1,
       "rating": 70,
@@ -148,7 +148,7 @@
         "distance": 0.787,
         "going": 0.787,
         "draw": 1,
-        "jockey": 0.559,
+        "jockey": 0.557,
         "trainer": 0.573,
         "weight": 0.063,
         "headToHead": 0.679,
@@ -160,7 +160,7 @@
         "distance": 7.87,
         "going": 6.3,
         "draw": 6,
-        "jockey": 1.68,
+        "jockey": 1.67,
         "trainer": 2.86,
         "weight": 0.38,
         "headToHead": 8.15,
@@ -175,8 +175,8 @@
         "meetings": 2,
         "smallSample": true,
         "beats": [
-          "Vivo Per Lei",
-          "Take It As Red"
+          "VIVO PER LEI",
+          "TAKE IT AS RED"
         ],
         "losesTo": []
       },
@@ -192,12 +192,12 @@
         "record": "8-21"
       },
       "jockeyRec": {
-        "starts": 290,
-        "wins": 54,
-        "places": 138,
+        "starts": 183,
+        "wins": 34,
+        "places": 88,
         "winPct": 19,
         "placePct": 48,
-        "record": "54-290"
+        "record": "34-183"
       },
       "trainerRec": {
         "starts": 100,
@@ -220,7 +220,7 @@
         "Why it can win: drawn 1 — a handy low draw; hitting the line hard lately; well-rated (MR 70).",
         "Against it: top-weight (60kg).",
         "Jockey Craig Zackey in form (19% strike).",
-        "Has beaten Vivo Per Lei, Take It As Red before (H2H 2-0 ⚠ small sample)."
+        "Has beaten VIVO PER LEI, TAKE IT AS RED before (H2H 2-0 ⚠ small sample)."
       ],
       "_strengths": [
         "draw",
@@ -240,12 +240,12 @@
       ],
       "rank": 2,
       "pWin": 0.2102,
-      "pPlace": 0.4074,
+      "pPlace": 0.4076,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Ruby Rex",
+      "name": "RUBY REX",
       "key": "RUBY REX",
       "draw": 4,
       "rating": 72,
@@ -261,7 +261,7 @@
         "distance": 0.4,
         "going": 0.879,
         "draw": 0.786,
-        "jockey": 0.572,
+        "jockey": 0.561,
         "trainer": 0.573,
         "weight": 0,
         "headToHead": 0.588,
@@ -273,7 +273,7 @@
         "distance": 4,
         "going": 7.03,
         "draw": 4.71,
-        "jockey": 1.72,
+        "jockey": 1.68,
         "trainer": 2.86,
         "weight": 0,
         "headToHead": 7.06,
@@ -288,11 +288,11 @@
         "meetings": 3,
         "smallSample": true,
         "beats": [
-          "Red Flag",
-          "True Horizon"
+          "RED FLAG",
+          "TRUE HORIZON"
         ],
         "losesTo": [
-          "Easy Money"
+          "EASY MONEY"
         ]
       },
       "recentForm": [
@@ -308,12 +308,12 @@
         "record": "2-6"
       },
       "jockeyRec": {
-        "starts": 121,
-        "wins": 24,
-        "places": 50,
+        "starts": 46,
+        "wins": 9,
+        "places": 19,
         "winPct": 20,
         "placePct": 41,
-        "record": "24-121"
+        "record": "9-46"
       },
       "trainerRec": {
         "starts": 100,
@@ -336,7 +336,7 @@
         "Why it can win: top-rated in the field (MR 72); 20%-strike jockey booked; strong recent form.",
         "Against it: unproven at this trip; top-weight (60.5kg).",
         "Jockey Kabelo Matsunyane in form (20% strike).",
-        "Has beaten Red Flag, True Horizon before (H2H 2-1 ⚠ small sample)."
+        "Has beaten RED FLAG, TRUE HORIZON before (H2H 2-1 ⚠ small sample)."
       ],
       "_strengths": [
         "rating",
@@ -357,13 +357,13 @@
         "top-weight (60.5kg)"
       ],
       "rank": 3,
-      "pWin": 0.1853,
+      "pWin": 0.1852,
       "pPlace": 0.3664,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Take It As Red",
+      "name": "TAKE IT AS RED",
       "key": "TAKE IT AS RED",
       "draw": 7,
       "rating": 65,
@@ -379,7 +379,7 @@
         "distance": 0.765,
         "going": 0.743,
         "draw": 0.571,
-        "jockey": 0.389,
+        "jockey": 0.393,
         "trainer": 0.431,
         "weight": 0.375,
         "headToHead": 0.669,
@@ -391,7 +391,7 @@
         "distance": 7.65,
         "going": 5.95,
         "draw": 3.43,
-        "jockey": 1.17,
+        "jockey": 1.18,
         "trainer": 2.16,
         "weight": 2.25,
         "headToHead": 8.03,
@@ -406,14 +406,14 @@
         "meetings": 6,
         "smallSample": false,
         "beats": [
-          "Vivo Per Lei",
-          "Vivo Per Lei",
-          "Vivo Per Lei",
-          "True Horizon"
+          "VIVO PER LEI",
+          "VIVO PER LEI",
+          "VIVO PER LEI",
+          "TRUE HORIZON"
         ],
         "losesTo": [
-          "Meg's Legacy",
-          "Easy Money"
+          "MEG'S LEGACY",
+          "EASY MONEY"
         ]
       },
       "recentForm": [
@@ -427,12 +427,12 @@
         "record": "0-11"
       },
       "jockeyRec": {
-        "starts": 60,
+        "starts": 57,
         "wins": 3,
         "places": 17,
         "winPct": 5,
-        "placePct": 28,
-        "record": "3-60"
+        "placePct": 30,
+        "record": "3-57"
       },
       "trainerRec": {
         "starts": 80,
@@ -452,7 +452,7 @@
       "reasoning": [
         "6th of 9 last start.",
         "Against it: patchy recent form; lightly-supported jockey booking.",
-        "Has beaten Vivo Per Lei, True Horizon before (H2H 4-2)."
+        "Has beaten VIVO PER LEI, TRUE HORIZON before (H2H 4-2)."
       ],
       "_strengths": [],
       "_concerns": [
@@ -465,13 +465,13 @@
         "lightly-supported jockey booking"
       ],
       "rank": 4,
-      "pWin": 0.1183,
-      "pPlace": 0.2449,
+      "pWin": 0.1181,
+      "pPlace": 0.2446,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Vivo Per Lei",
+      "name": "VIVO PER LEI",
       "key": "VIVO PER LEI",
       "draw": 6,
       "rating": 63,
@@ -480,14 +480,14 @@
       "weight": 52.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 59.7,
+      "score": 59.6,
       "factors": {
         "form": 0.52,
         "rating": 0.804,
         "distance": 0.62,
         "going": 0.603,
         "draw": 0.643,
-        "jockey": 0.465,
+        "jockey": 0.452,
         "trainer": 0.432,
         "weight": 1,
         "headToHead": 0.204,
@@ -499,7 +499,7 @@
         "distance": 6.2,
         "going": 4.82,
         "draw": 3.86,
-        "jockey": 1.39,
+        "jockey": 1.35,
         "trainer": 2.16,
         "weight": 6,
         "headToHead": 2.45,
@@ -515,10 +515,10 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Meg's Legacy",
-          "Take It As Red",
-          "Take It As Red",
-          "Take It As Red"
+          "MEG'S LEGACY",
+          "TAKE IT AS RED",
+          "TAKE IT AS RED",
+          "TAKE IT AS RED"
         ]
       },
       "recentForm": [
@@ -532,12 +532,12 @@
         "record": "0-3"
       },
       "jockeyRec": {
-        "starts": 206,
-        "wins": 24,
-        "places": 84,
-        "winPct": 12,
-        "placePct": 41,
-        "record": "24-206"
+        "starts": 151,
+        "wins": 16,
+        "places": 61,
+        "winPct": 11,
+        "placePct": 40,
+        "record": "16-151"
       },
       "trainerRec": {
         "starts": 154,
@@ -556,31 +556,31 @@
       "reasoning": [
         "4th of 7 last start.",
         "Why it can win: well-in at the weights (52.5kg).",
-        "Against it: stable out of form; beaten by Meg's Legacy, Take It As Red before.",
-        "Beaten by Meg's Legacy, Take It As Red in the past (H2H 0-4 ⚠ small sample)."
+        "Against it: lightly-supported jockey booking; stable out of form.",
+        "Beaten by MEG'S LEGACY, TAKE IT AS RED in the past (H2H 0-4 ⚠ small sample)."
       ],
       "_strengths": [
         "weight"
       ],
       "_concerns": [
-        "trainer",
-        "headToHead"
+        "jockey",
+        "trainer"
       ],
       "_strReasons": [
         "well-in at the weights (52.5kg)"
       ],
       "_conReasons": [
-        "stable out of form",
-        "beaten by Meg's Legacy, Take It As Red before"
+        "lightly-supported jockey booking",
+        "stable out of form"
       ],
       "rank": 5,
-      "pWin": 0.106,
-      "pPlace": 0.2211,
+      "pWin": 0.1052,
+      "pPlace": 0.2197,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Red Flag",
+      "name": "RED FLAG",
       "key": "RED FLAG",
       "draw": 2,
       "rating": 26,
@@ -596,8 +596,8 @@
         "distance": 0.973,
         "going": 0.838,
         "draw": 0.929,
-        "jockey": 0.553,
-        "trainer": 0.519,
+        "jockey": 0.56,
+        "trainer": 0.516,
         "weight": 0.438,
         "headToHead": 0.431,
         "recencyMargin": 0.685
@@ -608,8 +608,8 @@
         "distance": 9.73,
         "going": 6.7,
         "draw": 5.57,
-        "jockey": 1.66,
-        "trainer": 2.6,
+        "jockey": 1.68,
+        "trainer": 2.58,
         "weight": 2.63,
         "headToHead": 5.17,
         "recencyMargin": 8.22
@@ -624,33 +624,33 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Ruby Rex"
+          "RUBY REX"
         ]
       },
       "recentForm": [
         "Won last start by 1.50L over 1200m at Kenilworth."
       ],
       "combo": {
-        "starts": 45,
-        "wins": 10,
-        "places": 26,
-        "winPct": 22,
-        "record": "10-45"
+        "starts": 44,
+        "wins": 9,
+        "places": 25,
+        "winPct": 20,
+        "record": "9-44"
       },
       "jockeyRec": {
-        "starts": 230,
-        "wins": 42,
-        "places": 120,
-        "winPct": 18,
-        "placePct": 52,
-        "record": "42-230"
+        "starts": 186,
+        "wins": 35,
+        "places": 100,
+        "winPct": 19,
+        "placePct": 54,
+        "record": "35-186"
       },
       "trainerRec": {
-        "starts": 401,
-        "wins": 63,
-        "places": 169,
-        "winPct": 16,
-        "record": "63-401"
+        "starts": 394,
+        "wins": 61,
+        "places": 165,
+        "winPct": 15,
+        "record": "61-394"
       },
       "partnership": {
         "starts": 1,
@@ -664,8 +664,8 @@
         "Won last start by 1.50L over 1200m at Kenilworth.",
         "Why it can win: strong recent form; has won at 1250m; drawn 2 — a handy low draw.",
         "Against it: lower-rated (MR 26).",
-        "Jockey R Fourie in form (18% strike).",
-        "Beaten by Ruby Rex in the past (H2H 0-1 ⚠ small sample)."
+        "Jockey R Fourie in form (19% strike).",
+        "Beaten by RUBY REX in the past (H2H 0-1 ⚠ small sample)."
       ],
       "_strengths": [
         "form",
@@ -684,13 +684,13 @@
         "lower-rated (MR 26)"
       ],
       "rank": 6,
-      "pWin": 0.1031,
-      "pPlace": 0.2155,
+      "pWin": 0.1029,
+      "pPlace": 0.2152,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "True Horizon",
+      "name": "TRUE HORIZON",
       "key": "TRUE HORIZON",
       "draw": 5,
       "rating": 60,
@@ -706,7 +706,7 @@
         "distance": 0.45,
         "going": 0.427,
         "draw": 0.714,
-        "jockey": 0.459,
+        "jockey": 0.46,
         "trainer": 0.573,
         "weight": 0.688,
         "headToHead": 0,
@@ -734,11 +734,11 @@
         "smallSample": false,
         "beats": [],
         "losesTo": [
-          "Ruby Rex",
-          "Easy Money",
-          "Easy Money",
-          "Easy Money",
-          "Take It As Red"
+          "RUBY REX",
+          "EASY MONEY",
+          "EASY MONEY",
+          "EASY MONEY",
+          "TAKE IT AS RED"
         ]
       },
       "recentForm": [
@@ -752,12 +752,12 @@
         "record": "1-14"
       },
       "jockeyRec": {
-        "starts": 205,
+        "starts": 204,
         "wins": 23,
         "places": 76,
         "winPct": 11,
         "placePct": 37,
-        "record": "23-205"
+        "record": "23-204"
       },
       "trainerRec": {
         "starts": 100,
@@ -776,8 +776,8 @@
       "reasoning": [
         "10th of 11 last start.",
         "Why it can win: carries 55kg.",
-        "Against it: questions on the going; beaten by Ruby Rex, Easy Money before.",
-        "Beaten by Ruby Rex, Easy Money, Take It As Red in the past (H2H 0-5)."
+        "Against it: questions on the going; beaten by RUBY REX, EASY MONEY before.",
+        "Beaten by RUBY REX, EASY MONEY, TAKE IT AS RED in the past (H2H 0-5)."
       ],
       "_strengths": [
         "weight"
@@ -791,11 +791,11 @@
       ],
       "_conReasons": [
         "questions on the going",
-        "beaten by Ruby Rex, Easy Money before"
+        "beaten by RUBY REX, EASY MONEY before"
       ],
       "rank": 7,
-      "pWin": 0.0552,
-      "pPlace": 0.1186,
+      "pWin": 0.055,
+      "pPlace": 0.1182,
       "pMarket": null,
       "edge": null
     }
@@ -803,9 +803,9 @@
   "comparison": [
     {
       "no": null,
-      "name": "Easy Money",
+      "name": "EASY MONEY",
       "rank": 1,
-      "score": 73.2,
+      "score": 73.3,
       "rating": 56,
       "draw": 8,
       "weight": 57,
@@ -822,7 +822,7 @@
         "distance": 1,
         "going": 1,
         "draw": 0.5,
-        "jockey": 0.489,
+        "jockey": 0.514,
         "trainer": 0.434,
         "weight": 0.438,
         "headToHead": 1,
@@ -831,7 +831,7 @@
     },
     {
       "no": null,
-      "name": "Meg's Legacy",
+      "name": "MEG'S LEGACY",
       "rank": 2,
       "score": 72.2,
       "rating": 70,
@@ -850,7 +850,7 @@
         "distance": 0.787,
         "going": 0.787,
         "draw": 1,
-        "jockey": 0.559,
+        "jockey": 0.557,
         "trainer": 0.573,
         "weight": 0.063,
         "headToHead": 0.679,
@@ -859,7 +859,7 @@
     },
     {
       "no": null,
-      "name": "Ruby Rex",
+      "name": "RUBY REX",
       "rank": 3,
       "score": 69.9,
       "rating": 72,
@@ -878,7 +878,7 @@
         "distance": 0.4,
         "going": 0.879,
         "draw": 0.786,
-        "jockey": 0.572,
+        "jockey": 0.561,
         "trainer": 0.573,
         "weight": 0,
         "headToHead": 0.588,
@@ -887,7 +887,7 @@
     },
     {
       "no": null,
-      "name": "Take It As Red",
+      "name": "TAKE IT AS RED",
       "rank": 4,
       "score": 61.7,
       "rating": 65,
@@ -906,7 +906,7 @@
         "distance": 0.765,
         "going": 0.743,
         "draw": 0.571,
-        "jockey": 0.389,
+        "jockey": 0.393,
         "trainer": 0.431,
         "weight": 0.375,
         "headToHead": 0.669,
@@ -915,9 +915,9 @@
     },
     {
       "no": null,
-      "name": "Vivo Per Lei",
+      "name": "VIVO PER LEI",
       "rank": 5,
-      "score": 59.7,
+      "score": 59.6,
       "rating": 63,
       "draw": 6,
       "weight": 52.5,
@@ -934,7 +934,7 @@
         "distance": 0.62,
         "going": 0.603,
         "draw": 0.643,
-        "jockey": 0.465,
+        "jockey": 0.452,
         "trainer": 0.432,
         "weight": 1,
         "headToHead": 0.204,
@@ -943,7 +943,7 @@
     },
     {
       "no": null,
-      "name": "Red Flag",
+      "name": "RED FLAG",
       "rank": 6,
       "score": 59.2,
       "rating": 26,
@@ -962,8 +962,8 @@
         "distance": 0.973,
         "going": 0.838,
         "draw": 0.929,
-        "jockey": 0.553,
-        "trainer": 0.519,
+        "jockey": 0.56,
+        "trainer": 0.516,
         "weight": 0.438,
         "headToHead": 0.431,
         "recencyMargin": 0.685
@@ -971,7 +971,7 @@
     },
     {
       "no": null,
-      "name": "True Horizon",
+      "name": "TRUE HORIZON",
       "rank": 7,
       "score": 47.8,
       "rating": 60,
@@ -990,7 +990,7 @@
         "distance": 0.45,
         "going": 0.427,
         "draw": 0.714,
-        "jockey": 0.459,
+        "jockey": 0.46,
         "trainer": 0.573,
         "weight": 0.688,
         "headToHead": 0,
@@ -1000,77 +1000,77 @@
   ],
   "headToHead": [
     {
-      "name": "Easy Money",
+      "name": "EASY MONEY",
       "key": "EASY MONEY",
       "points": 6.609,
       "wins": 5,
       "losses": 0,
       "meetings": 5,
       "beats": [
-        "Ruby Rex",
-        "Take It As Red",
-        "True Horizon",
-        "True Horizon",
-        "True Horizon"
+        "RUBY REX",
+        "TAKE IT AS RED",
+        "TRUE HORIZON",
+        "TRUE HORIZON",
+        "TRUE HORIZON"
       ],
       "losesTo": [],
       "record": "5-0",
       "smallSample": false
     },
     {
-      "name": "Meg's Legacy",
+      "name": "MEG'S LEGACY",
       "key": "MEGS LEGACY",
       "points": 2.276,
       "wins": 2,
       "losses": 0,
       "meetings": 2,
       "beats": [
-        "Vivo Per Lei",
-        "Take It As Red"
+        "VIVO PER LEI",
+        "TAKE IT AS RED"
       ],
       "losesTo": [],
       "record": "2-0",
       "smallSample": true
     },
     {
-      "name": "Take It As Red",
+      "name": "TAKE IT AS RED",
       "key": "TAKE IT AS RED",
       "points": 2.143,
       "wins": 4,
       "losses": 2,
       "meetings": 6,
       "beats": [
-        "Vivo Per Lei",
-        "Vivo Per Lei",
-        "Vivo Per Lei",
-        "True Horizon"
+        "VIVO PER LEI",
+        "VIVO PER LEI",
+        "VIVO PER LEI",
+        "TRUE HORIZON"
       ],
       "losesTo": [
-        "Meg's Legacy",
-        "Easy Money"
+        "MEG'S LEGACY",
+        "EASY MONEY"
       ],
       "record": "4-2",
       "smallSample": false
     },
     {
-      "name": "Ruby Rex",
+      "name": "RUBY REX",
       "key": "RUBY REX",
       "points": 1.052,
       "wins": 2,
       "losses": 1,
       "meetings": 3,
       "beats": [
-        "Red Flag",
-        "True Horizon"
+        "RED FLAG",
+        "TRUE HORIZON"
       ],
       "losesTo": [
-        "Easy Money"
+        "EASY MONEY"
       ],
       "record": "2-1",
       "smallSample": true
     },
     {
-      "name": "Red Flag",
+      "name": "RED FLAG",
       "key": "RED FLAG",
       "points": -1.071,
       "wins": 0,
@@ -1078,13 +1078,13 @@
       "meetings": 1,
       "beats": [],
       "losesTo": [
-        "Ruby Rex"
+        "RUBY REX"
       ],
       "record": "0-1",
       "smallSample": true
     },
     {
-      "name": "Vivo Per Lei",
+      "name": "VIVO PER LEI",
       "key": "VIVO PER LEI",
       "points": -4.129,
       "wins": 0,
@@ -1092,16 +1092,16 @@
       "meetings": 4,
       "beats": [],
       "losesTo": [
-        "Meg's Legacy",
-        "Take It As Red",
-        "Take It As Red",
-        "Take It As Red"
+        "MEG'S LEGACY",
+        "TAKE IT AS RED",
+        "TAKE IT AS RED",
+        "TAKE IT AS RED"
       ],
       "record": "0-4",
       "smallSample": true
     },
     {
-      "name": "True Horizon",
+      "name": "TRUE HORIZON",
       "key": "TRUE HORIZON",
       "points": -6.88,
       "wins": 0,
@@ -1109,17 +1109,17 @@
       "meetings": 5,
       "beats": [],
       "losesTo": [
-        "Ruby Rex",
-        "Easy Money",
-        "Easy Money",
-        "Easy Money",
-        "Take It As Red"
+        "RUBY REX",
+        "EASY MONEY",
+        "EASY MONEY",
+        "EASY MONEY",
+        "TAKE IT AS RED"
       ],
       "record": "0-5",
       "smallSample": false
     }
   ],
-  "strongest": "Easy Money",
+  "strongest": "EASY MONEY",
   "places": 2,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

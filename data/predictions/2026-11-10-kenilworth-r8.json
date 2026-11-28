@@ -9,7 +9,7 @@
   "surface": null,
   "classLabel": "Handicap",
   "source": "sportinglife",
-  "generated": "2026-11-28T09:32:56.662Z",
+  "generated": "2026-11-28T11:37:29.471Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
@@ -24,15 +24,15 @@
       "weight": 57,
       "odds": null,
       "oddsDecimal": null,
-      "score": 66,
+      "score": 65.9,
       "factors": {
         "form": 0.821,
         "rating": 0.5,
         "distance": 0.865,
         "going": 0.91,
         "draw": 0.778,
-        "jockey": 0.658,
-        "trainer": 0.584,
+        "jockey": 0.633,
+        "trainer": 0.579,
         "weight": 0.429,
         "headToHead": 0.492,
         "recencyMargin": 0.548
@@ -43,8 +43,8 @@
         "distance": 8.65,
         "going": 7.28,
         "draw": 4.67,
-        "jockey": 1.97,
-        "trainer": 2.92,
+        "jockey": 1.9,
+        "trainer": 2.89,
         "weight": 2.57,
         "headToHead": 5.9,
         "recencyMargin": 6.58
@@ -64,26 +64,26 @@
         "Won last start by a nose over 1250m at Durbanville."
       ],
       "combo": {
-        "starts": 44,
-        "wins": 10,
-        "places": 27,
-        "winPct": 23,
-        "record": "10-44"
+        "starts": 40,
+        "wins": 8,
+        "places": 24,
+        "winPct": 20,
+        "record": "8-40"
       },
       "jockeyRec": {
-        "starts": 448,
-        "wins": 90,
-        "places": 215,
-        "winPct": 20,
-        "placePct": 48,
-        "record": "90-448"
+        "starts": 196,
+        "wins": 37,
+        "places": 103,
+        "winPct": 19,
+        "placePct": 53,
+        "record": "37-196"
       },
       "trainerRec": {
-        "starts": 593,
-        "wins": 94,
-        "places": 252,
+        "starts": 578,
+        "wins": 90,
+        "places": 244,
         "winPct": 16,
-        "record": "94-593"
+        "record": "90-578"
       },
       "partnership": {
         "starts": 0,
@@ -101,7 +101,7 @@
         "Why it can win: strong recent form; has won at 1200m; handles the Good going.",
         "Against it: well beaten lately; up in class.",
         "Rising in class: Maiden Plate → Handicap since last run.",
-        "Jockey K De Melo in form (20% strike)."
+        "Jockey K De Melo in form (19% strike)."
       ],
       "_strengths": [
         "form",
@@ -122,13 +122,13 @@
         "up in class"
       ],
       "rank": 1,
-      "pWin": 0.1766,
-      "pPlace": 0.4938,
+      "pWin": 0.1759,
+      "pPlace": 0.4925,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Take It As Red",
+      "name": "TAKE IT AS RED",
       "key": "TAKE IT AS RED",
       "draw": 6,
       "rating": 65,
@@ -144,7 +144,7 @@
         "distance": 0.732,
         "going": 0.686,
         "draw": 0.722,
-        "jockey": 0.515,
+        "jockey": 0.519,
         "trainer": 0.438,
         "weight": 0.643,
         "headToHead": 0.936,
@@ -156,7 +156,7 @@
         "distance": 7.32,
         "going": 5.48,
         "draw": 4.33,
-        "jockey": 1.54,
+        "jockey": 1.56,
         "trainer": 2.19,
         "weight": 3.86,
         "headToHead": 11.23,
@@ -171,15 +171,15 @@
         "meetings": 7,
         "smallSample": false,
         "beats": [
-          "Red Flag",
-          "Margate",
-          "True Horizon",
-          "True Horizon",
-          "Splash Of Colour"
+          "RED FLAG",
+          "MARGATE",
+          "TRUE HORIZON",
+          "TRUE HORIZON",
+          "SPLASH OF COLOUR"
         ],
         "losesTo": [
-          "Maritzburg Memory",
-          "Maritzburg Memory"
+          "MARITZBURG MEMORY",
+          "MARITZBURG MEMORY"
         ]
       },
       "recentForm": [
@@ -193,12 +193,12 @@
         "record": "0-4"
       },
       "jockeyRec": {
-        "starts": 276,
+        "starts": 271,
         "wins": 33,
-        "places": 102,
+        "places": 100,
         "winPct": 12,
         "placePct": 37,
-        "record": "33-276"
+        "record": "33-271"
       },
       "trainerRec": {
         "starts": 96,
@@ -216,9 +216,9 @@
       "classMove": null,
       "reasoning": [
         "5th of 7 last start.",
-        "Why it can win: carries 55.5kg; has beaten Red Flag, Margate.",
+        "Why it can win: carries 55.5kg; has beaten RED FLAG, MARGATE.",
         "Against it: stable out of form.",
-        "Has beaten Red Flag, Margate, True Horizon, Splash Of Colour before (H2H 5-2)."
+        "Has beaten RED FLAG, MARGATE, TRUE HORIZON, SPLASH OF COLOUR before (H2H 5-2)."
       ],
       "_strengths": [
         "weight",
@@ -229,14 +229,14 @@
       ],
       "_strReasons": [
         "carries 55.5kg",
-        "has beaten Red Flag, Margate"
+        "has beaten RED FLAG, MARGATE"
       ],
       "_conReasons": [
         "stable out of form"
       ],
       "rank": 2,
-      "pWin": 0.154,
-      "pPlace": 0.4456,
+      "pWin": 0.1542,
+      "pPlace": 0.4461,
       "pMarket": null,
       "edge": null
     },
@@ -250,15 +250,15 @@
       "weight": 57.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 62.4,
+      "score": 62.5,
       "factors": {
         "form": 0.769,
         "rating": 0.5,
         "distance": 0.803,
         "going": 0.629,
         "draw": 1,
-        "jockey": 0.425,
-        "trainer": 0.464,
+        "jockey": 0.443,
+        "trainer": 0.472,
         "weight": 0.357,
         "headToHead": 0.492,
         "recencyMargin": 0.614
@@ -269,8 +269,8 @@
         "distance": 8.03,
         "going": 5.03,
         "draw": 6,
-        "jockey": 1.28,
-        "trainer": 2.32,
+        "jockey": 1.33,
+        "trainer": 2.36,
         "weight": 2.14,
         "headToHead": 5.9,
         "recencyMargin": 7.37
@@ -291,26 +291,26 @@
         "Consistent — placed in 2 of last 3."
       ],
       "combo": {
-        "starts": 83,
-        "wins": 9,
-        "places": 28,
-        "winPct": 11,
-        "record": "9-83"
+        "starts": 69,
+        "wins": 8,
+        "places": 24,
+        "winPct": 12,
+        "record": "8-69"
       },
       "jockeyRec": {
-        "starts": 236,
-        "wins": 16,
-        "places": 57,
-        "winPct": 7,
-        "placePct": 24,
-        "record": "16-236"
+        "starts": 130,
+        "wins": 10,
+        "places": 32,
+        "winPct": 8,
+        "placePct": 25,
+        "record": "10-130"
       },
       "trainerRec": {
-        "starts": 178,
-        "wins": 16,
-        "places": 49,
+        "starts": 138,
+        "wins": 13,
+        "places": 40,
         "winPct": 9,
-        "record": "16-178"
+        "record": "13-138"
       },
       "partnership": {
         "starts": 2,
@@ -346,13 +346,13 @@
         "lightly-supported jockey booking"
       ],
       "rank": 3,
-      "pWin": 0.145,
-      "pPlace": 0.4251,
+      "pWin": 0.146,
+      "pPlace": 0.4274,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Margate",
+      "name": "MARGATE",
       "key": "MARGATE",
       "draw": 4,
       "rating": 85,
@@ -368,8 +368,8 @@
         "distance": 0.702,
         "going": 0.805,
         "draw": 0.833,
-        "jockey": 0.787,
-        "trainer": 0.574,
+        "jockey": 0.773,
+        "trainer": 0.581,
         "weight": 0,
         "headToHead": 0.136,
         "recencyMargin": 0.622
@@ -380,8 +380,8 @@
         "distance": 7.02,
         "going": 6.44,
         "draw": 5,
-        "jockey": 2.36,
-        "trainer": 2.87,
+        "jockey": 2.32,
+        "trainer": 2.91,
         "weight": 0,
         "headToHead": 1.64,
         "recencyMargin": 7.46
@@ -396,8 +396,8 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Take It As Red",
-          "Maritzburg Memory"
+          "TAKE IT AS RED",
+          "MARITZBURG MEMORY"
         ]
       },
       "recentForm": [
@@ -413,19 +413,19 @@
         "record": "29-104"
       },
       "jockeyRec": {
-        "starts": 142,
-        "wins": 40,
-        "places": 78,
-        "winPct": 28,
-        "placePct": 55,
-        "record": "40-142"
+        "starts": 135,
+        "wins": 37,
+        "places": 73,
+        "winPct": 27,
+        "placePct": 54,
+        "record": "37-135"
       },
       "trainerRec": {
-        "starts": 378,
-        "wins": 58,
-        "places": 142,
-        "winPct": 15,
-        "record": "58-378"
+        "starts": 362,
+        "wins": 57,
+        "places": 137,
+        "winPct": 16,
+        "record": "57-362"
       },
       "partnership": {
         "starts": 2,
@@ -439,10 +439,10 @@
         "Beaten only 1.05L into 3rd last start — right there.",
         "Course-and-distance winner — has won here over 1200m.",
         "Won by 5L recently — has a telling turn of foot.",
-        "Why it can win: top-rated in the field (MR 85); 28%-strike jockey booked; handles the Good going.",
-        "Against it: top-weight (60kg); beaten by Take It As Red, Maritzburg Memory before.",
+        "Why it can win: top-rated in the field (MR 85); 27%-strike jockey booked; handles the Good going.",
+        "Against it: top-weight (60kg); beaten by TAKE IT AS RED, MARITZBURG MEMORY before.",
         "Winning partnership: A Domeyer 1-2 on this horse.",
-        "Beaten by Take It As Red, Maritzburg Memory in the past (H2H 0-2 ⚠ small sample)."
+        "Beaten by TAKE IT AS RED, MARITZBURG MEMORY in the past (H2H 0-2 ⚠ small sample)."
       ],
       "_strengths": [
         "rating",
@@ -455,21 +455,21 @@
       ],
       "_strReasons": [
         "top-rated in the field (MR 85)",
-        "28%-strike jockey booked",
+        "27%-strike jockey booked",
         "handles the Good going"
       ],
       "_conReasons": [
         "top-weight (60kg)",
-        "beaten by Take It As Red, Maritzburg Memory before"
+        "beaten by TAKE IT AS RED, MARITZBURG MEMORY before"
       ],
       "rank": 4,
-      "pWin": 0.1373,
-      "pPlace": 0.4069,
+      "pWin": 0.1374,
+      "pPlace": 0.4074,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Maritzburg Memory",
+      "name": "MARITZBURG MEMORY",
       "key": "MARITZBURG MEMORY",
       "draw": 2,
       "rating": 70,
@@ -485,7 +485,7 @@
         "distance": 0.553,
         "going": 0.531,
         "draw": 0.944,
-        "jockey": 0.444,
+        "jockey": 0.452,
         "trainer": 0.437,
         "weight": 0.357,
         "headToHead": 1,
@@ -497,7 +497,7 @@
         "distance": 5.53,
         "going": 4.24,
         "draw": 5.67,
-        "jockey": 1.33,
+        "jockey": 1.36,
         "trainer": 2.18,
         "weight": 2.14,
         "headToHead": 12,
@@ -512,10 +512,10 @@
         "meetings": 4,
         "smallSample": true,
         "beats": [
-          "Margate",
-          "Take It As Red",
-          "Take It As Red",
-          "Splash Of Colour"
+          "MARGATE",
+          "TAKE IT AS RED",
+          "TAKE IT AS RED",
+          "SPLASH OF COLOUR"
         ],
         "losesTo": []
       },
@@ -530,12 +530,12 @@
         "record": "1-11"
       },
       "jockeyRec": {
-        "starts": 179,
+        "starts": 169,
         "wins": 14,
-        "places": 49,
+        "places": 48,
         "winPct": 8,
-        "placePct": 27,
-        "record": "14-179"
+        "placePct": 28,
+        "record": "14-169"
       },
       "trainerRec": {
         "starts": 294,
@@ -553,9 +553,9 @@
       "classMove": null,
       "reasoning": [
         "7th of 9 last start.",
-        "Why it can win: has beaten Margate, Take It As Red; drawn 2 — a handy low draw; well-rated (MR 70).",
+        "Why it can win: has beaten MARGATE, TAKE IT AS RED; drawn 2 — a handy low draw; well-rated (MR 70).",
         "Against it: patchy recent form; stable out of form.",
-        "Has beaten Margate, Take It As Red, Splash Of Colour before (H2H 4-0 ⚠ small sample)."
+        "Has beaten MARGATE, TAKE IT AS RED, SPLASH OF COLOUR before (H2H 4-0 ⚠ small sample)."
       ],
       "_strengths": [
         "headToHead",
@@ -567,7 +567,7 @@
         "trainer"
       ],
       "_strReasons": [
-        "has beaten Margate, Take It As Red",
+        "has beaten MARGATE, TAKE IT AS RED",
         "drawn 2 — a handy low draw",
         "well-rated (MR 70)"
       ],
@@ -576,13 +576,13 @@
         "stable out of form"
       ],
       "rank": 5,
-      "pWin": 0.1258,
-      "pPlace": 0.3789,
+      "pWin": 0.1259,
+      "pPlace": 0.3792,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Red Flag",
+      "name": "RED FLAG",
       "key": "RED FLAG",
       "draw": 7,
       "rating": 26,
@@ -598,8 +598,8 @@
         "distance": 0.77,
         "going": 0.711,
         "draw": 0.667,
-        "jockey": 0.673,
-        "trainer": 0.584,
+        "jockey": 0.682,
+        "trainer": 0.579,
         "weight": 0.214,
         "headToHead": 0.52,
         "recencyMargin": 0.703
@@ -610,8 +610,8 @@
         "distance": 7.7,
         "going": 5.69,
         "draw": 4,
-        "jockey": 2.02,
-        "trainer": 2.92,
+        "jockey": 2.05,
+        "trainer": 2.89,
         "weight": 1.29,
         "headToHead": 6.24,
         "recencyMargin": 8.44
@@ -625,10 +625,10 @@
         "meetings": 2,
         "smallSample": true,
         "beats": [
-          "True Horizon"
+          "TRUE HORIZON"
         ],
         "losesTo": [
-          "Take It As Red"
+          "TAKE IT AS RED"
         ]
       },
       "recentForm": [
@@ -636,26 +636,26 @@
         "Course-and-distance winner — has won here over 1200m."
       ],
       "combo": {
-        "starts": 103,
-        "wins": 25,
-        "places": 58,
+        "starts": 100,
+        "wins": 24,
+        "places": 57,
         "winPct": 24,
-        "record": "25-103"
+        "record": "24-100"
       },
       "jockeyRec": {
-        "starts": 396,
-        "wins": 83,
-        "places": 202,
-        "winPct": 21,
-        "placePct": 51,
-        "record": "83-396"
+        "starts": 264,
+        "wins": 57,
+        "places": 146,
+        "winPct": 22,
+        "placePct": 55,
+        "record": "57-264"
       },
       "trainerRec": {
-        "starts": 593,
-        "wins": 94,
-        "places": 252,
+        "starts": 578,
+        "wins": 90,
+        "places": 244,
         "winPct": 16,
-        "record": "94-593"
+        "record": "90-578"
       },
       "partnership": {
         "starts": 2,
@@ -668,10 +668,10 @@
       "reasoning": [
         "6th of 7 last start.",
         "Course-and-distance winner — has won here over 1200m.",
-        "Why it can win: 21%-strike jockey booked; hitting the line hard lately; strong recent form.",
+        "Why it can win: 22%-strike jockey booked; hitting the line hard lately; strong recent form.",
         "Against it: lower-rated (MR 26).",
-        "Jockey R Fourie in form (21% strike).",
-        "Has beaten True Horizon before (H2H 1-1 ⚠ small sample)."
+        "Jockey R Fourie in form (22% strike).",
+        "Has beaten TRUE HORIZON before (H2H 1-1 ⚠ small sample)."
       ],
       "_strengths": [
         "jockey",
@@ -682,7 +682,7 @@
         "rating"
       ],
       "_strReasons": [
-        "21%-strike jockey booked",
+        "22%-strike jockey booked",
         "hitting the line hard lately",
         "strong recent form"
       ],
@@ -696,7 +696,7 @@
       "edge": null
     },
     {
-      "name": "Splash Of Colour",
+      "name": "SPLASH OF COLOUR",
       "key": "SPLASH OF COLOUR",
       "draw": 10,
       "rating": 76,
@@ -739,11 +739,11 @@
         "meetings": 3,
         "smallSample": true,
         "beats": [
-          "True Horizon"
+          "TRUE HORIZON"
         ],
         "losesTo": [
-          "Take It As Red",
-          "Maritzburg Memory"
+          "TAKE IT AS RED",
+          "MARITZBURG MEMORY"
         ]
       },
       "recentForm": [
@@ -783,7 +783,7 @@
         "8th of 9 last start.",
         "Why it can win: well-rated (MR 76).",
         "Against it: drawn wide (10); stable out of form.",
-        "Has beaten True Horizon before (H2H 1-2 ⚠ small sample)."
+        "Has beaten TRUE HORIZON before (H2H 1-2 ⚠ small sample)."
       ],
       "_strengths": [
         "rating"
@@ -800,13 +800,13 @@
         "stable out of form"
       ],
       "rank": 7,
-      "pWin": 0.0674,
-      "pPlace": 0.2188,
+      "pWin": 0.0673,
+      "pPlace": 0.2187,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Odds And Evens",
+      "name": "ODDS AND EVENS",
       "key": "ODDS AND EVENS",
       "draw": 9,
       "rating": 29,
@@ -823,7 +823,7 @@
         "going": 0.654,
         "draw": 0.556,
         "jockey": 0.371,
-        "trainer": 0.584,
+        "trainer": 0.579,
         "weight": 0.143,
         "headToHead": 0.492,
         "recencyMargin": 0.743
@@ -835,7 +835,7 @@
         "going": 5.23,
         "draw": 3.33,
         "jockey": 1.11,
-        "trainer": 2.92,
+        "trainer": 2.89,
         "weight": 0.86,
         "headToHead": 5.9,
         "recencyMargin": 8.92
@@ -871,11 +871,11 @@
         "record": "4-120"
       },
       "trainerRec": {
-        "starts": 593,
-        "wins": 94,
-        "places": 252,
+        "starts": 578,
+        "wins": 90,
+        "places": 244,
         "winPct": 16,
-        "record": "94-593"
+        "record": "90-578"
       },
       "partnership": {
         "starts": 0,
@@ -906,12 +906,12 @@
       ],
       "rank": 8,
       "pWin": 0.0641,
-      "pPlace": 0.2091,
+      "pPlace": 0.209,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "True Horizon",
+      "name": "TRUE HORIZON",
       "key": "TRUE HORIZON",
       "draw": 8,
       "rating": 60,
@@ -920,14 +920,14 @@
       "weight": 53,
       "odds": null,
       "oddsDecimal": null,
-      "score": 43.6,
+      "score": 43.4,
       "factors": {
         "form": 0.321,
         "rating": 0.576,
         "distance": 0.391,
         "going": 0.382,
         "draw": 0.611,
-        "jockey": 0.529,
+        "jockey": 0.477,
         "trainer": 0.638,
         "weight": 1,
         "headToHead": 0,
@@ -939,7 +939,7 @@
         "distance": 3.91,
         "going": 3.06,
         "draw": 3.67,
-        "jockey": 1.59,
+        "jockey": 1.43,
         "trainer": 3.19,
         "weight": 6,
         "headToHead": 0,
@@ -955,10 +955,10 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Red Flag",
-          "Take It As Red",
-          "Take It As Red",
-          "Splash Of Colour"
+          "RED FLAG",
+          "TAKE IT AS RED",
+          "TAKE IT AS RED",
+          "SPLASH OF COLOUR"
         ]
       },
       "recentForm": [
@@ -972,12 +972,12 @@
         "record": "0-3"
       },
       "jockeyRec": {
-        "starts": 85,
-        "wins": 11,
-        "places": 24,
-        "winPct": 13,
-        "placePct": 28,
-        "record": "11-85"
+        "starts": 52,
+        "wins": 5,
+        "places": 13,
+        "winPct": 10,
+        "placePct": 25,
+        "record": "5-52"
       },
       "trainerRec": {
         "starts": 129,
@@ -997,7 +997,7 @@
         "7th of 7 last start.",
         "Why it can win: stable in form (19%); well-in at the weights (53kg).",
         "Against it: unproven at this trip; questions on the going.",
-        "Beaten by Red Flag, Take It As Red, Splash Of Colour in the past (H2H 0-4 ⚠ small sample)."
+        "Beaten by RED FLAG, TAKE IT AS RED, SPLASH OF COLOUR in the past (H2H 0-4 ⚠ small sample)."
       ],
       "_strengths": [
         "trainer",
@@ -1016,8 +1016,8 @@
         "questions on the going"
       ],
       "rank": 9,
-      "pWin": 0.0518,
-      "pPlace": 0.1713,
+      "pWin": 0.0511,
+      "pPlace": 0.1693,
       "pMarket": null,
       "edge": null
     }
@@ -1027,7 +1027,7 @@
       "no": null,
       "name": "Frozen Asset",
       "rank": 1,
-      "score": 66,
+      "score": 65.9,
       "rating": null,
       "draw": 5,
       "weight": 57,
@@ -1044,8 +1044,8 @@
         "distance": 0.865,
         "going": 0.91,
         "draw": 0.778,
-        "jockey": 0.658,
-        "trainer": 0.584,
+        "jockey": 0.633,
+        "trainer": 0.579,
         "weight": 0.429,
         "headToHead": 0.492,
         "recencyMargin": 0.548
@@ -1053,7 +1053,7 @@
     },
     {
       "no": null,
-      "name": "Take It As Red",
+      "name": "TAKE IT AS RED",
       "rank": 2,
       "score": 63.5,
       "rating": 65,
@@ -1072,7 +1072,7 @@
         "distance": 0.732,
         "going": 0.686,
         "draw": 0.722,
-        "jockey": 0.515,
+        "jockey": 0.519,
         "trainer": 0.438,
         "weight": 0.643,
         "headToHead": 0.936,
@@ -1083,7 +1083,7 @@
       "no": null,
       "name": "Ayzal",
       "rank": 3,
-      "score": 62.4,
+      "score": 62.5,
       "rating": null,
       "draw": 1,
       "weight": 57.5,
@@ -1100,8 +1100,8 @@
         "distance": 0.803,
         "going": 0.629,
         "draw": 1,
-        "jockey": 0.425,
-        "trainer": 0.464,
+        "jockey": 0.443,
+        "trainer": 0.472,
         "weight": 0.357,
         "headToHead": 0.492,
         "recencyMargin": 0.614
@@ -1109,7 +1109,7 @@
     },
     {
       "no": null,
-      "name": "Margate",
+      "name": "MARGATE",
       "rank": 4,
       "score": 61.4,
       "rating": 85,
@@ -1128,8 +1128,8 @@
         "distance": 0.702,
         "going": 0.805,
         "draw": 0.833,
-        "jockey": 0.787,
-        "trainer": 0.574,
+        "jockey": 0.773,
+        "trainer": 0.581,
         "weight": 0,
         "headToHead": 0.136,
         "recencyMargin": 0.622
@@ -1137,7 +1137,7 @@
     },
     {
       "no": null,
-      "name": "Maritzburg Memory",
+      "name": "MARITZBURG MEMORY",
       "rank": 5,
       "score": 59.8,
       "rating": 70,
@@ -1156,7 +1156,7 @@
         "distance": 0.553,
         "going": 0.531,
         "draw": 0.944,
-        "jockey": 0.444,
+        "jockey": 0.452,
         "trainer": 0.437,
         "weight": 0.357,
         "headToHead": 1,
@@ -1165,7 +1165,7 @@
     },
     {
       "no": null,
-      "name": "Red Flag",
+      "name": "RED FLAG",
       "rank": 6,
       "score": 51.1,
       "rating": 26,
@@ -1184,8 +1184,8 @@
         "distance": 0.77,
         "going": 0.711,
         "draw": 0.667,
-        "jockey": 0.673,
-        "trainer": 0.584,
+        "jockey": 0.682,
+        "trainer": 0.579,
         "weight": 0.214,
         "headToHead": 0.52,
         "recencyMargin": 0.703
@@ -1193,7 +1193,7 @@
     },
     {
       "no": null,
-      "name": "Splash Of Colour",
+      "name": "SPLASH OF COLOUR",
       "rank": 7,
       "score": 48.4,
       "rating": 76,
@@ -1221,7 +1221,7 @@
     },
     {
       "no": null,
-      "name": "Odds And Evens",
+      "name": "ODDS AND EVENS",
       "rank": 8,
       "score": 47.5,
       "rating": 29,
@@ -1241,7 +1241,7 @@
         "going": 0.654,
         "draw": 0.556,
         "jockey": 0.371,
-        "trainer": 0.584,
+        "trainer": 0.579,
         "weight": 0.143,
         "headToHead": 0.492,
         "recencyMargin": 0.743
@@ -1249,9 +1249,9 @@
     },
     {
       "no": null,
-      "name": "True Horizon",
+      "name": "TRUE HORIZON",
       "rank": 9,
-      "score": 43.6,
+      "score": 43.4,
       "rating": 60,
       "draw": 8,
       "weight": 53,
@@ -1268,7 +1268,7 @@
         "distance": 0.391,
         "going": 0.382,
         "draw": 0.611,
-        "jockey": 0.529,
+        "jockey": 0.477,
         "trainer": 0.638,
         "weight": 1,
         "headToHead": 0,
@@ -1278,61 +1278,61 @@
   ],
   "headToHead": [
     {
-      "name": "Maritzburg Memory",
+      "name": "MARITZBURG MEMORY",
       "key": "MARITZBURG MEMORY",
       "points": 4.367,
       "wins": 4,
       "losses": 0,
       "meetings": 4,
       "beats": [
-        "Margate",
-        "Take It As Red",
-        "Take It As Red",
-        "Splash Of Colour"
+        "MARGATE",
+        "TAKE IT AS RED",
+        "TAKE IT AS RED",
+        "SPLASH OF COLOUR"
       ],
       "losesTo": [],
       "record": "4-0",
       "smallSample": true
     },
     {
-      "name": "Take It As Red",
+      "name": "TAKE IT AS RED",
       "key": "TAKE IT AS RED",
       "points": 3.813,
       "wins": 5,
       "losses": 2,
       "meetings": 7,
       "beats": [
-        "Red Flag",
-        "Margate",
-        "True Horizon",
-        "True Horizon",
-        "Splash Of Colour"
+        "RED FLAG",
+        "MARGATE",
+        "TRUE HORIZON",
+        "TRUE HORIZON",
+        "SPLASH OF COLOUR"
       ],
       "losesTo": [
-        "Maritzburg Memory",
-        "Maritzburg Memory"
+        "MARITZBURG MEMORY",
+        "MARITZBURG MEMORY"
       ],
       "record": "5-2",
       "smallSample": false
     },
     {
-      "name": "Red Flag",
+      "name": "RED FLAG",
       "key": "RED FLAG",
       "points": 0.243,
       "wins": 1,
       "losses": 1,
       "meetings": 2,
       "beats": [
-        "True Horizon"
+        "TRUE HORIZON"
       ],
       "losesTo": [
-        "Take It As Red"
+        "TAKE IT AS RED"
       ],
       "record": "1-1",
       "smallSample": true
     },
     {
-      "name": "Odds And Evens",
+      "name": "ODDS AND EVENS",
       "key": "ODDS AND EVENS",
       "points": 0,
       "wins": 0,
@@ -1368,24 +1368,24 @@
       "smallSample": false
     },
     {
-      "name": "Splash Of Colour",
+      "name": "SPLASH OF COLOUR",
       "key": "SPLASH OF COLOUR",
       "points": -1.142,
       "wins": 1,
       "losses": 2,
       "meetings": 3,
       "beats": [
-        "True Horizon"
+        "TRUE HORIZON"
       ],
       "losesTo": [
-        "Take It As Red",
-        "Maritzburg Memory"
+        "TAKE IT AS RED",
+        "MARITZBURG MEMORY"
       ],
       "record": "1-2",
       "smallSample": true
     },
     {
-      "name": "Margate",
+      "name": "MARGATE",
       "key": "MARGATE",
       "points": -3.055,
       "wins": 0,
@@ -1393,14 +1393,14 @@
       "meetings": 2,
       "beats": [],
       "losesTo": [
-        "Take It As Red",
-        "Maritzburg Memory"
+        "TAKE IT AS RED",
+        "MARITZBURG MEMORY"
       ],
       "record": "0-2",
       "smallSample": true
     },
     {
-      "name": "True Horizon",
+      "name": "TRUE HORIZON",
       "key": "TRUE HORIZON",
       "points": -4.227,
       "wins": 0,
@@ -1408,16 +1408,16 @@
       "meetings": 4,
       "beats": [],
       "losesTo": [
-        "Red Flag",
-        "Take It As Red",
-        "Take It As Red",
-        "Splash Of Colour"
+        "RED FLAG",
+        "TAKE IT AS RED",
+        "TAKE IT AS RED",
+        "SPLASH OF COLOUR"
       ],
       "record": "0-4",
       "smallSample": true
     }
   ],
-  "strongest": "Maritzburg Memory",
+  "strongest": "MARITZBURG MEMORY",
   "places": 3,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

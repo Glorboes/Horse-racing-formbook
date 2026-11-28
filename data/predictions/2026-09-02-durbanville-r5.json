@@ -9,7 +9,7 @@
   "surface": null,
   "classLabel": "Maiden Plate",
   "source": "sportinglife",
-  "generated": "2026-11-28T09:23:45.635Z",
+  "generated": "2026-11-28T11:37:26.815Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
@@ -24,15 +24,15 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 73.7,
+      "score": 73.2,
       "factors": {
         "form": 0.9,
         "rating": 0.5,
         "distance": 0.935,
         "going": 0.935,
         "draw": 0.786,
-        "jockey": 0.655,
-        "trainer": 0.469,
+        "jockey": 0.597,
+        "trainer": 0.417,
         "weight": 0.5,
         "headToHead": 0.5,
         "recencyMargin": 0.975
@@ -43,8 +43,8 @@
         "distance": 9.35,
         "going": 7.48,
         "draw": 4.71,
-        "jockey": 1.96,
-        "trainer": 2.34,
+        "jockey": 1.79,
+        "trainer": 2.08,
         "weight": 3,
         "headToHead": 6,
         "recencyMargin": 11.7
@@ -64,26 +64,26 @@
         "Beaten only a head into 2nd last start — right there."
       ],
       "combo": {
-        "starts": 3,
+        "starts": 1,
         "wins": 0,
-        "places": 2,
+        "places": 1,
         "winPct": 0,
-        "record": "0-3"
+        "record": "0-1"
       },
       "jockeyRec": {
-        "starts": 189,
-        "wins": 49,
-        "places": 89,
-        "winPct": 26,
-        "placePct": 47,
-        "record": "49-189"
+        "starts": 110,
+        "wins": 24,
+        "places": 48,
+        "winPct": 22,
+        "placePct": 44,
+        "record": "24-110"
       },
       "trainerRec": {
-        "starts": 60,
-        "wins": 7,
-        "places": 21,
-        "winPct": 12,
-        "record": "7-60"
+        "starts": 43,
+        "wins": 3,
+        "places": 15,
+        "winPct": 7,
+        "record": "3-43"
       },
       "partnership": {
         "starts": 1,
@@ -100,7 +100,7 @@
       "reasoning": [
         "Beaten only a head into 2nd last start — right there.",
         "Why it can win: strong recent form; suited to this distance; handles the Good going.",
-        "Jockey K De Melo in form (26% strike)."
+        "Jockey K De Melo in form (22% strike)."
       ],
       "_strengths": [
         "form",
@@ -115,13 +115,13 @@
       ],
       "_conReasons": [],
       "rank": 1,
-      "pWin": 0.3906,
-      "pPlace": 0.6618,
+      "pWin": 0.3848,
+      "pPlace": 0.6549,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Spinnaker",
+      "name": "SPINNAKER",
       "key": "SPINNAKER",
       "draw": 5,
       "rating": null,
@@ -137,8 +137,8 @@
         "distance": 0.675,
         "going": 0.675,
         "draw": 0.714,
-        "jockey": 0.452,
-        "trainer": 0.51,
+        "jockey": 0.453,
+        "trainer": 0.506,
         "weight": 0.5,
         "headToHead": 0.5,
         "recencyMargin": 0.755
@@ -150,7 +150,7 @@
         "going": 5.4,
         "draw": 4.29,
         "jockey": 1.36,
-        "trainer": 2.55,
+        "trainer": 2.53,
         "weight": 3,
         "headToHead": 6,
         "recencyMargin": 9.06
@@ -177,19 +177,19 @@
         "record": "10-74"
       },
       "jockeyRec": {
-        "starts": 196,
+        "starts": 195,
         "wins": 21,
         "places": 72,
         "winPct": 11,
         "placePct": 37,
-        "record": "21-196"
+        "record": "21-195"
       },
       "trainerRec": {
-        "starts": 359,
-        "wins": 54,
-        "places": 147,
+        "starts": 353,
+        "wins": 52,
+        "places": 144,
         "winPct": 15,
-        "record": "54-359"
+        "record": "52-353"
       },
       "partnership": {
         "starts": 2,
@@ -216,8 +216,8 @@
       ],
       "_conReasons": [],
       "rank": 2,
-      "pWin": 0.1906,
-      "pPlace": 0.4002,
+      "pWin": 0.1926,
+      "pPlace": 0.4024,
       "pMarket": null,
       "edge": null
     },
@@ -231,15 +231,15 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 50.4,
+      "score": 50.6,
       "factors": {
         "form": 0.4,
         "rating": 0.5,
         "distance": 0.5,
         "going": 0.5,
         "draw": 1,
-        "jockey": 0.623,
-        "trainer": 0.51,
+        "jockey": 0.688,
+        "trainer": 0.506,
         "weight": 0.5,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -250,8 +250,8 @@
         "distance": 5,
         "going": 4,
         "draw": 6,
-        "jockey": 1.87,
-        "trainer": 2.55,
+        "jockey": 2.06,
+        "trainer": 2.53,
         "weight": 3,
         "headToHead": 6,
         "recencyMargin": 4.8
@@ -269,33 +269,38 @@
       },
       "recentForm": [],
       "combo": {
-        "starts": 8,
+        "starts": 7,
         "wins": 2,
         "places": 4,
-        "winPct": 25,
-        "record": "2-8"
+        "winPct": 29,
+        "record": "2-7"
       },
       "jockeyRec": {
-        "starts": 96,
-        "wins": 23,
-        "places": 46,
-        "winPct": 24,
-        "placePct": 48,
-        "record": "23-96"
+        "starts": 24,
+        "wins": 8,
+        "places": 13,
+        "winPct": 33,
+        "placePct": 54,
+        "record": "8-24"
       },
       "trainerRec": {
-        "starts": 359,
-        "wins": 54,
-        "places": 147,
+        "starts": 353,
+        "wins": 52,
+        "places": 144,
         "winPct": 15,
-        "record": "54-359"
+        "record": "52-353"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
-        "Why it can win: drawn 1 — a handy low draw; 24%-strike jockey booked.",
+        "Why it can win: drawn 1 — a handy low draw; 33%-strike jockey booked.",
         "Against it: well beaten lately.",
-        "Jockey G Lerena in form (24% strike).",
+        "Jockey G Lerena in form (33% strike).",
         "No form data — scored on today's racecard only."
       ],
       "_strengths": [
@@ -307,14 +312,14 @@
       ],
       "_strReasons": [
         "drawn 1 — a handy low draw",
-        "24%-strike jockey booked"
+        "33%-strike jockey booked"
       ],
       "_conReasons": [
         "well beaten lately"
       ],
       "rank": 3,
-      "pWin": 0.109,
-      "pPlace": 0.2413,
+      "pWin": 0.1112,
+      "pPlace": 0.245,
       "pMarket": null,
       "edge": null
     },
@@ -387,25 +392,30 @@
         "winPct": 7,
         "record": "10-139"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
-        "Against it: lightly-supported jockey booking; stable out of form.",
+        "Against it: lightly-supported jockey booking; well beaten lately.",
         "No form data — scored on today's racecard only."
       ],
       "_strengths": [],
       "_concerns": [
         "jockey",
-        "trainer"
+        "recencyMargin"
       ],
       "_strReasons": [],
       "_conReasons": [
         "lightly-supported jockey booking",
-        "stable out of form"
+        "well beaten lately"
       ],
       "rank": 4,
-      "pWin": 0.0895,
-      "pPlace": 0.2002,
+      "pWin": 0.0903,
+      "pPlace": 0.2012,
       "pMarket": null,
       "edge": null
     },
@@ -419,15 +429,15 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 46.3,
+      "score": 46.1,
       "factors": {
         "form": 0.4,
         "rating": 0.5,
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.429,
-        "jockey": 0.439,
-        "trainer": 0.51,
+        "jockey": 0.394,
+        "trainer": 0.506,
         "weight": 0.5,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -438,8 +448,8 @@
         "distance": 5,
         "going": 4,
         "draw": 2.57,
-        "jockey": 1.32,
-        "trainer": 2.55,
+        "jockey": 1.18,
+        "trainer": 2.53,
         "weight": 3,
         "headToHead": 6,
         "recencyMargin": 4.8
@@ -464,21 +474,26 @@
         "record": "0-18"
       },
       "jockeyRec": {
-        "starts": 125,
-        "wins": 12,
-        "places": 45,
-        "winPct": 10,
-        "placePct": 36,
-        "record": "12-125"
+        "starts": 71,
+        "wins": 4,
+        "places": 20,
+        "winPct": 6,
+        "placePct": 28,
+        "record": "4-71"
       },
       "trainerRec": {
-        "starts": 359,
-        "wins": 54,
-        "places": 147,
+        "starts": 353,
+        "wins": 52,
+        "places": 144,
         "winPct": 15,
-        "record": "54-359"
+        "record": "52-353"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
         "Against it: drawn wide (9); well beaten lately.",
@@ -495,8 +510,8 @@
         "well beaten lately"
       ],
       "rank": 5,
-      "pWin": 0.0871,
-      "pPlace": 0.1951,
+      "pWin": 0.0869,
+      "pPlace": 0.1939,
       "pMarket": null,
       "edge": null
     },
@@ -598,13 +613,13 @@
         "unproven at this trip"
       ],
       "rank": 6,
-      "pWin": 0.0735,
-      "pPlace": 0.1658,
+      "pWin": 0.0741,
+      "pPlace": 0.1665,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Vessel Of Light",
+      "name": "VESSEL OF LIGHT",
       "key": "VESSEL OF LIGHT",
       "draw": 3,
       "rating": null,
@@ -621,7 +636,7 @@
         "going": 0.45,
         "draw": 0.857,
         "jockey": 0.358,
-        "trainer": 0.51,
+        "trainer": 0.506,
         "weight": 0.5,
         "headToHead": 0.5,
         "recencyMargin": 0
@@ -633,7 +648,7 @@
         "going": 3.6,
         "draw": 5.14,
         "jockey": 1.07,
-        "trainer": 2.55,
+        "trainer": 2.53,
         "weight": 3,
         "headToHead": 6,
         "recencyMargin": 0
@@ -668,11 +683,11 @@
         "record": "2-73"
       },
       "trainerRec": {
-        "starts": 359,
-        "wins": 54,
-        "places": 147,
+        "starts": 353,
+        "wins": 52,
+        "places": 144,
         "winPct": 15,
-        "record": "54-359"
+        "record": "52-353"
       },
       "partnership": {
         "starts": 0,
@@ -701,8 +716,8 @@
         "questions on the going"
       ],
       "rank": 7,
-      "pWin": 0.0597,
-      "pPlace": 0.1356,
+      "pWin": 0.0601,
+      "pPlace": 0.1361,
       "pMarket": null,
       "edge": null
     }
@@ -712,7 +727,7 @@
       "no": null,
       "name": "Big City Roller",
       "rank": 1,
-      "score": 73.7,
+      "score": 73.2,
       "rating": null,
       "draw": 4,
       "weight": 60,
@@ -729,8 +744,8 @@
         "distance": 0.935,
         "going": 0.935,
         "draw": 0.786,
-        "jockey": 0.655,
-        "trainer": 0.469,
+        "jockey": 0.597,
+        "trainer": 0.417,
         "weight": 0.5,
         "headToHead": 0.5,
         "recencyMargin": 0.975
@@ -738,7 +753,7 @@
     },
     {
       "no": null,
-      "name": "Spinnaker",
+      "name": "SPINNAKER",
       "rank": 2,
       "score": 60.6,
       "rating": null,
@@ -757,8 +772,8 @@
         "distance": 0.675,
         "going": 0.675,
         "draw": 0.714,
-        "jockey": 0.452,
-        "trainer": 0.51,
+        "jockey": 0.453,
+        "trainer": 0.506,
         "weight": 0.5,
         "headToHead": 0.5,
         "recencyMargin": 0.755
@@ -768,7 +783,7 @@
       "no": null,
       "name": "Miyabi King",
       "rank": 3,
-      "score": 50.4,
+      "score": 50.6,
       "rating": null,
       "draw": 1,
       "weight": 60,
@@ -785,8 +800,8 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 1,
-        "jockey": 0.623,
-        "trainer": 0.51,
+        "jockey": 0.688,
+        "trainer": 0.506,
         "weight": 0.5,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -824,7 +839,7 @@
       "no": null,
       "name": "Confirmed",
       "rank": 5,
-      "score": 46.3,
+      "score": 46.1,
       "rating": null,
       "draw": 9,
       "weight": 60,
@@ -841,8 +856,8 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.429,
-        "jockey": 0.439,
-        "trainer": 0.51,
+        "jockey": 0.394,
+        "trainer": 0.506,
         "weight": 0.5,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -878,7 +893,7 @@
     },
     {
       "no": null,
-      "name": "Vessel Of Light",
+      "name": "VESSEL OF LIGHT",
       "rank": 7,
       "score": 39.4,
       "rating": null,
@@ -898,7 +913,7 @@
         "going": 0.45,
         "draw": 0.857,
         "jockey": 0.358,
-        "trainer": 0.51,
+        "trainer": 0.506,
         "weight": 0.5,
         "headToHead": 0.5,
         "recencyMargin": 0
@@ -907,7 +922,7 @@
   ],
   "headToHead": [
     {
-      "name": "Spinnaker",
+      "name": "SPINNAKER",
       "key": "SPINNAKER",
       "points": 0,
       "wins": 0,
@@ -955,7 +970,7 @@
       "smallSample": false
     },
     {
-      "name": "Vessel Of Light",
+      "name": "VESSEL OF LIGHT",
       "key": "VESSEL OF LIGHT",
       "points": 0,
       "wins": 0,
@@ -991,7 +1006,7 @@
       "smallSample": false
     }
   ],
-  "strongest": "Spinnaker",
+  "strongest": "SPINNAKER",
   "places": 2,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

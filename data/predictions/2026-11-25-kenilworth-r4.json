@@ -9,47 +9,47 @@
   "surface": null,
   "classLabel": "Maiden",
   "source": "sportinglife",
-  "generated": "2026-11-28T09:04:04.391Z",
+  "generated": "2026-11-28T11:37:30.098Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
   "ranked": [
     {
-      "name": "Livinginthemoment",
-      "key": "LIVINGINTHEMOMENT",
-      "draw": 5,
+      "name": "JANE AUSTEN",
+      "key": "JANE AUSTEN",
+      "draw": 8,
       "rating": null,
-      "jockey": "Sifisokuhle Bungane",
-      "trainer": "Candice Bass",
-      "weight": 58,
+      "jockey": "S Veale",
+      "trainer": "Michelle Rix",
+      "weight": 57.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 55.1,
+      "score": 69.1,
       "factors": {
-        "form": 0.417,
+        "form": 0.739,
         "rating": 0.5,
-        "distance": 0.621,
-        "going": 0.621,
-        "draw": 0.75,
-        "jockey": 0.434,
-        "trainer": 0.566,
-        "weight": 0.353,
-        "headToHead": 1,
-        "recencyMargin": 0.287
+        "distance": 0.886,
+        "going": 0.886,
+        "draw": 0.563,
+        "jockey": 0.472,
+        "trainer": 0.412,
+        "weight": 0.412,
+        "headToHead": 0.937,
+        "recencyMargin": 0.712
       },
       "contrib": {
-        "form": 7.5,
+        "form": 13.31,
         "rating": 8,
-        "distance": 6.21,
-        "going": 4.97,
-        "draw": 4.5,
-        "jockey": 1.3,
-        "trainer": 2.83,
-        "weight": 2.12,
-        "headToHead": 12,
-        "recencyMargin": 3.45
+        "distance": 8.86,
+        "going": 7.09,
+        "draw": 3.38,
+        "jockey": 1.42,
+        "trainer": 2.06,
+        "weight": 2.47,
+        "headToHead": 11.24,
+        "recencyMargin": 8.54
       },
-      "knownRuns": 1,
+      "knownRuns": 4,
       "career": null,
       "h2h": {
         "record": "1-0",
@@ -58,34 +58,35 @@
         "meetings": 1,
         "smallSample": true,
         "beats": [
-          "Fun Run"
+          "ONE RIPPLE"
         ],
         "losesTo": []
       },
       "recentForm": [
-        "8th of 13 last start."
+        "3rd of 11 last start.",
+        "Consistent — placed in 3 of last 4."
       ],
       "combo": {
-        "starts": 29,
-        "wins": 2,
-        "places": 8,
-        "winPct": 7,
-        "record": "2-29"
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-1"
       },
       "jockeyRec": {
-        "starts": 124,
-        "wins": 10,
-        "places": 34,
-        "winPct": 8,
-        "placePct": 27,
-        "record": "10-124"
+        "starts": 188,
+        "wins": 20,
+        "places": 71,
+        "winPct": 11,
+        "placePct": 38,
+        "record": "20-188"
       },
       "trainerRec": {
-        "starts": 244,
-        "wins": 41,
-        "places": 96,
-        "winPct": 17,
-        "record": "41-244"
+        "starts": 165,
+        "wins": 11,
+        "places": 53,
+        "winPct": 7,
+        "record": "11-165"
       },
       "partnership": {
         "starts": 0,
@@ -99,38 +100,266 @@
         "direction": "same"
       },
       "reasoning": [
-        "8th of 13 last start.",
-        "Why it can win: acts on the going; has beaten Fun Run; suited to this distance.",
-        "Against it: lightly-supported jockey booking; carries 58kg.",
+        "3rd of 11 last start.",
+        "Consistent — placed in 3 of last 4.",
+        "Why it can win: strong recent form; handles the Good going; placed at this trip before.",
+        "Against it: stable out of form; lightly-supported jockey booking.",
         "Moving in class: Maiden Plate → Maiden since last run.",
-        "Has beaten Fun Run before (H2H 1-0 ⚠ small sample)."
+        "Has beaten ONE RIPPLE before (H2H 1-0 ⚠ small sample)."
       ],
       "_strengths": [
+        "form",
         "going",
-        "headToHead",
         "distance"
       ],
       "_concerns": [
-        "jockey",
-        "weight"
+        "trainer",
+        "jockey"
       ],
       "_strReasons": [
-        "acts on the going",
-        "has beaten Fun Run",
-        "suited to this distance"
+        "strong recent form",
+        "handles the Good going",
+        "placed at this trip before"
       ],
       "_conReasons": [
-        "lightly-supported jockey booking",
-        "carries 58kg"
+        "stable out of form",
+        "lightly-supported jockey booking"
       ],
       "rank": 1,
-      "pWin": 0.207,
-      "pPlace": 0.5592,
+      "pWin": 0.2733,
+      "pPlace": 0.6714,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Gqeberha",
+      "name": "FINAL SAY",
+      "key": "FINAL SAY",
+      "draw": 7,
+      "rating": null,
+      "jockey": "R Fourie",
+      "trainer": "Justin Snaith",
+      "weight": 57,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 56.1,
+      "factors": {
+        "form": 0.579,
+        "rating": 0.5,
+        "distance": 0.666,
+        "going": 0.663,
+        "draw": 0.625,
+        "jockey": 0.64,
+        "trainer": 0.553,
+        "weight": 0.471,
+        "headToHead": 0.241,
+        "recencyMargin": 0.779
+      },
+      "contrib": {
+        "form": 10.42,
+        "rating": 8,
+        "distance": 6.66,
+        "going": 5.3,
+        "draw": 3.75,
+        "jockey": 1.92,
+        "trainer": 2.76,
+        "weight": 2.82,
+        "headToHead": 2.89,
+        "recencyMargin": 9.34
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "0-1",
+        "wins": 0,
+        "losses": 1,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "FUN RUN"
+        ]
+      },
+      "recentForm": [
+        "Beaten only half a length into 3rd last start — right there."
+      ],
+      "combo": {
+        "starts": 112,
+        "wins": 26,
+        "places": 65,
+        "winPct": 23,
+        "record": "26-112"
+      },
+      "jockeyRec": {
+        "starts": 283,
+        "wins": 61,
+        "places": 157,
+        "winPct": 22,
+        "placePct": 55,
+        "record": "61-283"
+      },
+      "trainerRec": {
+        "starts": 624,
+        "wins": 99,
+        "places": 266,
+        "winPct": 16,
+        "record": "99-624"
+      },
+      "partnership": {
+        "starts": 3,
+        "wins": 0,
+        "places": 2,
+        "newPartnership": false,
+        "record": "0-3"
+      },
+      "classMove": {
+        "from": "Maiden",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "Beaten only half a length into 3rd last start — right there.",
+        "Why it can win: 22%-strike jockey booked; hitting the line hard lately; strong recent form.",
+        "Against it: beaten by FUN RUN before.",
+        "Jockey R Fourie in form (22% strike).",
+        "Beaten by FUN RUN in the past (H2H 0-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "jockey",
+        "recencyMargin",
+        "form"
+      ],
+      "_concerns": [
+        "headToHead"
+      ],
+      "_strReasons": [
+        "22%-strike jockey booked",
+        "hitting the line hard lately",
+        "strong recent form"
+      ],
+      "_conReasons": [
+        "beaten by FUN RUN before"
+      ],
+      "rank": 2,
+      "pWin": 0.1338,
+      "pPlace": 0.4133,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Livinginthemoment",
+      "key": "LIVINGINTHEMOMENT",
+      "draw": 5,
+      "rating": null,
+      "jockey": "Sifisokuhle Bungane",
+      "trainer": "Candice Bass",
+      "weight": 58,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 53.3,
+      "factors": {
+        "form": 0.306,
+        "rating": 0.5,
+        "distance": 0.558,
+        "going": 0.558,
+        "draw": 0.75,
+        "jockey": 0.438,
+        "trainer": 0.568,
+        "weight": 0.353,
+        "headToHead": 1,
+        "recencyMargin": 0.405
+      },
+      "contrib": {
+        "form": 5.5,
+        "rating": 8,
+        "distance": 5.58,
+        "going": 4.46,
+        "draw": 4.5,
+        "jockey": 1.31,
+        "trainer": 2.84,
+        "weight": 2.12,
+        "headToHead": 12,
+        "recencyMargin": 4.86
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "1-0",
+        "wins": 1,
+        "losses": 0,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [
+          "FUN RUN"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "8th of 10 last start."
+      ],
+      "combo": {
+        "starts": 36,
+        "wins": 2,
+        "places": 11,
+        "winPct": 6,
+        "record": "2-36"
+      },
+      "jockeyRec": {
+        "starts": 179,
+        "wins": 15,
+        "places": 53,
+        "winPct": 8,
+        "placePct": 30,
+        "record": "15-179"
+      },
+      "trainerRec": {
+        "starts": 386,
+        "wins": 65,
+        "places": 148,
+        "winPct": 17,
+        "record": "65-386"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "8th of 10 last start.",
+        "Why it can win: has beaten FUN RUN; stable in form (17%).",
+        "Against it: patchy recent form; lightly-supported jockey booking.",
+        "Moving in class: Maiden Plate → Maiden since last run.",
+        "Has beaten FUN RUN before (H2H 1-0 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "headToHead",
+        "trainer"
+      ],
+      "_concerns": [
+        "form",
+        "jockey"
+      ],
+      "_strReasons": [
+        "has beaten FUN RUN",
+        "stable in form (17%)"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "lightly-supported jockey booking"
+      ],
+      "rank": 3,
+      "pWin": 0.1148,
+      "pPlace": 0.3642,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "GQEBERHA",
       "key": "GQEBERHA",
       "draw": 2,
       "rating": null,
@@ -139,15 +368,15 @@
       "weight": 61,
       "odds": null,
       "oddsDecimal": null,
-      "score": 52.3,
+      "score": 52.6,
       "factors": {
         "form": 0.5,
         "rating": 0.5,
         "distance": 0.4,
         "going": 0.5,
         "draw": 0.938,
-        "jockey": 0.447,
-        "trainer": 0.571,
+        "jockey": 0.565,
+        "trainer": 0.546,
         "weight": 0,
         "headToHead": 0.514,
         "recencyMargin": 0.771
@@ -158,8 +387,8 @@
         "distance": 4,
         "going": 4,
         "draw": 5.63,
-        "jockey": 1.34,
-        "trainer": 2.85,
+        "jockey": 1.7,
+        "trainer": 2.73,
         "weight": 0,
         "headToHead": 6.17,
         "recencyMargin": 9.25
@@ -179,26 +408,26 @@
         "5th of 9 last start."
       ],
       "combo": {
-        "starts": 7,
-        "wins": 2,
-        "places": 3,
-        "winPct": 29,
-        "record": "2-7"
+        "starts": 34,
+        "wins": 8,
+        "places": 16,
+        "winPct": 24,
+        "record": "8-34"
       },
       "jockeyRec": {
-        "starts": 47,
-        "wins": 4,
-        "places": 16,
-        "winPct": 9,
-        "placePct": 34,
-        "record": "4-47"
+        "starts": 76,
+        "wins": 13,
+        "places": 33,
+        "winPct": 17,
+        "placePct": 43,
+        "record": "13-76"
       },
       "trainerRec": {
-        "starts": 21,
-        "wins": 4,
-        "places": 10,
-        "winPct": 19,
-        "record": "4-21"
+        "starts": 89,
+        "wins": 14,
+        "places": 38,
+        "winPct": 16,
+        "record": "14-89"
       },
       "partnership": {
         "starts": 0,
@@ -209,35 +438,35 @@
       "classMove": null,
       "reasoning": [
         "5th of 9 last start.",
-        "Why it can win: strong recent form; hitting the line hard lately; drawn 2 — a handy low draw.",
+        "Why it can win: drawn 2 — a handy low draw; 17%-strike jockey booked; hitting the line hard lately.",
         "Against it: unproven at this trip; top-weight (61kg)."
       ],
       "_strengths": [
-        "form",
-        "recencyMargin",
-        "draw"
+        "draw",
+        "jockey",
+        "recencyMargin"
       ],
       "_concerns": [
         "distance",
         "weight"
       ],
       "_strReasons": [
-        "strong recent form",
-        "hitting the line hard lately",
-        "drawn 2 — a handy low draw"
+        "drawn 2 — a handy low draw",
+        "17%-strike jockey booked",
+        "hitting the line hard lately"
       ],
       "_conReasons": [
         "unproven at this trip",
         "top-weight (61kg)"
       ],
-      "rank": 2,
-      "pWin": 0.1775,
-      "pPlace": 0.5028,
+      "rank": 4,
+      "pWin": 0.1104,
+      "pPlace": 0.3526,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Fun Run",
+      "name": "FUN RUN",
       "key": "FUN RUN",
       "draw": 6,
       "rating": null,
@@ -246,32 +475,32 @@
       "weight": 52.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 44.4,
+      "score": 52.4,
       "factors": {
-        "form": 0.13,
+        "form": 0.354,
         "rating": 0.5,
         "distance": 0.443,
-        "going": 0.43,
+        "going": 0.544,
         "draw": 0.688,
-        "jockey": 0.344,
-        "trainer": 0.422,
+        "jockey": 0.36,
+        "trainer": 0.444,
         "weight": 1,
         "headToHead": 0.817,
-        "recencyMargin": 0.112
+        "recencyMargin": 0.327
       },
       "contrib": {
-        "form": 2.34,
+        "form": 6.38,
         "rating": 8,
         "distance": 4.43,
-        "going": 3.44,
+        "going": 4.35,
         "draw": 4.13,
-        "jockey": 1.03,
-        "trainer": 2.11,
+        "jockey": 1.08,
+        "trainer": 2.22,
         "weight": 6,
         "headToHead": 9.8,
-        "recencyMargin": 1.34
+        "recencyMargin": 3.92
       },
-      "knownRuns": 4,
+      "knownRuns": 6,
       "career": null,
       "h2h": {
         "record": "2-1",
@@ -280,114 +509,114 @@
         "meetings": 3,
         "smallSample": true,
         "beats": [
-          "Final Say",
-          "Spirit Of Life"
+          "FINAL SAY",
+          "SPIRIT OF LIFE"
         ],
         "losesTo": [
           "Livinginthemoment"
         ]
       },
       "recentForm": [
-        "13th of 13 last start."
+        "4th of 13 last start."
       ],
       "combo": {
-        "starts": 1,
+        "starts": 3,
         "wins": 0,
         "places": 0,
         "winPct": 0,
-        "record": "0-1"
+        "record": "0-3"
       },
       "jockeyRec": {
-        "starts": 72,
-        "wins": 1,
-        "places": 5,
-        "winPct": 1,
-        "placePct": 7,
-        "record": "1-72"
+        "starts": 131,
+        "wins": 4,
+        "places": 14,
+        "winPct": 3,
+        "placePct": 11,
+        "record": "4-131"
       },
       "trainerRec": {
-        "starts": 124,
-        "wins": 9,
-        "places": 25,
-        "winPct": 7,
-        "record": "9-124"
+        "starts": 170,
+        "wins": 15,
+        "places": 41,
+        "winPct": 9,
+        "record": "15-170"
       },
       "partnership": {
-        "starts": 0,
+        "starts": 2,
         "wins": 0,
         "places": 0,
-        "newPartnership": true
+        "newPartnership": false,
+        "record": "0-2"
       },
       "classMove": {
-        "from": "Maiden Plate",
+        "from": "Maiden",
         "to": "Maiden",
         "direction": "same"
       },
       "reasoning": [
-        "13th of 13 last start.",
-        "Why it can win: well-in at the weights (52.5kg); has beaten Final Say, Spirit Of Life.",
-        "Against it: patchy recent form; questions on the going.",
-        "Moving in class: Maiden Plate → Maiden since last run.",
-        "Has beaten Final Say, Spirit Of Life before (H2H 2-1 ⚠ small sample)."
+        "4th of 13 last start.",
+        "Why it can win: well-in at the weights (52.5kg); has beaten FINAL SAY, SPIRIT OF LIFE.",
+        "Against it: lightly-supported jockey booking; well beaten lately.",
+        "Has beaten FINAL SAY, SPIRIT OF LIFE before (H2H 2-1 ⚠ small sample)."
       ],
       "_strengths": [
         "weight",
         "headToHead"
       ],
       "_concerns": [
-        "form",
-        "going"
+        "jockey",
+        "recencyMargin"
       ],
       "_strReasons": [
         "well-in at the weights (52.5kg)",
-        "has beaten Final Say, Spirit Of Life"
+        "has beaten FINAL SAY, SPIRIT OF LIFE"
       ],
       "_conReasons": [
-        "patchy recent form",
-        "questions on the going"
+        "lightly-supported jockey booking",
+        "well beaten lately"
       ],
-      "rank": 3,
-      "pWin": 0.1152,
-      "pPlace": 0.3575,
+      "rank": 5,
+      "pWin": 0.1092,
+      "pPlace": 0.3493,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Spirit Of Life",
-      "key": "SPIRIT OF LIFE",
-      "draw": 1,
+      "name": "ONE RIPPLE",
+      "key": "ONE RIPPLE",
+      "draw": 9,
       "rating": null,
-      "jockey": "Kabelo Matsunyane",
-      "trainer": "James Crawford",
-      "weight": 55,
+      "jockey": "J V'd Merwe",
+      "trainer": "Robert Barrett",
+      "weight": 57.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 44.3,
+      "score": 51.6,
       "factors": {
-        "form": 0.295,
+        "form": 0.568,
         "rating": 0.5,
-        "distance": 0.643,
-        "going": 0.61,
-        "draw": 1,
-        "jockey": 0.55,
-        "trainer": 0.496,
-        "weight": 0.706,
-        "headToHead": 0,
-        "recencyMargin": 0.299
+        "distance": 0.889,
+        "going": 0.803,
+        "draw": 0.5,
+        "jockey": 0.489,
+        "trainer": 0.556,
+        "weight": 0.412,
+        "headToHead": 0.092,
+        "recencyMargin": 0.432
       },
       "contrib": {
-        "form": 5.3,
+        "form": 10.23,
         "rating": 8,
-        "distance": 6.43,
-        "going": 4.88,
-        "draw": 6,
-        "jockey": 1.65,
-        "trainer": 2.48,
-        "weight": 4.24,
-        "headToHead": 0,
-        "recencyMargin": 3.59
+        "distance": 8.89,
+        "going": 6.42,
+        "draw": 3,
+        "jockey": 1.47,
+        "trainer": 2.78,
+        "weight": 2.47,
+        "headToHead": 1.1,
+        "recencyMargin": 5.19
       },
-      "knownRuns": 3,
+      "knownRuns": 5,
       "career": null,
       "h2h": {
         "record": "0-1",
@@ -397,39 +626,156 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Fun Run"
+          "JANE AUSTEN"
+        ]
+      },
+      "recentForm": [
+        "Beaten only half a length into 2nd last start — right there."
+      ],
+      "combo": {
+        "starts": 2,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-2"
+      },
+      "jockeyRec": {
+        "starts": 288,
+        "wins": 34,
+        "places": 105,
+        "winPct": 12,
+        "placePct": 36,
+        "record": "34-288"
+      },
+      "trainerRec": {
+        "starts": 54,
+        "wins": 9,
+        "places": 20,
+        "winPct": 17,
+        "record": "9-54"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden",
+        "direction": "same"
+      },
+      "reasoning": [
+        "Beaten only half a length into 2nd last start — right there.",
+        "Why it can win: placed at this trip before; handles the Good going; strong recent form.",
+        "Against it: drawn wide (9); beaten by JANE AUSTEN before.",
+        "Moving in class: Maiden Plate → Maiden since last run.",
+        "Beaten by JANE AUSTEN in the past (H2H 0-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "distance",
+        "going",
+        "form"
+      ],
+      "_concerns": [
+        "draw",
+        "headToHead"
+      ],
+      "_strReasons": [
+        "placed at this trip before",
+        "handles the Good going",
+        "strong recent form"
+      ],
+      "_conReasons": [
+        "drawn wide (9)",
+        "beaten by JANE AUSTEN before"
+      ],
+      "rank": 6,
+      "pWin": 0.1045,
+      "pPlace": 0.3364,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "SPIRIT OF LIFE",
+      "key": "SPIRIT OF LIFE",
+      "draw": 1,
+      "rating": null,
+      "jockey": "Kabelo Matsunyane",
+      "trainer": "James Crawford",
+      "weight": 55,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 47.5,
+      "factors": {
+        "form": 0.396,
+        "rating": 0.5,
+        "distance": 0.669,
+        "going": 0.647,
+        "draw": 1,
+        "jockey": 0.477,
+        "trainer": 0.489,
+        "weight": 0.706,
+        "headToHead": 0,
+        "recencyMargin": 0.374
+      },
+      "contrib": {
+        "form": 7.13,
+        "rating": 8,
+        "distance": 6.69,
+        "going": 5.18,
+        "draw": 6,
+        "jockey": 1.43,
+        "trainer": 2.45,
+        "weight": 4.24,
+        "headToHead": 0,
+        "recencyMargin": 4.49
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "0-1",
+        "wins": 0,
+        "losses": 1,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "FUN RUN"
         ]
       },
       "recentForm": [
         "4th of 6 last start."
       ],
       "combo": {
-        "starts": 6,
+        "starts": 19,
         "wins": 0,
-        "places": 0,
+        "places": 3,
         "winPct": 0,
-        "record": "0-6"
+        "record": "0-19"
       },
       "jockeyRec": {
-        "starts": 62,
-        "wins": 10,
-        "places": 25,
-        "winPct": 16,
-        "placePct": 40,
-        "record": "10-62"
+        "starts": 137,
+        "wins": 15,
+        "places": 43,
+        "winPct": 11,
+        "placePct": 31,
+        "record": "15-137"
       },
       "trainerRec": {
-        "starts": 155,
-        "wins": 19,
-        "places": 60,
+        "starts": 229,
+        "wins": 27,
+        "places": 83,
         "winPct": 12,
-        "record": "19-155"
+        "record": "27-229"
       },
       "partnership": {
-        "starts": 0,
+        "starts": 1,
         "wins": 0,
         "places": 0,
-        "newPartnership": true
+        "newPartnership": false,
+        "record": "0-1"
       },
       "classMove": {
         "from": "Maiden Plate",
@@ -438,32 +784,32 @@
       },
       "reasoning": [
         "4th of 6 last start.",
-        "Why it can win: suited to this distance; drawn 1 — a handy low draw; acts on the going.",
-        "Against it: beaten by Fun Run before; stable out of form.",
+        "Why it can win: drawn 1 — a handy low draw; carries 55kg; suited to this distance.",
+        "Against it: beaten by FUN RUN before; well beaten lately.",
         "Moving in class: Maiden Plate → Maiden since last run.",
-        "Beaten by Fun Run in the past (H2H 0-1 ⚠ small sample)."
+        "Beaten by FUN RUN in the past (H2H 0-1 ⚠ small sample)."
       ],
       "_strengths": [
-        "distance",
         "draw",
-        "going"
+        "weight",
+        "distance"
       ],
       "_concerns": [
         "headToHead",
-        "trainer"
+        "recencyMargin"
       ],
       "_strReasons": [
-        "suited to this distance",
         "drawn 1 — a handy low draw",
-        "acts on the going"
+        "carries 55kg",
+        "suited to this distance"
       ],
       "_conReasons": [
-        "beaten by Fun Run before",
-        "stable out of form"
+        "beaten by FUN RUN before",
+        "well beaten lately"
       ],
-      "rank": 4,
-      "pWin": 0.1146,
-      "pPlace": 0.3559,
+      "rank": 7,
+      "pWin": 0.0835,
+      "pPlace": 0.2761,
       "pMarket": null,
       "edge": null
     },
@@ -477,15 +823,15 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 44.3,
+      "score": 44.4,
       "factors": {
         "form": 0.167,
         "rating": 0.5,
         "distance": 0.458,
         "going": 0.458,
         "draw": 0.813,
-        "jockey": 0.533,
-        "trainer": 0.566,
+        "jockey": 0.562,
+        "trainer": 0.568,
         "weight": 0.353,
         "headToHead": 0.514,
         "recencyMargin": 0.471
@@ -496,8 +842,8 @@
         "distance": 4.58,
         "going": 3.67,
         "draw": 4.88,
-        "jockey": 1.6,
-        "trainer": 2.83,
+        "jockey": 1.69,
+        "trainer": 2.84,
         "weight": 2.12,
         "headToHead": 6.17,
         "recencyMargin": 5.65
@@ -517,26 +863,26 @@
         "11th of 13 last start."
       ],
       "combo": {
-        "starts": 12,
-        "wins": 3,
-        "places": 3,
-        "winPct": 25,
-        "record": "3-12"
+        "starts": 53,
+        "wins": 9,
+        "places": 19,
+        "winPct": 17,
+        "record": "9-53"
       },
       "jockeyRec": {
-        "starts": 26,
-        "wins": 4,
-        "places": 6,
-        "winPct": 15,
-        "placePct": 23,
-        "record": "4-26"
+        "starts": 71,
+        "wins": 12,
+        "places": 27,
+        "winPct": 17,
+        "placePct": 38,
+        "record": "12-71"
       },
       "trainerRec": {
-        "starts": 244,
-        "wins": 41,
-        "places": 96,
+        "starts": 386,
+        "wins": 65,
+        "places": 148,
         "winPct": 17,
-        "record": "41-244"
+        "record": "65-386"
       },
       "partnership": {
         "starts": 0,
@@ -551,218 +897,13 @@
       },
       "reasoning": [
         "11th of 13 last start.",
-        "Why it can win: drawn 4; 15%-strike jockey booked.",
-        "Against it: carries 58kg; patchy recent form.",
+        "Why it can win: stable in form (17%); drawn 4; 17%-strike jockey booked.",
+        "Against it: patchy recent form; questions on the going.",
         "Moving in class: Maiden Plate → Maiden since last run."
       ],
       "_strengths": [
+        "trainer",
         "draw",
-        "jockey"
-      ],
-      "_concerns": [
-        "weight",
-        "form"
-      ],
-      "_strReasons": [
-        "drawn 4",
-        "15%-strike jockey booked"
-      ],
-      "_conReasons": [
-        "carries 58kg",
-        "patchy recent form"
-      ],
-      "rank": 5,
-      "pWin": 0.1146,
-      "pPlace": 0.3559,
-      "pMarket": null,
-      "edge": null
-    },
-    {
-      "name": "Jane Austen",
-      "key": "JANE AUSTEN",
-      "draw": 8,
-      "rating": null,
-      "jockey": "S Veale",
-      "trainer": "Michelle Rix",
-      "weight": 57.5,
-      "odds": null,
-      "oddsDecimal": null,
-      "score": 41.8,
-      "factors": {
-        "form": 0.273,
-        "rating": 0.5,
-        "distance": 0.4,
-        "going": 0.5,
-        "draw": 0.563,
-        "jockey": 0.464,
-        "trainer": 0.433,
-        "weight": 0.412,
-        "headToHead": 0.514,
-        "recencyMargin": 0.304
-      },
-      "contrib": {
-        "form": 4.91,
-        "rating": 8,
-        "distance": 4,
-        "going": 4,
-        "draw": 3.38,
-        "jockey": 1.39,
-        "trainer": 2.17,
-        "weight": 2.47,
-        "headToHead": 6.17,
-        "recencyMargin": 3.65
-      },
-      "knownRuns": 1,
-      "career": null,
-      "h2h": {
-        "record": "0-0",
-        "wins": 0,
-        "losses": 0,
-        "meetings": 0,
-        "smallSample": false,
-        "beats": [],
-        "losesTo": []
-      },
-      "recentForm": [
-        "9th of 12 last start."
-      ],
-      "combo": null,
-      "jockeyRec": {
-        "starts": 139,
-        "wins": 14,
-        "places": 55,
-        "winPct": 10,
-        "placePct": 40,
-        "record": "14-139"
-      },
-      "trainerRec": {
-        "starts": 101,
-        "wins": 8,
-        "places": 32,
-        "winPct": 8,
-        "record": "8-101"
-      },
-      "partnership": {
-        "starts": 0,
-        "wins": 0,
-        "places": 0,
-        "newPartnership": true
-      },
-      "classMove": null,
-      "reasoning": [
-        "9th of 12 last start.",
-        "Against it: unproven at this trip; stable out of form."
-      ],
-      "_strengths": [],
-      "_concerns": [
-        "distance",
-        "trainer"
-      ],
-      "_strReasons": [],
-      "_conReasons": [
-        "unproven at this trip",
-        "stable out of form"
-      ],
-      "rank": 6,
-      "pWin": 0.0999,
-      "pPlace": 0.3164,
-      "pMarket": null,
-      "edge": null
-    },
-    {
-      "name": "Final Say",
-      "key": "FINAL SAY",
-      "draw": 7,
-      "rating": null,
-      "jockey": "R Fourie",
-      "trainer": "Justin Snaith",
-      "weight": 57,
-      "odds": null,
-      "oddsDecimal": null,
-      "score": 40.1,
-      "factors": {
-        "form": 0.143,
-        "rating": 0.5,
-        "distance": 0.443,
-        "going": 0.443,
-        "draw": 0.625,
-        "jockey": 0.612,
-        "trainer": 0.537,
-        "weight": 0.471,
-        "headToHead": 0.241,
-        "recencyMargin": 0.494
-      },
-      "contrib": {
-        "form": 2.57,
-        "rating": 8,
-        "distance": 4.43,
-        "going": 3.54,
-        "draw": 3.75,
-        "jockey": 1.84,
-        "trainer": 2.69,
-        "weight": 2.82,
-        "headToHead": 2.89,
-        "recencyMargin": 5.93
-      },
-      "knownRuns": 2,
-      "career": null,
-      "h2h": {
-        "record": "0-1",
-        "wins": 0,
-        "losses": 1,
-        "meetings": 1,
-        "smallSample": true,
-        "beats": [],
-        "losesTo": [
-          "Fun Run"
-        ]
-      },
-      "recentForm": [
-        "7th of 8 last start."
-      ],
-      "combo": {
-        "starts": 45,
-        "wins": 8,
-        "places": 24,
-        "winPct": 18,
-        "record": "8-45"
-      },
-      "jockeyRec": {
-        "starts": 191,
-        "wins": 38,
-        "places": 105,
-        "winPct": 20,
-        "placePct": 55,
-        "record": "38-191"
-      },
-      "trainerRec": {
-        "starts": 342,
-        "wins": 51,
-        "places": 140,
-        "winPct": 15,
-        "record": "51-342"
-      },
-      "partnership": {
-        "starts": 1,
-        "wins": 0,
-        "places": 0,
-        "newPartnership": false,
-        "record": "0-1"
-      },
-      "classMove": {
-        "from": "Stakes",
-        "to": "Maiden",
-        "direction": "down"
-      },
-      "reasoning": [
-        "7th of 8 last start.",
-        "Why it can win: 20%-strike jockey booked.",
-        "Against it: patchy recent form; questions on the going.",
-        "Dropping in class: Stakes → Maiden since last run.",
-        "Jockey R Fourie in form (20% strike).",
-        "Beaten by Fun Run in the past (H2H 0-1 ⚠ small sample)."
-      ],
-      "_strengths": [
         "jockey"
       ],
       "_concerns": [
@@ -770,112 +911,17 @@
         "going"
       ],
       "_strReasons": [
-        "20%-strike jockey booked"
+        "stable in form (17%)",
+        "drawn 4",
+        "17%-strike jockey booked"
       ],
       "_conReasons": [
         "patchy recent form",
         "questions on the going"
       ],
-      "rank": 7,
-      "pWin": 0.091,
-      "pPlace": 0.2916,
-      "pMarket": null,
-      "edge": null
-    },
-    {
-      "name": "One Ripple",
-      "key": "ONE RIPPLE",
-      "draw": 9,
-      "rating": null,
-      "jockey": "J V'd Merwe",
-      "trainer": "Robert Barrett",
-      "weight": 57.5,
-      "odds": null,
-      "oddsDecimal": null,
-      "score": 37.8,
-      "factors": {
-        "form": 0.229,
-        "rating": 0.5,
-        "distance": 0.4,
-        "going": 0.5,
-        "draw": 0.5,
-        "jockey": 0.486,
-        "trainer": 0.623,
-        "weight": 0.412,
-        "headToHead": 0.514,
-        "recencyMargin": 0
-      },
-      "contrib": {
-        "form": 4.11,
-        "rating": 8,
-        "distance": 4,
-        "going": 4,
-        "draw": 3,
-        "jockey": 1.46,
-        "trainer": 3.11,
-        "weight": 2.47,
-        "headToHead": 6.17,
-        "recencyMargin": 0
-      },
-      "knownRuns": 2,
-      "career": null,
-      "h2h": {
-        "record": "0-0",
-        "wins": 0,
-        "losses": 0,
-        "meetings": 0,
-        "smallSample": false,
-        "beats": [],
-        "losesTo": []
-      },
-      "recentForm": [
-        "7th of 11 last start."
-      ],
-      "combo": null,
-      "jockeyRec": {
-        "starts": 190,
-        "wins": 22,
-        "places": 74,
-        "winPct": 12,
-        "placePct": 39,
-        "record": "22-190"
-      },
-      "trainerRec": {
-        "starts": 21,
-        "wins": 5,
-        "places": 8,
-        "winPct": 24,
-        "record": "5-21"
-      },
-      "partnership": {
-        "starts": 0,
-        "wins": 0,
-        "places": 0,
-        "newPartnership": true
-      },
-      "classMove": null,
-      "reasoning": [
-        "7th of 11 last start.",
-        "Why it can win: stable in form (24%).",
-        "Against it: unproven at this trip; drawn wide (9)."
-      ],
-      "_strengths": [
-        "trainer"
-      ],
-      "_concerns": [
-        "distance",
-        "draw"
-      ],
-      "_strReasons": [
-        "stable in form (24%)"
-      ],
-      "_conReasons": [
-        "unproven at this trip",
-        "drawn wide (9)"
-      ],
       "rank": 8,
-      "pWin": 0.0802,
-      "pPlace": 0.2606,
+      "pWin": 0.0704,
+      "pPlace": 0.2367,
       "pMarket": null,
       "edge": null
     }
@@ -883,9 +929,65 @@
   "comparison": [
     {
       "no": null,
-      "name": "Livinginthemoment",
+      "name": "JANE AUSTEN",
       "rank": 1,
-      "score": 55.1,
+      "score": 69.1,
+      "rating": null,
+      "draw": 8,
+      "weight": 57.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "S Veale",
+      "trainer": "Michelle Rix",
+      "lastFive": "3239",
+      "runsKnown": 4,
+      "factors": {
+        "form": 0.739,
+        "rating": 0.5,
+        "distance": 0.886,
+        "going": 0.886,
+        "draw": 0.563,
+        "jockey": 0.472,
+        "trainer": 0.412,
+        "weight": 0.412,
+        "headToHead": 0.937,
+        "recencyMargin": 0.712
+      }
+    },
+    {
+      "no": null,
+      "name": "FINAL SAY",
+      "rank": 2,
+      "score": 56.1,
+      "rating": null,
+      "draw": 7,
+      "weight": 57,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "R Fourie",
+      "trainer": "Justin Snaith",
+      "lastFive": "3277",
+      "runsKnown": 4,
+      "factors": {
+        "form": 0.579,
+        "rating": 0.5,
+        "distance": 0.666,
+        "going": 0.663,
+        "draw": 0.625,
+        "jockey": 0.64,
+        "trainer": 0.553,
+        "weight": 0.471,
+        "headToHead": 0.241,
+        "recencyMargin": 0.779
+      }
+    },
+    {
+      "no": null,
+      "name": "Livinginthemoment",
+      "rank": 3,
+      "score": 53.3,
       "rating": null,
       "draw": 5,
       "weight": 58,
@@ -894,26 +996,26 @@
       "marketDisagree": false,
       "jockey": "Sifisokuhle Bungane",
       "trainer": "Candice Bass",
-      "lastFive": "8",
-      "runsKnown": 1,
+      "lastFive": "88",
+      "runsKnown": 2,
       "factors": {
-        "form": 0.417,
+        "form": 0.306,
         "rating": 0.5,
-        "distance": 0.621,
-        "going": 0.621,
+        "distance": 0.558,
+        "going": 0.558,
         "draw": 0.75,
-        "jockey": 0.434,
-        "trainer": 0.566,
+        "jockey": 0.438,
+        "trainer": 0.568,
         "weight": 0.353,
         "headToHead": 1,
-        "recencyMargin": 0.287
+        "recencyMargin": 0.405
       }
     },
     {
       "no": null,
-      "name": "Gqeberha",
-      "rank": 2,
-      "score": 52.3,
+      "name": "GQEBERHA",
+      "rank": 4,
+      "score": 52.6,
       "rating": null,
       "draw": 2,
       "weight": 61,
@@ -930,8 +1032,8 @@
         "distance": 0.4,
         "going": 0.5,
         "draw": 0.938,
-        "jockey": 0.447,
-        "trainer": 0.571,
+        "jockey": 0.565,
+        "trainer": 0.546,
         "weight": 0,
         "headToHead": 0.514,
         "recencyMargin": 0.771
@@ -939,9 +1041,9 @@
     },
     {
       "no": null,
-      "name": "Fun Run",
-      "rank": 3,
-      "score": 44.4,
+      "name": "FUN RUN",
+      "rank": 5,
+      "score": 52.4,
       "rating": null,
       "draw": 6,
       "weight": 52.5,
@@ -950,26 +1052,54 @@
       "marketDisagree": false,
       "jockey": "Oswald Noach",
       "trainer": "Piet Botha",
-      "lastFive": "13666",
-      "runsKnown": 4,
+      "lastFive": "461366",
+      "runsKnown": 6,
       "factors": {
-        "form": 0.13,
+        "form": 0.354,
         "rating": 0.5,
         "distance": 0.443,
-        "going": 0.43,
+        "going": 0.544,
         "draw": 0.688,
-        "jockey": 0.344,
-        "trainer": 0.422,
+        "jockey": 0.36,
+        "trainer": 0.444,
         "weight": 1,
         "headToHead": 0.817,
-        "recencyMargin": 0.112
+        "recencyMargin": 0.327
       }
     },
     {
       "no": null,
-      "name": "Spirit Of Life",
-      "rank": 4,
-      "score": 44.3,
+      "name": "ONE RIPPLE",
+      "rank": 6,
+      "score": 51.6,
+      "rating": null,
+      "draw": 9,
+      "weight": 57.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "J V'd Merwe",
+      "trainer": "Robert Barrett",
+      "lastFive": "2311711",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.568,
+        "rating": 0.5,
+        "distance": 0.889,
+        "going": 0.803,
+        "draw": 0.5,
+        "jockey": 0.489,
+        "trainer": 0.556,
+        "weight": 0.412,
+        "headToHead": 0.092,
+        "recencyMargin": 0.432
+      }
+    },
+    {
+      "no": null,
+      "name": "SPIRIT OF LIFE",
+      "rank": 7,
+      "score": 47.5,
       "rating": null,
       "draw": 1,
       "weight": 55,
@@ -978,26 +1108,26 @@
       "marketDisagree": false,
       "jockey": "Kabelo Matsunyane",
       "trainer": "James Crawford",
-      "lastFive": "477",
-      "runsKnown": 3,
+      "lastFive": "4477",
+      "runsKnown": 4,
       "factors": {
-        "form": 0.295,
+        "form": 0.396,
         "rating": 0.5,
-        "distance": 0.643,
-        "going": 0.61,
+        "distance": 0.669,
+        "going": 0.647,
         "draw": 1,
-        "jockey": 0.55,
-        "trainer": 0.496,
+        "jockey": 0.477,
+        "trainer": 0.489,
         "weight": 0.706,
         "headToHead": 0,
-        "recencyMargin": 0.299
+        "recencyMargin": 0.374
       }
     },
     {
       "no": null,
       "name": "Stand And Deliver",
-      "rank": 5,
-      "score": 44.3,
+      "rank": 8,
+      "score": 44.4,
       "rating": null,
       "draw": 4,
       "weight": 58,
@@ -1014,95 +1144,11 @@
         "distance": 0.458,
         "going": 0.458,
         "draw": 0.813,
-        "jockey": 0.533,
-        "trainer": 0.566,
+        "jockey": 0.562,
+        "trainer": 0.568,
         "weight": 0.353,
         "headToHead": 0.514,
         "recencyMargin": 0.471
-      }
-    },
-    {
-      "no": null,
-      "name": "Jane Austen",
-      "rank": 6,
-      "score": 41.8,
-      "rating": null,
-      "draw": 8,
-      "weight": 57.5,
-      "odds": null,
-      "marketRank": null,
-      "marketDisagree": false,
-      "jockey": "S Veale",
-      "trainer": "Michelle Rix",
-      "lastFive": "9",
-      "runsKnown": 1,
-      "factors": {
-        "form": 0.273,
-        "rating": 0.5,
-        "distance": 0.4,
-        "going": 0.5,
-        "draw": 0.563,
-        "jockey": 0.464,
-        "trainer": 0.433,
-        "weight": 0.412,
-        "headToHead": 0.514,
-        "recencyMargin": 0.304
-      }
-    },
-    {
-      "no": null,
-      "name": "Final Say",
-      "rank": 7,
-      "score": 40.1,
-      "rating": null,
-      "draw": 7,
-      "weight": 57,
-      "odds": null,
-      "marketRank": null,
-      "marketDisagree": false,
-      "jockey": "R Fourie",
-      "trainer": "Justin Snaith",
-      "lastFive": "77",
-      "runsKnown": 2,
-      "factors": {
-        "form": 0.143,
-        "rating": 0.5,
-        "distance": 0.443,
-        "going": 0.443,
-        "draw": 0.625,
-        "jockey": 0.612,
-        "trainer": 0.537,
-        "weight": 0.471,
-        "headToHead": 0.241,
-        "recencyMargin": 0.494
-      }
-    },
-    {
-      "no": null,
-      "name": "One Ripple",
-      "rank": 8,
-      "score": 37.8,
-      "rating": null,
-      "draw": 9,
-      "weight": 57.5,
-      "odds": null,
-      "marketRank": null,
-      "marketDisagree": false,
-      "jockey": "J V'd Merwe",
-      "trainer": "Robert Barrett",
-      "lastFive": "711",
-      "runsKnown": 2,
-      "factors": {
-        "form": 0.229,
-        "rating": 0.5,
-        "distance": 0.4,
-        "going": 0.5,
-        "draw": 0.5,
-        "jockey": 0.486,
-        "trainer": 0.623,
-        "weight": 0.412,
-        "headToHead": 0.514,
-        "recencyMargin": 0
       }
     }
   ],
@@ -1115,22 +1161,36 @@
       "losses": 0,
       "meetings": 1,
       "beats": [
-        "Fun Run"
+        "FUN RUN"
       ],
       "losesTo": [],
       "record": "1-0",
       "smallSample": true
     },
     {
-      "name": "Fun Run",
+      "name": "JANE AUSTEN",
+      "key": "JANE AUSTEN",
+      "points": 1.139,
+      "wins": 1,
+      "losses": 0,
+      "meetings": 1,
+      "beats": [
+        "ONE RIPPLE"
+      ],
+      "losesTo": [],
+      "record": "1-0",
+      "smallSample": true
+    },
+    {
+      "name": "FUN RUN",
       "key": "FUN RUN",
       "points": 0.815,
       "wins": 2,
       "losses": 1,
       "meetings": 3,
       "beats": [
-        "Final Say",
-        "Spirit Of Life"
+        "FINAL SAY",
+        "SPIRIT OF LIFE"
       ],
       "losesTo": [
         "Livinginthemoment"
@@ -1139,31 +1199,7 @@
       "smallSample": true
     },
     {
-      "name": "Jane Austen",
-      "key": "JANE AUSTEN",
-      "points": 0,
-      "wins": 0,
-      "losses": 0,
-      "meetings": 0,
-      "beats": [],
-      "losesTo": [],
-      "record": "0-0",
-      "smallSample": false
-    },
-    {
-      "name": "One Ripple",
-      "key": "ONE RIPPLE",
-      "points": 0,
-      "wins": 0,
-      "losses": 0,
-      "meetings": 0,
-      "beats": [],
-      "losesTo": [],
-      "record": "0-0",
-      "smallSample": false
-    },
-    {
-      "name": "Gqeberha",
+      "name": "GQEBERHA",
       "key": "GQEBERHA",
       "points": 0,
       "wins": 0,
@@ -1187,7 +1223,7 @@
       "smallSample": false
     },
     {
-      "name": "Final Say",
+      "name": "FINAL SAY",
       "key": "FINAL SAY",
       "points": -0.737,
       "wins": 0,
@@ -1195,13 +1231,27 @@
       "meetings": 1,
       "beats": [],
       "losesTo": [
-        "Fun Run"
+        "FUN RUN"
       ],
       "record": "0-1",
       "smallSample": true
     },
     {
-      "name": "Spirit Of Life",
+      "name": "ONE RIPPLE",
+      "key": "ONE RIPPLE",
+      "points": -1.139,
+      "wins": 0,
+      "losses": 1,
+      "meetings": 1,
+      "beats": [],
+      "losesTo": [
+        "JANE AUSTEN"
+      ],
+      "record": "0-1",
+      "smallSample": true
+    },
+    {
+      "name": "SPIRIT OF LIFE",
       "key": "SPIRIT OF LIFE",
       "points": -1.386,
       "wins": 0,
@@ -1209,7 +1259,7 @@
       "meetings": 1,
       "beats": [],
       "losesTo": [
-        "Fun Run"
+        "FUN RUN"
       ],
       "record": "0-1",
       "smallSample": true
@@ -1217,5 +1267,5 @@
   ],
   "strongest": "Livinginthemoment",
   "places": 3,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

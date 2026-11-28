@@ -9,7 +9,7 @@
   "surface": null,
   "classLabel": "Maiden Plate",
   "source": "sportinglife",
-  "generated": "2026-11-28T09:29:42.258Z",
+  "generated": "2026-11-28T11:37:28.126Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
@@ -31,8 +31,8 @@
         "distance": 0.838,
         "going": 0.838,
         "draw": 1,
-        "jockey": 0.596,
-        "trainer": 0.548,
+        "jockey": 0.594,
+        "trainer": 0.541,
         "weight": 0.5,
         "headToHead": 0.5,
         "recencyMargin": 0.813
@@ -43,8 +43,8 @@
         "distance": 8.38,
         "going": 6.7,
         "draw": 6,
-        "jockey": 1.79,
-        "trainer": 2.74,
+        "jockey": 1.78,
+        "trainer": 2.71,
         "weight": 3,
         "headToHead": 6,
         "recencyMargin": 9.75
@@ -64,26 +64,26 @@
         "4th of 13 last start."
       ],
       "combo": {
-        "starts": 70,
-        "wins": 15,
-        "places": 39,
-        "winPct": 21,
-        "record": "15-70"
+        "starts": 69,
+        "wins": 14,
+        "places": 38,
+        "winPct": 20,
+        "record": "14-69"
       },
       "jockeyRec": {
-        "starts": 310,
-        "wins": 58,
-        "places": 158,
+        "starts": 220,
+        "wins": 41,
+        "places": 118,
         "winPct": 19,
-        "placePct": 51,
-        "record": "58-310"
+        "placePct": 54,
+        "record": "41-220"
       },
       "trainerRec": {
-        "starts": 501,
-        "wins": 78,
-        "places": 210,
-        "winPct": 16,
-        "record": "78-501"
+        "starts": 489,
+        "wins": 74,
+        "places": 202,
+        "winPct": 15,
+        "record": "74-489"
       },
       "partnership": {
         "starts": 0,
@@ -114,13 +114,13 @@
       ],
       "_conReasons": [],
       "rank": 1,
-      "pWin": 0.3021,
-      "pPlace": 0.7165,
+      "pWin": 0.3035,
+      "pPlace": 0.7184,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Captain's Lass",
+      "name": "CAPTAIN'S LASS",
       "key": "CAPTAINS LASS",
       "draw": 4,
       "rating": null,
@@ -136,8 +136,8 @@
         "distance": 0.4,
         "going": 0.823,
         "draw": 0.813,
-        "jockey": 0.592,
-        "trainer": 0.509,
+        "jockey": 0.609,
+        "trainer": 0.502,
         "weight": 0.5,
         "headToHead": 0.5,
         "recencyMargin": 0.504
@@ -148,8 +148,8 @@
         "distance": 4,
         "going": 6.58,
         "draw": 4.88,
-        "jockey": 1.78,
-        "trainer": 2.54,
+        "jockey": 1.83,
+        "trainer": 2.51,
         "weight": 3,
         "headToHead": 6,
         "recencyMargin": 6.05
@@ -176,19 +176,19 @@
         "record": "1-5"
       },
       "jockeyRec": {
-        "starts": 397,
-        "wins": 73,
-        "places": 186,
-        "winPct": 18,
-        "placePct": 47,
-        "record": "73-397"
+        "starts": 219,
+        "wins": 43,
+        "places": 105,
+        "winPct": 20,
+        "placePct": 48,
+        "record": "43-219"
       },
       "trainerRec": {
-        "starts": 191,
-        "wins": 25,
-        "places": 74,
+        "starts": 190,
+        "wins": 24,
+        "places": 73,
         "winPct": 13,
-        "record": "25-191"
+        "record": "24-190"
       },
       "partnership": {
         "starts": 2,
@@ -204,14 +204,14 @@
       },
       "reasoning": [
         "4th of 12 last start.",
-        "Why it can win: strong recent form; hitting the line hard lately; acts on the going.",
+        "Why it can win: strong recent form; 20%-strike jockey booked; hitting the line hard lately.",
         "Against it: unproven at this trip; stable out of form.",
-        "Jockey Craig Zackey in form (18% strike)."
+        "Jockey Craig Zackey in form (20% strike)."
       ],
       "_strengths": [
         "form",
-        "recencyMargin",
-        "going"
+        "jockey",
+        "recencyMargin"
       ],
       "_concerns": [
         "distance",
@@ -219,21 +219,21 @@
       ],
       "_strReasons": [
         "strong recent form",
-        "hitting the line hard lately",
-        "acts on the going"
+        "20%-strike jockey booked",
+        "hitting the line hard lately"
       ],
       "_conReasons": [
         "unproven at this trip",
         "stable out of form"
       ],
       "rank": 2,
-      "pWin": 0.1443,
-      "pPlace": 0.4481,
+      "pWin": 0.1446,
+      "pPlace": 0.4493,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Princess Sofia",
+      "name": "PRINCESS SOFIA",
       "key": "PRINCESS SOFIA",
       "draw": 8,
       "rating": null,
@@ -242,14 +242,14 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 52.8,
+      "score": 52.7,
       "factors": {
         "form": 0.39,
         "rating": 0.5,
         "distance": 0.856,
         "going": 0.856,
         "draw": 0.563,
-        "jockey": 0.482,
+        "jockey": 0.466,
         "trainer": 0.385,
         "weight": 0.5,
         "headToHead": 0.5,
@@ -261,7 +261,7 @@
         "distance": 8.56,
         "going": 6.84,
         "draw": 3.38,
-        "jockey": 1.45,
+        "jockey": 1.4,
         "trainer": 1.93,
         "weight": 3,
         "headToHead": 6,
@@ -289,12 +289,12 @@
         "record": "0-10"
       },
       "jockeyRec": {
-        "starts": 309,
-        "wins": 35,
-        "places": 105,
-        "winPct": 11,
-        "placePct": 34,
-        "record": "35-309"
+        "starts": 185,
+        "wins": 19,
+        "places": 54,
+        "winPct": 10,
+        "placePct": 29,
+        "record": "19-185"
       },
       "trainerRec": {
         "starts": 107,
@@ -330,8 +330,8 @@
         "stable out of form"
       ],
       "rank": 3,
-      "pWin": 0.1272,
-      "pPlace": 0.4053,
+      "pWin": 0.1267,
+      "pPlace": 0.4046,
       "pMarket": null,
       "edge": null
     },
@@ -352,7 +352,7 @@
         "distance": 0.61,
         "going": 0.555,
         "draw": 0.938,
-        "jockey": 0.436,
+        "jockey": 0.441,
         "trainer": 0.448,
         "weight": 0.5,
         "headToHead": 0.5,
@@ -364,7 +364,7 @@
         "distance": 6.1,
         "going": 4.44,
         "draw": 5.63,
-        "jockey": 1.31,
+        "jockey": 1.32,
         "trainer": 2.24,
         "weight": 3,
         "headToHead": 6,
@@ -392,12 +392,12 @@
         "record": "0-1"
       },
       "jockeyRec": {
-        "starts": 158,
+        "starts": 152,
         "wins": 13,
-        "places": 44,
-        "winPct": 8,
+        "places": 43,
+        "winPct": 9,
         "placePct": 28,
-        "record": "13-158"
+        "record": "13-152"
       },
       "trainerRec": {
         "starts": 187,
@@ -439,13 +439,13 @@
         "patchy recent form"
       ],
       "rank": 4,
-      "pWin": 0.1067,
-      "pPlace": 0.3502,
+      "pWin": 0.1069,
+      "pPlace": 0.351,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Evana",
+      "name": "EVANA",
       "key": "EVANA",
       "draw": 3,
       "rating": 28,
@@ -454,14 +454,14 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 49.5,
+      "score": 49.4,
       "factors": {
         "form": 0.388,
         "rating": 0.5,
         "distance": 0.602,
         "going": 0.636,
         "draw": 0.875,
-        "jockey": 0.563,
+        "jockey": 0.524,
         "trainer": 0.52,
         "weight": 0.5,
         "headToHead": 0.5,
@@ -473,7 +473,7 @@
         "distance": 6.02,
         "going": 5.09,
         "draw": 5.25,
-        "jockey": 1.69,
+        "jockey": 1.57,
         "trainer": 2.6,
         "weight": 3,
         "headToHead": 6,
@@ -495,12 +495,12 @@
       ],
       "combo": null,
       "jockeyRec": {
-        "starts": 241,
-        "wins": 40,
-        "places": 98,
-        "winPct": 17,
-        "placePct": 41,
-        "record": "40-241"
+        "starts": 92,
+        "wins": 13,
+        "places": 33,
+        "winPct": 14,
+        "placePct": 36,
+        "record": "13-92"
       },
       "trainerRec": {
         "starts": 72,
@@ -522,24 +522,26 @@
       },
       "reasoning": [
         "10th of 14 last start.",
-        "Why it can win: drawn 3 — a handy low draw.",
+        "Why it can win: drawn 3 — a handy low draw; stable in form (14%).",
         "Against it: well beaten lately."
       ],
       "_strengths": [
-        "draw"
+        "draw",
+        "trainer"
       ],
       "_concerns": [
         "recencyMargin"
       ],
       "_strReasons": [
-        "drawn 3 — a handy low draw"
+        "drawn 3 — a handy low draw",
+        "stable in form (14%)"
       ],
       "_conReasons": [
         "well beaten lately"
       ],
       "rank": 5,
-      "pWin": 0.1062,
-      "pPlace": 0.3486,
+      "pWin": 0.1057,
+      "pPlace": 0.3477,
       "pMarket": null,
       "edge": null
     },
@@ -553,7 +555,7 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 46.2,
+      "score": 46.1,
       "factors": {
         "form": 0.4,
         "rating": 0.5,
@@ -561,7 +563,7 @@
         "going": 0.5,
         "draw": 0.438,
         "jockey": 0.358,
-        "trainer": 0.524,
+        "trainer": 0.51,
         "weight": 0.5,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -573,7 +575,7 @@
         "going": 4,
         "draw": 2.63,
         "jockey": 1.07,
-        "trainer": 2.62,
+        "trainer": 2.55,
         "weight": 3,
         "headToHead": 6,
         "recencyMargin": 4.8
@@ -606,13 +608,18 @@
         "record": "3-107"
       },
       "trainerRec": {
-        "starts": 156,
-        "wins": 22,
-        "places": 58,
-        "winPct": 14,
-        "record": "22-156"
+        "starts": 152,
+        "wins": 20,
+        "places": 55,
+        "winPct": 13,
+        "record": "20-152"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
         "Against it: drawn wide (10); lightly-supported jockey booking.",
@@ -629,8 +636,8 @@
         "lightly-supported jockey booking"
       ],
       "rank": 6,
-      "pWin": 0.0886,
-      "pPlace": 0.2978,
+      "pWin": 0.0882,
+      "pPlace": 0.297,
       "pMarket": null,
       "edge": null
     },
@@ -651,8 +658,8 @@
         "distance": 0.458,
         "going": 0.512,
         "draw": 0.625,
-        "jockey": 0.752,
-        "trainer": 0.549,
+        "jockey": 0.738,
+        "trainer": 0.555,
         "weight": 0.5,
         "headToHead": 0.5,
         "recencyMargin": 0.009
@@ -663,8 +670,8 @@
         "distance": 4.58,
         "going": 4.1,
         "draw": 3.75,
-        "jockey": 2.25,
-        "trainer": 2.75,
+        "jockey": 2.22,
+        "trainer": 2.77,
         "weight": 3,
         "headToHead": 6,
         "recencyMargin": 0.11
@@ -691,19 +698,19 @@
         "record": "26-88"
       },
       "jockeyRec": {
-        "starts": 122,
-        "wins": 36,
-        "places": 67,
-        "winPct": 30,
-        "placePct": 55,
-        "record": "36-122"
+        "starts": 115,
+        "wins": 33,
+        "places": 62,
+        "winPct": 29,
+        "placePct": 54,
+        "record": "33-115"
       },
       "trainerRec": {
-        "starts": 332,
-        "wins": 52,
-        "places": 125,
+        "starts": 318,
+        "wins": 51,
+        "places": 120,
         "winPct": 16,
-        "record": "52-332"
+        "record": "51-318"
       },
       "partnership": {
         "starts": 0,
@@ -718,9 +725,9 @@
       },
       "reasoning": [
         "11th of 13 last start.",
-        "Why it can win: 30%-strike jockey booked; stable in form (16%).",
+        "Why it can win: 29%-strike jockey booked; stable in form (16%).",
         "Against it: well beaten lately; patchy recent form.",
-        "Jockey A Domeyer in form (30% strike)."
+        "Jockey A Domeyer in form (29% strike)."
       ],
       "_strengths": [
         "jockey",
@@ -731,7 +738,7 @@
         "form"
       ],
       "_strReasons": [
-        "30%-strike jockey booked",
+        "29%-strike jockey booked",
         "stable in form (16%)"
       ],
       "_conReasons": [
@@ -739,8 +746,8 @@
         "patchy recent form"
       ],
       "rank": 7,
-      "pWin": 0.0696,
-      "pPlace": 0.2398,
+      "pWin": 0.0697,
+      "pPlace": 0.2401,
       "pMarket": null,
       "edge": null
     },
@@ -754,15 +761,15 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 37.6,
+      "score": 37.4,
       "factors": {
         "form": 0,
         "rating": 0.5,
         "distance": 0.35,
         "going": 0.35,
         "draw": 0.75,
-        "jockey": 0.429,
-        "trainer": 0.524,
+        "jockey": 0.411,
+        "trainer": 0.51,
         "weight": 0.5,
         "headToHead": 0.5,
         "recencyMargin": 0.362
@@ -773,8 +780,8 @@
         "distance": 3.5,
         "going": 2.8,
         "draw": 4.5,
-        "jockey": 1.29,
-        "trainer": 2.62,
+        "jockey": 1.23,
+        "trainer": 2.55,
         "weight": 3,
         "headToHead": 6,
         "recencyMargin": 4.35
@@ -801,19 +808,19 @@
         "record": "0-1"
       },
       "jockeyRec": {
-        "starts": 130,
-        "wins": 10,
-        "places": 36,
-        "winPct": 8,
-        "placePct": 28,
-        "record": "10-130"
+        "starts": 123,
+        "wins": 8,
+        "places": 33,
+        "winPct": 7,
+        "placePct": 27,
+        "record": "8-123"
       },
       "trainerRec": {
-        "starts": 156,
-        "wins": 22,
-        "places": 58,
-        "winPct": 14,
-        "record": "22-156"
+        "starts": 152,
+        "wins": 20,
+        "places": 55,
+        "winPct": 13,
+        "record": "20-152"
       },
       "partnership": {
         "starts": 0,
@@ -842,8 +849,8 @@
         "unproven at this trip"
       ],
       "rank": 8,
-      "pWin": 0.0553,
-      "pPlace": 0.1938,
+      "pWin": 0.0547,
+      "pPlace": 0.192,
       "pMarket": null,
       "edge": null
     }
@@ -870,8 +877,8 @@
         "distance": 0.838,
         "going": 0.838,
         "draw": 1,
-        "jockey": 0.596,
-        "trainer": 0.548,
+        "jockey": 0.594,
+        "trainer": 0.541,
         "weight": 0.5,
         "headToHead": 0.5,
         "recencyMargin": 0.813
@@ -879,7 +886,7 @@
     },
     {
       "no": null,
-      "name": "Captain's Lass",
+      "name": "CAPTAIN'S LASS",
       "rank": 2,
       "score": 55.1,
       "rating": null,
@@ -898,8 +905,8 @@
         "distance": 0.4,
         "going": 0.823,
         "draw": 0.813,
-        "jockey": 0.592,
-        "trainer": 0.509,
+        "jockey": 0.609,
+        "trainer": 0.502,
         "weight": 0.5,
         "headToHead": 0.5,
         "recencyMargin": 0.504
@@ -907,9 +914,9 @@
     },
     {
       "no": null,
-      "name": "Princess Sofia",
+      "name": "PRINCESS SOFIA",
       "rank": 3,
-      "score": 52.8,
+      "score": 52.7,
       "rating": null,
       "draw": 8,
       "weight": 60,
@@ -926,7 +933,7 @@
         "distance": 0.856,
         "going": 0.856,
         "draw": 0.563,
-        "jockey": 0.482,
+        "jockey": 0.466,
         "trainer": 0.385,
         "weight": 0.5,
         "headToHead": 0.5,
@@ -954,7 +961,7 @@
         "distance": 0.61,
         "going": 0.555,
         "draw": 0.938,
-        "jockey": 0.436,
+        "jockey": 0.441,
         "trainer": 0.448,
         "weight": 0.5,
         "headToHead": 0.5,
@@ -963,9 +970,9 @@
     },
     {
       "no": null,
-      "name": "Evana",
+      "name": "EVANA",
       "rank": 5,
-      "score": 49.5,
+      "score": 49.4,
       "rating": 28,
       "draw": 3,
       "weight": 60,
@@ -982,7 +989,7 @@
         "distance": 0.602,
         "going": 0.636,
         "draw": 0.875,
-        "jockey": 0.563,
+        "jockey": 0.524,
         "trainer": 0.52,
         "weight": 0.5,
         "headToHead": 0.5,
@@ -993,7 +1000,7 @@
       "no": null,
       "name": "Fate In The Stars",
       "rank": 6,
-      "score": 46.2,
+      "score": 46.1,
       "rating": null,
       "draw": 10,
       "weight": 60,
@@ -1011,7 +1018,7 @@
         "going": 0.5,
         "draw": 0.438,
         "jockey": 0.358,
-        "trainer": 0.524,
+        "trainer": 0.51,
         "weight": 0.5,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -1038,8 +1045,8 @@
         "distance": 0.458,
         "going": 0.512,
         "draw": 0.625,
-        "jockey": 0.752,
-        "trainer": 0.549,
+        "jockey": 0.738,
+        "trainer": 0.555,
         "weight": 0.5,
         "headToHead": 0.5,
         "recencyMargin": 0.009
@@ -1049,7 +1056,7 @@
       "no": null,
       "name": "Venus",
       "rank": 8,
-      "score": 37.6,
+      "score": 37.4,
       "rating": null,
       "draw": 5,
       "weight": 60,
@@ -1066,8 +1073,8 @@
         "distance": 0.35,
         "going": 0.35,
         "draw": 0.75,
-        "jockey": 0.429,
-        "trainer": 0.524,
+        "jockey": 0.411,
+        "trainer": 0.51,
         "weight": 0.5,
         "headToHead": 0.5,
         "recencyMargin": 0.362
@@ -1100,7 +1107,7 @@
       "smallSample": false
     },
     {
-      "name": "Princess Sofia",
+      "name": "PRINCESS SOFIA",
       "key": "PRINCESS SOFIA",
       "points": 0,
       "wins": 0,
@@ -1136,7 +1143,7 @@
       "smallSample": false
     },
     {
-      "name": "Captain's Lass",
+      "name": "CAPTAIN'S LASS",
       "key": "CAPTAINS LASS",
       "points": 0,
       "wins": 0,
@@ -1160,7 +1167,7 @@
       "smallSample": false
     },
     {
-      "name": "Evana",
+      "name": "EVANA",
       "key": "EVANA",
       "points": 0,
       "wins": 0,
@@ -1174,5 +1181,5 @@
   ],
   "strongest": "Sauterelle",
   "places": 3,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

@@ -9,13 +9,13 @@
   "surface": null,
   "classLabel": null,
   "source": "sportinglife",
-  "generated": "2026-11-28T09:01:16.450Z",
+  "generated": "2026-11-28T11:37:27.411Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
   "ranked": [
     {
-      "name": "Beneath The Clouds",
+      "name": "BENEATH THE CLOUDS",
       "key": "BENEATH THE CLOUDS",
       "draw": 8,
       "rating": 83,
@@ -24,32 +24,32 @@
       "weight": 61.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 81.7,
+      "score": 77.6,
       "factors": {
-        "form": 0.87,
+        "form": 0.689,
         "rating": 1,
         "distance": 0.967,
         "going": 1,
         "draw": 0.563,
-        "jockey": 0.406,
-        "trainer": 0.44,
+        "jockey": 0.405,
+        "trainer": 0.453,
         "weight": 0,
         "headToHead": 1,
-        "recencyMargin": 0.858
+        "recencyMargin": 0.796
       },
       "contrib": {
-        "form": 15.66,
+        "form": 12.4,
         "rating": 16,
         "distance": 9.67,
         "going": 8,
         "draw": 3.38,
         "jockey": 1.22,
-        "trainer": 2.2,
+        "trainer": 2.27,
         "weight": 0,
         "headToHead": 12,
-        "recencyMargin": 10.3
+        "recencyMargin": 9.55
       },
-      "knownRuns": 3,
+      "knownRuns": 4,
       "career": null,
       "h2h": {
         "record": "5-0",
@@ -58,81 +58,82 @@
         "meetings": 5,
         "smallSample": false,
         "beats": [
-          "Boozy Susie",
-          "Who Is She",
-          "Lady Veritas",
-          "Lady Veritas",
-          "Eisteddfod"
+          "BOOZY SUSIE",
+          "WHO IS SHE",
+          "LADY VERITAS",
+          "LADY VERITAS",
+          "EISTEDDFOD"
         ],
         "losesTo": []
       },
       "recentForm": [
-        "Won last start by half a length over 1500m at Kenilworth.",
-        "Consistent — placed in 3 of last 3."
+        "6th of 9 last start.",
+        "Consistent — placed in 3 of last 4."
       ],
       "combo": {
-        "starts": 13,
-        "wins": 3,
-        "places": 7,
-        "winPct": 23,
-        "record": "3-13"
+        "starts": 21,
+        "wins": 4,
+        "places": 9,
+        "winPct": 19,
+        "record": "4-21"
       },
       "jockeyRec": {
-        "starts": 84,
-        "wins": 5,
-        "places": 24,
+        "starts": 100,
+        "wins": 6,
+        "places": 27,
         "winPct": 6,
-        "placePct": 29,
-        "record": "5-84"
+        "placePct": 27,
+        "record": "6-100"
       },
       "trainerRec": {
-        "starts": 96,
-        "wins": 8,
-        "places": 32,
-        "winPct": 8,
-        "record": "8-96"
+        "starts": 118,
+        "wins": 11,
+        "places": 41,
+        "winPct": 9,
+        "record": "11-118"
       },
       "partnership": {
-        "starts": 1,
+        "starts": 2,
         "wins": 1,
         "places": 1,
         "newPartnership": false,
-        "record": "1-1"
+        "record": "1-2"
       },
       "classMove": null,
       "reasoning": [
-        "Won last start by half a length over 1500m at Kenilworth.",
-        "Consistent — placed in 3 of last 3.",
-        "Why it can win: strong recent form; top-rated in the field (MR 83); has won at 1600m.",
+        "6th of 9 last start.",
+        "Consistent — placed in 3 of last 4.",
+        "Why it can win: top-rated in the field (MR 83); has won at 1600m; handles the Good going.",
         "Against it: top-weight (61.5kg); lightly-supported jockey booking.",
-        "Has beaten Boozy Susie, Who Is She, Lady Veritas, Eisteddfod before (H2H 5-0)."
+        "Winning partnership: G Wright 1-2 on this horse.",
+        "Has beaten BOOZY SUSIE, WHO IS SHE, LADY VERITAS, EISTEDDFOD before (H2H 5-0)."
       ],
       "_strengths": [
-        "form",
         "rating",
-        "distance"
+        "distance",
+        "going"
       ],
       "_concerns": [
         "weight",
         "jockey"
       ],
       "_strReasons": [
-        "strong recent form",
         "top-rated in the field (MR 83)",
-        "has won at 1600m"
+        "has won at 1600m",
+        "handles the Good going"
       ],
       "_conReasons": [
         "top-weight (61.5kg)",
         "lightly-supported jockey booking"
       ],
       "rank": 1,
-      "pWin": 0.2971,
-      "pPlace": 0.7253,
+      "pWin": 0.2422,
+      "pPlace": 0.6409,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Who Is She",
+      "name": "WHO IS SHE",
       "key": "WHO IS SHE",
       "draw": 1,
       "rating": 78,
@@ -141,17 +142,17 @@
       "weight": 57,
       "odds": null,
       "oddsDecimal": null,
-      "score": 74.6,
+      "score": 74,
       "factors": {
         "form": 0.788,
         "rating": 0.844,
         "distance": 0.873,
         "going": 0.904,
         "draw": 1,
-        "jockey": 0.491,
-        "trainer": 0.49,
+        "jockey": 0.471,
+        "trainer": 0.496,
         "weight": 0.643,
-        "headToHead": 0.456,
+        "headToHead": 0.413,
         "recencyMargin": 0.726
       },
       "contrib": {
@@ -160,10 +161,10 @@
         "distance": 8.73,
         "going": 7.23,
         "draw": 6,
-        "jockey": 1.47,
-        "trainer": 2.45,
+        "jockey": 1.41,
+        "trainer": 2.48,
         "weight": 3.86,
-        "headToHead": 5.48,
+        "headToHead": 4.96,
         "recencyMargin": 8.71
       },
       "knownRuns": 4,
@@ -175,11 +176,11 @@
         "meetings": 3,
         "smallSample": true,
         "beats": [
-          "Lady Veritas"
+          "LADY VERITAS"
         ],
         "losesTo": [
-          "Miss Attitude",
-          "Beneath The Clouds"
+          "MISS ATTITUDE",
+          "BENEATH THE CLOUDS"
         ]
       },
       "recentForm": [
@@ -187,26 +188,26 @@
         "Consistent — placed in 3 of last 4."
       ],
       "combo": {
-        "starts": 15,
-        "wins": 2,
-        "places": 4,
-        "winPct": 13,
-        "record": "2-15"
+        "starts": 19,
+        "wins": 3,
+        "places": 7,
+        "winPct": 16,
+        "record": "3-19"
       },
       "jockeyRec": {
-        "starts": 101,
-        "wins": 12,
-        "places": 34,
-        "winPct": 12,
-        "placePct": 34,
-        "record": "12-101"
+        "starts": 142,
+        "wins": 15,
+        "places": 43,
+        "winPct": 11,
+        "placePct": 30,
+        "record": "15-142"
       },
       "trainerRec": {
-        "starts": 144,
-        "wins": 17,
-        "places": 56,
+        "starts": 155,
+        "wins": 19,
+        "places": 60,
         "winPct": 12,
-        "record": "17-144"
+        "record": "19-155"
       },
       "partnership": {
         "starts": 1,
@@ -219,29 +220,29 @@
       "reasoning": [
         "2nd of 7 last start.",
         "Consistent — placed in 3 of last 4.",
-        "Why it can win: drawn 1 — a handy low draw; strong recent form; has won at 1600m.",
-        "Has beaten Lady Veritas before (H2H 1-2 ⚠ small sample)."
+        "Why it can win: strong recent form; drawn 1 — a handy low draw; has won at 1600m.",
+        "Has beaten LADY VERITAS before (H2H 1-2 ⚠ small sample)."
       ],
       "_strengths": [
-        "draw",
         "form",
+        "draw",
         "distance"
       ],
       "_concerns": [],
       "_strReasons": [
-        "drawn 1 — a handy low draw",
         "strong recent form",
+        "drawn 1 — a handy low draw",
         "has won at 1600m"
       ],
       "_conReasons": [],
       "rank": 2,
-      "pWin": 0.2014,
-      "pPlace": 0.5847,
+      "pWin": 0.1988,
+      "pPlace": 0.567,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Eisteddfod",
+      "name": "EISTEDDFOD",
       "key": "EISTEDDFOD",
       "draw": 2,
       "rating": 79,
@@ -250,17 +251,17 @@
       "weight": 57,
       "odds": null,
       "oddsDecimal": null,
-      "score": 70.9,
+      "score": 70.8,
       "factors": {
         "form": 0.603,
         "rating": 0.875,
         "distance": 0.771,
         "going": 0.713,
         "draw": 0.938,
-        "jockey": 0.562,
-        "trainer": 0.416,
+        "jockey": 0.598,
+        "trainer": 0.445,
         "weight": 0.643,
-        "headToHead": 0.631,
+        "headToHead": 0.602,
         "recencyMargin": 0.747
       },
       "contrib": {
@@ -269,10 +270,10 @@
         "distance": 7.71,
         "going": 5.7,
         "draw": 5.63,
-        "jockey": 1.69,
-        "trainer": 2.08,
+        "jockey": 1.79,
+        "trainer": 2.23,
         "weight": 3.86,
-        "headToHead": 7.58,
+        "headToHead": 7.22,
         "recencyMargin": 8.97
       },
       "knownRuns": 6,
@@ -284,15 +285,15 @@
         "meetings": 7,
         "smallSample": false,
         "beats": [
-          "Boozy Susie",
-          "Boozy Susie",
-          "Amayah",
-          "Amayah"
+          "BOOZY SUSIE",
+          "BOOZY SUSIE",
+          "AMAYAH",
+          "AMAYAH"
         ],
         "losesTo": [
-          "Boozy Susie",
-          "Lady Veritas",
-          "Beneath The Clouds"
+          "BOOZY SUSIE",
+          "LADY VERITAS",
+          "BENEATH THE CLOUDS"
         ]
       },
       "recentForm": [
@@ -306,19 +307,19 @@
         "record": "0-2"
       },
       "jockeyRec": {
-        "starts": 187,
-        "wins": 31,
-        "places": 83,
-        "winPct": 17,
-        "placePct": 44,
-        "record": "31-187"
+        "starts": 190,
+        "wins": 36,
+        "places": 90,
+        "winPct": 19,
+        "placePct": 47,
+        "record": "36-190"
       },
       "trainerRec": {
-        "starts": 118,
-        "wins": 8,
-        "places": 24,
-        "winPct": 7,
-        "record": "8-118"
+        "starts": 136,
+        "wins": 12,
+        "places": 29,
+        "winPct": 9,
+        "record": "12-136"
       },
       "partnership": {
         "starts": 1,
@@ -330,9 +331,10 @@
       "classMove": null,
       "reasoning": [
         "7th of 10 last start.",
-        "Why it can win: drawn 2 — a handy low draw; 17%-strike jockey booked; hitting the line hard lately.",
+        "Why it can win: drawn 2 — a handy low draw; 19%-strike jockey booked; hitting the line hard lately.",
         "Against it: stable out of form.",
-        "Has beaten Boozy Susie, Amayah before (H2H 4-3)."
+        "Jockey Craig Zackey in form (19% strike).",
+        "Has beaten BOOZY SUSIE, AMAYAH before (H2H 4-3)."
       ],
       "_strengths": [
         "draw",
@@ -344,20 +346,20 @@
       ],
       "_strReasons": [
         "drawn 2 — a handy low draw",
-        "17%-strike jockey booked",
+        "19%-strike jockey booked",
         "hitting the line hard lately"
       ],
       "_conReasons": [
         "stable out of form"
       ],
       "rank": 3,
-      "pWin": 0.1645,
-      "pPlace": 0.5087,
+      "pWin": 0.1667,
+      "pPlace": 0.5013,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Boozy Susie",
+      "name": "BOOZY SUSIE",
       "key": "BOOZY SUSIE",
       "draw": 4,
       "rating": 80,
@@ -366,336 +368,118 @@
       "weight": 59.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 59.7,
+      "score": 69.5,
       "factors": {
-        "form": 0.418,
+        "form": 0.609,
         "rating": 0.906,
-        "distance": 0.738,
-        "going": 0.574,
+        "distance": 0.803,
+        "going": 0.744,
         "draw": 0.813,
-        "jockey": 0.465,
-        "trainer": 0.49,
+        "jockey": 0.476,
+        "trainer": 0.496,
         "weight": 0.286,
-        "headToHead": 0.432,
-        "recencyMargin": 0.638
+        "headToHead": 0.661,
+        "recencyMargin": 0.733
       },
       "contrib": {
-        "form": 7.53,
+        "form": 10.96,
         "rating": 14.5,
-        "distance": 7.38,
-        "going": 4.59,
+        "distance": 8.03,
+        "going": 5.95,
         "draw": 4.88,
-        "jockey": 1.4,
-        "trainer": 2.45,
+        "jockey": 1.43,
+        "trainer": 2.48,
         "weight": 1.71,
-        "headToHead": 5.18,
-        "recencyMargin": 7.66
+        "headToHead": 7.93,
+        "recencyMargin": 8.8
       },
-      "knownRuns": 4,
+      "knownRuns": 5,
       "career": null,
       "h2h": {
-        "record": "2-4",
-        "wins": 2,
+        "record": "4-4",
+        "wins": 4,
         "losses": 4,
-        "meetings": 6,
+        "meetings": 8,
         "smallSample": false,
         "beats": [
-          "Amayah",
-          "Eisteddfod"
+          "LADY VERITAS",
+          "AMAYAH",
+          "AMAYAH",
+          "EISTEDDFOD"
         ],
         "losesTo": [
-          "Lady Veritas",
-          "Eisteddfod",
-          "Eisteddfod",
-          "Beneath The Clouds"
+          "LADY VERITAS",
+          "EISTEDDFOD",
+          "EISTEDDFOD",
+          "BENEATH THE CLOUDS"
         ]
       },
       "recentForm": [
-        "Beaten only 1.25L into 2nd last start — right there."
-      ],
-      "combo": {
-        "starts": 8,
-        "wins": 1,
-        "places": 2,
-        "winPct": 13,
-        "record": "1-8"
-      },
-      "jockeyRec": {
-        "starts": 128,
-        "wins": 13,
-        "places": 51,
-        "winPct": 10,
-        "placePct": 40,
-        "record": "13-128"
-      },
-      "trainerRec": {
-        "starts": 144,
-        "wins": 17,
-        "places": 56,
-        "winPct": 12,
-        "record": "17-144"
-      },
-      "partnership": {
-        "starts": 4,
-        "wins": 0,
-        "places": 1,
-        "newPartnership": false,
-        "record": "0-4"
-      },
-      "classMove": null,
-      "reasoning": [
-        "Beaten only 1.25L into 2nd last start — right there.",
-        "Why it can win: well-rated (MR 80).",
-        "Against it: beaten by Lady Veritas, Eisteddfod before; carries 59.5kg.",
-        "Has beaten Amayah, Eisteddfod before (H2H 2-4)."
-      ],
-      "_strengths": [
-        "rating"
-      ],
-      "_concerns": [
-        "headToHead",
-        "weight"
-      ],
-      "_strReasons": [
-        "well-rated (MR 80)"
-      ],
-      "_conReasons": [
-        "beaten by Lady Veritas, Eisteddfod before",
-        "carries 59.5kg"
-      ],
-      "rank": 4,
-      "pWin": 0.0891,
-      "pPlace": 0.3076,
-      "pMarket": null,
-      "edge": null
-    },
-    {
-      "name": "Lady Veritas",
-      "key": "LADY VERITAS",
-      "draw": 5,
-      "rating": 81,
-      "jockey": "Chad Little",
-      "trainer": "Greg Ennion",
-      "weight": 60,
-      "odds": null,
-      "oddsDecimal": null,
-      "score": 58.2,
-      "factors": {
-        "form": 0.416,
-        "rating": 0.938,
-        "distance": 0.708,
-        "going": 0.45,
-        "draw": 0.75,
-        "jockey": 0.372,
-        "trainer": 0.416,
-        "weight": 0.214,
-        "headToHead": 0.571,
-        "recencyMargin": 0.569
-      },
-      "contrib": {
-        "form": 7.49,
-        "rating": 15,
-        "distance": 7.08,
-        "going": 3.6,
-        "draw": 4.5,
-        "jockey": 1.12,
-        "trainer": 2.08,
-        "weight": 1.29,
-        "headToHead": 6.85,
-        "recencyMargin": 6.83
-      },
-      "knownRuns": 3,
-      "career": null,
-      "h2h": {
-        "record": "3-3",
-        "wins": 3,
-        "losses": 3,
-        "meetings": 6,
-        "smallSample": false,
-        "beats": [
-          "Boozy Susie",
-          "Amayah",
-          "Eisteddfod"
-        ],
-        "losesTo": [
-          "Who Is She",
-          "Beneath The Clouds",
-          "Beneath The Clouds"
-        ]
-      },
-      "recentForm": [
-        "Won last start by 1.25L over 1500m at HOLLYWOODBETS DURBANVILLE.",
+        "Won last start by 1L over 1600m at Durbanville.",
         "Course-and-distance winner — has won here over 1600m."
       ],
       "combo": {
-        "starts": 1,
-        "wins": 0,
-        "places": 0,
-        "winPct": 0,
-        "record": "0-1"
-      },
-      "jockeyRec": {
-        "starts": 84,
-        "wins": 3,
-        "places": 13,
-        "winPct": 4,
-        "placePct": 15,
-        "record": "3-84"
-      },
-      "trainerRec": {
-        "starts": 131,
-        "wins": 9,
-        "places": 37,
-        "winPct": 7,
-        "record": "9-131"
-      },
-      "partnership": {
-        "starts": 0,
-        "wins": 0,
-        "places": 0,
-        "newPartnership": true
-      },
-      "classMove": null,
-      "reasoning": [
-        "Won last start by 1.25L over 1500m at HOLLYWOODBETS DURBANVILLE.",
-        "Course-and-distance winner — has won here over 1600m.",
-        "Why it can win: well-rated (MR 81).",
-        "Against it: questions on the going; lightly-supported jockey booking.",
-        "Has beaten Boozy Susie, Amayah, Eisteddfod before (H2H 3-3)."
-      ],
-      "_strengths": [
-        "rating"
-      ],
-      "_concerns": [
-        "going",
-        "jockey"
-      ],
-      "_strReasons": [
-        "well-rated (MR 81)"
-      ],
-      "_conReasons": [
-        "questions on the going",
-        "lightly-supported jockey booking"
-      ],
-      "rank": 5,
-      "pWin": 0.082,
-      "pPlace": 0.2859,
-      "pMarket": null,
-      "edge": null
-    },
-    {
-      "name": "Princess Of Bayeux",
-      "key": "PRINCESS OF BAYEUX",
-      "draw": 7,
-      "rating": 73,
-      "jockey": "Brevan Plaatjies",
-      "trainer": "Robert Barrett",
-      "weight": 55.5,
-      "odds": null,
-      "oddsDecimal": null,
-      "score": 56.5,
-      "factors": {
-        "form": 0.355,
-        "rating": 0.688,
-        "distance": 0.56,
-        "going": 0.705,
-        "draw": 0.625,
-        "jockey": 0.376,
-        "trainer": 0.6,
-        "weight": 0.857,
-        "headToHead": 0.678,
-        "recencyMargin": 0.369
-      },
-      "contrib": {
-        "form": 6.38,
-        "rating": 11,
-        "distance": 5.6,
-        "going": 5.64,
-        "draw": 3.75,
-        "jockey": 1.13,
-        "trainer": 3,
-        "weight": 5.14,
-        "headToHead": 8.13,
-        "recencyMargin": 4.43
-      },
-      "knownRuns": 2,
-      "career": null,
-      "h2h": {
-        "record": "2-0",
+        "starts": 9,
         "wins": 2,
-        "losses": 0,
-        "meetings": 2,
-        "smallSample": true,
-        "beats": [
-          "Miss Attitude",
-          "Miss Attitude"
-        ],
-        "losesTo": []
-      },
-      "recentForm": [
-        "10th of 11 last start."
-      ],
-      "combo": {
-        "starts": 5,
-        "wins": 0,
-        "places": 1,
-        "winPct": 0,
-        "record": "0-5"
+        "places": 3,
+        "winPct": 22,
+        "record": "2-9"
       },
       "jockeyRec": {
-        "starts": 79,
-        "wins": 3,
-        "places": 14,
-        "winPct": 4,
-        "placePct": 18,
-        "record": "3-79"
+        "starts": 156,
+        "wins": 17,
+        "places": 63,
+        "winPct": 11,
+        "placePct": 40,
+        "record": "17-156"
       },
       "trainerRec": {
-        "starts": 18,
-        "wins": 4,
-        "places": 7,
-        "winPct": 22,
-        "record": "4-18"
+        "starts": 155,
+        "wins": 19,
+        "places": 60,
+        "winPct": 12,
+        "record": "19-155"
       },
       "partnership": {
-        "starts": 0,
-        "wins": 0,
-        "places": 0,
-        "newPartnership": true
+        "starts": 5,
+        "wins": 1,
+        "places": 2,
+        "newPartnership": false,
+        "record": "1-5"
       },
       "classMove": null,
       "reasoning": [
-        "10th of 11 last start.",
-        "Why it can win: stable in form (22%); well-in at the weights (55.5kg); has beaten Miss Attitude.",
-        "Against it: well beaten lately; patchy recent form.",
-        "Has beaten Miss Attitude before (H2H 2-0 ⚠ small sample)."
+        "Won last start by 1L over 1600m at Durbanville.",
+        "Course-and-distance winner — has won here over 1600m.",
+        "Why it can win: has beaten LADY VERITAS, AMAYAH; well-rated (MR 80); has won at 1600m.",
+        "Against it: carries 59.5kg.",
+        "Winning partnership: S Veale 1-5 on this horse.",
+        "Has beaten LADY VERITAS, AMAYAH, EISTEDDFOD before (H2H 4-4)."
       ],
       "_strengths": [
-        "trainer",
-        "weight",
-        "headToHead"
+        "headToHead",
+        "rating",
+        "distance"
       ],
       "_concerns": [
-        "recencyMargin",
-        "form"
+        "weight"
       ],
       "_strReasons": [
-        "stable in form (22%)",
-        "well-in at the weights (55.5kg)",
-        "has beaten Miss Attitude"
+        "has beaten LADY VERITAS, AMAYAH",
+        "well-rated (MR 80)",
+        "has won at 1600m"
       ],
       "_conReasons": [
-        "well beaten lately",
-        "patchy recent form"
+        "carries 59.5kg"
       ],
-      "rank": 6,
-      "pWin": 0.0747,
-      "pPlace": 0.2629,
+      "rank": 4,
+      "pWin": 0.1553,
+      "pPlace": 0.4752,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Miss Attitude",
+      "name": "MISS ATTITUDE",
       "key": "MISS ATTITUDE",
       "draw": 3,
       "rating": 51,
@@ -704,32 +488,32 @@
       "weight": 54.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 56.4,
+      "score": 59.6,
       "factors": {
-        "form": 0.658,
+        "form": 0.762,
         "rating": 0,
-        "distance": 0.664,
-        "going": 0.769,
+        "distance": 0.732,
+        "going": 0.802,
         "draw": 0.875,
-        "jockey": 0.65,
-        "trainer": 0.611,
+        "jockey": 0.63,
+        "trainer": 0.61,
         "weight": 1,
-        "headToHead": 0.447,
-        "recencyMargin": 0.656
+        "headToHead": 0.403,
+        "recencyMargin": 0.732
       },
       "contrib": {
-        "form": 11.85,
+        "form": 13.72,
         "rating": 0,
-        "distance": 6.64,
-        "going": 6.15,
+        "distance": 7.32,
+        "going": 6.42,
         "draw": 5.25,
-        "jockey": 1.95,
+        "jockey": 1.89,
         "trainer": 3.05,
         "weight": 6,
-        "headToHead": 5.36,
-        "recencyMargin": 7.87
+        "headToHead": 4.83,
+        "recencyMargin": 8.78
       },
-      "knownRuns": 5,
+      "knownRuns": 6,
       "career": null,
       "h2h": {
         "record": "1-2",
@@ -738,53 +522,56 @@
         "meetings": 3,
         "smallSample": true,
         "beats": [
-          "Who Is She"
+          "WHO IS SHE"
         ],
         "losesTo": [
-          "Princess Of Bayeux",
-          "Princess Of Bayeux"
+          "PRINCESS OF BAYEUX",
+          "PRINCESS OF BAYEUX"
         ]
       },
       "recentForm": [
-        "11th of 11 last start.",
+        "Won last start by 2.25L over 1600m at Kenilworth.",
+        "In form — 2 wins from last 6.",
         "Course-and-distance winner — has won here over 1600m."
       ],
       "combo": {
-        "starts": 1,
-        "wins": 0,
-        "places": 0,
-        "winPct": 0,
-        "record": "0-1"
+        "starts": 5,
+        "wins": 1,
+        "places": 1,
+        "winPct": 20,
+        "record": "1-5"
       },
       "jockeyRec": {
-        "starts": 110,
-        "wins": 25,
-        "places": 50,
-        "winPct": 23,
-        "placePct": 45,
-        "record": "25-110"
+        "starts": 132,
+        "wins": 28,
+        "places": 62,
+        "winPct": 21,
+        "placePct": 47,
+        "record": "28-132"
       },
       "trainerRec": {
-        "starts": 84,
-        "wins": 17,
-        "places": 40,
+        "starts": 105,
+        "wins": 21,
+        "places": 48,
         "winPct": 20,
-        "record": "17-84"
+        "record": "21-105"
       },
       "partnership": {
-        "starts": 0,
-        "wins": 0,
-        "places": 0,
-        "newPartnership": true
+        "starts": 1,
+        "wins": 1,
+        "places": 1,
+        "newPartnership": false,
+        "record": "1-1"
       },
       "classMove": null,
       "reasoning": [
-        "11th of 11 last start.",
+        "Won last start by 2.25L over 1600m at Kenilworth.",
+        "In form — 2 wins from last 6.",
         "Course-and-distance winner — has won here over 1600m.",
-        "Why it can win: 23%-strike jockey booked; stable in form (20%); well-in at the weights (54.5kg).",
-        "Against it: lower-rated (MR 51); beaten by Princess Of Bayeux before.",
-        "Jockey K De Melo in form (23% strike).",
-        "Has beaten Who Is She before (H2H 1-2 ⚠ small sample)."
+        "Why it can win: 21%-strike jockey booked; stable in form (20%); well-in at the weights (54.5kg).",
+        "Against it: lower-rated (MR 51); beaten by PRINCESS OF BAYEUX before.",
+        "Jockey K De Melo in form (21% strike).",
+        "Has beaten WHO IS SHE before (H2H 1-2 ⚠ small sample)."
       ],
       "_strengths": [
         "jockey",
@@ -796,95 +583,93 @@
         "headToHead"
       ],
       "_strReasons": [
-        "23%-strike jockey booked",
+        "21%-strike jockey booked",
         "stable in form (20%)",
         "well-in at the weights (54.5kg)"
       ],
       "_conReasons": [
         "lower-rated (MR 51)",
-        "beaten by Princess Of Bayeux before"
+        "beaten by PRINCESS OF BAYEUX before"
       ],
-      "rank": 7,
-      "pWin": 0.0743,
-      "pPlace": 0.2616,
+      "rank": 5,
+      "pWin": 0.0901,
+      "pPlace": 0.3025,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Amayah",
-      "key": "AMAYAH",
-      "draw": 6,
-      "rating": 53,
-      "jockey": "J V'd Merwe",
-      "trainer": "Candice Bass",
-      "weight": 59.5,
+      "name": "PRINCESS OF BAYEUX",
+      "key": "PRINCESS OF BAYEUX",
+      "draw": 7,
+      "rating": 73,
+      "jockey": "Brevan Plaatjies",
+      "trainer": "Robert Barrett",
+      "weight": 55.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 29.3,
+      "score": 56.2,
       "factors": {
-        "form": 0.156,
-        "rating": 0.063,
-        "distance": 0.446,
-        "going": 0.519,
-        "draw": 0.688,
-        "jockey": 0.486,
-        "trainer": 0.562,
-        "weight": 0.286,
-        "headToHead": 0,
-        "recencyMargin": 0.467
+        "form": 0.355,
+        "rating": 0.688,
+        "distance": 0.56,
+        "going": 0.705,
+        "draw": 0.625,
+        "jockey": 0.378,
+        "trainer": 0.603,
+        "weight": 0.857,
+        "headToHead": 0.652,
+        "recencyMargin": 0.369
       },
       "contrib": {
-        "form": 2.81,
-        "rating": 1,
-        "distance": 4.46,
-        "going": 4.15,
-        "draw": 4.13,
-        "jockey": 1.46,
-        "trainer": 2.81,
-        "weight": 1.71,
-        "headToHead": 0,
-        "recencyMargin": 5.6
+        "form": 6.38,
+        "rating": 11,
+        "distance": 5.6,
+        "going": 5.64,
+        "draw": 3.75,
+        "jockey": 1.13,
+        "trainer": 3.02,
+        "weight": 5.14,
+        "headToHead": 7.83,
+        "recencyMargin": 4.43
       },
-      "knownRuns": 3,
+      "knownRuns": 2,
       "career": null,
       "h2h": {
-        "record": "0-4",
-        "wins": 0,
-        "losses": 4,
-        "meetings": 4,
+        "record": "2-0",
+        "wins": 2,
+        "losses": 0,
+        "meetings": 2,
         "smallSample": true,
-        "beats": [],
-        "losesTo": [
-          "Boozy Susie",
-          "Lady Veritas",
-          "Eisteddfod",
-          "Eisteddfod"
-        ]
+        "beats": [
+          "MISS ATTITUDE",
+          "MISS ATTITUDE"
+        ],
+        "losesTo": []
       },
       "recentForm": [
-        "9th of 10 last start."
+        "10th of 11 last start."
       ],
       "combo": {
-        "starts": 30,
-        "wins": 2,
-        "places": 9,
-        "winPct": 7,
-        "record": "2-30"
+        "starts": 9,
+        "wins": 1,
+        "places": 4,
+        "winPct": 11,
+        "record": "1-9"
       },
       "jockeyRec": {
-        "starts": 181,
-        "wins": 21,
-        "places": 70,
-        "winPct": 12,
-        "placePct": 39,
-        "record": "21-181"
+        "starts": 98,
+        "wins": 4,
+        "places": 19,
+        "winPct": 4,
+        "placePct": 19,
+        "record": "4-98"
       },
       "trainerRec": {
-        "starts": 224,
-        "wins": 37,
-        "places": 88,
-        "winPct": 17,
-        "record": "37-224"
+        "starts": 23,
+        "wins": 5,
+        "places": 10,
+        "winPct": 22,
+        "record": "5-23"
       },
       "partnership": {
         "starts": 0,
@@ -894,28 +679,260 @@
       },
       "classMove": null,
       "reasoning": [
-        "9th of 10 last start.",
-        "Why it can win: stable in form (17%).",
-        "Against it: patchy recent form; unproven at this trip.",
-        "Beaten by Boozy Susie, Lady Veritas, Eisteddfod in the past (H2H 0-4 ⚠ small sample)."
+        "10th of 11 last start.",
+        "Why it can win: stable in form (22%); well-in at the weights (55.5kg); has beaten MISS ATTITUDE.",
+        "Against it: lightly-supported jockey booking; well beaten lately.",
+        "Has beaten MISS ATTITUDE before (H2H 2-0 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "trainer",
+        "weight",
+        "headToHead"
+      ],
+      "_concerns": [
+        "jockey",
+        "recencyMargin"
+      ],
+      "_strReasons": [
+        "stable in form (22%)",
+        "well-in at the weights (55.5kg)",
+        "has beaten MISS ATTITUDE"
+      ],
+      "_conReasons": [
+        "lightly-supported jockey booking",
+        "well beaten lately"
+      ],
+      "rank": 6,
+      "pWin": 0.0748,
+      "pPlace": 0.2559,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "LADY VERITAS",
+      "key": "LADY VERITAS",
+      "draw": 5,
+      "rating": 81,
+      "jockey": "Chad Little",
+      "trainer": "Greg Ennion",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 46.5,
+      "factors": {
+        "form": 0.264,
+        "rating": 0.938,
+        "distance": 0.588,
+        "going": 0.35,
+        "draw": 0.75,
+        "jockey": 0.45,
+        "trainer": 0.43,
+        "weight": 0.214,
+        "headToHead": 0.183,
+        "recencyMargin": 0.39
+      },
+      "contrib": {
+        "form": 4.75,
+        "rating": 15,
+        "distance": 5.88,
+        "going": 2.8,
+        "draw": 4.5,
+        "jockey": 1.35,
+        "trainer": 2.15,
+        "weight": 1.29,
+        "headToHead": 2.19,
+        "recencyMargin": 4.68
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "3-5",
+        "wins": 3,
+        "losses": 5,
+        "meetings": 8,
+        "smallSample": false,
+        "beats": [
+          "BOOZY SUSIE",
+          "AMAYAH",
+          "EISTEDDFOD"
+        ],
+        "losesTo": [
+          "BOOZY SUSIE",
+          "WHO IS SHE",
+          "AMAYAH",
+          "BENEATH THE CLOUDS",
+          "BENEATH THE CLOUDS"
+        ]
+      },
+      "recentForm": [
+        "9th of 9 last start.",
+        "Course-and-distance winner — has won here over 1600m."
+      ],
+      "combo": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-1"
+      },
+      "jockeyRec": {
+        "starts": 99,
+        "wins": 9,
+        "places": 24,
+        "winPct": 9,
+        "placePct": 24,
+        "record": "9-99"
+      },
+      "trainerRec": {
+        "starts": 153,
+        "wins": 12,
+        "places": 42,
+        "winPct": 8,
+        "record": "12-153"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "9th of 9 last start.",
+        "Course-and-distance winner — has won here over 1600m.",
+        "Why it can win: well-rated (MR 81).",
+        "Against it: patchy recent form; questions on the going.",
+        "Has beaten BOOZY SUSIE, AMAYAH, EISTEDDFOD before (H2H 3-5)."
+      ],
+      "_strengths": [
+        "rating"
+      ],
+      "_concerns": [
+        "form",
+        "going"
+      ],
+      "_strReasons": [
+        "well-rated (MR 81)"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "questions on the going"
+      ],
+      "rank": 7,
+      "pWin": 0.0439,
+      "pPlace": 0.1557,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "AMAYAH",
+      "key": "AMAYAH",
+      "draw": 6,
+      "rating": 53,
+      "jockey": "J V'd Merwe",
+      "trainer": "Candice Bass",
+      "weight": 59.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 38.4,
+      "factors": {
+        "form": 0.419,
+        "rating": 0.063,
+        "distance": 0.564,
+        "going": 0.679,
+        "draw": 0.688,
+        "jockey": 0.485,
+        "trainer": 0.559,
+        "weight": 0.286,
+        "headToHead": 0,
+        "recencyMargin": 0.596
+      },
+      "contrib": {
+        "form": 7.54,
+        "rating": 1,
+        "distance": 5.64,
+        "going": 5.43,
+        "draw": 4.13,
+        "jockey": 1.46,
+        "trainer": 2.79,
+        "weight": 1.71,
+        "headToHead": 0,
+        "recencyMargin": 7.16
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "1-5",
+        "wins": 1,
+        "losses": 5,
+        "meetings": 6,
+        "smallSample": false,
+        "beats": [
+          "LADY VERITAS"
+        ],
+        "losesTo": [
+          "BOOZY SUSIE",
+          "BOOZY SUSIE",
+          "LADY VERITAS",
+          "EISTEDDFOD",
+          "EISTEDDFOD"
+        ]
+      },
+      "recentForm": [
+        "Beaten only 1L into 2nd last start — right there."
+      ],
+      "combo": {
+        "starts": 32,
+        "wins": 2,
+        "places": 10,
+        "winPct": 6,
+        "record": "2-32"
+      },
+      "jockeyRec": {
+        "starts": 208,
+        "wins": 24,
+        "places": 78,
+        "winPct": 12,
+        "placePct": 38,
+        "record": "24-208"
+      },
+      "trainerRec": {
+        "starts": 276,
+        "wins": 45,
+        "places": 107,
+        "winPct": 16,
+        "record": "45-276"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "Beaten only 1L into 2nd last start — right there.",
+        "Why it can win: stable in form (16%).",
+        "Against it: beaten by BOOZY SUSIE, LADY VERITAS before; lower-rated (MR 53).",
+        "Has beaten LADY VERITAS before (H2H 1-5)."
       ],
       "_strengths": [
         "trainer"
       ],
       "_concerns": [
-        "form",
-        "distance"
+        "headToHead",
+        "rating"
       ],
       "_strReasons": [
-        "stable in form (17%)"
+        "stable in form (16%)"
       ],
       "_conReasons": [
-        "patchy recent form",
-        "unproven at this trip"
+        "beaten by BOOZY SUSIE, LADY VERITAS before",
+        "lower-rated (MR 53)"
       ],
       "rank": 8,
-      "pWin": 0.0169,
-      "pPlace": 0.0633,
+      "pWin": 0.0281,
+      "pPlace": 0.1016,
       "pMarket": null,
       "edge": null
     }
@@ -923,9 +940,9 @@
   "comparison": [
     {
       "no": null,
-      "name": "Beneath The Clouds",
+      "name": "BENEATH THE CLOUDS",
       "rank": 1,
-      "score": 81.7,
+      "score": 77.6,
       "rating": 83,
       "draw": 8,
       "weight": 61.5,
@@ -934,26 +951,26 @@
       "marketDisagree": false,
       "jockey": "G Wright",
       "trainer": "Michelle Rix",
-      "lastFive": "123",
-      "runsKnown": 3,
+      "lastFive": "6123",
+      "runsKnown": 4,
       "factors": {
-        "form": 0.87,
+        "form": 0.689,
         "rating": 1,
         "distance": 0.967,
         "going": 1,
         "draw": 0.563,
-        "jockey": 0.406,
-        "trainer": 0.44,
+        "jockey": 0.405,
+        "trainer": 0.453,
         "weight": 0,
         "headToHead": 1,
-        "recencyMargin": 0.858
+        "recencyMargin": 0.796
       }
     },
     {
       "no": null,
-      "name": "Who Is She",
+      "name": "WHO IS SHE",
       "rank": 2,
-      "score": 74.6,
+      "score": 74,
       "rating": 78,
       "draw": 1,
       "weight": 57,
@@ -970,18 +987,18 @@
         "distance": 0.873,
         "going": 0.904,
         "draw": 1,
-        "jockey": 0.491,
-        "trainer": 0.49,
+        "jockey": 0.471,
+        "trainer": 0.496,
         "weight": 0.643,
-        "headToHead": 0.456,
+        "headToHead": 0.413,
         "recencyMargin": 0.726
       }
     },
     {
       "no": null,
-      "name": "Eisteddfod",
+      "name": "EISTEDDFOD",
       "rank": 3,
-      "score": 70.9,
+      "score": 70.8,
       "rating": 79,
       "draw": 2,
       "weight": 57,
@@ -998,18 +1015,18 @@
         "distance": 0.771,
         "going": 0.713,
         "draw": 0.938,
-        "jockey": 0.562,
-        "trainer": 0.416,
+        "jockey": 0.598,
+        "trainer": 0.445,
         "weight": 0.643,
-        "headToHead": 0.631,
+        "headToHead": 0.602,
         "recencyMargin": 0.747
       }
     },
     {
       "no": null,
-      "name": "Boozy Susie",
+      "name": "BOOZY SUSIE",
       "rank": 4,
-      "score": 59.7,
+      "score": 69.5,
       "rating": 80,
       "draw": 4,
       "weight": 59.5,
@@ -1018,54 +1035,54 @@
       "marketDisagree": false,
       "jockey": "S Veale",
       "trainer": "James Crawford",
-      "lastFive": "6492",
-      "runsKnown": 4,
+      "lastFive": "16492",
+      "runsKnown": 5,
       "factors": {
-        "form": 0.418,
+        "form": 0.609,
         "rating": 0.906,
-        "distance": 0.738,
-        "going": 0.574,
+        "distance": 0.803,
+        "going": 0.744,
         "draw": 0.813,
-        "jockey": 0.465,
-        "trainer": 0.49,
+        "jockey": 0.476,
+        "trainer": 0.496,
         "weight": 0.286,
-        "headToHead": 0.432,
-        "recencyMargin": 0.638
+        "headToHead": 0.661,
+        "recencyMargin": 0.733
       }
     },
     {
       "no": null,
-      "name": "Lady Veritas",
+      "name": "MISS ATTITUDE",
       "rank": 5,
-      "score": 58.2,
-      "rating": 81,
-      "draw": 5,
-      "weight": 60,
+      "score": 59.6,
+      "rating": 51,
+      "draw": 3,
+      "weight": 54.5,
       "odds": null,
       "marketRank": null,
       "marketDisagree": false,
-      "jockey": "Chad Little",
-      "trainer": "Greg Ennion",
-      "lastFive": "1041",
-      "runsKnown": 3,
+      "jockey": "K De Melo",
+      "trainer": "Adam Marcus",
+      "lastFive": "11384",
+      "runsKnown": 6,
       "factors": {
-        "form": 0.416,
-        "rating": 0.938,
-        "distance": 0.708,
-        "going": 0.45,
-        "draw": 0.75,
-        "jockey": 0.372,
-        "trainer": 0.416,
-        "weight": 0.214,
-        "headToHead": 0.571,
-        "recencyMargin": 0.569
+        "form": 0.762,
+        "rating": 0,
+        "distance": 0.732,
+        "going": 0.802,
+        "draw": 0.875,
+        "jockey": 0.63,
+        "trainer": 0.61,
+        "weight": 1,
+        "headToHead": 0.403,
+        "recencyMargin": 0.732
       }
     },
     {
       "no": null,
-      "name": "Princess Of Bayeux",
+      "name": "PRINCESS OF BAYEUX",
       "rank": 6,
-      "score": 56.5,
+      "score": 56.2,
       "rating": 73,
       "draw": 7,
       "weight": 55.5,
@@ -1082,46 +1099,46 @@
         "distance": 0.56,
         "going": 0.705,
         "draw": 0.625,
-        "jockey": 0.376,
-        "trainer": 0.6,
+        "jockey": 0.378,
+        "trainer": 0.603,
         "weight": 0.857,
-        "headToHead": 0.678,
+        "headToHead": 0.652,
         "recencyMargin": 0.369
       }
     },
     {
       "no": null,
-      "name": "Miss Attitude",
+      "name": "LADY VERITAS",
       "rank": 7,
-      "score": 56.4,
-      "rating": 51,
-      "draw": 3,
-      "weight": 54.5,
+      "score": 46.5,
+      "rating": 81,
+      "draw": 5,
+      "weight": 60,
       "odds": null,
       "marketRank": null,
       "marketDisagree": false,
-      "jockey": "K De Melo",
-      "trainer": "Adam Marcus",
-      "lastFive": "138411",
-      "runsKnown": 5,
+      "jockey": "Chad Little",
+      "trainer": "Greg Ennion",
+      "lastFive": "91041",
+      "runsKnown": 4,
       "factors": {
-        "form": 0.658,
-        "rating": 0,
-        "distance": 0.664,
-        "going": 0.769,
-        "draw": 0.875,
-        "jockey": 0.65,
-        "trainer": 0.611,
-        "weight": 1,
-        "headToHead": 0.447,
-        "recencyMargin": 0.656
+        "form": 0.264,
+        "rating": 0.938,
+        "distance": 0.588,
+        "going": 0.35,
+        "draw": 0.75,
+        "jockey": 0.45,
+        "trainer": 0.43,
+        "weight": 0.214,
+        "headToHead": 0.183,
+        "recencyMargin": 0.39
       }
     },
     {
       "no": null,
-      "name": "Amayah",
+      "name": "AMAYAH",
       "rank": 8,
-      "score": 29.3,
+      "score": 38.4,
       "rating": 53,
       "draw": 6,
       "weight": 59.5,
@@ -1130,170 +1147,177 @@
       "marketDisagree": false,
       "jockey": "J V'd Merwe",
       "trainer": "Candice Bass",
-      "lastFive": "9714",
-      "runsKnown": 3,
+      "lastFive": "29714",
+      "runsKnown": 4,
       "factors": {
-        "form": 0.156,
+        "form": 0.419,
         "rating": 0.063,
-        "distance": 0.446,
-        "going": 0.519,
+        "distance": 0.564,
+        "going": 0.679,
         "draw": 0.688,
-        "jockey": 0.486,
-        "trainer": 0.562,
+        "jockey": 0.485,
+        "trainer": 0.559,
         "weight": 0.286,
         "headToHead": 0,
-        "recencyMargin": 0.467
+        "recencyMargin": 0.596
       }
     }
   ],
   "headToHead": [
     {
-      "name": "Beneath The Clouds",
+      "name": "BENEATH THE CLOUDS",
       "key": "BENEATH THE CLOUDS",
       "points": 5.436,
       "wins": 5,
       "losses": 0,
       "meetings": 5,
       "beats": [
-        "Boozy Susie",
-        "Who Is She",
-        "Lady Veritas",
-        "Lady Veritas",
-        "Eisteddfod"
+        "BOOZY SUSIE",
+        "WHO IS SHE",
+        "LADY VERITAS",
+        "LADY VERITAS",
+        "EISTEDDFOD"
       ],
       "losesTo": [],
       "record": "5-0",
       "smallSample": false
     },
     {
-      "name": "Princess Of Bayeux",
+      "name": "BOOZY SUSIE",
+      "key": "BOOZY SUSIE",
+      "points": 1.826,
+      "wins": 4,
+      "losses": 4,
+      "meetings": 8,
+      "beats": [
+        "LADY VERITAS",
+        "AMAYAH",
+        "AMAYAH",
+        "EISTEDDFOD"
+      ],
+      "losesTo": [
+        "LADY VERITAS",
+        "EISTEDDFOD",
+        "EISTEDDFOD",
+        "BENEATH THE CLOUDS"
+      ],
+      "record": "4-4",
+      "smallSample": false
+    },
+    {
+      "name": "PRINCESS OF BAYEUX",
       "key": "PRINCESS OF BAYEUX",
       "points": 1.735,
       "wins": 2,
       "losses": 0,
       "meetings": 2,
       "beats": [
-        "Miss Attitude",
-        "Miss Attitude"
+        "MISS ATTITUDE",
+        "MISS ATTITUDE"
       ],
       "losesTo": [],
       "record": "2-0",
       "smallSample": true
     },
     {
-      "name": "Eisteddfod",
+      "name": "EISTEDDFOD",
       "key": "EISTEDDFOD",
       "points": 1.201,
       "wins": 4,
       "losses": 3,
       "meetings": 7,
       "beats": [
-        "Boozy Susie",
-        "Boozy Susie",
-        "Amayah",
-        "Amayah"
+        "BOOZY SUSIE",
+        "BOOZY SUSIE",
+        "AMAYAH",
+        "AMAYAH"
       ],
       "losesTo": [
-        "Boozy Susie",
-        "Lady Veritas",
-        "Beneath The Clouds"
+        "BOOZY SUSIE",
+        "LADY VERITAS",
+        "BENEATH THE CLOUDS"
       ],
       "record": "4-3",
       "smallSample": false
     },
     {
-      "name": "Lady Veritas",
-      "key": "LADY VERITAS",
-      "points": 0.504,
-      "wins": 3,
-      "losses": 3,
-      "meetings": 6,
-      "beats": [
-        "Boozy Susie",
-        "Amayah",
-        "Eisteddfod"
-      ],
-      "losesTo": [
-        "Who Is She",
-        "Beneath The Clouds",
-        "Beneath The Clouds"
-      ],
-      "record": "3-3",
-      "smallSample": false
-    },
-    {
-      "name": "Who Is She",
+      "name": "WHO IS SHE",
       "key": "WHO IS SHE",
       "points": -0.811,
       "wins": 1,
       "losses": 2,
       "meetings": 3,
       "beats": [
-        "Lady Veritas"
+        "LADY VERITAS"
       ],
       "losesTo": [
-        "Miss Attitude",
-        "Beneath The Clouds"
+        "MISS ATTITUDE",
+        "BENEATH THE CLOUDS"
       ],
       "record": "1-2",
       "smallSample": true
     },
     {
-      "name": "Miss Attitude",
+      "name": "MISS ATTITUDE",
       "key": "MISS ATTITUDE",
       "points": -0.92,
       "wins": 1,
       "losses": 2,
       "meetings": 3,
       "beats": [
-        "Who Is She"
+        "WHO IS SHE"
       ],
       "losesTo": [
-        "Princess Of Bayeux",
-        "Princess Of Bayeux"
+        "PRINCESS OF BAYEUX",
+        "PRINCESS OF BAYEUX"
       ],
       "record": "1-2",
       "smallSample": true
     },
     {
-      "name": "Boozy Susie",
-      "key": "BOOZY SUSIE",
-      "points": -1.092,
-      "wins": 2,
-      "losses": 4,
-      "meetings": 6,
+      "name": "LADY VERITAS",
+      "key": "LADY VERITAS",
+      "points": -3.26,
+      "wins": 3,
+      "losses": 5,
+      "meetings": 8,
       "beats": [
-        "Amayah",
-        "Eisteddfod"
+        "BOOZY SUSIE",
+        "AMAYAH",
+        "EISTEDDFOD"
       ],
       "losesTo": [
-        "Lady Veritas",
-        "Eisteddfod",
-        "Eisteddfod",
-        "Beneath The Clouds"
+        "BOOZY SUSIE",
+        "WHO IS SHE",
+        "AMAYAH",
+        "BENEATH THE CLOUDS",
+        "BENEATH THE CLOUDS"
       ],
-      "record": "2-4",
+      "record": "3-5",
       "smallSample": false
     },
     {
-      "name": "Amayah",
+      "name": "AMAYAH",
       "key": "AMAYAH",
-      "points": -6.053,
-      "wins": 0,
-      "losses": 4,
-      "meetings": 4,
-      "beats": [],
-      "losesTo": [
-        "Boozy Susie",
-        "Lady Veritas",
-        "Eisteddfod",
-        "Eisteddfod"
+      "points": -5.206,
+      "wins": 1,
+      "losses": 5,
+      "meetings": 6,
+      "beats": [
+        "LADY VERITAS"
       ],
-      "record": "0-4",
-      "smallSample": true
+      "losesTo": [
+        "BOOZY SUSIE",
+        "BOOZY SUSIE",
+        "LADY VERITAS",
+        "EISTEDDFOD",
+        "EISTEDDFOD"
+      ],
+      "record": "1-5",
+      "smallSample": false
     }
   ],
-  "strongest": "Beneath The Clouds",
+  "strongest": "BENEATH THE CLOUDS",
   "places": 3,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

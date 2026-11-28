@@ -9,13 +9,13 @@
   "surface": null,
   "classLabel": null,
   "source": "sportinglife",
-  "generated": "2026-11-28T09:25:14.204Z",
+  "generated": "2026-11-28T11:37:27.243Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
   "ranked": [
     {
-      "name": "Vercicat",
+      "name": "VERCICAT",
       "key": "VERCICAT",
       "draw": 3,
       "rating": 85,
@@ -31,8 +31,8 @@
         "distance": 0.906,
         "going": 0.906,
         "draw": 0.875,
-        "jockey": 0.588,
-        "trainer": 0.55,
+        "jockey": 0.596,
+        "trainer": 0.547,
         "weight": 0.889,
         "headToHead": 0.688,
         "recencyMargin": 0.893
@@ -43,8 +43,8 @@
         "distance": 9.06,
         "going": 7.25,
         "draw": 5.25,
-        "jockey": 1.77,
-        "trainer": 2.75,
+        "jockey": 1.79,
+        "trainer": 2.73,
         "weight": 5.33,
         "headToHead": 8.25,
         "recencyMargin": 10.71
@@ -58,13 +58,13 @@
         "meetings": 5,
         "smallSample": false,
         "beats": [
-          "Celtic Chief",
-          "Behave Harris",
-          "Dawn's Early Light"
+          "CELTIC CHIEF",
+          "BEHAVE HARRIS",
+          "DAWN'S EARLY LIGHT"
         ],
         "losesTo": [
-          "Avignon",
-          "Avignon"
+          "AVIGNON",
+          "AVIGNON"
         ]
       },
       "recentForm": [
@@ -72,26 +72,26 @@
         "Consistent — placed in 4 of last 5."
       ],
       "combo": {
-        "starts": 45,
-        "wins": 10,
-        "places": 26,
-        "winPct": 22,
-        "record": "10-45"
+        "starts": 44,
+        "wins": 9,
+        "places": 25,
+        "winPct": 20,
+        "record": "9-44"
       },
       "jockeyRec": {
-        "starts": 230,
-        "wins": 42,
-        "places": 120,
-        "winPct": 18,
-        "placePct": 52,
-        "record": "42-230"
+        "starts": 186,
+        "wins": 35,
+        "places": 100,
+        "winPct": 19,
+        "placePct": 54,
+        "record": "35-186"
       },
       "trainerRec": {
-        "starts": 401,
-        "wins": 63,
-        "places": 169,
-        "winPct": 16,
-        "record": "63-401"
+        "starts": 394,
+        "wins": 61,
+        "places": 165,
+        "winPct": 15,
+        "record": "61-394"
       },
       "partnership": {
         "starts": 0,
@@ -103,30 +103,30 @@
       "reasoning": [
         "Beaten only half a length into 2nd last start — right there.",
         "Consistent — placed in 4 of last 5.",
-        "Why it can win: strong recent form; top-rated in the field (MR 85); hitting the line hard lately.",
-        "Jockey R Fourie in form (18% strike).",
-        "Has beaten Celtic Chief, Behave Harris, Dawn's Early Light before (H2H 3-2)."
+        "Why it can win: strong recent form; top-rated in the field (MR 85); 19%-strike jockey booked.",
+        "Jockey R Fourie in form (19% strike).",
+        "Has beaten CELTIC CHIEF, BEHAVE HARRIS, DAWN'S EARLY LIGHT before (H2H 3-2)."
       ],
       "_strengths": [
         "form",
         "rating",
-        "recencyMargin"
+        "jockey"
       ],
       "_concerns": [],
       "_strReasons": [
         "strong recent form",
         "top-rated in the field (MR 85)",
-        "hitting the line hard lately"
+        "19%-strike jockey booked"
       ],
       "_conReasons": [],
       "rank": 1,
-      "pWin": 0.3454,
-      "pPlace": 0.7776,
+      "pWin": 0.3461,
+      "pPlace": 0.7787,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Gold Dust",
+      "name": "GOLD DUST",
       "key": "GOLD DUST",
       "draw": 1,
       "rating": 74,
@@ -135,14 +135,14 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 70.5,
+      "score": 70.6,
       "factors": {
         "form": 0.763,
         "rating": 0.593,
         "distance": 0.807,
         "going": 0.838,
         "draw": 1,
-        "jockey": 0.436,
+        "jockey": 0.439,
         "trainer": 0.444,
         "weight": 0,
         "headToHead": 0.856,
@@ -154,7 +154,7 @@
         "distance": 8.07,
         "going": 6.7,
         "draw": 6,
-        "jockey": 1.31,
+        "jockey": 1.32,
         "trainer": 2.22,
         "weight": 0,
         "headToHead": 10.27,
@@ -169,9 +169,9 @@
         "meetings": 3,
         "smallSample": true,
         "beats": [
-          "Like Dynamite",
-          "Avignon",
-          "Dawn's Early Light"
+          "LIKE DYNAMITE",
+          "AVIGNON",
+          "DAWN'S EARLY LIGHT"
         ],
         "losesTo": []
       },
@@ -187,12 +187,12 @@
         "record": "1-22"
       },
       "jockeyRec": {
-        "starts": 134,
+        "starts": 131,
         "wins": 11,
         "places": 37,
         "winPct": 8,
         "placePct": 28,
-        "record": "11-134"
+        "record": "11-131"
       },
       "trainerRec": {
         "starts": 115,
@@ -212,10 +212,10 @@
       "reasoning": [
         "Beaten only half a length into 2nd last start — right there.",
         "Consistent — placed in 2 of last 3.",
-        "Why it can win: drawn 1 — a handy low draw; has beaten Like Dynamite, Avignon; strong recent form.",
+        "Why it can win: drawn 1 — a handy low draw; has beaten LIKE DYNAMITE, AVIGNON; strong recent form.",
         "Against it: stable out of form; top-weight (60kg).",
         "Winning partnership: Sifisokuhle Bungane 1-3 on this horse.",
-        "Has beaten Like Dynamite, Avignon, Dawn's Early Light before (H2H 3-0 ⚠ small sample)."
+        "Has beaten LIKE DYNAMITE, AVIGNON, DAWN'S EARLY LIGHT before (H2H 3-0 ⚠ small sample)."
       ],
       "_strengths": [
         "draw",
@@ -228,7 +228,7 @@
       ],
       "_strReasons": [
         "drawn 1 — a handy low draw",
-        "has beaten Like Dynamite, Avignon",
+        "has beaten LIKE DYNAMITE, AVIGNON",
         "strong recent form"
       ],
       "_conReasons": [
@@ -236,13 +236,13 @@
         "top-weight (60kg)"
       ],
       "rank": 2,
-      "pWin": 0.1587,
-      "pPlace": 0.5011,
+      "pWin": 0.1595,
+      "pPlace": 0.5037,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Behave Harris",
+      "name": "BEHAVE HARRIS",
       "key": "BEHAVE HARRIS",
       "draw": 7,
       "rating": 83,
@@ -258,7 +258,7 @@
         "distance": 0.765,
         "going": 0.675,
         "draw": 0.625,
-        "jockey": 0.48,
+        "jockey": 0.481,
         "trainer": 0.609,
         "weight": 0.222,
         "headToHead": 0.602,
@@ -285,11 +285,11 @@
         "meetings": 3,
         "smallSample": true,
         "beats": [
-          "Celtic Chief",
-          "Paratrooper"
+          "CELTIC CHIEF",
+          "PARATROOPER"
         ],
         "losesTo": [
-          "Vercicat"
+          "VERCICAT"
         ]
       },
       "recentForm": [
@@ -303,12 +303,12 @@
         "record": "1-14"
       },
       "jockeyRec": {
-        "starts": 205,
+        "starts": 204,
         "wins": 23,
         "places": 76,
         "winPct": 11,
         "placePct": 37,
-        "record": "23-205"
+        "record": "23-204"
       },
       "trainerRec": {
         "starts": 100,
@@ -329,7 +329,7 @@
         "4th of 7 last start.",
         "Why it can win: stable in form (20%); well-rated (MR 83).",
         "Against it: top-weight (59kg).",
-        "Has beaten Celtic Chief, Paratrooper before (H2H 2-1 ⚠ small sample)."
+        "Has beaten CELTIC CHIEF, PARATROOPER before (H2H 2-1 ⚠ small sample)."
       ],
       "_strengths": [
         "trainer",
@@ -346,13 +346,13 @@
         "top-weight (59kg)"
       ],
       "rank": 3,
-      "pWin": 0.12,
-      "pPlace": 0.403,
+      "pWin": 0.1199,
+      "pPlace": 0.4032,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Avignon",
+      "name": "AVIGNON",
       "key": "AVIGNON",
       "draw": 5,
       "rating": 58,
@@ -361,14 +361,14 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 65,
+      "score": 65.1,
       "factors": {
         "form": 0.81,
         "rating": 0,
         "distance": 0.935,
         "going": 0.984,
         "draw": 0.75,
-        "jockey": 0.513,
+        "jockey": 0.538,
         "trainer": 0.451,
         "weight": 0,
         "headToHead": 1,
@@ -380,7 +380,7 @@
         "distance": 9.35,
         "going": 7.87,
         "draw": 4.5,
-        "jockey": 1.54,
+        "jockey": 1.61,
         "trainer": 2.26,
         "weight": 0,
         "headToHead": 12,
@@ -395,14 +395,14 @@
         "meetings": 6,
         "smallSample": false,
         "beats": [
-          "Celtic Chief",
-          "Vercicat",
-          "Vercicat",
-          "Dawn's Early Light",
-          "Paratrooper"
+          "CELTIC CHIEF",
+          "VERCICAT",
+          "VERCICAT",
+          "DAWN'S EARLY LIGHT",
+          "PARATROOPER"
         ],
         "losesTo": [
-          "Gold Dust"
+          "GOLD DUST"
         ]
       },
       "recentForm": [
@@ -418,12 +418,12 @@
         "record": "4-20"
       },
       "jockeyRec": {
-        "starts": 82,
-        "wins": 11,
-        "places": 29,
-        "winPct": 13,
-        "placePct": 35,
-        "record": "11-82"
+        "starts": 32,
+        "wins": 5,
+        "places": 14,
+        "winPct": 16,
+        "placePct": 44,
+        "record": "5-32"
       },
       "trainerRec": {
         "starts": 130,
@@ -444,10 +444,10 @@
         "Won last start by 4.50L over 1250m at Durbanville.",
         "In form — 3 wins from last 6.",
         "Course-and-distance winner — has won here over 1250m.",
-        "Why it can win: has won at 1250m; handles the Good to Soft going; has beaten Celtic Chief, Vercicat.",
+        "Why it can win: has won at 1250m; handles the Good to Soft going; has beaten CELTIC CHIEF, VERCICAT.",
         "Against it: lower-rated (MR 58); top-weight (60kg).",
         "Winning partnership: Dezahn Louw 2-2 on this horse.",
-        "Has beaten Celtic Chief, Vercicat, Dawn's Early Light, Paratrooper before (H2H 5-1)."
+        "Has beaten CELTIC CHIEF, VERCICAT, DAWN'S EARLY LIGHT, PARATROOPER before (H2H 5-1)."
       ],
       "_strengths": [
         "distance",
@@ -461,20 +461,20 @@
       "_strReasons": [
         "has won at 1250m",
         "handles the Good to Soft going",
-        "has beaten Celtic Chief, Vercicat"
+        "has beaten CELTIC CHIEF, VERCICAT"
       ],
       "_conReasons": [
         "lower-rated (MR 58)",
         "top-weight (60kg)"
       ],
       "rank": 4,
-      "pWin": 0.1174,
-      "pPlace": 0.3958,
+      "pWin": 0.1179,
+      "pPlace": 0.3977,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Like Dynamite",
+      "name": "LIKE DYNAMITE",
       "key": "LIKE DYNAMITE",
       "draw": 6,
       "rating": null,
@@ -517,10 +517,10 @@
         "meetings": 2,
         "smallSample": true,
         "beats": [
-          "Dawn's Early Light"
+          "DAWN'S EARLY LIGHT"
         ],
         "losesTo": [
-          "Gold Dust"
+          "GOLD DUST"
         ]
       },
       "recentForm": [
@@ -562,7 +562,7 @@
         "Won by 10L recently — has a telling turn of foot.",
         "Against it: lightly-supported jockey booking; up in class.",
         "Winning partnership: Oswald Noach 1-3 on this horse.",
-        "Has beaten Dawn's Early Light before (H2H 1-1 ⚠ small sample)."
+        "Has beaten DAWN'S EARLY LIGHT before (H2H 1-1 ⚠ small sample)."
       ],
       "_strengths": [],
       "_concerns": [
@@ -575,13 +575,13 @@
         "up in class"
       ],
       "rank": 5,
-      "pWin": 0.0996,
-      "pPlace": 0.3445,
+      "pWin": 0.0995,
+      "pPlace": 0.3444,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Paratrooper",
+      "name": "PARATROOPER",
       "key": "PARATROOPER",
       "draw": 8,
       "rating": 73,
@@ -597,7 +597,7 @@
         "distance": 0.87,
         "going": 0.87,
         "draw": 0.563,
-        "jockey": 0.608,
+        "jockey": 0.593,
         "trainer": 0.446,
         "weight": 0.889,
         "headToHead": 0.327,
@@ -609,7 +609,7 @@
         "distance": 8.7,
         "going": 6.96,
         "draw": 3.38,
-        "jockey": 1.83,
+        "jockey": 1.78,
         "trainer": 2.23,
         "weight": 5.33,
         "headToHead": 3.92,
@@ -625,8 +625,8 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Behave Harris",
-          "Avignon"
+          "BEHAVE HARRIS",
+          "AVIGNON"
         ]
       },
       "recentForm": [
@@ -640,12 +640,12 @@
         "record": "1-7"
       },
       "jockeyRec": {
-        "starts": 121,
-        "wins": 24,
-        "places": 50,
+        "starts": 46,
+        "wins": 9,
+        "places": 19,
         "winPct": 20,
         "placePct": 41,
-        "record": "24-121"
+        "record": "9-46"
       },
       "trainerRec": {
         "starts": 223,
@@ -667,7 +667,7 @@
         "Why it can win: 20%-strike jockey booked; placed at this trip before; handles the Good to Soft going.",
         "Against it: stable out of form; well beaten lately.",
         "Jockey Kabelo Matsunyane in form (20% strike).",
-        "Beaten by Behave Harris, Avignon in the past (H2H 0-2 ⚠ small sample)."
+        "Beaten by BEHAVE HARRIS, AVIGNON in the past (H2H 0-2 ⚠ small sample)."
       ],
       "_strengths": [
         "jockey",
@@ -688,13 +688,13 @@
         "well beaten lately"
       ],
       "rank": 6,
-      "pWin": 0.0779,
-      "pPlace": 0.2772,
+      "pWin": 0.0777,
+      "pPlace": 0.277,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Celtic Chief",
+      "name": "CELTIC CHIEF",
       "key": "CELTIC CHIEF",
       "draw": 4,
       "rating": 75,
@@ -703,15 +703,15 @@
       "weight": 57.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 49.9,
+      "score": 49.4,
       "factors": {
         "form": 0.37,
         "rating": 0.63,
         "distance": 0.458,
         "going": 0.494,
         "draw": 0.813,
-        "jockey": 0.479,
-        "trainer": 0.598,
+        "jockey": 0.431,
+        "trainer": 0.521,
         "weight": 0.556,
         "headToHead": 0.242,
         "recencyMargin": 0.593
@@ -722,8 +722,8 @@
         "distance": 4.58,
         "going": 3.96,
         "draw": 4.88,
-        "jockey": 1.44,
-        "trainer": 2.99,
+        "jockey": 1.29,
+        "trainer": 2.61,
         "weight": 3.33,
         "headToHead": 2.91,
         "recencyMargin": 7.12
@@ -738,9 +738,9 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Behave Harris",
-          "Vercicat",
-          "Avignon"
+          "BEHAVE HARRIS",
+          "VERCICAT",
+          "AVIGNON"
         ]
       },
       "recentForm": [
@@ -754,19 +754,19 @@
         "record": "1-8"
       },
       "jockeyRec": {
-        "starts": 180,
-        "wins": 20,
-        "places": 71,
-        "winPct": 11,
-        "placePct": 39,
-        "record": "20-180"
+        "starts": 91,
+        "wins": 7,
+        "places": 29,
+        "winPct": 8,
+        "placePct": 32,
+        "record": "7-91"
       },
       "trainerRec": {
-        "starts": 45,
-        "wins": 9,
-        "places": 26,
-        "winPct": 20,
-        "record": "9-45"
+        "starts": 28,
+        "wins": 4,
+        "places": 14,
+        "winPct": 14,
+        "record": "4-28"
       },
       "partnership": {
         "starts": 0,
@@ -777,34 +777,34 @@
       "classMove": null,
       "reasoning": [
         "6th of 7 last start.",
-        "Why it can win: stable in form (20%); well-rated (MR 75).",
+        "Why it can win: well-rated (MR 75); stable in form (14%).",
         "Against it: patchy recent form; unproven at this trip.",
-        "Beaten by Behave Harris, Vercicat, Avignon in the past (H2H 0-3 ⚠ small sample)."
+        "Beaten by BEHAVE HARRIS, VERCICAT, AVIGNON in the past (H2H 0-3 ⚠ small sample)."
       ],
       "_strengths": [
-        "trainer",
-        "rating"
+        "rating",
+        "trainer"
       ],
       "_concerns": [
         "form",
         "distance"
       ],
       "_strReasons": [
-        "stable in form (20%)",
-        "well-rated (MR 75)"
+        "well-rated (MR 75)",
+        "stable in form (14%)"
       ],
       "_conReasons": [
         "patchy recent form",
         "unproven at this trip"
       ],
       "rank": 7,
-      "pWin": 0.0514,
-      "pPlace": 0.1889,
+      "pWin": 0.0498,
+      "pPlace": 0.1837,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Dawn's Early Light",
+      "name": "DAWN'S EARLY LIGHT",
       "key": "DAWNS EARLY LIGHT",
       "draw": 2,
       "rating": 72,
@@ -820,7 +820,7 @@
         "distance": 0.422,
         "going": 0.422,
         "draw": 0.938,
-        "jockey": 0.419,
+        "jockey": 0.408,
         "trainer": 0.449,
         "weight": 1,
         "headToHead": 0,
@@ -832,7 +832,7 @@
         "distance": 4.22,
         "going": 3.38,
         "draw": 5.63,
-        "jockey": 1.26,
+        "jockey": 1.23,
         "trainer": 2.24,
         "weight": 6,
         "headToHead": 0,
@@ -848,10 +848,10 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Gold Dust",
-          "Like Dynamite",
-          "Vercicat",
-          "Avignon"
+          "GOLD DUST",
+          "LIKE DYNAMITE",
+          "VERCICAT",
+          "AVIGNON"
         ]
       },
       "recentForm": [
@@ -865,12 +865,12 @@
         "record": "1-23"
       },
       "jockeyRec": {
-        "starts": 101,
-        "wins": 7,
-        "places": 29,
-        "winPct": 7,
-        "placePct": 29,
-        "record": "7-101"
+        "starts": 97,
+        "wins": 6,
+        "places": 27,
+        "winPct": 6,
+        "placePct": 28,
+        "record": "6-97"
       },
       "trainerRec": {
         "starts": 154,
@@ -891,7 +891,7 @@
         "9th of 10 last start.",
         "Why it can win: well-in at the weights (55.5kg); drawn 2 — a handy low draw.",
         "Against it: patchy recent form; unproven at this trip.",
-        "Beaten by Gold Dust, Like Dynamite, Vercicat, Avignon in the past (H2H 0-4 ⚠ small sample)."
+        "Beaten by GOLD DUST, LIKE DYNAMITE, VERCICAT, AVIGNON in the past (H2H 0-4 ⚠ small sample)."
       ],
       "_strengths": [
         "weight",
@@ -910,8 +910,8 @@
         "unproven at this trip"
       ],
       "rank": 8,
-      "pWin": 0.0297,
-      "pPlace": 0.112,
+      "pWin": 0.0296,
+      "pPlace": 0.1116,
       "pMarket": null,
       "edge": null
     }
@@ -919,7 +919,7 @@
   "comparison": [
     {
       "no": null,
-      "name": "Vercicat",
+      "name": "VERCICAT",
       "rank": 1,
       "score": 84.7,
       "rating": 85,
@@ -938,8 +938,8 @@
         "distance": 0.906,
         "going": 0.906,
         "draw": 0.875,
-        "jockey": 0.588,
-        "trainer": 0.55,
+        "jockey": 0.596,
+        "trainer": 0.547,
         "weight": 0.889,
         "headToHead": 0.688,
         "recencyMargin": 0.893
@@ -947,9 +947,9 @@
     },
     {
       "no": null,
-      "name": "Gold Dust",
+      "name": "GOLD DUST",
       "rank": 2,
-      "score": 70.5,
+      "score": 70.6,
       "rating": 74,
       "draw": 1,
       "weight": 60,
@@ -966,7 +966,7 @@
         "distance": 0.807,
         "going": 0.838,
         "draw": 1,
-        "jockey": 0.436,
+        "jockey": 0.439,
         "trainer": 0.444,
         "weight": 0,
         "headToHead": 0.856,
@@ -975,7 +975,7 @@
     },
     {
       "no": null,
-      "name": "Behave Harris",
+      "name": "BEHAVE HARRIS",
       "rank": 3,
       "score": 65.4,
       "rating": 83,
@@ -994,7 +994,7 @@
         "distance": 0.765,
         "going": 0.675,
         "draw": 0.625,
-        "jockey": 0.48,
+        "jockey": 0.481,
         "trainer": 0.609,
         "weight": 0.222,
         "headToHead": 0.602,
@@ -1003,9 +1003,9 @@
     },
     {
       "no": null,
-      "name": "Avignon",
+      "name": "AVIGNON",
       "rank": 4,
-      "score": 65,
+      "score": 65.1,
       "rating": 58,
       "draw": 5,
       "weight": 60,
@@ -1022,7 +1022,7 @@
         "distance": 0.935,
         "going": 0.984,
         "draw": 0.75,
-        "jockey": 0.513,
+        "jockey": 0.538,
         "trainer": 0.451,
         "weight": 0,
         "headToHead": 1,
@@ -1031,7 +1031,7 @@
     },
     {
       "no": null,
-      "name": "Like Dynamite",
+      "name": "LIKE DYNAMITE",
       "rank": 5,
       "score": 62,
       "rating": null,
@@ -1059,7 +1059,7 @@
     },
     {
       "no": null,
-      "name": "Paratrooper",
+      "name": "PARATROOPER",
       "rank": 6,
       "score": 57.5,
       "rating": 73,
@@ -1078,7 +1078,7 @@
         "distance": 0.87,
         "going": 0.87,
         "draw": 0.563,
-        "jockey": 0.608,
+        "jockey": 0.593,
         "trainer": 0.446,
         "weight": 0.889,
         "headToHead": 0.327,
@@ -1087,9 +1087,9 @@
     },
     {
       "no": null,
-      "name": "Celtic Chief",
+      "name": "CELTIC CHIEF",
       "rank": 7,
-      "score": 49.9,
+      "score": 49.4,
       "rating": 75,
       "draw": 4,
       "weight": 57.5,
@@ -1106,8 +1106,8 @@
         "distance": 0.458,
         "going": 0.494,
         "draw": 0.813,
-        "jockey": 0.479,
-        "trainer": 0.598,
+        "jockey": 0.431,
+        "trainer": 0.521,
         "weight": 0.556,
         "headToHead": 0.242,
         "recencyMargin": 0.593
@@ -1115,7 +1115,7 @@
     },
     {
       "no": null,
-      "name": "Dawn's Early Light",
+      "name": "DAWN'S EARLY LIGHT",
       "rank": 8,
       "score": 39.9,
       "rating": 72,
@@ -1134,7 +1134,7 @@
         "distance": 0.422,
         "going": 0.422,
         "draw": 0.938,
-        "jockey": 0.419,
+        "jockey": 0.408,
         "trainer": 0.449,
         "weight": 1,
         "headToHead": 0,
@@ -1144,95 +1144,95 @@
   ],
   "headToHead": [
     {
-      "name": "Avignon",
+      "name": "AVIGNON",
       "key": "AVIGNON",
       "points": 5.152,
       "wins": 5,
       "losses": 1,
       "meetings": 6,
       "beats": [
-        "Celtic Chief",
-        "Vercicat",
-        "Vercicat",
-        "Dawn's Early Light",
-        "Paratrooper"
+        "CELTIC CHIEF",
+        "VERCICAT",
+        "VERCICAT",
+        "DAWN'S EARLY LIGHT",
+        "PARATROOPER"
       ],
       "losesTo": [
-        "Gold Dust"
+        "GOLD DUST"
       ],
       "record": "5-1",
       "smallSample": false
     },
     {
-      "name": "Gold Dust",
+      "name": "GOLD DUST",
       "key": "GOLD DUST",
       "points": 3.565,
       "wins": 3,
       "losses": 0,
       "meetings": 3,
       "beats": [
-        "Like Dynamite",
-        "Avignon",
-        "Dawn's Early Light"
+        "LIKE DYNAMITE",
+        "AVIGNON",
+        "DAWN'S EARLY LIGHT"
       ],
       "losesTo": [],
       "record": "3-0",
       "smallSample": true
     },
     {
-      "name": "Vercicat",
+      "name": "VERCICAT",
       "key": "VERCICAT",
       "points": 1.718,
       "wins": 3,
       "losses": 2,
       "meetings": 5,
       "beats": [
-        "Celtic Chief",
-        "Behave Harris",
-        "Dawn's Early Light"
+        "CELTIC CHIEF",
+        "BEHAVE HARRIS",
+        "DAWN'S EARLY LIGHT"
       ],
       "losesTo": [
-        "Avignon",
-        "Avignon"
+        "AVIGNON",
+        "AVIGNON"
       ],
       "record": "3-2",
       "smallSample": false
     },
     {
-      "name": "Behave Harris",
+      "name": "BEHAVE HARRIS",
       "key": "BEHAVE HARRIS",
       "points": 0.78,
       "wins": 2,
       "losses": 1,
       "meetings": 3,
       "beats": [
-        "Celtic Chief",
-        "Paratrooper"
+        "CELTIC CHIEF",
+        "PARATROOPER"
       ],
       "losesTo": [
-        "Vercicat"
+        "VERCICAT"
       ],
       "record": "2-1",
       "smallSample": true
     },
     {
-      "name": "Like Dynamite",
+      "name": "LIKE DYNAMITE",
       "key": "LIKE DYNAMITE",
       "points": 0.06,
       "wins": 1,
       "losses": 1,
       "meetings": 2,
       "beats": [
-        "Dawn's Early Light"
+        "DAWN'S EARLY LIGHT"
       ],
       "losesTo": [
-        "Gold Dust"
+        "GOLD DUST"
       ],
       "record": "1-1",
       "smallSample": true
     },
     {
-      "name": "Paratrooper",
+      "name": "PARATROOPER",
       "key": "PARATROOPER",
       "points": -2.248,
       "wins": 0,
@@ -1240,14 +1240,14 @@
       "meetings": 2,
       "beats": [],
       "losesTo": [
-        "Behave Harris",
-        "Avignon"
+        "BEHAVE HARRIS",
+        "AVIGNON"
       ],
       "record": "0-2",
       "smallSample": true
     },
     {
-      "name": "Celtic Chief",
+      "name": "CELTIC CHIEF",
       "key": "CELTIC CHIEF",
       "points": -3.182,
       "wins": 0,
@@ -1255,15 +1255,15 @@
       "meetings": 3,
       "beats": [],
       "losesTo": [
-        "Behave Harris",
-        "Vercicat",
-        "Avignon"
+        "BEHAVE HARRIS",
+        "VERCICAT",
+        "AVIGNON"
       ],
       "record": "0-3",
       "smallSample": true
     },
     {
-      "name": "Dawn's Early Light",
+      "name": "DAWN'S EARLY LIGHT",
       "key": "DAWNS EARLY LIGHT",
       "points": -5.844,
       "wins": 0,
@@ -1271,16 +1271,16 @@
       "meetings": 4,
       "beats": [],
       "losesTo": [
-        "Gold Dust",
-        "Like Dynamite",
-        "Vercicat",
-        "Avignon"
+        "GOLD DUST",
+        "LIKE DYNAMITE",
+        "VERCICAT",
+        "AVIGNON"
       ],
       "record": "0-4",
       "smallSample": true
     }
   ],
-  "strongest": "Avignon",
+  "strongest": "AVIGNON",
   "places": 3,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

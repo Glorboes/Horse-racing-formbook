@@ -9,7 +9,7 @@
   "surface": null,
   "classLabel": "Maiden Plate",
   "source": "sportinglife",
-  "generated": "2026-11-28T09:32:34.129Z",
+  "generated": "2026-11-28T11:37:29.001Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
@@ -114,13 +114,13 @@
         "top-weight (62kg)"
       ],
       "rank": 1,
-      "pWin": 0.2356,
-      "pPlace": 0.4481,
+      "pWin": 0.236,
+      "pPlace": 0.4488,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Shesheleza",
+      "name": "SHESHELEZA",
       "key": "SHESHELEZA",
       "draw": 5,
       "rating": null,
@@ -163,7 +163,7 @@
         "meetings": 1,
         "smallSample": true,
         "beats": [
-          "Let's Celebrate"
+          "LET'S CELEBRATE"
         ],
         "losesTo": []
       },
@@ -192,9 +192,9 @@
       },
       "reasoning": [
         "4th of 11 last start.",
-        "Why it can win: has beaten Let's Celebrate; hitting the line hard lately.",
+        "Why it can win: has beaten LET'S CELEBRATE; hitting the line hard lately.",
         "Against it: stable out of form; lightly-supported jockey booking.",
-        "Has beaten Let's Celebrate before (H2H 1-0 ⚠ small sample)."
+        "Has beaten LET'S CELEBRATE before (H2H 1-0 ⚠ small sample)."
       ],
       "_strengths": [
         "headToHead",
@@ -205,7 +205,7 @@
         "jockey"
       ],
       "_strReasons": [
-        "has beaten Let's Celebrate",
+        "has beaten LET'S CELEBRATE",
         "hitting the line hard lately"
       ],
       "_conReasons": [
@@ -213,8 +213,8 @@
         "lightly-supported jockey booking"
       ],
       "rank": 2,
-      "pWin": 0.2021,
-      "pPlace": 0.3955,
+      "pWin": 0.2024,
+      "pPlace": 0.396,
       "pMarket": null,
       "edge": null
     },
@@ -236,7 +236,7 @@
         "going": 0.5,
         "draw": 0.929,
         "jockey": 0.5,
-        "trainer": 0.519,
+        "trainer": 0.515,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -248,7 +248,7 @@
         "going": 4,
         "draw": 5.57,
         "jockey": 1.5,
-        "trainer": 2.6,
+        "trainer": 2.58,
         "weight": 6,
         "headToHead": 6,
         "recencyMargin": 4.8
@@ -268,13 +268,18 @@
       "combo": null,
       "jockeyRec": null,
       "trainerRec": {
-        "starts": 574,
-        "wins": 90,
-        "places": 244,
-        "winPct": 16,
-        "record": "90-574"
+        "starts": 559,
+        "wins": 86,
+        "places": 236,
+        "winPct": 15,
+        "record": "86-559"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
         "Why it can win: well-in at the weights (58.5kg); drawn 2 — a handy low draw.",
@@ -298,13 +303,13 @@
         "outclassed by this field"
       ],
       "rank": 3,
-      "pWin": 0.1641,
-      "pPlace": 0.3305,
+      "pWin": 0.1643,
+      "pPlace": 0.3308,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Let's Celebrate",
+      "name": "LET'S CELEBRATE",
       "key": "LETS CELEBRATE",
       "draw": 3,
       "rating": null,
@@ -313,7 +318,7 @@
       "weight": 61,
       "odds": null,
       "oddsDecimal": null,
-      "score": 51.7,
+      "score": 51.6,
       "factors": {
         "form": 0.607,
         "rating": 0.5,
@@ -321,7 +326,7 @@
         "going": 0.675,
         "draw": 0.857,
         "jockey": 0.609,
-        "trainer": 0.524,
+        "trainer": 0.505,
         "weight": 0.286,
         "headToHead": 0,
         "recencyMargin": 0.539
@@ -333,7 +338,7 @@
         "going": 5.4,
         "draw": 5.14,
         "jockey": 1.83,
-        "trainer": 2.62,
+        "trainer": 2.52,
         "weight": 1.71,
         "headToHead": 0,
         "recencyMargin": 6.47
@@ -348,7 +353,7 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Shesheleza"
+          "SHESHELEZA"
         ]
       },
       "recentForm": [
@@ -364,11 +369,11 @@
         "record": "1-1"
       },
       "trainerRec": {
-        "starts": 105,
-        "wins": 17,
-        "places": 47,
-        "winPct": 16,
-        "record": "17-105"
+        "starts": 75,
+        "wins": 11,
+        "places": 31,
+        "winPct": 15,
+        "record": "11-75"
       },
       "partnership": {
         "starts": 0,
@@ -383,14 +388,14 @@
       },
       "reasoning": [
         "6th of 11 last start.",
-        "Why it can win: good jockey booking; stable in form (16%); strong recent form.",
-        "Against it: beaten by Shesheleza before; top-weight (61kg).",
-        "Beaten by Shesheleza in the past (H2H 0-1 ⚠ small sample)."
+        "Why it can win: good jockey booking; strong recent form; placed at this trip before.",
+        "Against it: beaten by SHESHELEZA before; top-weight (61kg).",
+        "Beaten by SHESHELEZA in the past (H2H 0-1 ⚠ small sample)."
       ],
       "_strengths": [
         "jockey",
-        "trainer",
-        "form"
+        "form",
+        "distance"
       ],
       "_concerns": [
         "headToHead",
@@ -398,16 +403,16 @@
       ],
       "_strReasons": [
         "good jockey booking",
-        "stable in form (16%)",
-        "strong recent form"
+        "strong recent form",
+        "placed at this trip before"
       ],
       "_conReasons": [
-        "beaten by Shesheleza before",
+        "beaten by SHESHELEZA before",
         "top-weight (61kg)"
       ],
       "rank": 4,
-      "pWin": 0.1545,
-      "pPlace": 0.3133,
+      "pWin": 0.1538,
+      "pPlace": 0.312,
       "pMarket": null,
       "edge": null
     },
@@ -467,7 +472,12 @@
         "winPct": 9,
         "record": "14-161"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
         "Why it can win: drawn 1 — a handy low draw.",
@@ -490,7 +500,7 @@
       ],
       "rank": 5,
       "pWin": 0.1283,
-      "pPlace": 0.2646,
+      "pPlace": 0.2647,
       "pMarket": null,
       "edge": null
     },
@@ -512,7 +522,7 @@
         "going": 0.422,
         "draw": 0.786,
         "jockey": 0.5,
-        "trainer": 0.519,
+        "trainer": 0.515,
         "weight": 0.286,
         "headToHead": 0.5,
         "recencyMargin": 0
@@ -524,7 +534,7 @@
         "going": 3.38,
         "draw": 4.71,
         "jockey": 1.5,
-        "trainer": 2.6,
+        "trainer": 2.58,
         "weight": 1.71,
         "headToHead": 6,
         "recencyMargin": 0
@@ -546,11 +556,11 @@
       "combo": null,
       "jockeyRec": null,
       "trainerRec": {
-        "starts": 574,
-        "wins": 90,
-        "places": 244,
-        "winPct": 16,
-        "record": "90-574"
+        "starts": 559,
+        "wins": 86,
+        "places": 236,
+        "winPct": 15,
+        "record": "86-559"
       },
       "partnership": {
         "starts": 0,
@@ -578,13 +588,13 @@
         "well beaten lately"
       ],
       "rank": 6,
-      "pWin": 0.0629,
-      "pPlace": 0.1349,
+      "pWin": 0.0628,
+      "pPlace": 0.1347,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Sierra Nevada",
+      "name": "SIERRA NEVADA",
       "key": "SIERRA NEVADA",
       "draw": 6,
       "rating": null,
@@ -601,7 +611,7 @@
         "going": 0.45,
         "draw": 0.643,
         "jockey": 0.5,
-        "trainer": 0.519,
+        "trainer": 0.515,
         "weight": 0.286,
         "headToHead": 0.5,
         "recencyMargin": 0
@@ -613,7 +623,7 @@
         "going": 3.6,
         "draw": 3.86,
         "jockey": 1.5,
-        "trainer": 2.6,
+        "trainer": 2.58,
         "weight": 1.71,
         "headToHead": 6,
         "recencyMargin": 0
@@ -635,11 +645,11 @@
       "combo": null,
       "jockeyRec": null,
       "trainerRec": {
-        "starts": 574,
-        "wins": 90,
-        "places": 244,
-        "winPct": 16,
-        "record": "90-574"
+        "starts": 559,
+        "wins": 86,
+        "places": 236,
+        "winPct": 15,
+        "record": "86-559"
       },
       "partnership": {
         "starts": 0,
@@ -667,8 +677,8 @@
         "unproven at this trip"
       ],
       "rank": 7,
-      "pWin": 0.0525,
-      "pPlace": 0.1132,
+      "pWin": 0.0524,
+      "pPlace": 0.113,
       "pMarket": null,
       "edge": null
     }
@@ -704,7 +714,7 @@
     },
     {
       "no": null,
-      "name": "Shesheleza",
+      "name": "SHESHELEZA",
       "rank": 2,
       "score": 56.6,
       "rating": null,
@@ -752,7 +762,7 @@
         "going": 0.5,
         "draw": 0.929,
         "jockey": 0.5,
-        "trainer": 0.519,
+        "trainer": 0.515,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -760,9 +770,9 @@
     },
     {
       "no": null,
-      "name": "Let's Celebrate",
+      "name": "LET'S CELEBRATE",
       "rank": 4,
-      "score": 51.7,
+      "score": 51.6,
       "rating": null,
       "draw": 3,
       "weight": 61,
@@ -780,7 +790,7 @@
         "going": 0.675,
         "draw": 0.857,
         "jockey": 0.609,
-        "trainer": 0.524,
+        "trainer": 0.505,
         "weight": 0.286,
         "headToHead": 0,
         "recencyMargin": 0.539
@@ -836,7 +846,7 @@
         "going": 0.422,
         "draw": 0.786,
         "jockey": 0.5,
-        "trainer": 0.519,
+        "trainer": 0.515,
         "weight": 0.286,
         "headToHead": 0.5,
         "recencyMargin": 0
@@ -844,7 +854,7 @@
     },
     {
       "no": null,
-      "name": "Sierra Nevada",
+      "name": "SIERRA NEVADA",
       "rank": 7,
       "score": 32,
       "rating": null,
@@ -864,7 +874,7 @@
         "going": 0.45,
         "draw": 0.643,
         "jockey": 0.5,
-        "trainer": 0.519,
+        "trainer": 0.515,
         "weight": 0.286,
         "headToHead": 0.5,
         "recencyMargin": 0
@@ -873,21 +883,21 @@
   ],
   "headToHead": [
     {
-      "name": "Shesheleza",
+      "name": "SHESHELEZA",
       "key": "SHESHELEZA",
       "points": 1.078,
       "wins": 1,
       "losses": 0,
       "meetings": 1,
       "beats": [
-        "Let's Celebrate"
+        "LET'S CELEBRATE"
       ],
       "losesTo": [],
       "record": "1-0",
       "smallSample": true
     },
     {
-      "name": "Sierra Nevada",
+      "name": "SIERRA NEVADA",
       "key": "SIERRA NEVADA",
       "points": 0,
       "wins": 0,
@@ -947,7 +957,7 @@
       "smallSample": false
     },
     {
-      "name": "Let's Celebrate",
+      "name": "LET'S CELEBRATE",
       "key": "LETS CELEBRATE",
       "points": -1.078,
       "wins": 0,
@@ -955,13 +965,13 @@
       "meetings": 1,
       "beats": [],
       "losesTo": [
-        "Shesheleza"
+        "SHESHELEZA"
       ],
       "record": "0-1",
       "smallSample": true
     }
   ],
-  "strongest": "Shesheleza",
+  "strongest": "SHESHELEZA",
   "places": 2,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

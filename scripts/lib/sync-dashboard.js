@@ -31,6 +31,12 @@ function syncDashboard() {
     ? fs.readdirSync(PRED_SRC).filter((f) => f.endsWith('.json'))
     : [];
 
+  // drop dashboard copies of predictions that no longer exist in data/
+  const keep = new Set(files);
+  for (const f of fs.readdirSync(path.join(DOCS_DATA, 'predictions'))) {
+    if (f.endsWith('.json') && !keep.has(f)) fs.unlinkSync(path.join(DOCS_DATA, 'predictions', f));
+  }
+
   const fb = load();
   const entries = [];
   const predsByDay = {};
@@ -112,6 +118,7 @@ function syncDashboard() {
   // Bets page loads only the day you look at
   const mdir = path.join(DOCS_DATA, 'multis');
   fs.mkdirSync(mdir, { recursive: true });
+  for (const f of fs.readdirSync(mdir)) if (f.endsWith('.json') && !predsByDay[f.replace(/\.json$/, '')]) fs.unlinkSync(path.join(mdir, f));
   const index = {};
   for (const [date, races] of Object.entries(predsByDay)) {
     const m = buildDayMultis(races);

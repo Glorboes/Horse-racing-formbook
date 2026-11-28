@@ -9,13 +9,13 @@
   "surface": null,
   "classLabel": null,
   "source": "sportinglife",
-  "generated": "2026-11-28T09:23:45.684Z",
+  "generated": "2026-11-28T11:37:26.840Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
   "ranked": [
     {
-      "name": "Cork Bay",
+      "name": "CORK BAY",
       "key": "CORK BAY",
       "draw": 4,
       "rating": 56,
@@ -24,15 +24,15 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 66.4,
+      "score": 66,
       "factors": {
         "form": 0.823,
         "rating": 0,
         "distance": 0.899,
         "going": 0.828,
         "draw": 0.786,
-        "jockey": 0.439,
-        "trainer": 0.595,
+        "jockey": 0.394,
+        "trainer": 0.538,
         "weight": 0.267,
         "headToHead": 1,
         "recencyMargin": 0.891
@@ -43,8 +43,8 @@
         "distance": 8.99,
         "going": 6.62,
         "draw": 4.71,
-        "jockey": 1.32,
-        "trainer": 2.97,
+        "jockey": 1.18,
+        "trainer": 2.69,
         "weight": 1.6,
         "headToHead": 12,
         "recencyMargin": 10.69
@@ -58,11 +58,11 @@
         "meetings": 5,
         "smallSample": false,
         "beats": [
-          "Kelp Forest",
-          "Kelp Forest",
-          "Marseilles",
-          "Escarpment",
-          "Escarpment"
+          "KELP FOREST",
+          "KELP FOREST",
+          "MARSEILLES",
+          "ESCARPMENT",
+          "ESCARPMENT"
         ],
         "losesTo": []
       },
@@ -79,19 +79,19 @@
         "record": "0-1"
       },
       "jockeyRec": {
-        "starts": 125,
-        "wins": 12,
-        "places": 45,
-        "winPct": 10,
-        "placePct": 36,
-        "record": "12-125"
+        "starts": 71,
+        "wins": 4,
+        "places": 20,
+        "winPct": 6,
+        "placePct": 28,
+        "record": "4-71"
       },
       "trainerRec": {
-        "starts": 30,
-        "wins": 7,
-        "places": 19,
-        "winPct": 23,
-        "record": "7-30"
+        "starts": 16,
+        "wins": 3,
+        "places": 9,
+        "winPct": 19,
+        "record": "3-16"
       },
       "partnership": {
         "starts": 0,
@@ -105,8 +105,8 @@
         "Consistent — placed in 4 of last 4.",
         "Won by 3.50L recently — has a telling turn of foot.",
         "Why it can win: strong recent form; has won at 1250m; handles the Good going.",
-        "Against it: lower-rated (MR 56); carries 60kg.",
-        "Has beaten Kelp Forest, Marseilles, Escarpment before (H2H 5-0)."
+        "Against it: lower-rated (MR 56); lightly-supported jockey booking.",
+        "Has beaten KELP FOREST, MARSEILLES, ESCARPMENT before (H2H 5-0)."
       ],
       "_strengths": [
         "form",
@@ -115,7 +115,7 @@
       ],
       "_concerns": [
         "rating",
-        "weight"
+        "jockey"
       ],
       "_strReasons": [
         "strong recent form",
@@ -124,16 +124,16 @@
       ],
       "_conReasons": [
         "lower-rated (MR 56)",
-        "carries 60kg"
+        "lightly-supported jockey booking"
       ],
       "rank": 1,
-      "pWin": 0.2502,
-      "pPlace": 0.47,
+      "pWin": 0.2476,
+      "pPlace": 0.4657,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Coffee Crunch",
+      "name": "COFFEE CRUNCH",
       "key": "COFFEE CRUNCH",
       "draw": 2,
       "rating": null,
@@ -142,15 +142,15 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 63.7,
+      "score": 63.4,
       "factors": {
         "form": 0.695,
         "rating": 0.5,
         "distance": 0.783,
         "going": 0.783,
         "draw": 0.929,
-        "jockey": 0.435,
-        "trainer": 0.595,
+        "jockey": 0.437,
+        "trainer": 0.538,
         "weight": 0.533,
         "headToHead": 0.419,
         "recencyMargin": 0.704
@@ -161,8 +161,8 @@
         "distance": 7.83,
         "going": 6.27,
         "draw": 5.57,
-        "jockey": 1.3,
-        "trainer": 2.97,
+        "jockey": 1.31,
+        "trainer": 2.69,
         "weight": 3.2,
         "headToHead": 5.03,
         "recencyMargin": 8.45
@@ -184,19 +184,19 @@
       ],
       "combo": null,
       "jockeyRec": {
-        "starts": 161,
-        "wins": 15,
-        "places": 48,
+        "starts": 117,
+        "wins": 11,
+        "places": 35,
         "winPct": 9,
         "placePct": 30,
-        "record": "15-161"
+        "record": "11-117"
       },
       "trainerRec": {
-        "starts": 30,
-        "wins": 7,
-        "places": 19,
-        "winPct": 23,
-        "record": "7-30"
+        "starts": 16,
+        "wins": 3,
+        "places": 9,
+        "winPct": 19,
+        "record": "3-16"
       },
       "partnership": {
         "starts": 0,
@@ -228,13 +228,13 @@
         "up in class"
       ],
       "rank": 2,
-      "pWin": 0.2158,
-      "pPlace": 0.418,
+      "pWin": 0.2146,
+      "pPlace": 0.4157,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Escarpment",
+      "name": "ESCARPMENT",
       "key": "ESCARPMENT",
       "draw": 6,
       "rating": 79,
@@ -277,12 +277,12 @@
         "meetings": 4,
         "smallSample": true,
         "beats": [
-          "Kelp Forest"
+          "KELP FOREST"
         ],
         "losesTo": [
-          "Cork Bay",
-          "Cork Bay",
-          "Marseilles"
+          "CORK BAY",
+          "CORK BAY",
+          "MARSEILLES"
         ]
       },
       "recentForm": [
@@ -321,7 +321,7 @@
         "5th of 9 last start.",
         "Why it can win: well-in at the weights (54.5kg); well-rated (MR 79).",
         "Against it: lightly-supported jockey booking; stable out of form.",
-        "Has beaten Kelp Forest before (H2H 1-3 ⚠ small sample)."
+        "Has beaten KELP FOREST before (H2H 1-3 ⚠ small sample)."
       ],
       "_strengths": [
         "weight",
@@ -340,13 +340,13 @@
         "stable out of form"
       ],
       "rank": 3,
-      "pWin": 0.1529,
-      "pPlace": 0.3105,
+      "pWin": 0.1544,
+      "pPlace": 0.313,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Marseilles",
+      "name": "MARSEILLES",
       "key": "MARSEILLES",
       "draw": 5,
       "rating": null,
@@ -362,8 +362,8 @@
         "distance": 0.576,
         "going": 0.555,
         "draw": 0.714,
-        "jockey": 0.548,
-        "trainer": 0.51,
+        "jockey": 0.551,
+        "trainer": 0.506,
         "weight": 0.933,
         "headToHead": 0.388,
         "recencyMargin": 0.611
@@ -374,8 +374,8 @@
         "distance": 5.76,
         "going": 4.44,
         "draw": 4.29,
-        "jockey": 1.64,
-        "trainer": 2.55,
+        "jockey": 1.65,
+        "trainer": 2.53,
         "weight": 5.6,
         "headToHead": 4.66,
         "recencyMargin": 7.34
@@ -389,36 +389,36 @@
         "meetings": 2,
         "smallSample": true,
         "beats": [
-          "Escarpment"
+          "ESCARPMENT"
         ],
         "losesTo": [
-          "Cork Bay"
+          "CORK BAY"
         ]
       },
       "recentForm": [
         "6th of 10 last start."
       ],
       "combo": {
-        "starts": 39,
-        "wins": 7,
-        "places": 21,
-        "winPct": 18,
-        "record": "7-39"
+        "starts": 38,
+        "wins": 6,
+        "places": 20,
+        "winPct": 16,
+        "record": "6-38"
       },
       "jockeyRec": {
-        "starts": 196,
-        "wins": 35,
-        "places": 102,
+        "starts": 171,
+        "wins": 31,
+        "places": 90,
         "winPct": 18,
-        "placePct": 52,
-        "record": "35-196"
+        "placePct": 53,
+        "record": "31-171"
       },
       "trainerRec": {
-        "starts": 359,
-        "wins": 54,
-        "places": 147,
+        "starts": 353,
+        "wins": 52,
+        "places": 144,
         "winPct": 15,
-        "record": "54-359"
+        "record": "52-353"
       },
       "partnership": {
         "starts": 0,
@@ -432,7 +432,7 @@
         "Why it can win: 18%-strike jockey booked; well-in at the weights (55kg).",
         "Against it: patchy recent form; up in class.",
         "Jockey R Fourie in form (18% strike).",
-        "Has beaten Escarpment before (H2H 1-1 ⚠ small sample)."
+        "Has beaten ESCARPMENT before (H2H 1-1 ⚠ small sample)."
       ],
       "_strengths": [
         "jockey",
@@ -451,13 +451,13 @@
         "up in class"
       ],
       "rank": 4,
-      "pWin": 0.1195,
-      "pPlace": 0.248,
+      "pWin": 0.1206,
+      "pPlace": 0.25,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Kelp Forest",
+      "name": "KELP FOREST",
       "key": "KELP FOREST",
       "draw": 7,
       "rating": 81,
@@ -473,7 +473,7 @@
         "distance": 0.656,
         "going": 0.58,
         "draw": 0.571,
-        "jockey": 0.521,
+        "jockey": 0.514,
         "trainer": 0.559,
         "weight": 0.333,
         "headToHead": 0,
@@ -485,7 +485,7 @@
         "distance": 6.56,
         "going": 4.64,
         "draw": 3.43,
-        "jockey": 1.56,
+        "jockey": 1.54,
         "trainer": 2.8,
         "weight": 2,
         "headToHead": 0,
@@ -501,9 +501,9 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Cork Bay",
-          "Cork Bay",
-          "Escarpment"
+          "CORK BAY",
+          "CORK BAY",
+          "ESCARPMENT"
         ]
       },
       "recentForm": [
@@ -517,12 +517,12 @@
         "record": "1-3"
       },
       "jockeyRec": {
-        "starts": 94,
-        "wins": 15,
-        "places": 36,
+        "starts": 32,
+        "wins": 5,
+        "places": 12,
         "winPct": 16,
         "placePct": 38,
-        "record": "15-94"
+        "record": "5-32"
       },
       "trainerRec": {
         "starts": 95,
@@ -540,27 +540,29 @@
       "classMove": null,
       "reasoning": [
         "8th of 9 last start.",
-        "Why it can win: top-rated in the field (MR 81).",
-        "Against it: patchy recent form; beaten by Cork Bay, Escarpment before.",
-        "Beaten by Cork Bay, Escarpment in the past (H2H 0-3 ⚠ small sample)."
+        "Why it can win: top-rated in the field (MR 81); stable in form (19%).",
+        "Against it: patchy recent form; beaten by CORK BAY, ESCARPMENT before.",
+        "Beaten by CORK BAY, ESCARPMENT in the past (H2H 0-3 ⚠ small sample)."
       ],
       "_strengths": [
-        "rating"
+        "rating",
+        "trainer"
       ],
       "_concerns": [
         "form",
         "headToHead"
       ],
       "_strReasons": [
-        "top-rated in the field (MR 81)"
+        "top-rated in the field (MR 81)",
+        "stable in form (19%)"
       ],
       "_conReasons": [
         "patchy recent form",
-        "beaten by Cork Bay, Escarpment before"
+        "beaten by CORK BAY, ESCARPMENT before"
       ],
       "rank": 5,
-      "pWin": 0.0899,
-      "pPlace": 0.1899,
+      "pWin": 0.0906,
+      "pPlace": 0.1913,
       "pMarket": null,
       "edge": null
     },
@@ -581,7 +583,7 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.857,
-        "jockey": 0.416,
+        "jockey": 0.404,
         "trainer": 0.414,
         "weight": 0.533,
         "headToHead": 0.419,
@@ -593,7 +595,7 @@
         "distance": 5,
         "going": 4,
         "draw": 5.14,
-        "jockey": 1.25,
+        "jockey": 1.21,
         "trainer": 2.07,
         "weight": 3.2,
         "headToHead": 5.03,
@@ -619,12 +621,12 @@
         "record": "4-18"
       },
       "jockeyRec": {
-        "starts": 92,
-        "wins": 7,
-        "places": 26,
-        "winPct": 8,
-        "placePct": 28,
-        "record": "7-92"
+        "starts": 90,
+        "wins": 6,
+        "places": 24,
+        "winPct": 7,
+        "placePct": 27,
+        "record": "6-90"
       },
       "trainerRec": {
         "starts": 106,
@@ -633,7 +635,12 @@
         "winPct": 8,
         "record": "8-106"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
         "Against it: unproven at this trip; questions on the going.",
@@ -650,8 +657,8 @@
         "questions on the going"
       ],
       "rank": 6,
-      "pWin": 0.0894,
-      "pPlace": 0.1889,
+      "pWin": 0.0901,
+      "pPlace": 0.1903,
       "pMarket": null,
       "edge": null
     },
@@ -665,14 +672,14 @@
       "weight": 62,
       "odds": null,
       "oddsDecimal": null,
-      "score": 46.1,
+      "score": 45.9,
       "factors": {
         "form": 0.4,
         "rating": 0.5,
         "distance": 0.5,
         "going": 0.5,
         "draw": 1,
-        "jockey": 0.655,
+        "jockey": 0.597,
         "trainer": 0.455,
         "weight": 0,
         "headToHead": 0.419,
@@ -684,7 +691,7 @@
         "distance": 5,
         "going": 4,
         "draw": 6,
-        "jockey": 1.96,
+        "jockey": 1.79,
         "trainer": 2.27,
         "weight": 0,
         "headToHead": 5.03,
@@ -704,12 +711,12 @@
       "recentForm": [],
       "combo": null,
       "jockeyRec": {
-        "starts": 189,
-        "wins": 49,
-        "places": 89,
-        "winPct": 26,
-        "placePct": 47,
-        "record": "49-189"
+        "starts": 110,
+        "wins": 24,
+        "places": 48,
+        "winPct": 22,
+        "placePct": 44,
+        "record": "24-110"
       },
       "trainerRec": {
         "starts": 12,
@@ -718,12 +725,17 @@
         "winPct": 8,
         "record": "1-12"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
-        "Why it can win: drawn 1 — a handy low draw; 26%-strike jockey booked.",
+        "Why it can win: drawn 1 — a handy low draw; 22%-strike jockey booked.",
         "Against it: unproven at this trip; questions on the going.",
-        "Jockey K De Melo in form (26% strike).",
+        "Jockey K De Melo in form (22% strike).",
         "No form data — scored on today's racecard only."
       ],
       "_strengths": [
@@ -736,15 +748,15 @@
       ],
       "_strReasons": [
         "drawn 1 — a handy low draw",
-        "26%-strike jockey booked"
+        "22%-strike jockey booked"
       ],
       "_conReasons": [
         "unproven at this trip",
         "questions on the going"
       ],
       "rank": 7,
-      "pWin": 0.0823,
-      "pPlace": 0.1747,
+      "pWin": 0.0821,
+      "pPlace": 0.1741,
       "pMarket": null,
       "edge": null
     }
@@ -752,9 +764,9 @@
   "comparison": [
     {
       "no": null,
-      "name": "Cork Bay",
+      "name": "CORK BAY",
       "rank": 1,
-      "score": 66.4,
+      "score": 66,
       "rating": 56,
       "draw": 4,
       "weight": 60,
@@ -771,8 +783,8 @@
         "distance": 0.899,
         "going": 0.828,
         "draw": 0.786,
-        "jockey": 0.439,
-        "trainer": 0.595,
+        "jockey": 0.394,
+        "trainer": 0.538,
         "weight": 0.267,
         "headToHead": 1,
         "recencyMargin": 0.891
@@ -780,9 +792,9 @@
     },
     {
       "no": null,
-      "name": "Coffee Crunch",
+      "name": "COFFEE CRUNCH",
       "rank": 2,
-      "score": 63.7,
+      "score": 63.4,
       "rating": null,
       "draw": 2,
       "weight": 58,
@@ -799,8 +811,8 @@
         "distance": 0.783,
         "going": 0.783,
         "draw": 0.929,
-        "jockey": 0.435,
-        "trainer": 0.595,
+        "jockey": 0.437,
+        "trainer": 0.538,
         "weight": 0.533,
         "headToHead": 0.419,
         "recencyMargin": 0.704
@@ -808,7 +820,7 @@
     },
     {
       "no": null,
-      "name": "Escarpment",
+      "name": "ESCARPMENT",
       "rank": 3,
       "score": 57.4,
       "rating": 79,
@@ -836,7 +848,7 @@
     },
     {
       "no": null,
-      "name": "Marseilles",
+      "name": "MARSEILLES",
       "rank": 4,
       "score": 52.9,
       "rating": null,
@@ -855,8 +867,8 @@
         "distance": 0.576,
         "going": 0.555,
         "draw": 0.714,
-        "jockey": 0.548,
-        "trainer": 0.51,
+        "jockey": 0.551,
+        "trainer": 0.506,
         "weight": 0.933,
         "headToHead": 0.388,
         "recencyMargin": 0.611
@@ -864,7 +876,7 @@
     },
     {
       "no": null,
-      "name": "Kelp Forest",
+      "name": "KELP FOREST",
       "rank": 5,
       "score": 47.7,
       "rating": 81,
@@ -883,7 +895,7 @@
         "distance": 0.656,
         "going": 0.58,
         "draw": 0.571,
-        "jockey": 0.521,
+        "jockey": 0.514,
         "trainer": 0.559,
         "weight": 0.333,
         "headToHead": 0,
@@ -911,7 +923,7 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.857,
-        "jockey": 0.416,
+        "jockey": 0.404,
         "trainer": 0.414,
         "weight": 0.533,
         "headToHead": 0.419,
@@ -922,7 +934,7 @@
       "no": null,
       "name": "One More Star",
       "rank": 7,
-      "score": 46.1,
+      "score": 45.9,
       "rating": null,
       "draw": 1,
       "weight": 62,
@@ -939,7 +951,7 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 1,
-        "jockey": 0.655,
+        "jockey": 0.597,
         "trainer": 0.455,
         "weight": 0,
         "headToHead": 0.419,
@@ -949,25 +961,25 @@
   ],
   "headToHead": [
     {
-      "name": "Cork Bay",
+      "name": "CORK BAY",
       "key": "CORK BAY",
       "points": 6.799,
       "wins": 5,
       "losses": 0,
       "meetings": 5,
       "beats": [
-        "Kelp Forest",
-        "Kelp Forest",
-        "Marseilles",
-        "Escarpment",
-        "Escarpment"
+        "KELP FOREST",
+        "KELP FOREST",
+        "MARSEILLES",
+        "ESCARPMENT",
+        "ESCARPMENT"
       ],
       "losesTo": [],
       "record": "5-0",
       "smallSample": false
     },
     {
-      "name": "Coffee Crunch",
+      "name": "COFFEE CRUNCH",
       "key": "COFFEE CRUNCH",
       "points": 0,
       "wins": 0,
@@ -1003,41 +1015,41 @@
       "smallSample": false
     },
     {
-      "name": "Marseilles",
+      "name": "MARSEILLES",
       "key": "MARSEILLES",
       "points": -0.36,
       "wins": 1,
       "losses": 1,
       "meetings": 2,
       "beats": [
-        "Escarpment"
+        "ESCARPMENT"
       ],
       "losesTo": [
-        "Cork Bay"
+        "CORK BAY"
       ],
       "record": "1-1",
       "smallSample": true
     },
     {
-      "name": "Escarpment",
+      "name": "ESCARPMENT",
       "key": "ESCARPMENT",
       "points": -1.531,
       "wins": 1,
       "losses": 3,
       "meetings": 4,
       "beats": [
-        "Kelp Forest"
+        "KELP FOREST"
       ],
       "losesTo": [
-        "Cork Bay",
-        "Cork Bay",
-        "Marseilles"
+        "CORK BAY",
+        "CORK BAY",
+        "MARSEILLES"
       ],
       "record": "1-3",
       "smallSample": true
     },
     {
-      "name": "Kelp Forest",
+      "name": "KELP FOREST",
       "key": "KELP FOREST",
       "points": -4.907,
       "wins": 0,
@@ -1045,15 +1057,15 @@
       "meetings": 3,
       "beats": [],
       "losesTo": [
-        "Cork Bay",
-        "Cork Bay",
-        "Escarpment"
+        "CORK BAY",
+        "CORK BAY",
+        "ESCARPMENT"
       ],
       "record": "0-3",
       "smallSample": true
     }
   ],
-  "strongest": "Cork Bay",
+  "strongest": "CORK BAY",
   "places": 2,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

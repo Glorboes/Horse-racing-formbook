@@ -9,13 +9,13 @@
   "surface": null,
   "classLabel": "Maiden Plate",
   "source": "sportinglife",
-  "generated": "2026-11-28T09:30:06.602Z",
+  "generated": "2026-11-28T11:37:28.401Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
   "ranked": [
     {
-      "name": "Saratoga Sunrise",
+      "name": "SARATOGA SUNRISE",
       "key": "SARATOGA SUNRISE",
       "draw": 4,
       "rating": null,
@@ -24,15 +24,15 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 66.7,
+      "score": 66.4,
       "factors": {
         "form": 0.538,
         "rating": 0.5,
         "distance": 0.653,
         "going": 0.624,
         "draw": 0.833,
-        "jockey": 0.625,
-        "trainer": 0.569,
+        "jockey": 0.649,
+        "trainer": 0.502,
         "weight": 1,
         "headToHead": 1,
         "recencyMargin": 0.589
@@ -43,8 +43,8 @@
         "distance": 6.53,
         "going": 5,
         "draw": 5,
-        "jockey": 1.88,
-        "trainer": 2.84,
+        "jockey": 1.95,
+        "trainer": 2.51,
         "weight": 6,
         "headToHead": 12,
         "recencyMargin": 7.06
@@ -58,8 +58,8 @@
         "meetings": 2,
         "smallSample": true,
         "beats": [
-          "Speak No Evil",
-          "Fourth Of July"
+          "SPEAK NO EVIL",
+          "FOURTH OF JULY"
         ],
         "losesTo": []
       },
@@ -67,26 +67,26 @@
         "9th of 13 last start."
       ],
       "combo": {
-        "starts": 64,
-        "wins": 8,
-        "places": 24,
-        "winPct": 13,
-        "record": "8-64"
+        "starts": 57,
+        "wins": 7,
+        "places": 22,
+        "winPct": 12,
+        "record": "7-57"
       },
       "jockeyRec": {
-        "starts": 411,
-        "wins": 75,
-        "places": 192,
-        "winPct": 18,
-        "placePct": 47,
-        "record": "75-411"
+        "starts": 228,
+        "wins": 45,
+        "places": 109,
+        "winPct": 20,
+        "placePct": 48,
+        "record": "45-228"
       },
       "trainerRec": {
-        "starts": 118,
-        "wins": 18,
-        "places": 53,
-        "winPct": 15,
-        "record": "18-118"
+        "starts": 80,
+        "wins": 9,
+        "places": 34,
+        "winPct": 11,
+        "record": "9-80"
       },
       "partnership": {
         "starts": 4,
@@ -102,30 +102,30 @@
       },
       "reasoning": [
         "9th of 13 last start.",
-        "Why it can win: has beaten Speak No Evil, Fourth Of July; acts on the going; strong recent form.",
-        "Jockey Craig Zackey in form (18% strike).",
-        "Has beaten Speak No Evil, Fourth Of July before (H2H 2-0 ⚠ small sample)."
+        "Why it can win: has beaten SPEAK NO EVIL, FOURTH OF JULY; acts on the going; 20%-strike jockey booked.",
+        "Jockey Craig Zackey in form (20% strike).",
+        "Has beaten SPEAK NO EVIL, FOURTH OF JULY before (H2H 2-0 ⚠ small sample)."
       ],
       "_strengths": [
         "headToHead",
         "going",
-        "form"
+        "jockey"
       ],
       "_concerns": [],
       "_strReasons": [
-        "has beaten Speak No Evil, Fourth Of July",
+        "has beaten SPEAK NO EVIL, FOURTH OF JULY",
         "acts on the going",
-        "strong recent form"
+        "20%-strike jockey booked"
       ],
       "_conReasons": [],
       "rank": 1,
-      "pWin": 0.2162,
-      "pPlace": 0.5776,
+      "pWin": 0.2147,
+      "pPlace": 0.575,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "One Spirit",
+      "name": "ONE SPIRIT",
       "key": "ONE SPIRIT",
       "draw": 7,
       "rating": null,
@@ -134,14 +134,14 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 66.3,
+      "score": 66.2,
       "factors": {
         "form": 0.75,
         "rating": 0.5,
         "distance": 0.838,
         "going": 0.838,
         "draw": 0.667,
-        "jockey": 0.513,
+        "jockey": 0.496,
         "trainer": 0.444,
         "weight": 1,
         "headToHead": 0.362,
@@ -153,7 +153,7 @@
         "distance": 8.38,
         "going": 6.7,
         "draw": 4,
-        "jockey": 1.54,
+        "jockey": 1.49,
         "trainer": 2.22,
         "weight": 6,
         "headToHead": 4.35,
@@ -181,12 +181,12 @@
         "record": "5-77"
       },
       "jockeyRec": {
-        "starts": 261,
-        "wins": 31,
-        "places": 105,
-        "winPct": 12,
-        "placePct": 40,
-        "record": "31-261"
+        "starts": 175,
+        "wins": 19,
+        "places": 69,
+        "winPct": 11,
+        "placePct": 39,
+        "record": "19-175"
       },
       "trainerRec": {
         "starts": 267,
@@ -226,13 +226,13 @@
         "outclassed by this field"
       ],
       "rank": 2,
-      "pWin": 0.2115,
-      "pPlace": 0.5695,
+      "pWin": 0.2124,
+      "pPlace": 0.5709,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Fourth Of July",
+      "name": "FOURTH OF JULY",
       "key": "FOURTH OF JULY",
       "draw": 9,
       "rating": null,
@@ -241,14 +241,14 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 55.6,
+      "score": 55.5,
       "factors": {
         "form": 0.546,
         "rating": 0.5,
         "distance": 0.732,
         "going": 0.545,
         "draw": 0.556,
-        "jockey": 0.686,
+        "jockey": 0.649,
         "trainer": 0.443,
         "weight": 1,
         "headToHead": 0.087,
@@ -260,7 +260,7 @@
         "distance": 7.32,
         "going": 4.36,
         "draw": 3.33,
-        "jockey": 2.06,
+        "jockey": 1.95,
         "trainer": 2.21,
         "weight": 6,
         "headToHead": 1.04,
@@ -276,7 +276,7 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Saratoga Sunrise"
+          "SARATOGA SUNRISE"
         ]
       },
       "recentForm": [
@@ -290,12 +290,12 @@
         "record": "4-14"
       },
       "jockeyRec": {
-        "starts": 354,
-        "wins": 77,
-        "places": 173,
-        "winPct": 22,
-        "placePct": 49,
-        "record": "77-354"
+        "starts": 166,
+        "wins": 33,
+        "places": 85,
+        "winPct": 20,
+        "placePct": 51,
+        "record": "33-166"
       },
       "trainerRec": {
         "starts": 168,
@@ -317,32 +317,32 @@
       },
       "reasoning": [
         "8th of 11 last start.",
-        "Why it can win: 22%-strike jockey booked; hitting the line hard lately; strong recent form.",
-        "Against it: stable out of form; beaten by Saratoga Sunrise before.",
-        "Jockey K De Melo in form (22% strike).",
-        "Beaten by Saratoga Sunrise in the past (H2H 0-1 ⚠ small sample)."
+        "Why it can win: hitting the line hard lately; strong recent form; placed at this trip before.",
+        "Against it: stable out of form; beaten by SARATOGA SUNRISE before.",
+        "Jockey K De Melo in form (20% strike).",
+        "Beaten by SARATOGA SUNRISE in the past (H2H 0-1 ⚠ small sample)."
       ],
       "_strengths": [
-        "jockey",
         "recencyMargin",
-        "form"
+        "form",
+        "distance"
       ],
       "_concerns": [
         "trainer",
         "headToHead"
       ],
       "_strReasons": [
-        "22%-strike jockey booked",
         "hitting the line hard lately",
-        "strong recent form"
+        "strong recent form",
+        "placed at this trip before"
       ],
       "_conReasons": [
         "stable out of form",
-        "beaten by Saratoga Sunrise before"
+        "beaten by SARATOGA SUNRISE before"
       ],
       "rank": 3,
-      "pWin": 0.1177,
-      "pPlace": 0.3661,
+      "pWin": 0.118,
+      "pPlace": 0.3668,
       "pMarket": null,
       "edge": null
     },
@@ -363,8 +363,8 @@
         "distance": 0.567,
         "going": 0.567,
         "draw": 0.778,
-        "jockey": 0.649,
-        "trainer": 0.579,
+        "jockey": 0.646,
+        "trainer": 0.571,
         "weight": 1,
         "headToHead": 0.362,
         "recencyMargin": 0.475
@@ -375,8 +375,8 @@
         "distance": 5.67,
         "going": 4.53,
         "draw": 4.67,
-        "jockey": 1.95,
-        "trainer": 2.89,
+        "jockey": 1.94,
+        "trainer": 2.86,
         "weight": 6,
         "headToHead": 4.35,
         "recencyMargin": 5.7
@@ -396,26 +396,26 @@
         "7th of 10 last start."
       ],
       "combo": {
-        "starts": 76,
-        "wins": 17,
-        "places": 43,
-        "winPct": 22,
-        "record": "17-76"
+        "starts": 75,
+        "wins": 16,
+        "places": 42,
+        "winPct": 21,
+        "record": "16-75"
       },
       "jockeyRec": {
-        "starts": 326,
-        "wins": 64,
-        "places": 166,
+        "starts": 230,
+        "wins": 45,
+        "places": 124,
         "winPct": 20,
-        "placePct": 51,
-        "record": "64-326"
+        "placePct": 54,
+        "record": "45-230"
       },
       "trainerRec": {
-        "starts": 520,
-        "wins": 81,
-        "places": 218,
-        "winPct": 16,
-        "record": "81-520"
+        "starts": 508,
+        "wins": 77,
+        "places": 210,
+        "winPct": 15,
+        "record": "77-508"
       },
       "partnership": {
         "starts": 0,
@@ -430,29 +430,29 @@
       },
       "reasoning": [
         "7th of 10 last start.",
-        "Why it can win: 20%-strike jockey booked; stable in form (16%).",
+        "Why it can win: stable in form (15%); 20%-strike jockey booked.",
         "Against it: patchy recent form; outclassed by this field.",
         "Jockey R Fourie in form (20% strike)."
       ],
       "_strengths": [
-        "jockey",
-        "trainer"
+        "trainer",
+        "jockey"
       ],
       "_concerns": [
         "form",
         "headToHead"
       ],
       "_strReasons": [
-        "20%-strike jockey booked",
-        "stable in form (16%)"
+        "stable in form (15%)",
+        "20%-strike jockey booked"
       ],
       "_conReasons": [
         "patchy recent form",
         "outclassed by this field"
       ],
       "rank": 4,
-      "pWin": 0.0956,
-      "pPlace": 0.3063,
+      "pWin": 0.0963,
+      "pPlace": 0.3082,
       "pMarket": null,
       "edge": null
     },
@@ -466,15 +466,15 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 51.5,
+      "score": 51.4,
       "factors": {
         "form": 0.3,
         "rating": 0.5,
         "distance": 0.545,
         "going": 0.545,
         "draw": 0.944,
-        "jockey": 0.499,
-        "trainer": 0.527,
+        "jockey": 0.479,
+        "trainer": 0.519,
         "weight": 1,
         "headToHead": 0.362,
         "recencyMargin": 0.504
@@ -485,8 +485,8 @@
         "distance": 5.45,
         "going": 4.36,
         "draw": 5.67,
-        "jockey": 1.5,
-        "trainer": 2.64,
+        "jockey": 1.44,
+        "trainer": 2.6,
         "weight": 6,
         "headToHead": 4.35,
         "recencyMargin": 6.05
@@ -513,19 +513,19 @@
         "record": "5-32"
       },
       "jockeyRec": {
-        "starts": 316,
-        "wins": 35,
-        "places": 109,
-        "winPct": 11,
-        "placePct": 34,
-        "record": "35-316"
+        "starts": 192,
+        "wins": 19,
+        "places": 58,
+        "winPct": 10,
+        "placePct": 30,
+        "record": "19-192"
       },
       "trainerRec": {
-        "starts": 197,
-        "wins": 25,
-        "places": 75,
-        "winPct": 13,
-        "record": "25-197"
+        "starts": 196,
+        "wins": 24,
+        "places": 74,
+        "winPct": 12,
+        "record": "24-196"
       },
       "partnership": {
         "starts": 1,
@@ -559,8 +559,8 @@
         "unproven at this trip"
       ],
       "rank": 5,
-      "pWin": 0.094,
-      "pPlace": 0.3019,
+      "pWin": 0.0942,
+      "pPlace": 0.3023,
       "pMarket": null,
       "edge": null
     },
@@ -574,15 +574,15 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 48.8,
+      "score": 48.7,
       "factors": {
         "form": 0.4,
         "rating": 0.5,
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.5,
-        "jockey": 0.52,
-        "trainer": 0.579,
+        "jockey": 0.524,
+        "trainer": 0.571,
         "weight": 1,
         "headToHead": 0.362,
         "recencyMargin": 0.4
@@ -593,8 +593,8 @@
         "distance": 5,
         "going": 4,
         "draw": 3,
-        "jockey": 1.56,
-        "trainer": 2.89,
+        "jockey": 1.57,
+        "trainer": 2.86,
         "weight": 6,
         "headToHead": 4.35,
         "recencyMargin": 4.8
@@ -619,125 +619,33 @@
         "record": "17-105"
       },
       "jockeyRec": {
-        "starts": 253,
+        "starts": 248,
         "wins": 31,
-        "places": 95,
-        "winPct": 12,
-        "placePct": 38,
-        "record": "31-253"
-      },
-      "trainerRec": {
-        "starts": 520,
-        "wins": 81,
-        "places": 218,
-        "winPct": 16,
-        "record": "81-520"
-      },
-      "partnership": null,
-      "classMove": null,
-      "reasoning": [
-        "Why it can win: stable in form (16%).",
-        "Against it: unproven at this trip; questions on the going.",
-        "No form data — scored on today's racecard only."
-      ],
-      "_strengths": [
-        "trainer"
-      ],
-      "_concerns": [
-        "distance",
-        "going"
-      ],
-      "_strReasons": [
-        "stable in form (16%)"
-      ],
-      "_conReasons": [
-        "unproven at this trip",
-        "questions on the going"
-      ],
-      "rank": 6,
-      "pWin": 0.0811,
-      "pPlace": 0.2647,
-      "pMarket": null,
-      "edge": null
-    },
-    {
-      "name": "Green Sunset",
-      "key": "GREEN SUNSET",
-      "draw": 3,
-      "rating": null,
-      "jockey": "M Yeni",
-      "trainer": "Willem Nel",
-      "weight": 60,
-      "odds": null,
-      "oddsDecimal": null,
-      "score": 44.9,
-      "factors": {
-        "form": 0.4,
-        "rating": 0.5,
-        "distance": 0.5,
-        "going": 0.5,
-        "draw": 0.889,
-        "jockey": 0.535,
-        "trainer": 0.57,
-        "weight": 0,
-        "headToHead": 0.362,
-        "recencyMargin": 0.4
-      },
-      "contrib": {
-        "form": 7.2,
-        "rating": 8,
-        "distance": 5,
-        "going": 4,
-        "draw": 5.33,
-        "jockey": 1.6,
-        "trainer": 2.85,
-        "weight": 0,
-        "headToHead": 4.35,
-        "recencyMargin": 4.8
-      },
-      "knownRuns": 0,
-      "career": null,
-      "h2h": {
-        "record": "0-0",
-        "wins": 0,
-        "losses": 0,
-        "meetings": 0,
-        "smallSample": false,
-        "beats": [],
-        "losesTo": []
-      },
-      "recentForm": [],
-      "combo": {
-        "starts": 21,
-        "wins": 2,
-        "places": 9,
-        "winPct": 10,
-        "record": "2-21"
-      },
-      "jockeyRec": {
-        "starts": 305,
-        "wins": 40,
-        "places": 127,
+        "places": 93,
         "winPct": 13,
-        "placePct": 42,
-        "record": "40-305"
+        "placePct": 38,
+        "record": "31-248"
       },
       "trainerRec": {
-        "starts": 84,
-        "wins": 13,
-        "places": 38,
+        "starts": 508,
+        "wins": 77,
+        "places": 210,
         "winPct": 15,
-        "record": "13-84"
+        "record": "77-508"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
-        "Why it can win: drawn 3 — a handy low draw; stable in form (15%).",
+        "Why it can win: stable in form (15%).",
         "Against it: unproven at this trip; questions on the going.",
         "No form data — scored on today's racecard only."
       ],
       "_strengths": [
-        "draw",
         "trainer"
       ],
       "_concerns": [
@@ -745,16 +653,15 @@
         "going"
       ],
       "_strReasons": [
-        "drawn 3 — a handy low draw",
         "stable in form (15%)"
       ],
       "_conReasons": [
         "unproven at this trip",
         "questions on the going"
       ],
-      "rank": 7,
-      "pWin": 0.0655,
-      "pPlace": 0.2179,
+      "rank": 6,
+      "pWin": 0.0812,
+      "pPlace": 0.265,
       "pMarket": null,
       "edge": null
     },
@@ -843,26 +750,132 @@
       },
       "reasoning": [
         "7th of 10 last start.",
+        "Why it can win: stable in form (13%).",
         "Against it: lightly-supported jockey booking; well beaten lately."
       ],
-      "_strengths": [],
+      "_strengths": [
+        "trainer"
+      ],
       "_concerns": [
         "jockey",
         "recencyMargin"
       ],
-      "_strReasons": [],
+      "_strReasons": [
+        "stable in form (13%)"
+      ],
       "_conReasons": [
         "lightly-supported jockey booking",
         "well beaten lately"
       ],
-      "rank": 8,
-      "pWin": 0.0645,
-      "pPlace": 0.2146,
+      "rank": 7,
+      "pWin": 0.0649,
+      "pPlace": 0.2158,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Speak No Evil",
+      "name": "Green Sunset",
+      "key": "GREEN SUNSET",
+      "draw": 3,
+      "rating": null,
+      "jockey": "M Yeni",
+      "trainer": "Willem Nel",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 44.4,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.889,
+        "jockey": 0.441,
+        "trainer": 0.515,
+        "weight": 0,
+        "headToHead": 0.362,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 5.33,
+        "jockey": 1.32,
+        "trainer": 2.57,
+        "weight": 0,
+        "headToHead": 4.35,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 21,
+        "wins": 2,
+        "places": 9,
+        "winPct": 10,
+        "record": "2-21"
+      },
+      "jockeyRec": {
+        "starts": 132,
+        "wins": 10,
+        "places": 46,
+        "winPct": 8,
+        "placePct": 35,
+        "record": "10-132"
+      },
+      "trainerRec": {
+        "starts": 58,
+        "wins": 7,
+        "places": 24,
+        "winPct": 12,
+        "record": "7-58"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: drawn 3 — a handy low draw.",
+        "Against it: unproven at this trip; questions on the going.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "draw"
+      ],
+      "_concerns": [
+        "distance",
+        "going"
+      ],
+      "_strReasons": [
+        "drawn 3 — a handy low draw"
+      ],
+      "_conReasons": [
+        "unproven at this trip",
+        "questions on the going"
+      ],
+      "rank": 8,
+      "pWin": 0.0642,
+      "pPlace": 0.2137,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "SPEAK NO EVIL",
       "key": "SPEAK NO EVIL",
       "draw": 6,
       "rating": null,
@@ -906,7 +919,7 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Saratoga Sunrise"
+          "SARATOGA SUNRISE"
         ]
       },
       "recentForm": [
@@ -948,8 +961,8 @@
       },
       "reasoning": [
         "10th of 14 last start.",
-        "Against it: patchy recent form; beaten by Saratoga Sunrise before.",
-        "Beaten by Saratoga Sunrise in the past (H2H 0-1 ⚠ small sample)."
+        "Against it: patchy recent form; beaten by SARATOGA SUNRISE before.",
+        "Beaten by SARATOGA SUNRISE in the past (H2H 0-1 ⚠ small sample)."
       ],
       "_strengths": [],
       "_concerns": [
@@ -959,11 +972,11 @@
       "_strReasons": [],
       "_conReasons": [
         "patchy recent form",
-        "beaten by Saratoga Sunrise before"
+        "beaten by SARATOGA SUNRISE before"
       ],
       "rank": 9,
-      "pWin": 0.0538,
-      "pPlace": 0.1814,
+      "pWin": 0.0541,
+      "pPlace": 0.1824,
       "pMarket": null,
       "edge": null
     }
@@ -971,9 +984,9 @@
   "comparison": [
     {
       "no": null,
-      "name": "Saratoga Sunrise",
+      "name": "SARATOGA SUNRISE",
       "rank": 1,
-      "score": 66.7,
+      "score": 66.4,
       "rating": null,
       "draw": 4,
       "weight": 58,
@@ -990,8 +1003,8 @@
         "distance": 0.653,
         "going": 0.624,
         "draw": 0.833,
-        "jockey": 0.625,
-        "trainer": 0.569,
+        "jockey": 0.649,
+        "trainer": 0.502,
         "weight": 1,
         "headToHead": 1,
         "recencyMargin": 0.589
@@ -999,9 +1012,9 @@
     },
     {
       "no": null,
-      "name": "One Spirit",
+      "name": "ONE SPIRIT",
       "rank": 2,
-      "score": 66.3,
+      "score": 66.2,
       "rating": null,
       "draw": 7,
       "weight": 58,
@@ -1018,7 +1031,7 @@
         "distance": 0.838,
         "going": 0.838,
         "draw": 0.667,
-        "jockey": 0.513,
+        "jockey": 0.496,
         "trainer": 0.444,
         "weight": 1,
         "headToHead": 0.362,
@@ -1027,9 +1040,9 @@
     },
     {
       "no": null,
-      "name": "Fourth Of July",
+      "name": "FOURTH OF JULY",
       "rank": 3,
-      "score": 55.6,
+      "score": 55.5,
       "rating": null,
       "draw": 9,
       "weight": 58,
@@ -1046,7 +1059,7 @@
         "distance": 0.732,
         "going": 0.545,
         "draw": 0.556,
-        "jockey": 0.686,
+        "jockey": 0.649,
         "trainer": 0.443,
         "weight": 1,
         "headToHead": 0.087,
@@ -1074,8 +1087,8 @@
         "distance": 0.567,
         "going": 0.567,
         "draw": 0.778,
-        "jockey": 0.649,
-        "trainer": 0.579,
+        "jockey": 0.646,
+        "trainer": 0.571,
         "weight": 1,
         "headToHead": 0.362,
         "recencyMargin": 0.475
@@ -1085,7 +1098,7 @@
       "no": null,
       "name": "Flinkdink",
       "rank": 5,
-      "score": 51.5,
+      "score": 51.4,
       "rating": null,
       "draw": 2,
       "weight": 58,
@@ -1102,8 +1115,8 @@
         "distance": 0.545,
         "going": 0.545,
         "draw": 0.944,
-        "jockey": 0.499,
-        "trainer": 0.527,
+        "jockey": 0.479,
+        "trainer": 0.519,
         "weight": 1,
         "headToHead": 0.362,
         "recencyMargin": 0.504
@@ -1113,7 +1126,7 @@
       "no": null,
       "name": "Navigation",
       "rank": 6,
-      "score": 48.8,
+      "score": 48.7,
       "rating": null,
       "draw": 10,
       "weight": 58,
@@ -1130,8 +1143,8 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.5,
-        "jockey": 0.52,
-        "trainer": 0.579,
+        "jockey": 0.524,
+        "trainer": 0.571,
         "weight": 1,
         "headToHead": 0.362,
         "recencyMargin": 0.4
@@ -1139,36 +1152,8 @@
     },
     {
       "no": null,
-      "name": "Green Sunset",
-      "rank": 7,
-      "score": 44.9,
-      "rating": null,
-      "draw": 3,
-      "weight": 60,
-      "odds": null,
-      "marketRank": null,
-      "marketDisagree": false,
-      "jockey": "M Yeni",
-      "trainer": "Willem Nel",
-      "lastFive": "—",
-      "runsKnown": 0,
-      "factors": {
-        "form": 0.4,
-        "rating": 0.5,
-        "distance": 0.5,
-        "going": 0.5,
-        "draw": 0.889,
-        "jockey": 0.535,
-        "trainer": 0.57,
-        "weight": 0,
-        "headToHead": 0.362,
-        "recencyMargin": 0.4
-      }
-    },
-    {
-      "no": null,
       "name": "Mr Brown",
-      "rank": 8,
+      "rank": 7,
       "score": 44.6,
       "rating": null,
       "draw": 8,
@@ -1195,7 +1180,35 @@
     },
     {
       "no": null,
-      "name": "Speak No Evil",
+      "name": "Green Sunset",
+      "rank": 8,
+      "score": 44.4,
+      "rating": null,
+      "draw": 3,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "M Yeni",
+      "trainer": "Willem Nel",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.889,
+        "jockey": 0.441,
+        "trainer": 0.515,
+        "weight": 0,
+        "headToHead": 0.362,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "SPEAK NO EVIL",
       "rank": 9,
       "score": 41.3,
       "rating": null,
@@ -1224,15 +1237,15 @@
   ],
   "headToHead": [
     {
-      "name": "Saratoga Sunrise",
+      "name": "SARATOGA SUNRISE",
       "key": "SARATOGA SUNRISE",
       "points": 2.353,
       "wins": 2,
       "losses": 0,
       "meetings": 2,
       "beats": [
-        "Speak No Evil",
-        "Fourth Of July"
+        "SPEAK NO EVIL",
+        "FOURTH OF JULY"
       ],
       "losesTo": [],
       "record": "2-0",
@@ -1251,7 +1264,7 @@
       "smallSample": false
     },
     {
-      "name": "One Spirit",
+      "name": "ONE SPIRIT",
       "key": "ONE SPIRIT",
       "points": 0,
       "wins": 0,
@@ -1311,7 +1324,7 @@
       "smallSample": false
     },
     {
-      "name": "Fourth Of July",
+      "name": "FOURTH OF JULY",
       "key": "FOURTH OF JULY",
       "points": -1.016,
       "wins": 0,
@@ -1319,13 +1332,13 @@
       "meetings": 1,
       "beats": [],
       "losesTo": [
-        "Saratoga Sunrise"
+        "SARATOGA SUNRISE"
       ],
       "record": "0-1",
       "smallSample": true
     },
     {
-      "name": "Speak No Evil",
+      "name": "SPEAK NO EVIL",
       "key": "SPEAK NO EVIL",
       "points": -1.337,
       "wins": 0,
@@ -1333,13 +1346,13 @@
       "meetings": 1,
       "beats": [],
       "losesTo": [
-        "Saratoga Sunrise"
+        "SARATOGA SUNRISE"
       ],
       "record": "0-1",
       "smallSample": true
     }
   ],
-  "strongest": "Saratoga Sunrise",
+  "strongest": "SARATOGA SUNRISE",
   "places": 3,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

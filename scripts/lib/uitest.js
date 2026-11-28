@@ -41,7 +41,7 @@ const server = http.createServer((req, res) => {
   await page.screenshot({ path: path.join(DOCS, 'preview-index.png'), fullPage: true });
 
   // ---- race detail: open R2 (has odds/market) ----
-  await page.goto(base + '/race.html?id=2026-07-05-turffontein-r2');
+  await page.goto(base + '/race.html?id=2026-08-05-hollywoodbets-kenilworth-r2');
   await page.waitForSelector('#race section.card', { timeout: 5000 });
   ok.raceHeadings = await page.$$eval('section.card h2', (e) => e.map((x) => x.textContent.trim()));
   ok.hasMarket = ok.raceHeadings.some((h) => /Model vs Market/i.test(h));
@@ -90,7 +90,7 @@ const server = http.createServer((req, res) => {
   // ---- gate enforcement: fresh context should redirect race.html -> index ----
   const ctx2 = await browser.newContext();
   const p2 = await ctx2.newPage();
-  await p2.goto(base + '/race.html?id=2026-07-05-turffontein-r2');
+  await p2.goto(base + '/race.html?id=2026-08-05-hollywoodbets-kenilworth-r2');
   await p2.waitForLoadState('networkidle');
   ok.gateRedirect = /index\.html$/.test(p2.url()) || p2.url().endsWith('/');
   await ctx2.close();

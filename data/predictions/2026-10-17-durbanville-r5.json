@@ -9,13 +9,13 @@
   "surface": null,
   "classLabel": "Stakes",
   "source": "sportinglife",
-  "generated": "2026-11-28T09:29:42.532Z",
+  "generated": "2026-11-28T11:37:28.210Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
   "ranked": [
     {
-      "name": "Gallic Dream",
+      "name": "GALLIC DREAM",
       "key": "GALLIC DREAM",
       "draw": 4,
       "rating": 102,
@@ -24,14 +24,14 @@
       "weight": 54,
       "odds": null,
       "oddsDecimal": null,
-      "score": 74.7,
+      "score": 74.6,
       "factors": {
         "form": 0.663,
         "rating": 0.714,
         "distance": 0.838,
         "going": 0.838,
         "draw": 0.75,
-        "jockey": 0.499,
+        "jockey": 0.473,
         "trainer": 0.471,
         "weight": 0.714,
         "headToHead": 1,
@@ -43,7 +43,7 @@
         "distance": 8.38,
         "going": 6.7,
         "draw": 4.5,
-        "jockey": 1.5,
+        "jockey": 1.42,
         "trainer": 2.35,
         "weight": 4.29,
         "headToHead": 12,
@@ -58,8 +58,8 @@
         "meetings": 2,
         "smallSample": true,
         "beats": [
-          "Beware The Bomb",
-          "Beware The Bomb"
+          "BEWARE THE BOMB",
+          "BEWARE THE BOMB"
         ],
         "losesTo": []
       },
@@ -68,12 +68,12 @@
       ],
       "combo": null,
       "jockeyRec": {
-        "starts": 241,
-        "wins": 40,
-        "places": 98,
-        "winPct": 17,
-        "placePct": 41,
-        "record": "40-241"
+        "starts": 92,
+        "wins": 13,
+        "places": 33,
+        "winPct": 14,
+        "placePct": 36,
+        "record": "13-92"
       },
       "trainerRec": {
         "starts": 72,
@@ -91,8 +91,8 @@
       "classMove": null,
       "reasoning": [
         "2nd of 5 last start.",
-        "Why it can win: suited to this distance; has beaten Beware The Bomb; strong recent form.",
-        "Has beaten Beware The Bomb before (H2H 2-0 ⚠ small sample)."
+        "Why it can win: suited to this distance; has beaten BEWARE THE BOMB; strong recent form.",
+        "Has beaten BEWARE THE BOMB before (H2H 2-0 ⚠ small sample)."
       ],
       "_strengths": [
         "distance",
@@ -102,13 +102,13 @@
       "_concerns": [],
       "_strReasons": [
         "suited to this distance",
-        "has beaten Beware The Bomb",
+        "has beaten BEWARE THE BOMB",
         "strong recent form"
       ],
       "_conReasons": [],
       "rank": 1,
-      "pWin": 0.3732,
-      "pPlace": 0.6551,
+      "pWin": 0.3731,
+      "pPlace": 0.6553,
       "pMarket": null,
       "edge": null
     },
@@ -129,8 +129,8 @@
         "distance": 0.4,
         "going": 1,
         "draw": 0.833,
-        "jockey": 0.524,
-        "trainer": 0.487,
+        "jockey": 0.523,
+        "trainer": 0.482,
         "weight": 0,
         "headToHead": 0.5,
         "recencyMargin": 1
@@ -142,7 +142,7 @@
         "going": 8,
         "draw": 5,
         "jockey": 1.57,
-        "trainer": 2.44,
+        "trainer": 2.41,
         "weight": 0,
         "headToHead": 6,
         "recencyMargin": 12
@@ -162,26 +162,26 @@
         "Won last start by 1L over 1800m at Greyville."
       ],
       "combo": {
-        "starts": 70,
-        "wins": 15,
-        "places": 39,
-        "winPct": 21,
-        "record": "15-70"
+        "starts": 69,
+        "wins": 14,
+        "places": 38,
+        "winPct": 20,
+        "record": "14-69"
       },
       "jockeyRec": {
-        "starts": 310,
-        "wins": 58,
-        "places": 158,
+        "starts": 220,
+        "wins": 41,
+        "places": 118,
         "winPct": 19,
-        "placePct": 51,
-        "record": "58-310"
+        "placePct": 54,
+        "record": "41-220"
       },
       "trainerRec": {
-        "starts": 501,
-        "wins": 78,
-        "places": 210,
-        "winPct": 16,
-        "record": "78-501"
+        "starts": 489,
+        "wins": 74,
+        "places": 202,
+        "winPct": 15,
+        "record": "74-489"
       },
       "partnership": {
         "starts": 1,
@@ -221,13 +221,13 @@
         "top-weight (61.5kg)"
       ],
       "rank": 2,
-      "pWin": 0.2543,
-      "pPlace": 0.5112,
+      "pWin": 0.2554,
+      "pPlace": 0.5131,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Beware The Bomb",
+      "name": "BEWARE THE BOMB",
       "key": "BEWARE THE BOMB",
       "draw": 1,
       "rating": 108,
@@ -243,8 +243,8 @@
         "distance": 0.582,
         "going": 0.66,
         "draw": 1,
-        "jockey": 0.429,
-        "trainer": 0.487,
+        "jockey": 0.442,
+        "trainer": 0.482,
         "weight": 0.667,
         "headToHead": 0,
         "recencyMargin": 0.558
@@ -255,8 +255,8 @@
         "distance": 5.82,
         "going": 5.28,
         "draw": 6,
-        "jockey": 1.29,
-        "trainer": 2.44,
+        "jockey": 1.32,
+        "trainer": 2.41,
         "weight": 4,
         "headToHead": 0,
         "recencyMargin": 6.69
@@ -271,8 +271,8 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Gallic Dream",
-          "Gallic Dream"
+          "GALLIC DREAM",
+          "GALLIC DREAM"
         ]
       },
       "recentForm": [
@@ -286,19 +286,19 @@
         "record": "0-3"
       },
       "jockeyRec": {
-        "starts": 145,
-        "wins": 15,
-        "places": 44,
-        "winPct": 10,
-        "placePct": 30,
-        "record": "15-145"
+        "starts": 55,
+        "wins": 6,
+        "places": 18,
+        "winPct": 11,
+        "placePct": 33,
+        "record": "6-55"
       },
       "trainerRec": {
-        "starts": 501,
-        "wins": 78,
-        "places": 210,
-        "winPct": 16,
-        "record": "78-501"
+        "starts": 489,
+        "wins": 74,
+        "places": 202,
+        "winPct": 15,
+        "record": "74-489"
       },
       "partnership": {
         "starts": 0,
@@ -314,9 +314,9 @@
       "reasoning": [
         "3rd of 8 last start.",
         "Why it can win: top-rated in the field (MR 108); drawn 1 — a handy low draw; placed at this trip before.",
-        "Against it: beaten by Gallic Dream before; patchy recent form.",
+        "Against it: beaten by GALLIC DREAM before; patchy recent form.",
         "Moving in class: Grade 3 → Stakes since last run.",
-        "Beaten by Gallic Dream in the past (H2H 0-2 ⚠ small sample)."
+        "Beaten by GALLIC DREAM in the past (H2H 0-2 ⚠ small sample)."
       ],
       "_strengths": [
         "rating",
@@ -333,12 +333,12 @@
         "placed at this trip before"
       ],
       "_conReasons": [
-        "beaten by Gallic Dream before",
+        "beaten by GALLIC DREAM before",
         "patchy recent form"
       ],
       "rank": 3,
-      "pWin": 0.1377,
-      "pPlace": 0.3018,
+      "pWin": 0.1381,
+      "pPlace": 0.3026,
       "pMarket": null,
       "edge": null
     },
@@ -352,15 +352,15 @@
       "weight": 57,
       "odds": null,
       "oddsDecimal": null,
-      "score": 46.9,
+      "score": 46.7,
       "factors": {
         "form": 0.4,
         "rating": 0.5,
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.583,
-        "jockey": 0.52,
-        "trainer": 0.474,
+        "jockey": 0.534,
+        "trainer": 0.424,
         "weight": 0.429,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -371,8 +371,8 @@
         "distance": 5,
         "going": 4,
         "draw": 3.5,
-        "jockey": 1.56,
-        "trainer": 2.37,
+        "jockey": 1.6,
+        "trainer": 2.12,
         "weight": 2.57,
         "headToHead": 6,
         "recencyMargin": 4.8
@@ -390,47 +390,57 @@
       },
       "recentForm": [],
       "combo": {
-        "starts": 58,
-        "wins": 6,
-        "places": 20,
+        "starts": 51,
+        "wins": 5,
+        "places": 18,
         "winPct": 10,
-        "record": "6-58"
+        "record": "5-51"
       },
       "jockeyRec": {
-        "starts": 397,
-        "wins": 73,
-        "places": 186,
-        "winPct": 18,
-        "placePct": 47,
-        "record": "73-397"
+        "starts": 219,
+        "wins": 43,
+        "places": 105,
+        "winPct": 20,
+        "placePct": 48,
+        "record": "43-219"
       },
       "trainerRec": {
-        "starts": 112,
-        "wins": 16,
-        "places": 49,
-        "winPct": 14,
-        "record": "16-112"
+        "starts": 74,
+        "wins": 7,
+        "places": 30,
+        "winPct": 9,
+        "record": "7-74"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
+        "Why it can win: 20%-strike jockey booked.",
         "Against it: questions on the going; well beaten lately.",
-        "Jockey Craig Zackey in form (18% strike).",
+        "Jockey Craig Zackey in form (20% strike).",
         "No form data — scored on today's racecard only."
       ],
-      "_strengths": [],
+      "_strengths": [
+        "jockey"
+      ],
       "_concerns": [
         "going",
         "recencyMargin"
       ],
-      "_strReasons": [],
+      "_strReasons": [
+        "20%-strike jockey booked"
+      ],
       "_conReasons": [
         "questions on the going",
         "well beaten lately"
       ],
       "rank": 4,
-      "pWin": 0.0814,
-      "pPlace": 0.1842,
+      "pWin": 0.0806,
+      "pPlace": 0.1825,
       "pMarket": null,
       "edge": null
     },
@@ -451,8 +461,8 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.667,
-        "jockey": 0.445,
-        "trainer": 0.487,
+        "jockey": 0.448,
+        "trainer": 0.482,
         "weight": 0.286,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -463,8 +473,8 @@
         "distance": 5,
         "going": 4,
         "draw": 4,
-        "jockey": 1.33,
-        "trainer": 2.44,
+        "jockey": 1.34,
+        "trainer": 2.41,
         "weight": 1.71,
         "headToHead": 6,
         "recencyMargin": 4.8
@@ -489,21 +499,26 @@
         "record": "16-99"
       },
       "jockeyRec": {
-        "starts": 244,
+        "starts": 239,
         "wins": 29,
-        "places": 91,
+        "places": 89,
         "winPct": 12,
         "placePct": 37,
-        "record": "29-244"
+        "record": "29-239"
       },
       "trainerRec": {
-        "starts": 501,
-        "wins": 78,
-        "places": 210,
-        "winPct": 16,
-        "record": "78-501"
+        "starts": 489,
+        "wins": 74,
+        "places": 202,
+        "winPct": 15,
+        "record": "74-489"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
         "Against it: questions on the going; well beaten lately.",
@@ -520,13 +535,13 @@
         "well beaten lately"
       ],
       "rank": 5,
-      "pWin": 0.0788,
-      "pPlace": 0.1785,
+      "pWin": 0.0789,
+      "pPlace": 0.1787,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Eric Liddell",
+      "name": "ERIC LIDDELL",
       "key": "ERIC LIDDELL",
       "draw": 2,
       "rating": 87,
@@ -535,15 +550,15 @@
       "weight": 51,
       "odds": null,
       "oddsDecimal": null,
-      "score": 45.3,
+      "score": 45.1,
       "factors": {
         "form": 0.371,
         "rating": 0,
         "distance": 0.4,
         "going": 0.545,
         "draw": 0.917,
-        "jockey": 0.458,
-        "trainer": 0.487,
+        "jockey": 0.402,
+        "trainer": 0.482,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.594
@@ -554,8 +569,8 @@
         "distance": 4,
         "going": 4.36,
         "draw": 5.5,
-        "jockey": 1.37,
-        "trainer": 2.44,
+        "jockey": 1.21,
+        "trainer": 2.41,
         "weight": 6,
         "headToHead": 6,
         "recencyMargin": 7.13
@@ -583,19 +598,19 @@
         "record": "1-30"
       },
       "jockeyRec": {
-        "starts": 292,
-        "wins": 38,
-        "places": 121,
-        "winPct": 13,
-        "placePct": 41,
-        "record": "38-292"
+        "starts": 127,
+        "wins": 10,
+        "places": 45,
+        "winPct": 8,
+        "placePct": 35,
+        "record": "10-127"
       },
       "trainerRec": {
-        "starts": 501,
-        "wins": 78,
-        "places": 210,
-        "winPct": 16,
-        "record": "78-501"
+        "starts": 489,
+        "wins": 74,
+        "places": 202,
+        "winPct": 15,
+        "record": "74-489"
       },
       "partnership": {
         "starts": 1,
@@ -632,8 +647,8 @@
         "lower-rated (MR 87)"
       ],
       "rank": 6,
-      "pWin": 0.0746,
-      "pPlace": 0.1693,
+      "pWin": 0.0738,
+      "pPlace": 0.1678,
       "pMarket": null,
       "edge": null
     }
@@ -641,9 +656,9 @@
   "comparison": [
     {
       "no": null,
-      "name": "Gallic Dream",
+      "name": "GALLIC DREAM",
       "rank": 1,
-      "score": 74.7,
+      "score": 74.6,
       "rating": 102,
       "draw": 4,
       "weight": 54,
@@ -660,7 +675,7 @@
         "distance": 0.838,
         "going": 0.838,
         "draw": 0.75,
-        "jockey": 0.499,
+        "jockey": 0.473,
         "trainer": 0.471,
         "weight": 0.714,
         "headToHead": 1,
@@ -688,8 +703,8 @@
         "distance": 0.4,
         "going": 1,
         "draw": 0.833,
-        "jockey": 0.524,
-        "trainer": 0.487,
+        "jockey": 0.523,
+        "trainer": 0.482,
         "weight": 0,
         "headToHead": 0.5,
         "recencyMargin": 1
@@ -697,7 +712,7 @@
     },
     {
       "no": null,
-      "name": "Beware The Bomb",
+      "name": "BEWARE THE BOMB",
       "rank": 3,
       "score": 56.5,
       "rating": 108,
@@ -716,8 +731,8 @@
         "distance": 0.582,
         "going": 0.66,
         "draw": 1,
-        "jockey": 0.429,
-        "trainer": 0.487,
+        "jockey": 0.442,
+        "trainer": 0.482,
         "weight": 0.667,
         "headToHead": 0,
         "recencyMargin": 0.558
@@ -727,7 +742,7 @@
       "no": null,
       "name": "Hah Lah Lah",
       "rank": 4,
-      "score": 46.9,
+      "score": 46.7,
       "rating": null,
       "draw": 6,
       "weight": 57,
@@ -744,8 +759,8 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.583,
-        "jockey": 0.52,
-        "trainer": 0.474,
+        "jockey": 0.534,
+        "trainer": 0.424,
         "weight": 0.429,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -772,8 +787,8 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.667,
-        "jockey": 0.445,
-        "trainer": 0.487,
+        "jockey": 0.448,
+        "trainer": 0.482,
         "weight": 0.286,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -781,9 +796,9 @@
     },
     {
       "no": null,
-      "name": "Eric Liddell",
+      "name": "ERIC LIDDELL",
       "rank": 6,
-      "score": 45.3,
+      "score": 45.1,
       "rating": 87,
       "draw": 2,
       "weight": 51,
@@ -800,8 +815,8 @@
         "distance": 0.4,
         "going": 0.545,
         "draw": 0.917,
-        "jockey": 0.458,
-        "trainer": 0.487,
+        "jockey": 0.402,
+        "trainer": 0.482,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.594
@@ -810,15 +825,15 @@
   ],
   "headToHead": [
     {
-      "name": "Gallic Dream",
+      "name": "GALLIC DREAM",
       "key": "GALLIC DREAM",
       "points": 1.905,
       "wins": 2,
       "losses": 0,
       "meetings": 2,
       "beats": [
-        "Beware The Bomb",
-        "Beware The Bomb"
+        "BEWARE THE BOMB",
+        "BEWARE THE BOMB"
       ],
       "losesTo": [],
       "record": "2-0",
@@ -861,7 +876,7 @@
       "smallSample": false
     },
     {
-      "name": "Eric Liddell",
+      "name": "ERIC LIDDELL",
       "key": "ERIC LIDDELL",
       "points": 0,
       "wins": 0,
@@ -873,7 +888,7 @@
       "smallSample": false
     },
     {
-      "name": "Beware The Bomb",
+      "name": "BEWARE THE BOMB",
       "key": "BEWARE THE BOMB",
       "points": -1.905,
       "wins": 0,
@@ -881,14 +896,14 @@
       "meetings": 2,
       "beats": [],
       "losesTo": [
-        "Gallic Dream",
-        "Gallic Dream"
+        "GALLIC DREAM",
+        "GALLIC DREAM"
       ],
       "record": "0-2",
       "smallSample": true
     }
   ],
-  "strongest": "Gallic Dream",
+  "strongest": "GALLIC DREAM",
   "places": 2,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

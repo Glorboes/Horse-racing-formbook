@@ -9,13 +9,13 @@
   "surface": null,
   "classLabel": "Stakes",
   "source": "sportinglife",
-  "generated": "2026-11-28T09:27:43.472Z",
+  "generated": "2026-11-28T11:37:27.627Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
   "ranked": [
     {
-      "name": "United Front",
+      "name": "UNITED FRONT",
       "key": "UNITED FRONT",
       "draw": 4,
       "rating": 83,
@@ -24,14 +24,14 @@
       "weight": 61.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 84,
+      "score": 83.8,
       "factors": {
         "form": 0.813,
         "rating": 0.931,
         "distance": 0.928,
         "going": 0.952,
         "draw": 0.864,
-        "jockey": 0.802,
+        "jockey": 0.75,
         "trainer": 0.483,
         "weight": 0.294,
         "headToHead": 1,
@@ -43,7 +43,7 @@
         "distance": 9.28,
         "going": 7.61,
         "draw": 5.18,
-        "jockey": 2.41,
+        "jockey": 2.25,
         "trainer": 2.41,
         "weight": 1.76,
         "headToHead": 12,
@@ -58,12 +58,12 @@
         "meetings": 6,
         "smallSample": false,
         "beats": [
-          "Devil A Saint",
-          "Noble Hero",
+          "DEVIL A SAINT",
+          "NOBLE HERO",
           "Sutherland",
-          "Diamond Baron",
-          "Diamond Baron",
-          "Jet A One"
+          "DIAMOND BARON",
+          "DIAMOND BARON",
+          "JET A ONE"
         ],
         "losesTo": []
       },
@@ -80,12 +80,12 @@
         "record": "1-15"
       },
       "jockeyRec": {
-        "starts": 314,
-        "wins": 73,
-        "places": 152,
-        "winPct": 23,
-        "placePct": 48,
-        "record": "73-314"
+        "starts": 151,
+        "wins": 32,
+        "places": 75,
+        "winPct": 21,
+        "placePct": 50,
+        "record": "32-151"
       },
       "trainerRec": {
         "starts": 242,
@@ -110,10 +110,10 @@
         "Beaten only half a length into 3rd last start — right there.",
         "Consistent — placed in 2 of last 3.",
         "Course-and-distance winner — has won here over 1400m.",
-        "Why it can win: has won at 1400m; handles the Good going; 23%-strike jockey booked.",
+        "Why it can win: has won at 1400m; handles the Good going; 21%-strike jockey booked.",
         "Against it: stable out of form; carries 61.5kg.",
-        "Jockey K De Melo in form (23% strike).",
-        "Has beaten Devil A Saint, Noble Hero, Sutherland, Diamond Baron, Jet A One before (H2H 6-0)."
+        "Jockey K De Melo in form (21% strike).",
+        "Has beaten DEVIL A SAINT, NOBLE HERO, Sutherland, DIAMOND BARON, JET A ONE before (H2H 6-0)."
       ],
       "_strengths": [
         "distance",
@@ -127,20 +127,20 @@
       "_strReasons": [
         "has won at 1400m",
         "handles the Good going",
-        "23%-strike jockey booked"
+        "21%-strike jockey booked"
       ],
       "_conReasons": [
         "stable out of form",
         "carries 61.5kg"
       ],
       "rank": 1,
-      "pWin": 0.3014,
-      "pPlace": 0.7037,
+      "pWin": 0.3018,
+      "pPlace": 0.7042,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Spinnaker",
+      "name": "SPINNAKER",
       "key": "SPINNAKER",
       "draw": 6,
       "rating": null,
@@ -149,15 +149,15 @@
       "weight": 57,
       "odds": null,
       "oddsDecimal": null,
-      "score": 70.5,
+      "score": 70.4,
       "factors": {
         "form": 0.803,
         "rating": 0.5,
         "distance": 0.838,
         "going": 0.892,
         "draw": 0.773,
-        "jockey": 0.565,
-        "trainer": 0.639,
+        "jockey": 0.566,
+        "trainer": 0.628,
         "weight": 0.824,
         "headToHead": 0.409,
         "recencyMargin": 0.859
@@ -168,8 +168,8 @@
         "distance": 8.38,
         "going": 7.13,
         "draw": 4.64,
-        "jockey": 1.69,
-        "trainer": 3.2,
+        "jockey": 1.7,
+        "trainer": 3.14,
         "weight": 4.94,
         "headToHead": 4.91,
         "recencyMargin": 10.31
@@ -198,19 +198,19 @@
         "record": "15-92"
       },
       "jockeyRec": {
-        "starts": 222,
+        "starts": 221,
         "wins": 27,
         "places": 83,
         "winPct": 12,
-        "placePct": 37,
-        "record": "27-222"
+        "placePct": 38,
+        "record": "27-221"
       },
       "trainerRec": {
-        "starts": 463,
-        "wins": 72,
-        "places": 195,
-        "winPct": 16,
-        "record": "72-463"
+        "starts": 452,
+        "wins": 68,
+        "places": 188,
+        "winPct": 15,
+        "record": "68-452"
       },
       "partnership": {
         "starts": 3,
@@ -228,30 +228,30 @@
         "Won last start by 0.75L over 1400m at Durbanville.",
         "Consistent — placed in 2 of last 3.",
         "Course-and-distance winner — has won here over 1400m.",
-        "Why it can win: strong recent form; handles the Good going; stable in form (16%).",
+        "Why it can win: stable in form (15%); strong recent form; handles the Good going.",
         "Rising in class: Maiden Plate → Stakes since last run.",
         "Winning partnership: J V'd Merwe 1-3 on this horse."
       ],
       "_strengths": [
+        "trainer",
         "form",
-        "going",
-        "trainer"
+        "going"
       ],
       "_concerns": [],
       "_strReasons": [
+        "stable in form (15%)",
         "strong recent form",
-        "handles the Good going",
-        "stable in form (16%)"
+        "handles the Good going"
       ],
       "_conReasons": [],
       "rank": 2,
-      "pWin": 0.1439,
-      "pPlace": 0.4378,
+      "pWin": 0.1446,
+      "pPlace": 0.4395,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Devil A Saint",
+      "name": "DEVIL A SAINT",
       "key": "DEVIL A SAINT",
       "draw": 1,
       "rating": 58,
@@ -260,14 +260,14 @@
       "weight": 55.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 66.9,
+      "score": 66.6,
       "factors": {
         "form": 0.756,
         "rating": 0.069,
         "distance": 0.891,
         "going": 0.871,
         "draw": 1,
-        "jockey": 0.593,
+        "jockey": 0.491,
         "trainer": 0.502,
         "weight": 1,
         "headToHead": 0.682,
@@ -279,7 +279,7 @@
         "distance": 8.91,
         "going": 6.97,
         "draw": 6,
-        "jockey": 1.78,
+        "jockey": 1.47,
         "trainer": 2.51,
         "weight": 6,
         "headToHead": 8.18,
@@ -294,13 +294,13 @@
         "meetings": 5,
         "smallSample": false,
         "beats": [
-          "Diamond Baron",
-          "Jet A One",
-          "Jet A One",
-          "Avignon"
+          "DIAMOND BARON",
+          "JET A ONE",
+          "JET A ONE",
+          "AVIGNON"
         ],
         "losesTo": [
-          "United Front"
+          "UNITED FRONT"
         ]
       },
       "recentForm": [
@@ -315,12 +315,12 @@
         "record": "0-4"
       },
       "jockeyRec": {
-        "starts": 87,
-        "wins": 12,
-        "places": 28,
-        "winPct": 14,
-        "placePct": 32,
-        "record": "12-87"
+        "starts": 12,
+        "wins": 1,
+        "places": 2,
+        "winPct": 8,
+        "placePct": 17,
+        "record": "1-12"
       },
       "trainerRec": {
         "starts": 174,
@@ -340,9 +340,9 @@
       "reasoning": [
         "Beaten only half a length into 2nd last start — right there.",
         "Consistent — placed in 5 of last 6.",
-        "Why it can win: drawn 1 — a handy low draw; has beaten Diamond Baron, Jet A One; placed at this trip before.",
-        "Against it: lower-rated (MR 58).",
-        "Has beaten Diamond Baron, Jet A One, Avignon before (H2H 4-1)."
+        "Why it can win: drawn 1 — a handy low draw; has beaten DIAMOND BARON, JET A ONE; placed at this trip before.",
+        "Against it: lower-rated (MR 58); stable out of form.",
+        "Has beaten DIAMOND BARON, JET A ONE, AVIGNON before (H2H 4-1)."
       ],
       "_strengths": [
         "draw",
@@ -350,24 +350,26 @@
         "distance"
       ],
       "_concerns": [
-        "rating"
+        "rating",
+        "trainer"
       ],
       "_strReasons": [
         "drawn 1 — a handy low draw",
-        "has beaten Diamond Baron, Jet A One",
+        "has beaten DIAMOND BARON, JET A ONE",
         "placed at this trip before"
       ],
       "_conReasons": [
-        "lower-rated (MR 58)"
+        "lower-rated (MR 58)",
+        "stable out of form"
       ],
       "rank": 3,
-      "pWin": 0.1181,
-      "pPlace": 0.3734,
+      "pWin": 0.1174,
+      "pPlace": 0.3714,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Jet A One",
+      "name": "JET A ONE",
       "key": "JET A ONE",
       "draw": 11,
       "rating": 66,
@@ -376,14 +378,14 @@
       "weight": 55.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 59.6,
+      "score": 59.5,
       "factors": {
         "form": 0.655,
         "rating": 0.345,
         "distance": 0.744,
         "going": 0.772,
         "draw": 0.545,
-        "jockey": 0.529,
+        "jockey": 0.507,
         "trainer": 0.502,
         "weight": 1,
         "headToHead": 0.246,
@@ -395,7 +397,7 @@
         "distance": 7.44,
         "going": 6.18,
         "draw": 3.27,
-        "jockey": 1.59,
+        "jockey": 1.52,
         "trainer": 2.51,
         "weight": 6,
         "headToHead": 2.95,
@@ -410,13 +412,13 @@
         "meetings": 5,
         "smallSample": false,
         "beats": [
-          "Diamond Baron"
+          "DIAMOND BARON"
         ],
         "losesTo": [
-          "Devil A Saint",
-          "Devil A Saint",
-          "United Front",
-          "Avignon"
+          "DEVIL A SAINT",
+          "DEVIL A SAINT",
+          "UNITED FRONT",
+          "AVIGNON"
         ]
       },
       "recentForm": [
@@ -431,12 +433,12 @@
         "record": "0-14"
       },
       "jockeyRec": {
-        "starts": 258,
-        "wins": 27,
-        "places": 86,
-        "winPct": 10,
-        "placePct": 33,
-        "record": "27-258"
+        "starts": 159,
+        "wins": 15,
+        "places": 46,
+        "winPct": 9,
+        "placePct": 29,
+        "record": "15-159"
       },
       "trainerRec": {
         "starts": 174,
@@ -460,8 +462,8 @@
         "Won last start by 1.25L over 1400m at Durbanville.",
         "Course-and-distance winner — has won here over 1400m.",
         "Why it can win: well-in at the weights (55.5kg).",
-        "Against it: drawn wide (11); beaten by Devil A Saint, United Front before.",
-        "Has beaten Diamond Baron before (H2H 1-4)."
+        "Against it: drawn wide (11); beaten by DEVIL A SAINT, UNITED FRONT before.",
+        "Has beaten DIAMOND BARON before (H2H 1-4)."
       ],
       "_strengths": [
         "weight"
@@ -475,16 +477,16 @@
       ],
       "_conReasons": [
         "drawn wide (11)",
-        "beaten by Devil A Saint, United Front before"
+        "beaten by DEVIL A SAINT, UNITED FRONT before"
       ],
       "rank": 4,
-      "pWin": 0.0792,
-      "pPlace": 0.2639,
+      "pWin": 0.0795,
+      "pPlace": 0.2647,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Cork Bay",
+      "name": "CORK BAY",
       "key": "CORK BAY",
       "draw": 10,
       "rating": 56,
@@ -493,15 +495,15 @@
       "weight": 62.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 58.4,
+      "score": 57.7,
       "factors": {
         "form": 0.827,
         "rating": 0,
         "distance": 0.898,
         "going": 0.853,
         "draw": 0.591,
-        "jockey": 0.588,
-        "trainer": 0.674,
+        "jockey": 0.49,
+        "trainer": 0.581,
         "weight": 0.176,
         "headToHead": 0.409,
         "recencyMargin": 0.897
@@ -512,8 +514,8 @@
         "distance": 8.98,
         "going": 6.83,
         "draw": 3.55,
-        "jockey": 1.76,
-        "trainer": 3.37,
+        "jockey": 1.47,
+        "trainer": 2.91,
         "weight": 1.06,
         "headToHead": 4.91,
         "recencyMargin": 10.77
@@ -542,19 +544,19 @@
         "record": "2-17"
       },
       "jockeyRec": {
-        "starts": 272,
-        "wins": 36,
-        "places": 113,
-        "winPct": 13,
-        "placePct": 42,
-        "record": "36-272"
+        "starts": 116,
+        "wins": 10,
+        "places": 40,
+        "winPct": 9,
+        "placePct": 34,
+        "record": "10-116"
       },
       "trainerRec": {
-        "starts": 66,
-        "wins": 12,
-        "places": 35,
-        "winPct": 18,
-        "record": "12-66"
+        "starts": 44,
+        "wins": 6,
+        "places": 21,
+        "winPct": 14,
+        "record": "6-44"
       },
       "partnership": {
         "starts": 1,
@@ -568,13 +570,13 @@
         "Beaten only 1L into 2nd last start — right there.",
         "Consistent — placed in 5 of last 5.",
         "Won by 3.50L recently — has a telling turn of foot.",
-        "Why it can win: strong recent form; stable in form (18%); hitting the line hard lately.",
+        "Why it can win: strong recent form; hitting the line hard lately; placed at this trip before.",
         "Against it: lower-rated (MR 56); carries 62.5kg."
       ],
       "_strengths": [
         "form",
-        "trainer",
-        "recencyMargin"
+        "recencyMargin",
+        "distance"
       ],
       "_concerns": [
         "rating",
@@ -582,21 +584,21 @@
       ],
       "_strReasons": [
         "strong recent form",
-        "stable in form (18%)",
-        "hitting the line hard lately"
+        "hitting the line hard lately",
+        "placed at this trip before"
       ],
       "_conReasons": [
         "lower-rated (MR 56)",
         "carries 62.5kg"
       ],
       "rank": 5,
-      "pWin": 0.0742,
-      "pPlace": 0.2487,
+      "pWin": 0.072,
+      "pPlace": 0.242,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Avignon",
+      "name": "AVIGNON",
       "key": "AVIGNON",
       "draw": 8,
       "rating": 58,
@@ -612,7 +614,7 @@
         "distance": 0.868,
         "going": 0.923,
         "draw": 0.682,
-        "jockey": 0.565,
+        "jockey": 0.553,
         "trainer": 0.497,
         "weight": 0.294,
         "headToHead": 0.5,
@@ -624,7 +626,7 @@
         "distance": 8.68,
         "going": 7.38,
         "draw": 4.09,
-        "jockey": 1.7,
+        "jockey": 1.66,
         "trainer": 2.49,
         "weight": 1.76,
         "headToHead": 6,
@@ -639,11 +641,11 @@
         "meetings": 3,
         "smallSample": true,
         "beats": [
-          "Diamond Baron",
-          "Jet A One"
+          "DIAMOND BARON",
+          "JET A ONE"
         ],
         "losesTo": [
-          "Devil A Saint"
+          "DEVIL A SAINT"
         ]
       },
       "recentForm": [
@@ -659,12 +661,12 @@
         "record": "5-32"
       },
       "jockeyRec": {
-        "starts": 122,
-        "wins": 15,
-        "places": 38,
+        "starts": 50,
+        "wins": 6,
+        "places": 15,
         "winPct": 12,
-        "placePct": 31,
-        "record": "15-122"
+        "placePct": 30,
+        "record": "6-50"
       },
       "trainerRec": {
         "starts": 145,
@@ -685,10 +687,10 @@
         "6th of 8 last start.",
         "In form — 2 wins from last 6.",
         "Won by 4.50L recently — has a telling turn of foot.",
-        "Why it can win: handles the Good going; has beaten Diamond Baron, Jet A One; has won at 1400m.",
+        "Why it can win: handles the Good going; has beaten DIAMOND BARON, JET A ONE; has won at 1400m.",
         "Against it: lower-rated (MR 58); stable out of form.",
         "Winning partnership: Dezahn Louw 2-3 on this horse.",
-        "Has beaten Diamond Baron, Jet A One before (H2H 2-1 ⚠ small sample)."
+        "Has beaten DIAMOND BARON, JET A ONE before (H2H 2-1 ⚠ small sample)."
       ],
       "_strengths": [
         "going",
@@ -701,7 +703,7 @@
       ],
       "_strReasons": [
         "handles the Good going",
-        "has beaten Diamond Baron, Jet A One",
+        "has beaten DIAMOND BARON, JET A ONE",
         "has won at 1400m"
       ],
       "_conReasons": [
@@ -709,13 +711,13 @@
         "stable out of form"
       ],
       "rank": 6,
-      "pWin": 0.0702,
-      "pPlace": 0.2366,
+      "pWin": 0.0708,
+      "pPlace": 0.2384,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Elusive Gift",
+      "name": "ELUSIVE GIFT",
       "key": "ELUSIVE GIFT",
       "draw": 5,
       "rating": 73,
@@ -724,14 +726,14 @@
       "weight": 55.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 56.8,
+      "score": 56.7,
       "factors": {
         "form": 0.353,
         "rating": 0.586,
         "distance": 0.716,
         "going": 0.609,
         "draw": 0.818,
-        "jockey": 0.694,
+        "jockey": 0.659,
         "trainer": 0.469,
         "weight": 1,
         "headToHead": 0.409,
@@ -743,7 +745,7 @@
         "distance": 7.16,
         "going": 4.87,
         "draw": 4.91,
-        "jockey": 2.08,
+        "jockey": 1.98,
         "trainer": 2.35,
         "weight": 6,
         "headToHead": 4.91,
@@ -771,12 +773,12 @@
         "record": "0-2"
       },
       "jockeyRec": {
-        "starts": 185,
-        "wins": 34,
-        "places": 77,
-        "winPct": 18,
-        "placePct": 42,
-        "record": "34-185"
+        "starts": 69,
+        "wins": 12,
+        "places": 26,
+        "winPct": 17,
+        "placePct": 38,
+        "record": "12-69"
       },
       "trainerRec": {
         "starts": 158,
@@ -794,9 +796,8 @@
       "classMove": null,
       "reasoning": [
         "7th of 9 last start.",
-        "Why it can win: 18%-strike jockey booked; well-in at the weights (55.5kg).",
-        "Against it: stable out of form; patchy recent form.",
-        "Jockey Kabelo Matsunyane in form (18% strike)."
+        "Why it can win: 17%-strike jockey booked; well-in at the weights (55.5kg).",
+        "Against it: stable out of form; patchy recent form."
       ],
       "_strengths": [
         "jockey",
@@ -807,7 +808,7 @@
         "form"
       ],
       "_strReasons": [
-        "18%-strike jockey booked",
+        "17%-strike jockey booked",
         "well-in at the weights (55.5kg)"
       ],
       "_conReasons": [
@@ -815,13 +816,13 @@
         "patchy recent form"
       ],
       "rank": 7,
-      "pWin": 0.068,
-      "pPlace": 0.2296,
+      "pWin": 0.0681,
+      "pPlace": 0.2302,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Noble Hero",
+      "name": "NOBLE HERO",
       "key": "NOBLE HERO",
       "draw": 3,
       "rating": 78,
@@ -867,8 +868,8 @@
           "Sutherland"
         ],
         "losesTo": [
-          "United Front",
-          "Diamond Baron"
+          "UNITED FRONT",
+          "DIAMOND BARON"
         ]
       },
       "recentForm": [
@@ -931,13 +932,13 @@
         "lightly-supported jockey booking"
       ],
       "rank": 8,
-      "pWin": 0.0461,
-      "pPlace": 0.1597,
+      "pWin": 0.0464,
+      "pPlace": 0.1608,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Diamond Baron",
+      "name": "DIAMOND BARON",
       "key": "DIAMOND BARON",
       "draw": 9,
       "rating": 75,
@@ -946,15 +947,15 @@
       "weight": 57,
       "odds": null,
       "oddsDecimal": null,
-      "score": 49.6,
+      "score": 49.5,
       "factors": {
         "form": 0.424,
         "rating": 0.655,
         "distance": 0.522,
         "going": 0.494,
         "draw": 0.636,
-        "jockey": 0.706,
-        "trainer": 0.639,
+        "jockey": 0.692,
+        "trainer": 0.628,
         "weight": 0.824,
         "headToHead": 0.048,
         "recencyMargin": 0.476
@@ -965,8 +966,8 @@
         "distance": 5.22,
         "going": 3.96,
         "draw": 3.82,
-        "jockey": 2.12,
-        "trainer": 3.2,
+        "jockey": 2.08,
+        "trainer": 3.14,
         "weight": 4.94,
         "headToHead": 0.57,
         "recencyMargin": 5.72
@@ -980,15 +981,15 @@
         "meetings": 7,
         "smallSample": false,
         "beats": [
-          "Noble Hero",
+          "NOBLE HERO",
           "Sutherland"
         ],
         "losesTo": [
-          "Devil A Saint",
-          "United Front",
-          "United Front",
-          "Jet A One",
-          "Avignon"
+          "DEVIL A SAINT",
+          "UNITED FRONT",
+          "UNITED FRONT",
+          "JET A ONE",
+          "AVIGNON"
         ]
       },
       "recentForm": [
@@ -996,26 +997,26 @@
         "Won by 2.50L recently — has a telling turn of foot."
       ],
       "combo": {
-        "starts": 54,
-        "wins": 11,
-        "places": 30,
-        "winPct": 20,
-        "record": "11-54"
+        "starts": 53,
+        "wins": 10,
+        "places": 29,
+        "winPct": 19,
+        "record": "10-53"
       },
       "jockeyRec": {
-        "starts": 266,
-        "wins": 50,
-        "places": 138,
-        "winPct": 19,
-        "placePct": 52,
-        "record": "50-266"
+        "starts": 197,
+        "wins": 36,
+        "places": 105,
+        "winPct": 18,
+        "placePct": 53,
+        "record": "36-197"
       },
       "trainerRec": {
-        "starts": 463,
-        "wins": 72,
-        "places": 195,
-        "winPct": 16,
-        "record": "72-463"
+        "starts": 452,
+        "wins": 68,
+        "places": 188,
+        "winPct": 15,
+        "record": "68-452"
       },
       "partnership": {
         "starts": 0,
@@ -1031,10 +1032,10 @@
       "reasoning": [
         "4th of 10 last start.",
         "Won by 2.50L recently — has a telling turn of foot.",
-        "Why it can win: 19%-strike jockey booked; stable in form (16%); well-rated (MR 75).",
-        "Against it: questions on the going; beaten by Devil A Saint, United Front before.",
-        "Jockey R Fourie in form (19% strike).",
-        "Has beaten Noble Hero, Sutherland before (H2H 2-5)."
+        "Why it can win: 18%-strike jockey booked; stable in form (15%); well-rated (MR 75).",
+        "Against it: questions on the going; beaten by DEVIL A SAINT, UNITED FRONT before.",
+        "Jockey R Fourie in form (18% strike).",
+        "Has beaten NOBLE HERO, Sutherland before (H2H 2-5)."
       ],
       "_strengths": [
         "jockey",
@@ -1046,22 +1047,22 @@
         "headToHead"
       ],
       "_strReasons": [
-        "19%-strike jockey booked",
-        "stable in form (16%)",
+        "18%-strike jockey booked",
+        "stable in form (15%)",
         "well-rated (MR 75)"
       ],
       "_conReasons": [
         "questions on the going",
-        "beaten by Devil A Saint, United Front before"
+        "beaten by DEVIL A SAINT, UNITED FRONT before"
       ],
       "rank": 9,
-      "pWin": 0.0458,
-      "pPlace": 0.1589,
+      "pWin": 0.0459,
+      "pPlace": 0.1592,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Blackberry Malt",
+      "name": "BLACKBERRY MALT",
       "key": "BLACKBERRY MALT",
       "draw": 2,
       "rating": 85,
@@ -1070,15 +1071,15 @@
       "weight": 62.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 44.3,
+      "score": 44.4,
       "factors": {
         "form": 0.039,
         "rating": 1,
         "distance": 0.4,
         "going": 0.5,
         "draw": 0.955,
-        "jockey": 0.472,
-        "trainer": 0.499,
+        "jockey": 0.488,
+        "trainer": 0.511,
         "weight": 0.176,
         "headToHead": 0.409,
         "recencyMargin": 0.183
@@ -1089,8 +1090,8 @@
         "distance": 4,
         "going": 4,
         "draw": 5.73,
-        "jockey": 1.42,
-        "trainer": 2.49,
+        "jockey": 1.46,
+        "trainer": 2.55,
         "weight": 1.06,
         "headToHead": 4.91,
         "recencyMargin": 2.19
@@ -1110,26 +1111,26 @@
         "11th of 11 last start."
       ],
       "combo": {
-        "starts": 67,
-        "wins": 8,
-        "places": 22,
-        "winPct": 12,
-        "record": "8-67"
+        "starts": 55,
+        "wins": 7,
+        "places": 18,
+        "winPct": 13,
+        "record": "7-55"
       },
       "jockeyRec": {
-        "starts": 181,
-        "wins": 14,
-        "places": 43,
+        "starts": 106,
+        "wins": 9,
+        "places": 24,
         "winPct": 8,
-        "placePct": 24,
-        "record": "14-181"
+        "placePct": 23,
+        "record": "9-106"
       },
       "trainerRec": {
-        "starts": 133,
-        "wins": 12,
-        "places": 35,
-        "winPct": 9,
-        "record": "12-133"
+        "starts": 104,
+        "wins": 10,
+        "places": 28,
+        "winPct": 10,
+        "record": "10-104"
       },
       "partnership": {
         "starts": 2,
@@ -1161,8 +1162,8 @@
         "unproven at this trip"
       ],
       "rank": 10,
-      "pWin": 0.0343,
-      "pPlace": 0.1204,
+      "pWin": 0.0347,
+      "pPlace": 0.1218,
       "pMarket": null,
       "edge": null
     },
@@ -1183,7 +1184,7 @@
         "distance": 0.458,
         "going": 0.494,
         "draw": 0.727,
-        "jockey": 0.413,
+        "jockey": 0.421,
         "trainer": 0.521,
         "weight": 0,
         "headToHead": 0,
@@ -1195,7 +1196,7 @@
         "distance": 4.58,
         "going": 3.96,
         "draw": 4.36,
-        "jockey": 1.24,
+        "jockey": 1.26,
         "trainer": 2.6,
         "weight": 0,
         "headToHead": 0,
@@ -1211,9 +1212,9 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "United Front",
-          "Noble Hero",
-          "Diamond Baron"
+          "UNITED FRONT",
+          "NOBLE HERO",
+          "DIAMOND BARON"
         ]
       },
       "recentForm": [
@@ -1227,12 +1228,12 @@
         "record": "0-5"
       },
       "jockeyRec": {
-        "starts": 66,
+        "starts": 61,
         "wins": 3,
         "places": 17,
         "winPct": 5,
-        "placePct": 26,
-        "record": "3-66"
+        "placePct": 28,
+        "record": "3-61"
       },
       "trainerRec": {
         "starts": 19,
@@ -1256,8 +1257,8 @@
       "reasoning": [
         "10th of 10 last start.",
         "Why it can win: stable in form (11%).",
-        "Against it: top-weight (64kg); beaten by United Front, Noble Hero before.",
-        "Beaten by United Front, Noble Hero, Diamond Baron in the past (H2H 0-3 ⚠ small sample)."
+        "Against it: top-weight (64kg); beaten by UNITED FRONT, NOBLE HERO before.",
+        "Beaten by UNITED FRONT, NOBLE HERO, DIAMOND BARON in the past (H2H 0-3 ⚠ small sample)."
       ],
       "_strengths": [
         "trainer"
@@ -1271,11 +1272,11 @@
       ],
       "_conReasons": [
         "top-weight (64kg)",
-        "beaten by United Front, Noble Hero before"
+        "beaten by UNITED FRONT, NOBLE HERO before"
       ],
       "rank": 11,
-      "pWin": 0.0189,
-      "pPlace": 0.0674,
+      "pWin": 0.019,
+      "pPlace": 0.0677,
       "pMarket": null,
       "edge": null
     }
@@ -1283,9 +1284,9 @@
   "comparison": [
     {
       "no": null,
-      "name": "United Front",
+      "name": "UNITED FRONT",
       "rank": 1,
-      "score": 84,
+      "score": 83.8,
       "rating": 83,
       "draw": 4,
       "weight": 61.5,
@@ -1302,7 +1303,7 @@
         "distance": 0.928,
         "going": 0.952,
         "draw": 0.864,
-        "jockey": 0.802,
+        "jockey": 0.75,
         "trainer": 0.483,
         "weight": 0.294,
         "headToHead": 1,
@@ -1311,9 +1312,9 @@
     },
     {
       "no": null,
-      "name": "Spinnaker",
+      "name": "SPINNAKER",
       "rank": 2,
-      "score": 70.5,
+      "score": 70.4,
       "rating": null,
       "draw": 6,
       "weight": 57,
@@ -1330,8 +1331,8 @@
         "distance": 0.838,
         "going": 0.892,
         "draw": 0.773,
-        "jockey": 0.565,
-        "trainer": 0.639,
+        "jockey": 0.566,
+        "trainer": 0.628,
         "weight": 0.824,
         "headToHead": 0.409,
         "recencyMargin": 0.859
@@ -1339,9 +1340,9 @@
     },
     {
       "no": null,
-      "name": "Devil A Saint",
+      "name": "DEVIL A SAINT",
       "rank": 3,
-      "score": 66.9,
+      "score": 66.6,
       "rating": 58,
       "draw": 1,
       "weight": 55.5,
@@ -1358,7 +1359,7 @@
         "distance": 0.891,
         "going": 0.871,
         "draw": 1,
-        "jockey": 0.593,
+        "jockey": 0.491,
         "trainer": 0.502,
         "weight": 1,
         "headToHead": 0.682,
@@ -1367,9 +1368,9 @@
     },
     {
       "no": null,
-      "name": "Jet A One",
+      "name": "JET A ONE",
       "rank": 4,
-      "score": 59.6,
+      "score": 59.5,
       "rating": 66,
       "draw": 11,
       "weight": 55.5,
@@ -1386,7 +1387,7 @@
         "distance": 0.744,
         "going": 0.772,
         "draw": 0.545,
-        "jockey": 0.529,
+        "jockey": 0.507,
         "trainer": 0.502,
         "weight": 1,
         "headToHead": 0.246,
@@ -1395,9 +1396,9 @@
     },
     {
       "no": null,
-      "name": "Cork Bay",
+      "name": "CORK BAY",
       "rank": 5,
-      "score": 58.4,
+      "score": 57.7,
       "rating": 56,
       "draw": 10,
       "weight": 62.5,
@@ -1414,8 +1415,8 @@
         "distance": 0.898,
         "going": 0.853,
         "draw": 0.591,
-        "jockey": 0.588,
-        "trainer": 0.674,
+        "jockey": 0.49,
+        "trainer": 0.581,
         "weight": 0.176,
         "headToHead": 0.409,
         "recencyMargin": 0.897
@@ -1423,7 +1424,7 @@
     },
     {
       "no": null,
-      "name": "Avignon",
+      "name": "AVIGNON",
       "rank": 6,
       "score": 57.4,
       "rating": 58,
@@ -1442,7 +1443,7 @@
         "distance": 0.868,
         "going": 0.923,
         "draw": 0.682,
-        "jockey": 0.565,
+        "jockey": 0.553,
         "trainer": 0.497,
         "weight": 0.294,
         "headToHead": 0.5,
@@ -1451,9 +1452,9 @@
     },
     {
       "no": null,
-      "name": "Elusive Gift",
+      "name": "ELUSIVE GIFT",
       "rank": 7,
-      "score": 56.8,
+      "score": 56.7,
       "rating": 73,
       "draw": 5,
       "weight": 55.5,
@@ -1470,7 +1471,7 @@
         "distance": 0.716,
         "going": 0.609,
         "draw": 0.818,
-        "jockey": 0.694,
+        "jockey": 0.659,
         "trainer": 0.469,
         "weight": 1,
         "headToHead": 0.409,
@@ -1479,7 +1480,7 @@
     },
     {
       "no": null,
-      "name": "Noble Hero",
+      "name": "NOBLE HERO",
       "rank": 8,
       "score": 49.7,
       "rating": 78,
@@ -1507,9 +1508,9 @@
     },
     {
       "no": null,
-      "name": "Diamond Baron",
+      "name": "DIAMOND BARON",
       "rank": 9,
-      "score": 49.6,
+      "score": 49.5,
       "rating": 75,
       "draw": 9,
       "weight": 57,
@@ -1526,8 +1527,8 @@
         "distance": 0.522,
         "going": 0.494,
         "draw": 0.636,
-        "jockey": 0.706,
-        "trainer": 0.639,
+        "jockey": 0.692,
+        "trainer": 0.628,
         "weight": 0.824,
         "headToHead": 0.048,
         "recencyMargin": 0.476
@@ -1535,9 +1536,9 @@
     },
     {
       "no": null,
-      "name": "Blackberry Malt",
+      "name": "BLACKBERRY MALT",
       "rank": 10,
-      "score": 44.3,
+      "score": 44.4,
       "rating": 85,
       "draw": 2,
       "weight": 62.5,
@@ -1554,8 +1555,8 @@
         "distance": 0.4,
         "going": 0.5,
         "draw": 0.955,
-        "jockey": 0.472,
-        "trainer": 0.499,
+        "jockey": 0.488,
+        "trainer": 0.511,
         "weight": 0.176,
         "headToHead": 0.409,
         "recencyMargin": 0.183
@@ -1582,7 +1583,7 @@
         "distance": 0.458,
         "going": 0.494,
         "draw": 0.727,
-        "jockey": 0.413,
+        "jockey": 0.421,
         "trainer": 0.521,
         "weight": 0,
         "headToHead": 0,
@@ -1592,62 +1593,62 @@
   ],
   "headToHead": [
     {
-      "name": "United Front",
+      "name": "UNITED FRONT",
       "key": "UNITED FRONT",
       "points": 8.362,
       "wins": 6,
       "losses": 0,
       "meetings": 6,
       "beats": [
-        "Devil A Saint",
-        "Noble Hero",
+        "DEVIL A SAINT",
+        "NOBLE HERO",
         "Sutherland",
-        "Diamond Baron",
-        "Diamond Baron",
-        "Jet A One"
+        "DIAMOND BARON",
+        "DIAMOND BARON",
+        "JET A ONE"
       ],
       "losesTo": [],
       "record": "6-0",
       "smallSample": false
     },
     {
-      "name": "Devil A Saint",
+      "name": "DEVIL A SAINT",
       "key": "DEVIL A SAINT",
       "points": 3.858,
       "wins": 4,
       "losses": 1,
       "meetings": 5,
       "beats": [
-        "Diamond Baron",
-        "Jet A One",
-        "Jet A One",
-        "Avignon"
+        "DIAMOND BARON",
+        "JET A ONE",
+        "JET A ONE",
+        "AVIGNON"
       ],
       "losesTo": [
-        "United Front"
+        "UNITED FRONT"
       ],
       "record": "4-1",
       "smallSample": false
     },
     {
-      "name": "Avignon",
+      "name": "AVIGNON",
       "key": "AVIGNON",
       "points": 1.282,
       "wins": 2,
       "losses": 1,
       "meetings": 3,
       "beats": [
-        "Diamond Baron",
-        "Jet A One"
+        "DIAMOND BARON",
+        "JET A ONE"
       ],
       "losesTo": [
-        "Devil A Saint"
+        "DEVIL A SAINT"
       ],
       "record": "2-1",
       "smallSample": true
     },
     {
-      "name": "Elusive Gift",
+      "name": "ELUSIVE GIFT",
       "key": "ELUSIVE GIFT",
       "points": 0,
       "wins": 0,
@@ -1659,7 +1660,7 @@
       "smallSample": false
     },
     {
-      "name": "Cork Bay",
+      "name": "CORK BAY",
       "key": "CORK BAY",
       "points": 0,
       "wins": 0,
@@ -1671,7 +1672,7 @@
       "smallSample": false
     },
     {
-      "name": "Blackberry Malt",
+      "name": "BLACKBERRY MALT",
       "key": "BLACKBERRY MALT",
       "points": 0,
       "wins": 0,
@@ -1683,7 +1684,7 @@
       "smallSample": false
     },
     {
-      "name": "Spinnaker",
+      "name": "SPINNAKER",
       "key": "SPINNAKER",
       "points": 0,
       "wins": 0,
@@ -1695,7 +1696,7 @@
       "smallSample": false
     },
     {
-      "name": "Noble Hero",
+      "name": "NOBLE HERO",
       "key": "NOBLE HERO",
       "points": -0.266,
       "wins": 1,
@@ -1705,48 +1706,48 @@
         "Sutherland"
       ],
       "losesTo": [
-        "United Front",
-        "Diamond Baron"
+        "UNITED FRONT",
+        "DIAMOND BARON"
       ],
       "record": "1-2",
       "smallSample": true
     },
     {
-      "name": "Jet A One",
+      "name": "JET A ONE",
       "key": "JET A ONE",
       "points": -2.313,
       "wins": 1,
       "losses": 4,
       "meetings": 5,
       "beats": [
-        "Diamond Baron"
+        "DIAMOND BARON"
       ],
       "losesTo": [
-        "Devil A Saint",
-        "Devil A Saint",
-        "United Front",
-        "Avignon"
+        "DEVIL A SAINT",
+        "DEVIL A SAINT",
+        "UNITED FRONT",
+        "AVIGNON"
       ],
       "record": "1-4",
       "smallSample": false
     },
     {
-      "name": "Diamond Baron",
+      "name": "DIAMOND BARON",
       "key": "DIAMOND BARON",
       "points": -5.125,
       "wins": 2,
       "losses": 5,
       "meetings": 7,
       "beats": [
-        "Noble Hero",
+        "NOBLE HERO",
         "Sutherland"
       ],
       "losesTo": [
-        "Devil A Saint",
-        "United Front",
-        "United Front",
-        "Jet A One",
-        "Avignon"
+        "DEVIL A SAINT",
+        "UNITED FRONT",
+        "UNITED FRONT",
+        "JET A ONE",
+        "AVIGNON"
       ],
       "record": "2-5",
       "smallSample": false
@@ -1760,15 +1761,15 @@
       "meetings": 3,
       "beats": [],
       "losesTo": [
-        "United Front",
-        "Noble Hero",
-        "Diamond Baron"
+        "UNITED FRONT",
+        "NOBLE HERO",
+        "DIAMOND BARON"
       ],
       "record": "0-3",
       "smallSample": true
     }
   ],
-  "strongest": "United Front",
+  "strongest": "UNITED FRONT",
   "places": 3,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

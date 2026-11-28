@@ -9,125 +9,13 @@
   "surface": null,
   "classLabel": null,
   "source": "sportinglife",
-  "generated": "2026-11-28T09:00:11.854Z",
+  "generated": "2026-11-28T11:37:27.073Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
   "ranked": [
     {
-      "name": "Raffish Trend",
-      "key": "RAFFISH TREND",
-      "draw": 2,
-      "rating": 76,
-      "jockey": "Kabelo Matsunyane",
-      "trainer": "Adam Marcus",
-      "weight": 59.5,
-      "odds": null,
-      "oddsDecimal": null,
-      "score": 72.3,
-      "factors": {
-        "form": 0.784,
-        "rating": 0.5,
-        "distance": 1,
-        "going": 1,
-        "draw": 0.929,
-        "jockey": 0.529,
-        "trainer": 0.571,
-        "weight": 0.077,
-        "headToHead": 0.609,
-        "recencyMargin": 0.955
-      },
-      "contrib": {
-        "form": 14.11,
-        "rating": 8,
-        "distance": 10,
-        "going": 8,
-        "draw": 5.57,
-        "jockey": 1.59,
-        "trainer": 2.86,
-        "weight": 0.46,
-        "headToHead": 7.31,
-        "recencyMargin": 11.47
-      },
-      "knownRuns": 3,
-      "career": null,
-      "h2h": {
-        "record": "0-0",
-        "wins": 0,
-        "losses": 0,
-        "meetings": 0,
-        "smallSample": false,
-        "beats": [],
-        "losesTo": []
-      },
-      "recentForm": [
-        "Won last start by half a length over 1250m at Hollywoodbets Durbanville.",
-        "In form — 2 wins from last 3.",
-        "Course-and-distance winner — has won here over 1250m."
-      ],
-      "combo": {
-        "starts": 1,
-        "wins": 0,
-        "places": 0,
-        "winPct": 0,
-        "record": "0-1"
-      },
-      "jockeyRec": {
-        "starts": 11,
-        "wins": 2,
-        "places": 3,
-        "winPct": 18,
-        "placePct": 27,
-        "record": "2-11"
-      },
-      "trainerRec": {
-        "starts": 80,
-        "wins": 16,
-        "places": 38,
-        "winPct": 20,
-        "record": "16-80"
-      },
-      "partnership": {
-        "starts": 0,
-        "wins": 0,
-        "places": 0,
-        "newPartnership": true
-      },
-      "classMove": null,
-      "reasoning": [
-        "Won last start by half a length over 1250m at Hollywoodbets Durbanville.",
-        "In form — 2 wins from last 3.",
-        "Course-and-distance winner — has won here over 1250m.",
-        "Why it can win: has won at 1250m; handles the Good going; strong recent form.",
-        "Against it: lower-rated (MR 76); top-weight (59.5kg).",
-        "Jockey Kabelo Matsunyane in form (18% strike)."
-      ],
-      "_strengths": [
-        "distance",
-        "going",
-        "form"
-      ],
-      "_concerns": [
-        "rating",
-        "weight"
-      ],
-      "_strReasons": [
-        "has won at 1250m",
-        "handles the Good going",
-        "strong recent form"
-      ],
-      "_conReasons": [
-        "lower-rated (MR 76)",
-        "top-weight (59.5kg)"
-      ],
-      "rank": 1,
-      "pWin": 0.2357,
-      "pPlace": 0.452,
-      "pMarket": null,
-      "edge": null
-    },
-    {
-      "name": "Star World",
+      "name": "STAR WORLD",
       "key": "STAR WORLD",
       "draw": 7,
       "rating": 82,
@@ -136,68 +24,70 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 71.3,
+      "score": 75.7,
       "factors": {
-        "form": 0.731,
+        "form": 0.725,
         "rating": 1,
-        "distance": 0.675,
-        "going": 0.5,
+        "distance": 0.745,
+        "going": 0.814,
         "draw": 0.571,
-        "jockey": 0.553,
-        "trainer": 0.434,
+        "jockey": 0.543,
+        "trainer": 0.429,
         "weight": 0,
-        "headToHead": 0.939,
-        "recencyMargin": 0.838
+        "headToHead": 1,
+        "recencyMargin": 0.875
       },
       "contrib": {
-        "form": 13.16,
+        "form": 13.05,
         "rating": 16,
-        "distance": 6.75,
-        "going": 4,
+        "distance": 7.45,
+        "going": 6.51,
         "draw": 3.43,
-        "jockey": 1.66,
-        "trainer": 2.17,
+        "jockey": 1.63,
+        "trainer": 2.14,
         "weight": 0,
-        "headToHead": 11.27,
-        "recencyMargin": 10.05
+        "headToHead": 12,
+        "recencyMargin": 10.5
       },
-      "knownRuns": 3,
+      "knownRuns": 4,
       "career": null,
       "h2h": {
-        "record": "1-0",
-        "wins": 1,
+        "record": "3-0",
+        "wins": 3,
         "losses": 0,
-        "meetings": 1,
+        "meetings": 3,
         "smallSample": true,
         "beats": [
-          "Maritzburg Memory"
+          "RAFFISH TREND",
+          "MARITZBURG MEMORY",
+          "MARITZBURG MEMORY"
         ],
         "losesTo": []
       },
       "recentForm": [
-        "5th of 9 last start."
+        "Beaten only half a length into 3rd last start — right there."
       ],
       "combo": {
-        "starts": 32,
+        "starts": 34,
         "wins": 6,
         "places": 16,
-        "winPct": 19,
-        "record": "6-32"
+        "winPct": 18,
+        "record": "6-34"
       },
       "jockeyRec": {
-        "starts": 164,
-        "wins": 30,
-        "places": 86,
+        "starts": 177,
+        "wins": 31,
+        "places": 93,
         "winPct": 18,
-        "placePct": 52,
-        "record": "30-164"
+        "placePct": 53,
+        "record": "31-177"
       },
       "trainerRec": {
-        "starts": 172,
-        "wins": 16,
-        "places": 57,
+        "starts": 212,
+        "wins": 19,
+        "places": 68,
         "winPct": 9,
-        "record": "16-172"
+        "record": "19-212"
       },
       "partnership": {
         "starts": 3,
@@ -208,38 +98,38 @@
       },
       "classMove": null,
       "reasoning": [
-        "5th of 9 last start.",
-        "Why it can win: top-rated in the field (MR 82); 18%-strike jockey booked; has beaten Maritzburg Memory.",
-        "Against it: top-weight (60kg); questions on the going.",
+        "Beaten only half a length into 3rd last start — right there.",
+        "Why it can win: top-rated in the field (MR 82); has beaten RAFFISH TREND, MARITZBURG MEMORY; strong recent form.",
+        "Against it: stable out of form; top-weight (60kg).",
         "Winning partnership: R Fourie 1-3 on this horse.",
-        "Has beaten Maritzburg Memory before (H2H 1-0 ⚠ small sample)."
+        "Has beaten RAFFISH TREND, MARITZBURG MEMORY before (H2H 3-0 ⚠ small sample)."
       ],
       "_strengths": [
         "rating",
-        "jockey",
-        "headToHead"
+        "headToHead",
+        "form"
       ],
       "_concerns": [
-        "weight",
-        "going"
+        "trainer",
+        "weight"
       ],
       "_strReasons": [
         "top-rated in the field (MR 82)",
-        "18%-strike jockey booked",
-        "has beaten Maritzburg Memory"
+        "has beaten RAFFISH TREND, MARITZBURG MEMORY",
+        "strong recent form"
       ],
       "_conReasons": [
-        "top-weight (60kg)",
-        "questions on the going"
+        "stable out of form",
+        "top-weight (60kg)"
       ],
-      "rank": 2,
-      "pWin": 0.2231,
-      "pPlace": 0.4326,
+      "rank": 1,
+      "pWin": 0.328,
+      "pPlace": 0.5862,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Lark's Song",
+      "name": "LARK'S SONG",
       "key": "LARKS SONG",
       "draw": 4,
       "rating": 78,
@@ -248,17 +138,17 @@
       "weight": 59.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 70.7,
+      "score": 68.5,
       "factors": {
         "form": 0.961,
         "rating": 0.667,
         "distance": 0.4,
         "going": 0.941,
         "draw": 0.786,
-        "jockey": 0.382,
-        "trainer": 0.643,
+        "jockey": 0.384,
+        "trainer": 0.507,
         "weight": 0.077,
-        "headToHead": 0.609,
+        "headToHead": 0.494,
         "recencyMargin": 0.959
       },
       "contrib": {
@@ -267,10 +157,10 @@
         "distance": 4,
         "going": 7.53,
         "draw": 4.71,
-        "jockey": 1.14,
-        "trainer": 3.21,
+        "jockey": 1.15,
+        "trainer": 2.53,
         "weight": 0.46,
-        "headToHead": 7.31,
+        "headToHead": 5.92,
         "recencyMargin": 11.51
       },
       "knownRuns": 2,
@@ -288,26 +178,26 @@
         "Won last start by 1L over 1800m at Kenilworth."
       ],
       "combo": {
-        "starts": 1,
+        "starts": 3,
         "wins": 0,
-        "places": 0,
+        "places": 1,
         "winPct": 0,
-        "record": "0-1"
+        "record": "0-3"
       },
       "jockeyRec": {
-        "starts": 66,
-        "wins": 3,
-        "places": 17,
+        "starts": 80,
+        "wins": 4,
+        "places": 24,
         "winPct": 5,
-        "placePct": 26,
-        "record": "3-66"
+        "placePct": 30,
+        "record": "4-80"
       },
       "trainerRec": {
-        "starts": 4,
-        "wins": 2,
-        "places": 3,
-        "winPct": 50,
-        "record": "2-4"
+        "starts": 20,
+        "wins": 3,
+        "places": 10,
+        "winPct": 15,
+        "record": "3-20"
       },
       "partnership": {
         "starts": 0,
@@ -318,12 +208,12 @@
       "classMove": null,
       "reasoning": [
         "Won last start by 1L over 1800m at Kenilworth.",
-        "Why it can win: strong recent form; stable in form (50%); hitting the line hard lately.",
+        "Why it can win: strong recent form; handles the Good going; hitting the line hard lately.",
         "Against it: lightly-supported jockey booking; unproven at this trip."
       ],
       "_strengths": [
         "form",
-        "trainer",
+        "going",
         "recencyMargin"
       ],
       "_concerns": [
@@ -332,21 +222,138 @@
       ],
       "_strReasons": [
         "strong recent form",
-        "stable in form (50%)",
+        "handles the Good going",
         "hitting the line hard lately"
       ],
       "_conReasons": [
         "lightly-supported jockey booking",
         "unproven at this trip"
       ],
-      "rank": 3,
-      "pWin": 0.2159,
-      "pPlace": 0.4212,
+      "rank": 2,
+      "pWin": 0.2209,
+      "pPlace": 0.44,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Fog In Finland",
+      "name": "RAFFISH TREND",
+      "key": "RAFFISH TREND",
+      "draw": 2,
+      "rating": 76,
+      "jockey": "Kabelo Matsunyane",
+      "trainer": "Adam Marcus",
+      "weight": 59.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 60.7,
+      "factors": {
+        "form": 0.549,
+        "rating": 0.5,
+        "distance": 0.721,
+        "going": 0.814,
+        "draw": 0.929,
+        "jockey": 0.551,
+        "trainer": 0.57,
+        "weight": 0.077,
+        "headToHead": 0.481,
+        "recencyMargin": 0.858
+      },
+      "contrib": {
+        "form": 9.89,
+        "rating": 8,
+        "distance": 7.21,
+        "going": 6.51,
+        "draw": 5.57,
+        "jockey": 1.65,
+        "trainer": 2.85,
+        "weight": 0.46,
+        "headToHead": 5.77,
+        "recencyMargin": 10.3
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "1-1",
+        "wins": 1,
+        "losses": 1,
+        "meetings": 2,
+        "smallSample": true,
+        "beats": [
+          "MARITZBURG MEMORY"
+        ],
+        "losesTo": [
+          "STAR WORLD"
+        ]
+      },
+      "recentForm": [
+        "7th of 8 last start.",
+        "In form — 2 wins from last 4.",
+        "Course-and-distance winner — has won here over 1250m."
+      ],
+      "combo": {
+        "starts": 4,
+        "wins": 2,
+        "places": 2,
+        "winPct": 50,
+        "record": "2-4"
+      },
+      "jockeyRec": {
+        "starts": 37,
+        "wins": 7,
+        "places": 16,
+        "winPct": 19,
+        "placePct": 43,
+        "record": "7-37"
+      },
+      "trainerRec": {
+        "starts": 96,
+        "wins": 19,
+        "places": 44,
+        "winPct": 20,
+        "record": "19-96"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "7th of 8 last start.",
+        "In form — 2 wins from last 4.",
+        "Course-and-distance winner — has won here over 1250m.",
+        "Why it can win: 19%-strike jockey booked; stable in form (20%); drawn 2 — a handy low draw.",
+        "Against it: lower-rated (MR 76); top-weight (59.5kg).",
+        "Jockey Kabelo Matsunyane in form (19% strike).",
+        "Has beaten MARITZBURG MEMORY before (H2H 1-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "jockey",
+        "trainer",
+        "draw"
+      ],
+      "_concerns": [
+        "rating",
+        "weight"
+      ],
+      "_strReasons": [
+        "19%-strike jockey booked",
+        "stable in form (20%)",
+        "drawn 2 — a handy low draw"
+      ],
+      "_conReasons": [
+        "lower-rated (MR 76)",
+        "top-weight (59.5kg)"
+      ],
+      "rank": 3,
+      "pWin": 0.1439,
+      "pPlace": 0.3033,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "FOG IN FINLAND",
       "key": "FOG IN FINLAND",
       "draw": 8,
       "rating": null,
@@ -355,17 +362,17 @@
       "weight": 53.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 57.2,
+      "score": 54.5,
       "factors": {
         "form": 0.328,
         "rating": 0.5,
         "distance": 0.768,
         "going": 0.536,
         "draw": 0.5,
-        "jockey": 0.485,
-        "trainer": 0.409,
+        "jockey": 0.543,
+        "trainer": 0.441,
         "weight": 1,
-        "headToHead": 0.828,
+        "headToHead": 0.577,
         "recencyMargin": 0.554
       },
       "contrib": {
@@ -374,10 +381,10 @@
         "distance": 7.68,
         "going": 4.29,
         "draw": 3,
-        "jockey": 1.45,
-        "trainer": 2.05,
+        "jockey": 1.63,
+        "trainer": 2.21,
         "weight": 6,
-        "headToHead": 9.94,
+        "headToHead": 6.92,
         "recencyMargin": 6.65
       },
       "knownRuns": 4,
@@ -389,10 +396,10 @@
         "meetings": 2,
         "smallSample": true,
         "beats": [
-          "Enticement"
+          "ENTICEMENT"
         ],
         "losesTo": [
-          "Too Fast To Fiesta"
+          "TOO FAST TO FIESTA"
         ]
       },
       "recentForm": [
@@ -400,26 +407,26 @@
         "Won by 6L recently — has a telling turn of foot."
       ],
       "combo": {
-        "starts": 11,
-        "wins": 1,
-        "places": 5,
-        "winPct": 9,
-        "record": "1-11"
+        "starts": 16,
+        "wins": 4,
+        "places": 8,
+        "winPct": 25,
+        "record": "4-16"
       },
       "jockeyRec": {
-        "starts": 16,
-        "wins": 2,
-        "places": 6,
-        "winPct": 13,
-        "placePct": 38,
-        "record": "2-16"
+        "starts": 27,
+        "wins": 5,
+        "places": 12,
+        "winPct": 19,
+        "placePct": 44,
+        "record": "5-27"
       },
       "trainerRec": {
-        "starts": 111,
-        "wins": 8,
-        "places": 22,
-        "winPct": 7,
-        "record": "8-111"
+        "starts": 123,
+        "wins": 12,
+        "places": 27,
+        "winPct": 10,
+        "record": "12-123"
       },
       "partnership": {
         "starts": 0,
@@ -431,141 +438,35 @@
       "reasoning": [
         "6th of 8 last start.",
         "Won by 6L recently — has a telling turn of foot.",
-        "Why it can win: well-in at the weights (53.5kg).",
-        "Against it: drawn wide (8); stable out of form.",
-        "Has beaten Enticement before (H2H 1-1 ⚠ small sample)."
+        "Why it can win: has won at 1250m; well-in at the weights (53.5kg).",
+        "Against it: drawn wide (8); patchy recent form.",
+        "Jockey Dezahn Louw in form (19% strike).",
+        "Has beaten ENTICEMENT before (H2H 1-1 ⚠ small sample)."
       ],
       "_strengths": [
+        "distance",
         "weight"
       ],
       "_concerns": [
         "draw",
-        "trainer"
+        "form"
       ],
       "_strReasons": [
+        "has won at 1250m",
         "well-in at the weights (53.5kg)"
       ],
       "_conReasons": [
         "drawn wide (8)",
-        "stable out of form"
+        "patchy recent form"
       ],
       "rank": 4,
-      "pWin": 0.1031,
-      "pPlace": 0.2176,
+      "pWin": 0.1024,
+      "pPlace": 0.2213,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Maritzburg Memory",
-      "key": "MARITZBURG MEMORY",
-      "draw": 1,
-      "rating": 70,
-      "jockey": "S Veale",
-      "trainer": "Vaughan Marshall",
-      "weight": 56,
-      "odds": null,
-      "oddsDecimal": null,
-      "score": 53.6,
-      "factors": {
-        "form": 0.584,
-        "rating": 0,
-        "distance": 0.892,
-        "going": 0.892,
-        "draw": 1,
-        "jockey": 0.448,
-        "trainer": 0.434,
-        "weight": 0.615,
-        "headToHead": 0.28,
-        "recencyMargin": 0.697
-      },
-      "contrib": {
-        "form": 10.51,
-        "rating": 0,
-        "distance": 8.92,
-        "going": 7.13,
-        "draw": 6,
-        "jockey": 1.34,
-        "trainer": 2.17,
-        "weight": 3.69,
-        "headToHead": 3.36,
-        "recencyMargin": 8.37
-      },
-      "knownRuns": 4,
-      "career": null,
-      "h2h": {
-        "record": "0-1",
-        "wins": 0,
-        "losses": 1,
-        "meetings": 1,
-        "smallSample": true,
-        "beats": [],
-        "losesTo": [
-          "Star World"
-        ]
-      },
-      "recentForm": [
-        "Beaten only half a length into 2nd last start — right there."
-      ],
-      "combo": {
-        "starts": 55,
-        "wins": 4,
-        "places": 21,
-        "winPct": 7,
-        "record": "4-55"
-      },
-      "jockeyRec": {
-        "starts": 117,
-        "wins": 12,
-        "places": 46,
-        "winPct": 10,
-        "placePct": 39,
-        "record": "12-117"
-      },
-      "trainerRec": {
-        "starts": 172,
-        "wins": 16,
-        "places": 57,
-        "winPct": 9,
-        "record": "16-172"
-      },
-      "partnership": {
-        "starts": 2,
-        "wins": 0,
-        "places": 1,
-        "newPartnership": false,
-        "record": "0-2"
-      },
-      "classMove": null,
-      "reasoning": [
-        "Beaten only half a length into 2nd last start — right there.",
-        "Why it can win: drawn 1 — a handy low draw; placed at this trip before.",
-        "Against it: lower-rated (MR 70); stable out of form.",
-        "Beaten by Star World in the past (H2H 0-1 ⚠ small sample)."
-      ],
-      "_strengths": [
-        "draw",
-        "distance"
-      ],
-      "_concerns": [
-        "rating",
-        "trainer"
-      ],
-      "_strReasons": [
-        "drawn 1 — a handy low draw",
-        "placed at this trip before"
-      ],
-      "_conReasons": [
-        "lower-rated (MR 70)",
-        "stable out of form"
-      ],
-      "rank": 5,
-      "pWin": 0.0846,
-      "pPlace": 0.1806,
-      "pMarket": null,
-      "edge": null
-    },
-    {
-      "name": "Enticement",
+      "name": "ENTICEMENT",
       "key": "ENTICEMENT",
       "draw": 6,
       "rating": null,
@@ -574,17 +475,17 @@
       "weight": 54,
       "odds": null,
       "oddsDecimal": null,
-      "score": 50.6,
+      "score": 53.8,
       "factors": {
         "form": 0.651,
         "rating": 0.5,
         "distance": 0.4,
         "going": 0.752,
         "draw": 0.643,
-        "jockey": 0.461,
-        "trainer": 0.507,
+        "jockey": 0.457,
+        "trainer": 0.506,
         "weight": 0.923,
-        "headToHead": 0,
+        "headToHead": 0.263,
         "recencyMargin": 0.459
       },
       "contrib": {
@@ -593,10 +494,10 @@
         "distance": 4,
         "going": 6.02,
         "draw": 3.86,
-        "jockey": 1.38,
+        "jockey": 1.37,
         "trainer": 2.53,
         "weight": 5.54,
-        "headToHead": 0,
+        "headToHead": 3.15,
         "recencyMargin": 5.51
       },
       "knownRuns": 4,
@@ -609,7 +510,7 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Fog In Finland"
+          "FOG IN FINLAND"
         ]
       },
       "recentForm": [
@@ -618,26 +519,26 @@
         "Won by 4L recently — has a telling turn of foot."
       ],
       "combo": {
-        "starts": 64,
-        "wins": 9,
-        "places": 25,
+        "starts": 78,
+        "wins": 11,
+        "places": 29,
         "winPct": 14,
-        "record": "9-64"
+        "record": "11-78"
       },
       "jockeyRec": {
-        "starts": 176,
-        "wins": 20,
-        "places": 68,
+        "starts": 199,
+        "wins": 22,
+        "places": 74,
         "winPct": 11,
-        "placePct": 39,
-        "record": "20-176"
+        "placePct": 37,
+        "record": "22-199"
       },
       "trainerRec": {
-        "starts": 291,
-        "wins": 43,
-        "places": 117,
+        "starts": 373,
+        "wins": 55,
+        "places": 155,
         "winPct": 15,
-        "record": "43-291"
+        "record": "55-373"
       },
       "partnership": {
         "starts": 4,
@@ -652,32 +553,32 @@
         "Consistent — placed in 3 of last 4.",
         "Won by 4L recently — has a telling turn of foot.",
         "Why it can win: well-in at the weights (54kg).",
-        "Against it: beaten by Fog In Finland before; up in class.",
+        "Against it: up in class; unproven at this trip.",
         "Winning partnership: J V'd Merwe 1-4 on this horse.",
-        "Beaten by Fog In Finland in the past (H2H 0-1 ⚠ small sample)."
+        "Beaten by FOG IN FINLAND in the past (H2H 0-1 ⚠ small sample)."
       ],
       "_strengths": [
         "weight"
       ],
       "_concerns": [
-        "headToHead",
-        "rating"
+        "rating",
+        "distance"
       ],
       "_strReasons": [
         "well-in at the weights (54kg)"
       ],
       "_conReasons": [
-        "beaten by Fog In Finland before",
-        "up in class"
+        "up in class",
+        "unproven at this trip"
       ],
-      "rank": 6,
-      "pWin": 0.0718,
-      "pPlace": 0.1543,
+      "rank": 5,
+      "pWin": 0.0985,
+      "pPlace": 0.2134,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Too Fast To Fiesta",
+      "name": "TOO FAST TO FIESTA",
       "key": "TOO FAST TO FIESTA",
       "draw": 3,
       "rating": null,
@@ -686,17 +587,17 @@
       "weight": 57,
       "odds": null,
       "oddsDecimal": null,
-      "score": 49,
+      "score": 44.4,
       "factors": {
         "form": 0.286,
         "rating": 0.5,
         "distance": 0.35,
         "going": 0.35,
         "draw": 0.857,
-        "jockey": 0.442,
-        "trainer": 0.498,
+        "jockey": 0.44,
+        "trainer": 0.471,
         "weight": 0.462,
-        "headToHead": 1,
+        "headToHead": 0.642,
         "recencyMargin": 0.32
       },
       "contrib": {
@@ -705,10 +606,10 @@
         "distance": 3.5,
         "going": 2.8,
         "draw": 5.14,
-        "jockey": 1.33,
-        "trainer": 2.49,
+        "jockey": 1.32,
+        "trainer": 2.36,
         "weight": 2.77,
-        "headToHead": 12,
+        "headToHead": 7.7,
         "recencyMargin": 3.84
       },
       "knownRuns": 2,
@@ -720,7 +621,7 @@
         "meetings": 1,
         "smallSample": true,
         "beats": [
-          "Fog In Finland"
+          "FOG IN FINLAND"
         ],
         "losesTo": []
       },
@@ -728,26 +629,26 @@
         "10th of 10 last start."
       ],
       "combo": {
-        "starts": 12,
-        "wins": 3,
-        "places": 5,
-        "winPct": 25,
-        "record": "3-12"
+        "starts": 22,
+        "wins": 4,
+        "places": 9,
+        "winPct": 18,
+        "record": "4-22"
       },
       "jockeyRec": {
-        "starts": 83,
-        "wins": 8,
-        "places": 24,
+        "starts": 124,
+        "wins": 12,
+        "places": 37,
         "winPct": 10,
-        "placePct": 29,
-        "record": "8-83"
+        "placePct": 30,
+        "record": "12-124"
       },
       "trainerRec": {
-        "starts": 92,
-        "wins": 13,
-        "places": 33,
-        "winPct": 14,
-        "record": "13-92"
+        "starts": 116,
+        "wins": 14,
+        "places": 41,
+        "winPct": 12,
+        "record": "14-116"
       },
       "partnership": {
         "starts": 0,
@@ -758,9 +659,9 @@
       "classMove": null,
       "reasoning": [
         "10th of 10 last start.",
-        "Why it can win: has beaten Fog In Finland.",
+        "Why it can win: has beaten FOG IN FINLAND.",
         "Against it: patchy recent form; unproven at this trip.",
-        "Has beaten Fog In Finland before (H2H 1-0 ⚠ small sample)."
+        "Has beaten FOG IN FINLAND before (H2H 1-0 ⚠ small sample)."
       ],
       "_strengths": [
         "headToHead"
@@ -770,15 +671,124 @@
         "distance"
       ],
       "_strReasons": [
-        "has beaten Fog In Finland"
+        "has beaten FOG IN FINLAND"
       ],
       "_conReasons": [
         "patchy recent form",
         "unproven at this trip"
       ],
+      "rank": 6,
+      "pWin": 0.0588,
+      "pPlace": 0.1301,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "MARITZBURG MEMORY",
+      "key": "MARITZBURG MEMORY",
+      "draw": 1,
+      "rating": 70,
+      "jockey": "S Veale",
+      "trainer": "Vaughan Marshall",
+      "weight": 56,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 40.5,
+      "factors": {
+        "form": 0.392,
+        "rating": 0,
+        "distance": 0.621,
+        "going": 0.621,
+        "draw": 1,
+        "jockey": 0.461,
+        "trainer": 0.429,
+        "weight": 0.615,
+        "headToHead": 0,
+        "recencyMargin": 0.622
+      },
+      "contrib": {
+        "form": 7.06,
+        "rating": 0,
+        "distance": 6.21,
+        "going": 4.97,
+        "draw": 6,
+        "jockey": 1.38,
+        "trainer": 2.14,
+        "weight": 3.69,
+        "headToHead": 0,
+        "recencyMargin": 7.46
+      },
+      "knownRuns": 5,
+      "career": null,
+      "h2h": {
+        "record": "0-3",
+        "wins": 0,
+        "losses": 3,
+        "meetings": 3,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "STAR WORLD",
+          "STAR WORLD",
+          "RAFFISH TREND"
+        ]
+      },
+      "recentForm": [
+        "8th of 8 last start."
+      ],
+      "combo": {
+        "starts": 68,
+        "wins": 5,
+        "places": 25,
+        "winPct": 7,
+        "record": "5-68"
+      },
+      "jockeyRec": {
+        "starts": 142,
+        "wins": 16,
+        "places": 58,
+        "winPct": 11,
+        "placePct": 41,
+        "record": "16-142"
+      },
+      "trainerRec": {
+        "starts": 212,
+        "wins": 19,
+        "places": 68,
+        "winPct": 9,
+        "record": "19-212"
+      },
+      "partnership": {
+        "starts": 3,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-3"
+      },
+      "classMove": null,
+      "reasoning": [
+        "8th of 8 last start.",
+        "Why it can win: drawn 1 — a handy low draw.",
+        "Against it: lower-rated (MR 70); stable out of form.",
+        "Beaten by STAR WORLD, RAFFISH TREND in the past (H2H 0-3 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "draw"
+      ],
+      "_concerns": [
+        "rating",
+        "trainer"
+      ],
+      "_strReasons": [
+        "drawn 1 — a handy low draw"
+      ],
+      "_conReasons": [
+        "lower-rated (MR 70)",
+        "stable out of form"
+      ],
       "rank": 7,
-      "pWin": 0.0658,
-      "pPlace": 0.1418,
+      "pWin": 0.0475,
+      "pPlace": 0.1056,
       "pMarket": null,
       "edge": null
     }
@@ -786,37 +796,9 @@
   "comparison": [
     {
       "no": null,
-      "name": "Raffish Trend",
+      "name": "STAR WORLD",
       "rank": 1,
-      "score": 72.3,
-      "rating": 76,
-      "draw": 2,
-      "weight": 59.5,
-      "odds": null,
-      "marketRank": null,
-      "marketDisagree": false,
-      "jockey": "Kabelo Matsunyane",
-      "trainer": "Adam Marcus",
-      "lastFive": "411",
-      "runsKnown": 3,
-      "factors": {
-        "form": 0.784,
-        "rating": 0.5,
-        "distance": 1,
-        "going": 1,
-        "draw": 0.929,
-        "jockey": 0.529,
-        "trainer": 0.571,
-        "weight": 0.077,
-        "headToHead": 0.609,
-        "recencyMargin": 0.955
-      }
-    },
-    {
-      "no": null,
-      "name": "Star World",
-      "rank": 2,
-      "score": 71.3,
+      "score": 75.7,
       "rating": 82,
       "draw": 7,
       "weight": 60,
@@ -825,26 +807,26 @@
       "marketDisagree": false,
       "jockey": "R Fourie",
       "trainer": "Vaughan Marshall",
-      "lastFive": "165",
-      "runsKnown": 3,
+      "lastFive": "3165",
+      "runsKnown": 4,
       "factors": {
-        "form": 0.731,
+        "form": 0.725,
         "rating": 1,
-        "distance": 0.675,
-        "going": 0.5,
+        "distance": 0.745,
+        "going": 0.814,
         "draw": 0.571,
-        "jockey": 0.553,
-        "trainer": 0.434,
+        "jockey": 0.543,
+        "trainer": 0.429,
         "weight": 0,
-        "headToHead": 0.939,
-        "recencyMargin": 0.838
+        "headToHead": 1,
+        "recencyMargin": 0.875
       }
     },
     {
       "no": null,
-      "name": "Lark's Song",
-      "rank": 3,
-      "score": 70.7,
+      "name": "LARK'S SONG",
+      "rank": 2,
+      "score": 68.5,
       "rating": 78,
       "draw": 4,
       "weight": 59.5,
@@ -861,18 +843,46 @@
         "distance": 0.4,
         "going": 0.941,
         "draw": 0.786,
-        "jockey": 0.382,
-        "trainer": 0.643,
+        "jockey": 0.384,
+        "trainer": 0.507,
         "weight": 0.077,
-        "headToHead": 0.609,
+        "headToHead": 0.494,
         "recencyMargin": 0.959
       }
     },
     {
       "no": null,
-      "name": "Fog In Finland",
+      "name": "RAFFISH TREND",
+      "rank": 3,
+      "score": 60.7,
+      "rating": 76,
+      "draw": 2,
+      "weight": 59.5,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Kabelo Matsunyane",
+      "trainer": "Adam Marcus",
+      "lastFive": "7411",
+      "runsKnown": 4,
+      "factors": {
+        "form": 0.549,
+        "rating": 0.5,
+        "distance": 0.721,
+        "going": 0.814,
+        "draw": 0.929,
+        "jockey": 0.551,
+        "trainer": 0.57,
+        "weight": 0.077,
+        "headToHead": 0.481,
+        "recencyMargin": 0.858
+      }
+    },
+    {
+      "no": null,
+      "name": "FOG IN FINLAND",
       "rank": 4,
-      "score": 57.2,
+      "score": 54.5,
       "rating": null,
       "draw": 8,
       "weight": 53.5,
@@ -889,46 +899,18 @@
         "distance": 0.768,
         "going": 0.536,
         "draw": 0.5,
-        "jockey": 0.485,
-        "trainer": 0.409,
+        "jockey": 0.543,
+        "trainer": 0.441,
         "weight": 1,
-        "headToHead": 0.828,
+        "headToHead": 0.577,
         "recencyMargin": 0.554
       }
     },
     {
       "no": null,
-      "name": "Maritzburg Memory",
+      "name": "ENTICEMENT",
       "rank": 5,
-      "score": 53.6,
-      "rating": 70,
-      "draw": 1,
-      "weight": 56,
-      "odds": null,
-      "marketRank": null,
-      "marketDisagree": false,
-      "jockey": "S Veale",
-      "trainer": "Vaughan Marshall",
-      "lastFive": "6295",
-      "runsKnown": 4,
-      "factors": {
-        "form": 0.584,
-        "rating": 0,
-        "distance": 0.892,
-        "going": 0.892,
-        "draw": 1,
-        "jockey": 0.448,
-        "trainer": 0.434,
-        "weight": 0.615,
-        "headToHead": 0.28,
-        "recencyMargin": 0.697
-      }
-    },
-    {
-      "no": null,
-      "name": "Enticement",
-      "rank": 6,
-      "score": 50.6,
+      "score": 53.8,
       "rating": null,
       "draw": 6,
       "weight": 54,
@@ -945,18 +927,18 @@
         "distance": 0.4,
         "going": 0.752,
         "draw": 0.643,
-        "jockey": 0.461,
-        "trainer": 0.507,
+        "jockey": 0.457,
+        "trainer": 0.506,
         "weight": 0.923,
-        "headToHead": 0,
+        "headToHead": 0.263,
         "recencyMargin": 0.459
       }
     },
     {
       "no": null,
-      "name": "Too Fast To Fiesta",
-      "rank": 7,
-      "score": 49,
+      "name": "TOO FAST TO FIESTA",
+      "rank": 6,
+      "score": 44.4,
       "rating": null,
       "draw": 3,
       "weight": 57,
@@ -973,61 +955,91 @@
         "distance": 0.35,
         "going": 0.35,
         "draw": 0.857,
-        "jockey": 0.442,
-        "trainer": 0.498,
+        "jockey": 0.44,
+        "trainer": 0.471,
         "weight": 0.462,
-        "headToHead": 1,
+        "headToHead": 0.642,
         "recencyMargin": 0.32
+      }
+    },
+    {
+      "no": null,
+      "name": "MARITZBURG MEMORY",
+      "rank": 7,
+      "score": 40.5,
+      "rating": 70,
+      "draw": 1,
+      "weight": 56,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "S Veale",
+      "trainer": "Vaughan Marshall",
+      "lastFive": "86295",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.392,
+        "rating": 0,
+        "distance": 0.621,
+        "going": 0.621,
+        "draw": 1,
+        "jockey": 0.461,
+        "trainer": 0.429,
+        "weight": 0.615,
+        "headToHead": 0,
+        "recencyMargin": 0.622
       }
     }
   ],
   "headToHead": [
     {
-      "name": "Too Fast To Fiesta",
+      "name": "STAR WORLD",
+      "key": "STAR WORLD",
+      "points": 3.83,
+      "wins": 3,
+      "losses": 0,
+      "meetings": 3,
+      "beats": [
+        "RAFFISH TREND",
+        "MARITZBURG MEMORY",
+        "MARITZBURG MEMORY"
+      ],
+      "losesTo": [],
+      "record": "3-0",
+      "smallSample": true
+    },
+    {
+      "name": "TOO FAST TO FIESTA",
       "key": "TOO FAST TO FIESTA",
       "points": 1.12,
       "wins": 1,
       "losses": 0,
       "meetings": 1,
       "beats": [
-        "Fog In Finland"
+        "FOG IN FINLAND"
       ],
       "losesTo": [],
       "record": "1-0",
       "smallSample": true
     },
     {
-      "name": "Star World",
-      "key": "STAR WORLD",
-      "points": 0.946,
-      "wins": 1,
-      "losses": 0,
-      "meetings": 1,
-      "beats": [
-        "Maritzburg Memory"
-      ],
-      "losesTo": [],
-      "record": "1-0",
-      "smallSample": true
-    },
-    {
-      "name": "Fog In Finland",
+      "name": "FOG IN FINLAND",
       "key": "FOG IN FINLAND",
       "points": 0.628,
       "wins": 1,
       "losses": 1,
       "meetings": 2,
       "beats": [
-        "Enticement"
+        "ENTICEMENT"
       ],
       "losesTo": [
-        "Too Fast To Fiesta"
+        "TOO FAST TO FIESTA"
       ],
       "record": "1-1",
       "smallSample": true
     },
     {
-      "name": "Lark's Song",
+      "name": "LARK'S SONG",
       "key": "LARKS SONG",
       "points": 0,
       "wins": 0,
@@ -1039,33 +1051,23 @@
       "smallSample": false
     },
     {
-      "name": "Raffish Trend",
+      "name": "RAFFISH TREND",
       "key": "RAFFISH TREND",
-      "points": 0,
-      "wins": 0,
-      "losses": 0,
-      "meetings": 0,
-      "beats": [],
-      "losesTo": [],
-      "record": "0-0",
-      "smallSample": false
-    },
-    {
-      "name": "Maritzburg Memory",
-      "key": "MARITZBURG MEMORY",
-      "points": -0.946,
-      "wins": 0,
+      "points": -0.095,
+      "wins": 1,
       "losses": 1,
-      "meetings": 1,
-      "beats": [],
-      "losesTo": [
-        "Star World"
+      "meetings": 2,
+      "beats": [
+        "MARITZBURG MEMORY"
       ],
-      "record": "0-1",
+      "losesTo": [
+        "STAR WORLD"
+      ],
+      "record": "1-1",
       "smallSample": true
     },
     {
-      "name": "Enticement",
+      "name": "ENTICEMENT",
       "key": "ENTICEMENT",
       "points": -1.748,
       "wins": 0,
@@ -1073,13 +1075,29 @@
       "meetings": 1,
       "beats": [],
       "losesTo": [
-        "Fog In Finland"
+        "FOG IN FINLAND"
       ],
       "record": "0-1",
       "smallSample": true
+    },
+    {
+      "name": "MARITZBURG MEMORY",
+      "key": "MARITZBURG MEMORY",
+      "points": -3.735,
+      "wins": 0,
+      "losses": 3,
+      "meetings": 3,
+      "beats": [],
+      "losesTo": [
+        "STAR WORLD",
+        "STAR WORLD",
+        "RAFFISH TREND"
+      ],
+      "record": "0-3",
+      "smallSample": true
     }
   ],
-  "strongest": "Too Fast To Fiesta",
+  "strongest": "STAR WORLD",
   "places": 2,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

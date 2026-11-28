@@ -9,13 +9,13 @@
   "surface": null,
   "classLabel": "Stakes",
   "source": "sportinglife",
-  "generated": "2026-11-28T09:31:40.660Z",
+  "generated": "2026-11-28T11:37:28.873Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
   "ranked": [
     {
-      "name": "Run For Cover",
+      "name": "RUN FOR COVER",
       "key": "RUN FOR COVER",
       "draw": 8,
       "rating": 67,
@@ -31,7 +31,7 @@
         "distance": 0.874,
         "going": 0.87,
         "draw": 0.563,
-        "jockey": 0.453,
+        "jockey": 0.461,
         "trainer": 0.444,
         "weight": 1,
         "headToHead": 0.64,
@@ -43,7 +43,7 @@
         "distance": 8.74,
         "going": 6.96,
         "draw": 3.38,
-        "jockey": 1.36,
+        "jockey": 1.38,
         "trainer": 2.22,
         "weight": 6,
         "headToHead": 7.68,
@@ -58,13 +58,13 @@
         "meetings": 5,
         "smallSample": false,
         "beats": [
-          "Superhero",
-          "Midway",
-          "Gold Index"
+          "SUPERHERO",
+          "MIDWAY",
+          "GOLD INDEX"
         ],
         "losesTo": [
-          "Gold Index",
-          "Gold Index"
+          "GOLD INDEX",
+          "GOLD INDEX"
         ]
       },
       "recentForm": [
@@ -78,12 +78,12 @@
         "record": "5-39"
       },
       "jockeyRec": {
-        "starts": 160,
-        "wins": 15,
-        "places": 49,
-        "winPct": 9,
-        "placePct": 31,
-        "record": "15-160"
+        "starts": 62,
+        "wins": 6,
+        "places": 22,
+        "winPct": 10,
+        "placePct": 35,
+        "record": "6-62"
       },
       "trainerRec": {
         "starts": 159,
@@ -103,8 +103,8 @@
       "reasoning": [
         "Beaten only a head into 2nd last start — right there.",
         "Why it can win: placed at this trip before; handles the Good going; well-in at the weights (58.5kg).",
-        "Against it: stable out of form; lightly-supported jockey booking.",
-        "Has beaten Superhero, Midway, Gold Index before (H2H 3-2)."
+        "Against it: stable out of form.",
+        "Has beaten SUPERHERO, MIDWAY, GOLD INDEX before (H2H 3-2)."
       ],
       "_strengths": [
         "distance",
@@ -112,8 +112,7 @@
         "weight"
       ],
       "_concerns": [
-        "trainer",
-        "jockey"
+        "trainer"
       ],
       "_strReasons": [
         "placed at this trip before",
@@ -121,17 +120,16 @@
         "well-in at the weights (58.5kg)"
       ],
       "_conReasons": [
-        "stable out of form",
-        "lightly-supported jockey booking"
+        "stable out of form"
       ],
       "rank": 1,
-      "pWin": 0.1818,
-      "pPlace": 0.513,
+      "pWin": 0.1826,
+      "pPlace": 0.5146,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Gold Index",
+      "name": "GOLD INDEX",
       "key": "GOLD INDEX",
       "draw": 3,
       "rating": 53,
@@ -147,7 +145,7 @@
         "distance": 0.946,
         "going": 0.928,
         "draw": 0.875,
-        "jockey": 0.433,
+        "jockey": 0.441,
         "trainer": 0.622,
         "weight": 0.455,
         "headToHead": 0.923,
@@ -159,7 +157,7 @@
         "distance": 9.46,
         "going": 7.42,
         "draw": 5.25,
-        "jockey": 1.3,
+        "jockey": 1.32,
         "trainer": 3.11,
         "weight": 2.73,
         "headToHead": 11.08,
@@ -174,16 +172,16 @@
         "meetings": 8,
         "smallSample": false,
         "beats": [
-          "Superhero",
-          "Run For Cover",
-          "Run For Cover",
-          "Heavenly Prince",
-          "Midway"
+          "SUPERHERO",
+          "RUN FOR COVER",
+          "RUN FOR COVER",
+          "HEAVENLY PRINCE",
+          "MIDWAY"
         ],
         "losesTo": [
-          "Superhero",
-          "Run For Cover",
-          "Midway"
+          "SUPERHERO",
+          "RUN FOR COVER",
+          "MIDWAY"
         ]
       },
       "recentForm": [
@@ -199,12 +197,12 @@
         "record": "1-1"
       },
       "jockeyRec": {
-        "starts": 173,
+        "starts": 163,
         "wins": 14,
-        "places": 48,
-        "winPct": 8,
-        "placePct": 28,
-        "record": "14-173"
+        "places": 47,
+        "winPct": 9,
+        "placePct": 29,
+        "record": "14-163"
       },
       "trainerRec": {
         "starts": 41,
@@ -227,7 +225,7 @@
         "Course-and-distance winner — has won here over 1950m.",
         "Why it can win: strong recent form; has won at 1950m; handles the Good going.",
         "Against it: lower-rated (MR 53); lightly-supported jockey booking.",
-        "Has beaten Superhero, Run For Cover, Heavenly Prince, Midway before (H2H 5-3)."
+        "Has beaten SUPERHERO, RUN FOR COVER, HEAVENLY PRINCE, MIDWAY before (H2H 5-3)."
       ],
       "_strengths": [
         "form",
@@ -248,13 +246,13 @@
         "lightly-supported jockey booking"
       ],
       "rank": 2,
-      "pWin": 0.1603,
-      "pPlace": 0.4676,
+      "pWin": 0.1609,
+      "pPlace": 0.469,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Superhero",
+      "name": "SUPERHERO",
       "key": "SUPERHERO",
       "draw": 4,
       "rating": 69,
@@ -263,15 +261,15 @@
       "weight": 62.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 66.6,
+      "score": 66.4,
       "factors": {
         "form": 0.63,
         "rating": 0.8,
         "distance": 0.732,
         "going": 0.72,
         "draw": 0.813,
-        "jockey": 0.531,
-        "trainer": 0.526,
+        "jockey": 0.521,
+        "trainer": 0.49,
         "weight": 0.273,
         "headToHead": 0.435,
         "recencyMargin": 0.896
@@ -282,8 +280,8 @@
         "distance": 7.32,
         "going": 5.76,
         "draw": 4.88,
-        "jockey": 1.59,
-        "trainer": 2.63,
+        "jockey": 1.56,
+        "trainer": 2.45,
         "weight": 1.64,
         "headToHead": 5.22,
         "recencyMargin": 10.76
@@ -297,12 +295,12 @@
         "meetings": 4,
         "smallSample": true,
         "beats": [
-          "Midway",
-          "Gold Index"
+          "MIDWAY",
+          "GOLD INDEX"
         ],
         "losesTo": [
-          "Run For Cover",
-          "Gold Index"
+          "RUN FOR COVER",
+          "GOLD INDEX"
         ]
       },
       "recentForm": [
@@ -310,26 +308,26 @@
         "Consistent — placed in 4 of last 6."
       ],
       "combo": {
-        "starts": 45,
-        "wins": 10,
-        "places": 25,
-        "winPct": 22,
-        "record": "10-45"
+        "starts": 20,
+        "wins": 4,
+        "places": 10,
+        "winPct": 20,
+        "record": "4-20"
       },
       "jockeyRec": {
-        "starts": 186,
-        "wins": 27,
-        "places": 77,
-        "winPct": 15,
-        "placePct": 41,
-        "record": "27-186"
+        "starts": 57,
+        "wins": 8,
+        "places": 26,
+        "winPct": 14,
+        "placePct": 46,
+        "record": "8-57"
       },
       "trainerRec": {
-        "starts": 98,
-        "wins": 14,
-        "places": 44,
-        "winPct": 14,
-        "record": "14-98"
+        "starts": 68,
+        "wins": 8,
+        "places": 28,
+        "winPct": 12,
+        "record": "8-68"
       },
       "partnership": {
         "starts": 1,
@@ -342,9 +340,9 @@
       "reasoning": [
         "4th of 5 last start.",
         "Consistent — placed in 4 of last 6.",
-        "Why it can win: hitting the line hard lately; strong recent form; 15%-strike jockey booked.",
-        "Against it: beaten by Run For Cover, Gold Index before.",
-        "Has beaten Midway, Gold Index before (H2H 2-2 ⚠ small sample)."
+        "Why it can win: hitting the line hard lately; strong recent form; 14%-strike jockey booked.",
+        "Against it: stable out of form; beaten by RUN FOR COVER, GOLD INDEX before.",
+        "Has beaten MIDWAY, GOLD INDEX before (H2H 2-2 ⚠ small sample)."
       ],
       "_strengths": [
         "recencyMargin",
@@ -352,24 +350,26 @@
         "jockey"
       ],
       "_concerns": [
+        "trainer",
         "headToHead"
       ],
       "_strReasons": [
         "hitting the line hard lately",
         "strong recent form",
-        "15%-strike jockey booked"
+        "14%-strike jockey booked"
       ],
       "_conReasons": [
-        "beaten by Run For Cover, Gold Index before"
+        "stable out of form",
+        "beaten by RUN FOR COVER, GOLD INDEX before"
       ],
       "rank": 3,
-      "pWin": 0.1568,
-      "pPlace": 0.4598,
+      "pWin": 0.1557,
+      "pPlace": 0.4574,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Midway",
+      "name": "MIDWAY",
       "key": "MIDWAY",
       "draw": 2,
       "rating": 68,
@@ -385,8 +385,8 @@
         "distance": 0.805,
         "going": 0.709,
         "draw": 0.938,
-        "jockey": 0.52,
-        "trainer": 0.506,
+        "jockey": 0.508,
+        "trainer": 0.5,
         "weight": 1,
         "headToHead": 0.505,
         "recencyMargin": 0.626
@@ -397,8 +397,8 @@
         "distance": 8.05,
         "going": 5.67,
         "draw": 5.63,
-        "jockey": 1.56,
-        "trainer": 2.53,
+        "jockey": 1.52,
+        "trainer": 2.5,
         "weight": 6,
         "headToHead": 6.06,
         "recencyMargin": 7.51
@@ -412,42 +412,42 @@
         "meetings": 8,
         "smallSample": false,
         "beats": [
-          "Heavenly Prince",
-          "Heavenly Prince",
-          "Gold Index",
-          "Princess Of Bayeux"
+          "HEAVENLY PRINCE",
+          "HEAVENLY PRINCE",
+          "GOLD INDEX",
+          "PRINCESS OF BAYEUX"
         ],
         "losesTo": [
-          "Superhero",
-          "Run For Cover",
-          "Gold Index",
-          "Thomas Jenkins"
+          "SUPERHERO",
+          "RUN FOR COVER",
+          "GOLD INDEX",
+          "THOMAS JENKINS"
         ]
       },
       "recentForm": [
         "4th of 8 last start."
       ],
       "combo": {
-        "starts": 9,
-        "wins": 2,
-        "places": 4,
-        "winPct": 22,
-        "record": "2-9"
+        "starts": 8,
+        "wins": 1,
+        "places": 3,
+        "winPct": 13,
+        "record": "1-8"
       },
       "jockeyRec": {
-        "starts": 50,
-        "wins": 7,
-        "places": 13,
-        "winPct": 14,
+        "starts": 38,
+        "wins": 5,
+        "places": 10,
+        "winPct": 13,
         "placePct": 26,
-        "record": "7-50"
+        "record": "5-38"
       },
       "trainerRec": {
-        "starts": 209,
-        "wins": 27,
-        "places": 79,
+        "starts": 208,
+        "wins": 26,
+        "places": 78,
         "winPct": 13,
-        "record": "27-209"
+        "record": "26-208"
       },
       "partnership": {
         "starts": 0,
@@ -463,8 +463,8 @@
       "reasoning": [
         "4th of 8 last start.",
         "Why it can win: drawn 2 — a handy low draw; well-in at the weights (58.5kg); placed at this trip before.",
-        "Against it: patchy recent form; stable out of form.",
-        "Has beaten Heavenly Prince, Gold Index, Princess Of Bayeux before (H2H 4-4)."
+        "Against it: patchy recent form.",
+        "Has beaten HEAVENLY PRINCE, GOLD INDEX, PRINCESS OF BAYEUX before (H2H 4-4)."
       ],
       "_strengths": [
         "draw",
@@ -472,8 +472,7 @@
         "distance"
       ],
       "_concerns": [
-        "form",
-        "trainer"
+        "form"
       ],
       "_strReasons": [
         "drawn 2 — a handy low draw",
@@ -481,17 +480,16 @@
         "placed at this trip before"
       ],
       "_conReasons": [
-        "patchy recent form",
-        "stable out of form"
+        "patchy recent form"
       ],
       "rank": 4,
-      "pWin": 0.1526,
-      "pPlace": 0.4503,
+      "pWin": 0.1532,
+      "pPlace": 0.4516,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "From The Get Go",
+      "name": "FROM THE GET GO",
       "key": "FROM THE GET GO",
       "draw": 1,
       "rating": 70,
@@ -500,15 +498,15 @@
       "weight": 63.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 63.4,
+      "score": 63.2,
       "factors": {
         "form": 0.575,
         "rating": 0.85,
         "distance": 0.634,
         "going": 0.756,
         "draw": 1,
-        "jockey": 0.482,
-        "trainer": 0.506,
+        "jockey": 0.455,
+        "trainer": 0.5,
         "weight": 0.091,
         "headToHead": 0.504,
         "recencyMargin": 0.66
@@ -519,8 +517,8 @@
         "distance": 6.34,
         "going": 6.05,
         "draw": 6,
-        "jockey": 1.45,
-        "trainer": 2.53,
+        "jockey": 1.37,
+        "trainer": 2.5,
         "weight": 0.55,
         "headToHead": 6.04,
         "recencyMargin": 7.92
@@ -547,19 +545,19 @@
         "record": "5-33"
       },
       "jockeyRec": {
-        "starts": 362,
-        "wins": 41,
-        "places": 123,
-        "winPct": 11,
-        "placePct": 34,
-        "record": "41-362"
+        "starts": 199,
+        "wins": 19,
+        "places": 59,
+        "winPct": 10,
+        "placePct": 30,
+        "record": "19-199"
       },
       "trainerRec": {
-        "starts": 209,
-        "wins": 27,
-        "places": 79,
+        "starts": 208,
+        "wins": 26,
+        "places": 78,
         "winPct": 13,
-        "record": "27-209"
+        "record": "26-208"
       },
       "partnership": {
         "starts": 1,
@@ -576,7 +574,7 @@
       "reasoning": [
         "Won last start by 1L over 1400m at Turffontein.",
         "Why it can win: drawn 1 — a handy low draw; well-rated (MR 70).",
-        "Against it: top-weight (63.5kg); stable out of form.",
+        "Against it: top-weight (63.5kg); lightly-supported jockey booking.",
         "Rising in class: Maiden Plate → Stakes since last run."
       ],
       "_strengths": [
@@ -585,7 +583,7 @@
       ],
       "_concerns": [
         "weight",
-        "trainer"
+        "jockey"
       ],
       "_strReasons": [
         "drawn 1 — a handy low draw",
@@ -593,16 +591,16 @@
       ],
       "_conReasons": [
         "top-weight (63.5kg)",
-        "stable out of form"
+        "lightly-supported jockey booking"
       ],
       "rank": 5,
-      "pWin": 0.1316,
-      "pPlace": 0.4004,
+      "pWin": 0.1306,
+      "pPlace": 0.398,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Heavenly Prince",
+      "name": "HEAVENLY PRINCE",
       "key": "HEAVENLY PRINCE",
       "draw": 6,
       "rating": 72,
@@ -618,8 +616,8 @@
         "distance": 0.634,
         "going": 0.616,
         "draw": 0.688,
-        "jockey": 0.768,
-        "trainer": 0.551,
+        "jockey": 0.757,
+        "trainer": 0.557,
         "weight": 0.182,
         "headToHead": 0.022,
         "recencyMargin": 0.654
@@ -630,8 +628,8 @@
         "distance": 6.34,
         "going": 4.92,
         "draw": 4.13,
-        "jockey": 2.3,
-        "trainer": 2.75,
+        "jockey": 2.27,
+        "trainer": 2.79,
         "weight": 1.09,
         "headToHead": 0.27,
         "recencyMargin": 7.85
@@ -645,13 +643,13 @@
         "meetings": 5,
         "smallSample": false,
         "beats": [
-          "Princess Of Bayeux"
+          "PRINCESS OF BAYEUX"
         ],
         "losesTo": [
-          "Midway",
-          "Midway",
-          "Gold Index",
-          "Thomas Jenkins"
+          "MIDWAY",
+          "MIDWAY",
+          "GOLD INDEX",
+          "THOMAS JENKINS"
         ]
       },
       "recentForm": [
@@ -666,19 +664,19 @@
         "record": "29-96"
       },
       "jockeyRec": {
-        "starts": 131,
-        "wins": 40,
-        "places": 74,
-        "winPct": 31,
+        "starts": 124,
+        "wins": 37,
+        "places": 69,
+        "winPct": 30,
         "placePct": 56,
-        "record": "40-131"
+        "record": "37-124"
       },
       "trainerRec": {
-        "starts": 355,
-        "wins": 56,
-        "places": 135,
+        "starts": 340,
+        "wins": 55,
+        "places": 130,
         "winPct": 16,
-        "record": "56-355"
+        "record": "55-340"
       },
       "partnership": {
         "starts": 1,
@@ -695,10 +693,10 @@
       "reasoning": [
         "6th of 8 last start.",
         "In form — 2 wins from last 6.",
-        "Why it can win: 31%-strike jockey booked; well-rated (MR 72); stable in form (16%).",
-        "Against it: beaten by Midway, Gold Index before; top-weight (63kg).",
-        "Jockey A Domeyer in form (31% strike).",
-        "Has beaten Princess Of Bayeux before (H2H 1-4)."
+        "Why it can win: 30%-strike jockey booked; well-rated (MR 72); stable in form (16%).",
+        "Against it: beaten by MIDWAY, GOLD INDEX before; top-weight (63kg).",
+        "Jockey A Domeyer in form (30% strike).",
+        "Has beaten PRINCESS OF BAYEUX before (H2H 1-4)."
       ],
       "_strengths": [
         "jockey",
@@ -710,22 +708,22 @@
         "weight"
       ],
       "_strReasons": [
-        "31%-strike jockey booked",
+        "30%-strike jockey booked",
         "well-rated (MR 72)",
         "stable in form (16%)"
       ],
       "_conReasons": [
-        "beaten by Midway, Gold Index before",
+        "beaten by MIDWAY, GOLD INDEX before",
         "top-weight (63kg)"
       ],
       "rank": 6,
-      "pWin": 0.0968,
-      "pPlace": 0.3089,
+      "pWin": 0.0971,
+      "pPlace": 0.3096,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Thomas Jenkins",
+      "name": "THOMAS JENKINS",
       "key": "THOMAS JENKINS",
       "draw": 5,
       "rating": 54,
@@ -741,7 +739,7 @@
         "distance": 0.4,
         "going": 0.772,
         "draw": 0.75,
-        "jockey": 0.583,
+        "jockey": 0.574,
         "trainer": 0.489,
         "weight": 0,
         "headToHead": 1,
@@ -753,7 +751,7 @@
         "distance": 4,
         "going": 6.17,
         "draw": 4.5,
-        "jockey": 1.75,
+        "jockey": 1.72,
         "trainer": 2.44,
         "weight": 0,
         "headToHead": 12,
@@ -768,9 +766,9 @@
         "meetings": 3,
         "smallSample": true,
         "beats": [
-          "Heavenly Prince",
-          "Midway",
-          "Princess Of Bayeux"
+          "HEAVENLY PRINCE",
+          "MIDWAY",
+          "PRINCESS OF BAYEUX"
         ],
         "losesTo": []
       },
@@ -785,12 +783,12 @@
         "record": "2-5"
       },
       "jockeyRec": {
-        "starts": 93,
-        "wins": 17,
-        "places": 42,
+        "starts": 79,
+        "wins": 14,
+        "places": 38,
         "winPct": 18,
-        "placePct": 45,
-        "record": "17-93"
+        "placePct": 48,
+        "record": "14-79"
       },
       "trainerRec": {
         "starts": 26,
@@ -813,10 +811,10 @@
       },
       "reasoning": [
         "3rd of 8 last start.",
-        "Why it can win: has beaten Heavenly Prince, Midway; 18%-strike jockey booked; handles the Good going.",
+        "Why it can win: has beaten HEAVENLY PRINCE, MIDWAY; 18%-strike jockey booked; handles the Good going.",
         "Against it: unproven at this trip; top-weight (64kg).",
         "Jockey Andrew Fortune in form (18% strike).",
-        "Has beaten Heavenly Prince, Midway, Princess Of Bayeux before (H2H 3-0 ⚠ small sample)."
+        "Has beaten HEAVENLY PRINCE, MIDWAY, PRINCESS OF BAYEUX before (H2H 3-0 ⚠ small sample)."
       ],
       "_strengths": [
         "headToHead",
@@ -828,7 +826,7 @@
         "weight"
       ],
       "_strReasons": [
-        "has beaten Heavenly Prince, Midway",
+        "has beaten HEAVENLY PRINCE, MIDWAY",
         "18%-strike jockey booked",
         "handles the Good going"
       ],
@@ -837,13 +835,13 @@
         "top-weight (64kg)"
       ],
       "rank": 7,
-      "pWin": 0.0693,
-      "pPlace": 0.2289,
+      "pWin": 0.0695,
+      "pPlace": 0.2292,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Princess Of Bayeux",
+      "name": "PRINCESS OF BAYEUX",
       "key": "PRINCESS OF BAYEUX",
       "draw": 7,
       "rating": 73,
@@ -852,14 +850,14 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 46,
+      "score": 45.9,
       "factors": {
         "form": 0.18,
         "rating": 1,
         "distance": 0.4,
         "going": 0.499,
         "draw": 0.625,
-        "jockey": 0.428,
+        "jockey": 0.403,
         "trainer": 0.622,
         "weight": 0.727,
         "headToHead": 0,
@@ -871,7 +869,7 @@
         "distance": 4,
         "going": 3.99,
         "draw": 3.75,
-        "jockey": 1.28,
+        "jockey": 1.21,
         "trainer": 3.11,
         "weight": 4.36,
         "headToHead": 0,
@@ -887,9 +885,9 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Heavenly Prince",
-          "Midway",
-          "Thomas Jenkins"
+          "HEAVENLY PRINCE",
+          "MIDWAY",
+          "THOMAS JENKINS"
         ]
       },
       "recentForm": [
@@ -903,12 +901,12 @@
         "record": "2-10"
       },
       "jockeyRec": {
-        "starts": 143,
-        "wins": 11,
-        "places": 38,
-        "winPct": 8,
-        "placePct": 27,
-        "record": "11-143"
+        "starts": 133,
+        "wins": 8,
+        "places": 34,
+        "winPct": 6,
+        "placePct": 26,
+        "record": "8-133"
       },
       "trainerRec": {
         "starts": 41,
@@ -932,7 +930,7 @@
         "7th of 8 last start.",
         "Why it can win: top-rated in the field (MR 73); stable in form (22%); carries 60kg.",
         "Against it: patchy recent form; unproven at this trip.",
-        "Beaten by Heavenly Prince, Midway, Thomas Jenkins in the past (H2H 0-3 ⚠ small sample)."
+        "Beaten by HEAVENLY PRINCE, MIDWAY, THOMAS JENKINS in the past (H2H 0-3 ⚠ small sample)."
       ],
       "_strengths": [
         "rating",
@@ -953,8 +951,8 @@
         "unproven at this trip"
       ],
       "rank": 8,
-      "pWin": 0.0507,
-      "pPlace": 0.1712,
+      "pWin": 0.0505,
+      "pPlace": 0.1705,
       "pMarket": null,
       "edge": null
     }
@@ -962,7 +960,7 @@
   "comparison": [
     {
       "no": null,
-      "name": "Run For Cover",
+      "name": "RUN FOR COVER",
       "rank": 1,
       "score": 69.3,
       "rating": 67,
@@ -981,7 +979,7 @@
         "distance": 0.874,
         "going": 0.87,
         "draw": 0.563,
-        "jockey": 0.453,
+        "jockey": 0.461,
         "trainer": 0.444,
         "weight": 1,
         "headToHead": 0.64,
@@ -990,7 +988,7 @@
     },
     {
       "no": null,
-      "name": "Gold Index",
+      "name": "GOLD INDEX",
       "rank": 2,
       "score": 67,
       "rating": 53,
@@ -1009,7 +1007,7 @@
         "distance": 0.946,
         "going": 0.928,
         "draw": 0.875,
-        "jockey": 0.433,
+        "jockey": 0.441,
         "trainer": 0.622,
         "weight": 0.455,
         "headToHead": 0.923,
@@ -1018,9 +1016,9 @@
     },
     {
       "no": null,
-      "name": "Superhero",
+      "name": "SUPERHERO",
       "rank": 3,
-      "score": 66.6,
+      "score": 66.4,
       "rating": 69,
       "draw": 4,
       "weight": 62.5,
@@ -1037,8 +1035,8 @@
         "distance": 0.732,
         "going": 0.72,
         "draw": 0.813,
-        "jockey": 0.531,
-        "trainer": 0.526,
+        "jockey": 0.521,
+        "trainer": 0.49,
         "weight": 0.273,
         "headToHead": 0.435,
         "recencyMargin": 0.896
@@ -1046,7 +1044,7 @@
     },
     {
       "no": null,
-      "name": "Midway",
+      "name": "MIDWAY",
       "rank": 4,
       "score": 66.1,
       "rating": 68,
@@ -1065,8 +1063,8 @@
         "distance": 0.805,
         "going": 0.709,
         "draw": 0.938,
-        "jockey": 0.52,
-        "trainer": 0.506,
+        "jockey": 0.508,
+        "trainer": 0.5,
         "weight": 1,
         "headToHead": 0.505,
         "recencyMargin": 0.626
@@ -1074,9 +1072,9 @@
     },
     {
       "no": null,
-      "name": "From The Get Go",
+      "name": "FROM THE GET GO",
       "rank": 5,
-      "score": 63.4,
+      "score": 63.2,
       "rating": 70,
       "draw": 1,
       "weight": 63.5,
@@ -1093,8 +1091,8 @@
         "distance": 0.634,
         "going": 0.756,
         "draw": 1,
-        "jockey": 0.482,
-        "trainer": 0.506,
+        "jockey": 0.455,
+        "trainer": 0.5,
         "weight": 0.091,
         "headToHead": 0.504,
         "recencyMargin": 0.66
@@ -1102,7 +1100,7 @@
     },
     {
       "no": null,
-      "name": "Heavenly Prince",
+      "name": "HEAVENLY PRINCE",
       "rank": 6,
       "score": 57.8,
       "rating": 72,
@@ -1121,8 +1119,8 @@
         "distance": 0.634,
         "going": 0.616,
         "draw": 0.688,
-        "jockey": 0.768,
-        "trainer": 0.551,
+        "jockey": 0.757,
+        "trainer": 0.557,
         "weight": 0.182,
         "headToHead": 0.022,
         "recencyMargin": 0.654
@@ -1130,7 +1128,7 @@
     },
     {
       "no": null,
-      "name": "Thomas Jenkins",
+      "name": "THOMAS JENKINS",
       "rank": 7,
       "score": 51.7,
       "rating": 54,
@@ -1149,7 +1147,7 @@
         "distance": 0.4,
         "going": 0.772,
         "draw": 0.75,
-        "jockey": 0.583,
+        "jockey": 0.574,
         "trainer": 0.489,
         "weight": 0,
         "headToHead": 1,
@@ -1158,9 +1156,9 @@
     },
     {
       "no": null,
-      "name": "Princess Of Bayeux",
+      "name": "PRINCESS OF BAYEUX",
       "rank": 8,
-      "score": 46,
+      "score": 45.9,
       "rating": 73,
       "draw": 7,
       "weight": 60,
@@ -1177,7 +1175,7 @@
         "distance": 0.4,
         "going": 0.499,
         "draw": 0.625,
-        "jockey": 0.428,
+        "jockey": 0.403,
         "trainer": 0.622,
         "weight": 0.727,
         "headToHead": 0,
@@ -1187,86 +1185,86 @@
   ],
   "headToHead": [
     {
-      "name": "Thomas Jenkins",
+      "name": "THOMAS JENKINS",
       "key": "THOMAS JENKINS",
       "points": 3.416,
       "wins": 3,
       "losses": 0,
       "meetings": 3,
       "beats": [
-        "Heavenly Prince",
-        "Midway",
-        "Princess Of Bayeux"
+        "HEAVENLY PRINCE",
+        "MIDWAY",
+        "PRINCESS OF BAYEUX"
       ],
       "losesTo": [],
       "record": "3-0",
       "smallSample": true
     },
     {
-      "name": "Gold Index",
+      "name": "GOLD INDEX",
       "key": "GOLD INDEX",
       "points": 2.887,
       "wins": 5,
       "losses": 3,
       "meetings": 8,
       "beats": [
-        "Superhero",
-        "Run For Cover",
-        "Run For Cover",
-        "Heavenly Prince",
-        "Midway"
+        "SUPERHERO",
+        "RUN FOR COVER",
+        "RUN FOR COVER",
+        "HEAVENLY PRINCE",
+        "MIDWAY"
       ],
       "losesTo": [
-        "Superhero",
-        "Run For Cover",
-        "Midway"
+        "SUPERHERO",
+        "RUN FOR COVER",
+        "MIDWAY"
       ],
       "record": "5-3",
       "smallSample": false
     },
     {
-      "name": "Run For Cover",
+      "name": "RUN FOR COVER",
       "key": "RUN FOR COVER",
       "points": 0.937,
       "wins": 3,
       "losses": 2,
       "meetings": 5,
       "beats": [
-        "Superhero",
-        "Midway",
-        "Gold Index"
+        "SUPERHERO",
+        "MIDWAY",
+        "GOLD INDEX"
       ],
       "losesTo": [
-        "Gold Index",
-        "Gold Index"
+        "GOLD INDEX",
+        "GOLD INDEX"
       ],
       "record": "3-2",
       "smallSample": false
     },
     {
-      "name": "Midway",
+      "name": "MIDWAY",
       "key": "MIDWAY",
       "points": 0.009,
       "wins": 4,
       "losses": 4,
       "meetings": 8,
       "beats": [
-        "Heavenly Prince",
-        "Heavenly Prince",
-        "Gold Index",
-        "Princess Of Bayeux"
+        "HEAVENLY PRINCE",
+        "HEAVENLY PRINCE",
+        "GOLD INDEX",
+        "PRINCESS OF BAYEUX"
       ],
       "losesTo": [
-        "Superhero",
-        "Run For Cover",
-        "Gold Index",
-        "Thomas Jenkins"
+        "SUPERHERO",
+        "RUN FOR COVER",
+        "GOLD INDEX",
+        "THOMAS JENKINS"
       ],
       "record": "4-4",
       "smallSample": false
     },
     {
-      "name": "From The Get Go",
+      "name": "FROM THE GET GO",
       "key": "FROM THE GET GO",
       "points": 0,
       "wins": 0,
@@ -1278,44 +1276,44 @@
       "smallSample": false
     },
     {
-      "name": "Superhero",
+      "name": "SUPERHERO",
       "key": "SUPERHERO",
       "points": -0.474,
       "wins": 2,
       "losses": 2,
       "meetings": 4,
       "beats": [
-        "Midway",
-        "Gold Index"
+        "MIDWAY",
+        "GOLD INDEX"
       ],
       "losesTo": [
-        "Run For Cover",
-        "Gold Index"
+        "RUN FOR COVER",
+        "GOLD INDEX"
       ],
       "record": "2-2",
       "smallSample": true
     },
     {
-      "name": "Heavenly Prince",
+      "name": "HEAVENLY PRINCE",
       "key": "HEAVENLY PRINCE",
       "points": -3.312,
       "wins": 1,
       "losses": 4,
       "meetings": 5,
       "beats": [
-        "Princess Of Bayeux"
+        "PRINCESS OF BAYEUX"
       ],
       "losesTo": [
-        "Midway",
-        "Midway",
-        "Gold Index",
-        "Thomas Jenkins"
+        "MIDWAY",
+        "MIDWAY",
+        "GOLD INDEX",
+        "THOMAS JENKINS"
       ],
       "record": "1-4",
       "smallSample": false
     },
     {
-      "name": "Princess Of Bayeux",
+      "name": "PRINCESS OF BAYEUX",
       "key": "PRINCESS OF BAYEUX",
       "points": -3.465,
       "wins": 0,
@@ -1323,15 +1321,15 @@
       "meetings": 3,
       "beats": [],
       "losesTo": [
-        "Heavenly Prince",
-        "Midway",
-        "Thomas Jenkins"
+        "HEAVENLY PRINCE",
+        "MIDWAY",
+        "THOMAS JENKINS"
       ],
       "record": "0-3",
       "smallSample": true
     }
   ],
-  "strongest": "Thomas Jenkins",
+  "strongest": "THOMAS JENKINS",
   "places": 3,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

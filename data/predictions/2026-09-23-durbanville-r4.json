@@ -9,11 +9,121 @@
   "surface": null,
   "classLabel": "Maiden Plate",
   "source": "sportinglife",
-  "generated": "2026-11-28T09:01:16.414Z",
+  "generated": "2026-11-28T11:37:27.371Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
   "ranked": [
+    {
+      "name": "Big City Roller",
+      "key": "BIG CITY ROLLER",
+      "draw": 6,
+      "rating": null,
+      "jockey": "Craig Zackey",
+      "trainer": "Dean Kannemeyer",
+      "weight": 58,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 75,
+      "factors": {
+        "form": 0.862,
+        "rating": 0.5,
+        "distance": 0.913,
+        "going": 0.906,
+        "draw": 0.75,
+        "jockey": 0.67,
+        "trainer": 0.431,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.956
+      },
+      "contrib": {
+        "form": 15.51,
+        "rating": 8,
+        "distance": 9.13,
+        "going": 7.25,
+        "draw": 4.5,
+        "jockey": 2.01,
+        "trainer": 2.16,
+        "weight": 6,
+        "headToHead": 6,
+        "recencyMargin": 11.47
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "Beaten only 0.75L into 2nd last start — right there."
+      ],
+      "combo": {
+        "starts": 39,
+        "wins": 3,
+        "places": 12,
+        "winPct": 8,
+        "record": "3-39"
+      },
+      "jockeyRec": {
+        "starts": 190,
+        "wins": 36,
+        "places": 90,
+        "winPct": 19,
+        "placePct": 47,
+        "record": "36-190"
+      },
+      "trainerRec": {
+        "starts": 51,
+        "wins": 3,
+        "places": 18,
+        "winPct": 6,
+        "record": "3-51"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "Beaten only 0.75L into 2nd last start — right there.",
+        "Why it can win: strong recent form; placed at this trip before; handles the Good going.",
+        "Against it: stable out of form.",
+        "Jockey Craig Zackey in form (19% strike)."
+      ],
+      "_strengths": [
+        "form",
+        "distance",
+        "going"
+      ],
+      "_concerns": [
+        "trainer"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "placed at this trip before",
+        "handles the Good going"
+      ],
+      "_conReasons": [
+        "stable out of form"
+      ],
+      "rank": 1,
+      "pWin": 0.2685,
+      "pPlace": 0.6578,
+      "pMarket": null,
+      "edge": null
+    },
     {
       "name": "Cardinal King",
       "key": "CARDINAL KING",
@@ -24,15 +134,15 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 66.3,
+      "score": 66.4,
       "factors": {
         "form": 0.75,
         "rating": 0.5,
         "distance": 0.4,
         "going": 0.838,
         "draw": 0.65,
-        "jockey": 0.503,
-        "trainer": 0.625,
+        "jockey": 0.517,
+        "trainer": 0.622,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.912
@@ -43,8 +153,8 @@
         "distance": 4,
         "going": 6.7,
         "draw": 3.9,
-        "jockey": 1.51,
-        "trainer": 3.12,
+        "jockey": 1.55,
+        "trainer": 3.11,
         "weight": 6,
         "headToHead": 6,
         "recencyMargin": 10.95
@@ -64,26 +174,26 @@
         "Beaten only 1.05L into 3rd last start — right there."
       ],
       "combo": {
-        "starts": 13,
-        "wins": 2,
-        "places": 7,
-        "winPct": 15,
-        "record": "2-13"
+        "starts": 19,
+        "wins": 3,
+        "places": 9,
+        "winPct": 16,
+        "record": "3-19"
       },
       "jockeyRec": {
-        "starts": 128,
-        "wins": 13,
-        "places": 51,
-        "winPct": 10,
+        "starts": 156,
+        "wins": 17,
+        "places": 63,
+        "winPct": 11,
         "placePct": 40,
-        "record": "13-128"
+        "record": "17-156"
       },
       "trainerRec": {
-        "starts": 224,
-        "wins": 37,
-        "places": 88,
-        "winPct": 17,
-        "record": "37-224"
+        "starts": 276,
+        "wins": 45,
+        "places": 107,
+        "winPct": 16,
+        "record": "45-276"
       },
       "partnership": {
         "starts": 0,
@@ -98,13 +208,13 @@
       },
       "reasoning": [
         "Beaten only 1.05L into 3rd last start — right there.",
-        "Why it can win: strong recent form; handles the Good going; hitting the line hard lately.",
+        "Why it can win: strong recent form; handles the Good going; stable in form (16%).",
         "Against it: unproven at this trip."
       ],
       "_strengths": [
         "form",
         "going",
-        "recencyMargin"
+        "trainer"
       ],
       "_concerns": [
         "distance"
@@ -112,19 +222,19 @@
       "_strReasons": [
         "strong recent form",
         "handles the Good going",
-        "hitting the line hard lately"
+        "stable in form (16%)"
       ],
       "_conReasons": [
         "unproven at this trip"
       ],
-      "rank": 1,
-      "pWin": 0.2068,
-      "pPlace": 0.5448,
+      "rank": 2,
+      "pWin": 0.1674,
+      "pPlace": 0.4852,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Cracker",
+      "name": "CRACKER",
       "key": "CRACKER",
       "draw": 12,
       "rating": null,
@@ -140,8 +250,8 @@
         "distance": 0.738,
         "going": 0.639,
         "draw": 0.45,
-        "jockey": 0.53,
-        "trainer": 0.534,
+        "jockey": 0.529,
+        "trainer": 0.542,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.453
@@ -153,7 +263,7 @@
         "going": 5.11,
         "draw": 2.7,
         "jockey": 1.59,
-        "trainer": 2.67,
+        "trainer": 2.71,
         "weight": 6,
         "headToHead": 6,
         "recencyMargin": 5.44
@@ -173,26 +283,26 @@
         "3rd of 9 last start."
       ],
       "combo": {
-        "starts": 16,
+        "starts": 18,
         "wins": 1,
         "places": 3,
         "winPct": 6,
-        "record": "1-16"
+        "record": "1-18"
       },
       "jockeyRec": {
-        "starts": 181,
-        "wins": 21,
-        "places": 70,
+        "starts": 208,
+        "wins": 24,
+        "places": 78,
         "winPct": 12,
-        "placePct": 39,
-        "record": "21-181"
+        "placePct": 38,
+        "record": "24-208"
       },
       "trainerRec": {
-        "starts": 144,
-        "wins": 17,
-        "places": 56,
+        "starts": 155,
+        "wins": 19,
+        "places": 60,
         "winPct": 12,
-        "record": "17-144"
+        "record": "19-155"
       },
       "partnership": {
         "starts": 1,
@@ -223,9 +333,9 @@
       "_conReasons": [
         "drawn wide (12)"
       ],
-      "rank": 2,
-      "pWin": 0.1284,
-      "pPlace": 0.3806,
+      "rank": 3,
+      "pWin": 0.1033,
+      "pPlace": 0.3287,
       "pMarket": null,
       "edge": null
     },
@@ -239,15 +349,15 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 53.6,
+      "score": 53.8,
       "factors": {
         "form": 0.4,
         "rating": 0.5,
         "distance": 0.5,
         "going": 0.5,
         "draw": 1,
-        "jockey": 0.476,
-        "trainer": 0.612,
+        "jockey": 0.55,
+        "trainer": 0.606,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -258,8 +368,8 @@
         "distance": 5,
         "going": 4,
         "draw": 6,
-        "jockey": 1.43,
-        "trainer": 3.06,
+        "jockey": 1.65,
+        "trainer": 3.03,
         "weight": 6,
         "headToHead": 6,
         "recencyMargin": 4.8
@@ -278,21 +388,26 @@
       "recentForm": [],
       "combo": null,
       "jockeyRec": {
-        "starts": 24,
-        "wins": 2,
-        "places": 8,
-        "winPct": 8,
-        "placePct": 33,
-        "record": "2-24"
+        "starts": 38,
+        "wins": 5,
+        "places": 14,
+        "winPct": 13,
+        "placePct": 37,
+        "record": "5-38"
       },
       "trainerRec": {
-        "starts": 311,
-        "wins": 49,
-        "places": 127,
-        "winPct": 16,
-        "record": "49-311"
+        "starts": 408,
+        "wins": 63,
+        "places": 172,
+        "winPct": 15,
+        "record": "63-408"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
         "Why it can win: drawn 1 — a handy low draw.",
@@ -313,9 +428,9 @@
         "questions on the going",
         "patchy recent form"
       ],
-      "rank": 3,
-      "pWin": 0.1032,
-      "pPlace": 0.3164,
+      "rank": 4,
+      "pWin": 0.0838,
+      "pPlace": 0.2737,
       "pMarket": null,
       "edge": null
     },
@@ -336,7 +451,7 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.7,
-        "jockey": 0.641,
+        "jockey": 0.628,
         "trainer": 0.683,
         "weight": 1,
         "headToHead": 0.5,
@@ -348,7 +463,7 @@
         "distance": 5,
         "going": 4,
         "draw": 4.2,
-        "jockey": 1.92,
+        "jockey": 1.88,
         "trainer": 3.41,
         "weight": 6,
         "headToHead": 6,
@@ -367,33 +482,38 @@
       },
       "recentForm": [],
       "combo": {
-        "starts": 3,
-        "wins": 0,
-        "places": 0,
-        "winPct": 0,
-        "record": "0-3"
+        "starts": 7,
+        "wins": 2,
+        "places": 3,
+        "winPct": 29,
+        "record": "2-7"
       },
       "jockeyRec": {
-        "starts": 31,
-        "wins": 6,
-        "places": 11,
-        "winPct": 19,
-        "placePct": 35,
-        "record": "6-31"
+        "starts": 51,
+        "wins": 9,
+        "places": 20,
+        "winPct": 18,
+        "placePct": 39,
+        "record": "9-51"
       },
       "trainerRec": {
-        "starts": 84,
-        "wins": 17,
-        "places": 40,
+        "starts": 105,
+        "wins": 21,
+        "places": 48,
         "winPct": 20,
-        "record": "17-84"
+        "record": "21-105"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
-        "Why it can win: stable in form (20%); 19%-strike jockey booked.",
+        "Why it can win: stable in form (20%); 18%-strike jockey booked.",
         "Against it: questions on the going; patchy recent form.",
-        "Jockey Kabelo Matsunyane in form (19% strike).",
+        "Jockey Kabelo Matsunyane in form (18% strike).",
         "No form data — scored on today's racecard only."
       ],
       "_strengths": [
@@ -406,15 +526,15 @@
       ],
       "_strReasons": [
         "stable in form (20%)",
-        "19%-strike jockey booked"
+        "18%-strike jockey booked"
       ],
       "_conReasons": [
         "questions on the going",
         "patchy recent form"
       ],
-      "rank": 4,
-      "pWin": 0.0977,
-      "pPlace": 0.3016,
+      "rank": 5,
+      "pWin": 0.0785,
+      "pPlace": 0.258,
       "pMarket": null,
       "edge": null
     },
@@ -428,15 +548,15 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 52.4,
+      "score": 52.3,
       "factors": {
         "form": 0.4,
         "rating": 0.5,
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.9,
-        "jockey": 0.353,
-        "trainer": 0.573,
+        "jockey": 0.362,
+        "trainer": 0.543,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -447,8 +567,8 @@
         "distance": 5,
         "going": 4,
         "draw": 5.4,
-        "jockey": 1.06,
-        "trainer": 2.86,
+        "jockey": 1.09,
+        "trainer": 2.71,
         "weight": 6,
         "headToHead": 6,
         "recencyMargin": 4.8
@@ -466,28 +586,33 @@
       },
       "recentForm": [],
       "combo": {
-        "starts": 6,
+        "starts": 8,
         "wins": 0,
         "places": 0,
         "winPct": 0,
-        "record": "0-6"
+        "record": "0-8"
       },
       "jockeyRec": {
-        "starts": 66,
-        "wins": 1,
-        "places": 5,
+        "starts": 87,
+        "wins": 2,
+        "places": 9,
         "winPct": 2,
-        "placePct": 8,
-        "record": "1-66"
+        "placePct": 10,
+        "record": "2-87"
       },
       "trainerRec": {
-        "starts": 100,
-        "wins": 14,
-        "places": 34,
-        "winPct": 14,
-        "record": "14-100"
+        "starts": 130,
+        "wins": 16,
+        "places": 45,
+        "winPct": 12,
+        "record": "16-130"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
         "Why it can win: drawn 3 — a handy low draw.",
@@ -508,9 +633,9 @@
         "questions on the going",
         "lightly-supported jockey booking"
       ],
-      "rank": 5,
-      "pWin": 0.0966,
-      "pPlace": 0.2988,
+      "rank": 6,
+      "pWin": 0.0772,
+      "pPlace": 0.2542,
       "pMarket": null,
       "edge": null
     },
@@ -531,8 +656,8 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.8,
-        "jockey": 0.428,
-        "trainer": 0.612,
+        "jockey": 0.427,
+        "trainer": 0.606,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -544,7 +669,7 @@
         "going": 4,
         "draw": 4.8,
         "jockey": 1.28,
-        "trainer": 3.06,
+        "trainer": 3.03,
         "weight": 6,
         "headToHead": 6,
         "recencyMargin": 4.8
@@ -569,21 +694,26 @@
         "record": "0-1"
       },
       "jockeyRec": {
-        "starts": 84,
-        "wins": 5,
-        "places": 24,
+        "starts": 100,
+        "wins": 6,
+        "places": 27,
         "winPct": 6,
-        "placePct": 29,
-        "record": "5-84"
+        "placePct": 27,
+        "record": "6-100"
       },
       "trainerRec": {
-        "starts": 311,
-        "wins": 49,
-        "places": 127,
-        "winPct": 16,
-        "record": "49-311"
+        "starts": 408,
+        "wins": 63,
+        "places": 172,
+        "winPct": 15,
+        "record": "63-408"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
         "Against it: questions on the going; patchy recent form.",
@@ -599,105 +729,9 @@
         "questions on the going",
         "patchy recent form"
       ],
-      "rank": 6,
-      "pWin": 0.0956,
-      "pPlace": 0.2959,
-      "pMarket": null,
-      "edge": null
-    },
-    {
-      "name": "Big City Roller",
-      "key": "BIG CITY ROLLER",
-      "draw": 6,
-      "rating": null,
-      "jockey": "Craig Zackey",
-      "trainer": "Dean Kannemeyer",
-      "weight": 58,
-      "odds": null,
-      "oddsDecimal": null,
-      "score": 51.5,
-      "factors": {
-        "form": 0.4,
-        "rating": 0.5,
-        "distance": 0.5,
-        "going": 0.5,
-        "draw": 0.75,
-        "jockey": 0.625,
-        "trainer": 0.422,
-        "weight": 1,
-        "headToHead": 0.5,
-        "recencyMargin": 0.4
-      },
-      "contrib": {
-        "form": 7.2,
-        "rating": 8,
-        "distance": 5,
-        "going": 4,
-        "draw": 4.5,
-        "jockey": 1.87,
-        "trainer": 2.11,
-        "weight": 6,
-        "headToHead": 6,
-        "recencyMargin": 4.8
-      },
-      "knownRuns": 0,
-      "career": null,
-      "h2h": {
-        "record": "0-0",
-        "wins": 0,
-        "losses": 0,
-        "meetings": 0,
-        "smallSample": false,
-        "beats": [],
-        "losesTo": []
-      },
-      "recentForm": [],
-      "combo": {
-        "starts": 33,
-        "wins": 2,
-        "places": 10,
-        "winPct": 6,
-        "record": "2-33"
-      },
-      "jockeyRec": {
-        "starts": 187,
-        "wins": 31,
-        "places": 83,
-        "winPct": 17,
-        "placePct": 44,
-        "record": "31-187"
-      },
-      "trainerRec": {
-        "starts": 39,
-        "wins": 2,
-        "places": 10,
-        "winPct": 5,
-        "record": "2-39"
-      },
-      "partnership": null,
-      "classMove": null,
-      "reasoning": [
-        "Why it can win: 17%-strike jockey booked.",
-        "Against it: questions on the going; stable out of form.",
-        "No form data — scored on today's racecard only."
-      ],
-      "_strengths": [
-        "jockey"
-      ],
-      "_concerns": [
-        "going",
-        "trainer"
-      ],
-      "_strReasons": [
-        "17%-strike jockey booked"
-      ],
-      "_conReasons": [
-        "questions on the going",
-        "stable out of form"
-      ],
       "rank": 7,
-      "pWin": 0.092,
-      "pPlace": 0.2861,
+      "pWin": 0.0768,
+      "pPlace": 0.2529,
       "pMarket": null,
       "edge": null
     },
@@ -711,15 +745,15 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 51.3,
+      "score": 51.2,
       "factors": {
         "form": 0.4,
         "rating": 0.5,
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.5,
-        "jockey": 0.733,
-        "trainer": 0.612,
+        "jockey": 0.708,
+        "trainer": 0.606,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -730,8 +764,8 @@
         "distance": 5,
         "going": 4,
         "draw": 3,
-        "jockey": 2.2,
-        "trainer": 3.06,
+        "jockey": 2.13,
+        "trainer": 3.03,
         "weight": 6,
         "headToHead": 6,
         "recencyMargin": 4.8
@@ -749,33 +783,38 @@
       },
       "recentForm": [],
       "combo": {
-        "starts": 8,
-        "wins": 2,
-        "places": 3,
-        "winPct": 25,
-        "record": "2-8"
+        "starts": 19,
+        "wins": 6,
+        "places": 11,
+        "winPct": 32,
+        "record": "6-19"
       },
       "jockeyRec": {
-        "starts": 110,
-        "wins": 25,
-        "places": 50,
-        "winPct": 23,
-        "placePct": 45,
-        "record": "25-110"
+        "starts": 132,
+        "wins": 28,
+        "places": 62,
+        "winPct": 21,
+        "placePct": 47,
+        "record": "28-132"
       },
       "trainerRec": {
-        "starts": 311,
-        "wins": 49,
-        "places": 127,
-        "winPct": 16,
-        "record": "49-311"
+        "starts": 408,
+        "wins": 63,
+        "places": 172,
+        "winPct": 15,
+        "record": "63-408"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
-        "Why it can win: 23%-strike jockey booked.",
+        "Why it can win: 21%-strike jockey booked.",
         "Against it: questions on the going; drawn wide (11).",
-        "Jockey K De Melo in form (23% strike).",
+        "Jockey K De Melo in form (21% strike).",
         "No form data — scored on today's racecard only."
       ],
       "_strengths": [
@@ -786,15 +825,15 @@
         "draw"
       ],
       "_strReasons": [
-        "23%-strike jockey booked"
+        "21%-strike jockey booked"
       ],
       "_conReasons": [
         "questions on the going",
         "drawn wide (11)"
       ],
       "rank": 8,
-      "pWin": 0.091,
-      "pPlace": 0.2833,
+      "pWin": 0.0727,
+      "pPlace": 0.2406,
       "pMarket": null,
       "edge": null
     },
@@ -808,15 +847,15 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 38.8,
+      "score": 39.1,
       "factors": {
         "form": 0.273,
         "rating": 0.5,
         "distance": 0.527,
         "going": 0.527,
         "draw": 0.95,
-        "jockey": 0.391,
-        "trainer": 0.395,
+        "jockey": 0.446,
+        "trainer": 0.425,
         "weight": 0,
         "headToHead": 0.5,
         "recencyMargin": 0
@@ -827,8 +866,8 @@
         "distance": 5.27,
         "going": 4.22,
         "draw": 5.7,
-        "jockey": 1.17,
-        "trainer": 1.98,
+        "jockey": 1.34,
+        "trainer": 2.13,
         "weight": 0,
         "headToHead": 6,
         "recencyMargin": 0
@@ -855,19 +894,19 @@
         "record": "0-1"
       },
       "jockeyRec": {
-        "starts": 12,
-        "wins": 0,
-        "places": 0,
-        "winPct": 0,
-        "placePct": 0,
-        "record": "0-12"
+        "starts": 31,
+        "wins": 2,
+        "places": 6,
+        "winPct": 6,
+        "placePct": 19,
+        "record": "2-31"
       },
       "trainerRec": {
-        "starts": 32,
-        "wins": 1,
-        "places": 7,
-        "winPct": 3,
-        "record": "1-32"
+        "starts": 38,
+        "wins": 2,
+        "places": 8,
+        "winPct": 5,
+        "record": "2-38"
       },
       "partnership": {
         "starts": 1,
@@ -883,35 +922,33 @@
       },
       "reasoning": [
         "9th of 12 last start.",
-        "Why it can win: suited to this distance; drawn 2 — a handy low draw; acts on the going.",
+        "Why it can win: drawn 2 — a handy low draw; suited to this distance.",
         "Against it: stable out of form; top-weight (60kg)."
       ],
       "_strengths": [
-        "distance",
         "draw",
-        "going"
+        "distance"
       ],
       "_concerns": [
         "trainer",
         "weight"
       ],
       "_strReasons": [
-        "suited to this distance",
         "drawn 2 — a handy low draw",
-        "acts on the going"
+        "suited to this distance"
       ],
       "_conReasons": [
         "stable out of form",
         "top-weight (60kg)"
       ],
       "rank": 9,
-      "pWin": 0.0459,
-      "pPlace": 0.1508,
+      "pWin": 0.0374,
+      "pPlace": 0.129,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Mercury",
+      "name": "MERCURY",
       "key": "MERCURY",
       "draw": 10,
       "rating": null,
@@ -920,15 +957,15 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 37.6,
+      "score": 37.7,
       "factors": {
         "form": 0.091,
         "rating": 0.5,
         "distance": 0.4,
         "going": 0.5,
         "draw": 0.55,
-        "jockey": 0.335,
-        "trainer": 0.422,
+        "jockey": 0.363,
+        "trainer": 0.431,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0
@@ -939,8 +976,8 @@
         "distance": 4,
         "going": 4,
         "draw": 3.3,
-        "jockey": 1.01,
-        "trainer": 2.11,
+        "jockey": 1.09,
+        "trainer": 2.16,
         "weight": 6,
         "headToHead": 6,
         "recencyMargin": 0
@@ -960,26 +997,26 @@
         "11th of 12 last start."
       ],
       "combo": {
-        "starts": 1,
+        "starts": 2,
         "wins": 0,
-        "places": 0,
+        "places": 1,
         "winPct": 0,
-        "record": "0-1"
+        "record": "0-2"
       },
       "jockeyRec": {
-        "starts": 47,
-        "wins": 0,
-        "places": 6,
-        "winPct": 0,
-        "placePct": 13,
-        "record": "0-47"
+        "starts": 53,
+        "wins": 1,
+        "places": 8,
+        "winPct": 2,
+        "placePct": 15,
+        "record": "1-53"
       },
       "trainerRec": {
-        "starts": 39,
-        "wins": 2,
-        "places": 10,
-        "winPct": 5,
-        "record": "2-39"
+        "starts": 51,
+        "wins": 3,
+        "places": 18,
+        "winPct": 6,
+        "record": "3-51"
       },
       "partnership": {
         "starts": 0,
@@ -1003,8 +1040,8 @@
         "unproven at this trip"
       ],
       "rank": 10,
-      "pWin": 0.043,
-      "pPlace": 0.1417,
+      "pWin": 0.0346,
+      "pPlace": 0.1198,
       "pMarket": null,
       "edge": null
     }
@@ -1012,9 +1049,37 @@
   "comparison": [
     {
       "no": null,
-      "name": "Cardinal King",
+      "name": "Big City Roller",
       "rank": 1,
-      "score": 66.3,
+      "score": 75,
+      "rating": null,
+      "draw": 6,
+      "weight": 58,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Craig Zackey",
+      "trainer": "Dean Kannemeyer",
+      "lastFive": "22",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.862,
+        "rating": 0.5,
+        "distance": 0.913,
+        "going": 0.906,
+        "draw": 0.75,
+        "jockey": 0.67,
+        "trainer": 0.431,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.956
+      }
+    },
+    {
+      "no": null,
+      "name": "Cardinal King",
+      "rank": 2,
+      "score": 66.4,
       "rating": null,
       "draw": 8,
       "weight": 58,
@@ -1031,8 +1096,8 @@
         "distance": 0.4,
         "going": 0.838,
         "draw": 0.65,
-        "jockey": 0.503,
-        "trainer": 0.625,
+        "jockey": 0.517,
+        "trainer": 0.622,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.912
@@ -1040,8 +1105,8 @@
     },
     {
       "no": null,
-      "name": "Cracker",
-      "rank": 2,
+      "name": "CRACKER",
+      "rank": 3,
       "score": 57.6,
       "rating": null,
       "draw": 12,
@@ -1059,8 +1124,8 @@
         "distance": 0.738,
         "going": 0.639,
         "draw": 0.45,
-        "jockey": 0.53,
-        "trainer": 0.534,
+        "jockey": 0.529,
+        "trainer": 0.542,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.453
@@ -1069,8 +1134,8 @@
     {
       "no": null,
       "name": "Paradou",
-      "rank": 3,
-      "score": 53.6,
+      "rank": 4,
+      "score": 53.8,
       "rating": null,
       "draw": 1,
       "weight": 58,
@@ -1087,8 +1152,8 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 1,
-        "jockey": 0.476,
-        "trainer": 0.612,
+        "jockey": 0.55,
+        "trainer": 0.606,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -1097,7 +1162,7 @@
     {
       "no": null,
       "name": "Hey Jack Your Late",
-      "rank": 4,
+      "rank": 5,
       "score": 52.6,
       "rating": null,
       "draw": 7,
@@ -1115,7 +1180,7 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.7,
-        "jockey": 0.641,
+        "jockey": 0.628,
         "trainer": 0.683,
         "weight": 1,
         "headToHead": 0.5,
@@ -1125,8 +1190,8 @@
     {
       "no": null,
       "name": "Fiery Dragon",
-      "rank": 5,
-      "score": 52.4,
+      "rank": 6,
+      "score": 52.3,
       "rating": null,
       "draw": 3,
       "weight": 58,
@@ -1143,8 +1208,8 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.9,
-        "jockey": 0.353,
-        "trainer": 0.573,
+        "jockey": 0.362,
+        "trainer": 0.543,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -1153,7 +1218,7 @@
     {
       "no": null,
       "name": "Skytura",
-      "rank": 6,
+      "rank": 7,
       "score": 52.2,
       "rating": null,
       "draw": 5,
@@ -1171,36 +1236,8 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.8,
-        "jockey": 0.428,
-        "trainer": 0.612,
-        "weight": 1,
-        "headToHead": 0.5,
-        "recencyMargin": 0.4
-      }
-    },
-    {
-      "no": null,
-      "name": "Big City Roller",
-      "rank": 7,
-      "score": 51.5,
-      "rating": null,
-      "draw": 6,
-      "weight": 58,
-      "odds": null,
-      "marketRank": null,
-      "marketDisagree": false,
-      "jockey": "Craig Zackey",
-      "trainer": "Dean Kannemeyer",
-      "lastFive": "—",
-      "runsKnown": 0,
-      "factors": {
-        "form": 0.4,
-        "rating": 0.5,
-        "distance": 0.5,
-        "going": 0.5,
-        "draw": 0.75,
-        "jockey": 0.625,
-        "trainer": 0.422,
+        "jockey": 0.427,
+        "trainer": 0.606,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -1210,7 +1247,7 @@
       "no": null,
       "name": "Napoleon Bonaparte",
       "rank": 8,
-      "score": 51.3,
+      "score": 51.2,
       "rating": null,
       "draw": 11,
       "weight": 58,
@@ -1227,8 +1264,8 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.5,
-        "jockey": 0.733,
-        "trainer": 0.612,
+        "jockey": 0.708,
+        "trainer": 0.606,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -1238,7 +1275,7 @@
       "no": null,
       "name": "Jack The Nipper",
       "rank": 9,
-      "score": 38.8,
+      "score": 39.1,
       "rating": null,
       "draw": 2,
       "weight": 60,
@@ -1255,8 +1292,8 @@
         "distance": 0.527,
         "going": 0.527,
         "draw": 0.95,
-        "jockey": 0.391,
-        "trainer": 0.395,
+        "jockey": 0.446,
+        "trainer": 0.425,
         "weight": 0,
         "headToHead": 0.5,
         "recencyMargin": 0
@@ -1264,9 +1301,9 @@
     },
     {
       "no": null,
-      "name": "Mercury",
+      "name": "MERCURY",
       "rank": 10,
-      "score": 37.6,
+      "score": 37.7,
       "rating": null,
       "draw": 10,
       "weight": 58,
@@ -1283,8 +1320,8 @@
         "distance": 0.4,
         "going": 0.5,
         "draw": 0.55,
-        "jockey": 0.335,
-        "trainer": 0.422,
+        "jockey": 0.363,
+        "trainer": 0.431,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0
@@ -1329,7 +1366,7 @@
       "smallSample": false
     },
     {
-      "name": "Cracker",
+      "name": "CRACKER",
       "key": "CRACKER",
       "points": 0,
       "wins": 0,
@@ -1341,7 +1378,7 @@
       "smallSample": false
     },
     {
-      "name": "Mercury",
+      "name": "MERCURY",
       "key": "MERCURY",
       "points": 0,
       "wins": 0,
@@ -1415,5 +1452,5 @@
   ],
   "strongest": "Big City Roller",
   "places": 3,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

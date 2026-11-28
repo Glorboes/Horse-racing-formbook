@@ -9,118 +9,13 @@
   "surface": null,
   "classLabel": "Stakes",
   "source": "sportinglife",
-  "generated": "2026-11-28T09:00:11.778Z",
+  "generated": "2026-11-28T11:37:26.989Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
   "ranked": [
     {
-      "name": "It Is My Time",
-      "key": "IT IS MY TIME",
-      "draw": 6,
-      "rating": 88,
-      "jockey": "Kabelo Matsunyane",
-      "trainer": "Des McLachlan",
-      "weight": 57,
-      "odds": null,
-      "oddsDecimal": null,
-      "score": 69.9,
-      "factors": {
-        "form": 0.686,
-        "rating": 0.744,
-        "distance": 0.619,
-        "going": 0.622,
-        "draw": 0.688,
-        "jockey": 0.548,
-        "trainer": 0.445,
-        "weight": 0.4,
-        "headToHead": 1,
-        "recencyMargin": 0.773
-      },
-      "contrib": {
-        "form": 12.34,
-        "rating": 11.9,
-        "distance": 6.19,
-        "going": 4.98,
-        "draw": 4.13,
-        "jockey": 1.64,
-        "trainer": 2.23,
-        "weight": 2.4,
-        "headToHead": 12,
-        "recencyMargin": 9.27
-      },
-      "knownRuns": 6,
-      "career": null,
-      "h2h": {
-        "record": "3-0",
-        "wins": 3,
-        "losses": 0,
-        "meetings": 3,
-        "smallSample": true,
-        "beats": [
-          "Mente Et Manu",
-          "Marcus Aurelius",
-          "Promettere"
-        ],
-        "losesTo": []
-      },
-      "recentForm": [
-        "5th of 8 last start."
-      ],
-      "combo": null,
-      "jockeyRec": {
-        "starts": 11,
-        "wins": 2,
-        "places": 3,
-        "winPct": 18,
-        "placePct": 27,
-        "record": "2-11"
-      },
-      "trainerRec": {
-        "starts": 125,
-        "wins": 11,
-        "places": 36,
-        "winPct": 9,
-        "record": "11-125"
-      },
-      "partnership": {
-        "starts": 0,
-        "wins": 0,
-        "places": 0,
-        "newPartnership": true
-      },
-      "classMove": null,
-      "reasoning": [
-        "5th of 8 last start.",
-        "Why it can win: has beaten Mente Et Manu, Marcus Aurelius; hitting the line hard lately; strong recent form.",
-        "Against it: stable out of form.",
-        "Jockey Kabelo Matsunyane in form (18% strike).",
-        "Has beaten Mente Et Manu, Marcus Aurelius, Promettere before (H2H 3-0 ⚠ small sample)."
-      ],
-      "_strengths": [
-        "headToHead",
-        "recencyMargin",
-        "form"
-      ],
-      "_concerns": [
-        "trainer"
-      ],
-      "_strReasons": [
-        "has beaten Mente Et Manu, Marcus Aurelius",
-        "hitting the line hard lately",
-        "strong recent form"
-      ],
-      "_conReasons": [
-        "stable out of form"
-      ],
-      "rank": 1,
-      "pWin": 0.2512,
-      "pPlace": 0.644,
-      "pMarket": null,
-      "edge": null
-    },
-    {
-      "name": "Mente Et Manu",
+      "name": "MENTE ET MANU",
       "key": "MENTE ET MANU",
       "draw": 5,
       "rating": 88,
@@ -129,71 +24,74 @@
       "weight": 57,
       "odds": null,
       "oddsDecimal": null,
-      "score": 64.1,
+      "score": 77.3,
       "factors": {
-        "form": 0.753,
+        "form": 0.791,
         "rating": 0.744,
         "distance": 0.907,
-        "going": 0.45,
+        "going": 0.907,
         "draw": 0.75,
-        "jockey": 0.587,
+        "jockey": 0.576,
         "trainer": 0.535,
         "weight": 0.4,
-        "headToHead": 0.262,
-        "recencyMargin": 0.742
+        "headToHead": 0.894,
+        "recencyMargin": 0.811
       },
       "contrib": {
-        "form": 13.56,
+        "form": 14.24,
         "rating": 11.9,
         "distance": 9.07,
-        "going": 3.6,
+        "going": 7.26,
         "draw": 4.5,
-        "jockey": 1.76,
-        "trainer": 2.68,
+        "jockey": 1.73,
+        "trainer": 2.67,
         "weight": 2.4,
-        "headToHead": 3.15,
-        "recencyMargin": 8.9
+        "headToHead": 10.73,
+        "recencyMargin": 9.74
       },
-      "knownRuns": 3,
+      "knownRuns": 4,
       "career": null,
       "h2h": {
-        "record": "1-1",
-        "wins": 1,
+        "record": "4-1",
+        "wins": 4,
         "losses": 1,
-        "meetings": 2,
-        "smallSample": true,
+        "meetings": 5,
+        "smallSample": false,
         "beats": [
-          "Pomp It Up"
+          "THREE TIGERS",
+          "POMP IT UP",
+          "IT IS MY TIME",
+          "PROMETTERE"
         ],
         "losesTo": [
-          "It Is My Time"
+          "IT IS MY TIME"
         ]
       },
       "recentForm": [
         "Beaten only half a length into 2nd last start — right there.",
-        "Consistent — placed in 2 of last 3."
+        "Consistent — placed in 3 of last 4."
       ],
       "combo": {
-        "starts": 36,
-        "wins": 5,
-        "places": 18,
-        "winPct": 14,
-        "record": "5-36"
+        "starts": 39,
+        "wins": 6,
+        "places": 21,
+        "winPct": 15,
+        "record": "6-39"
       },
       "jockeyRec": {
-        "starts": 164,
-        "wins": 30,
-        "places": 86,
+        "starts": 177,
+        "wins": 31,
+        "places": 93,
         "winPct": 18,
-        "placePct": 52,
-        "record": "30-164"
+        "placePct": 53,
+        "record": "31-177"
       },
       "trainerRec": {
-        "starts": 291,
-        "wins": 43,
-        "places": 117,
+        "starts": 373,
+        "wins": 55,
+        "places": 155,
         "winPct": 15,
-        "record": "43-291"
+        "record": "55-373"
       },
       "partnership": {
         "starts": 2,
@@ -209,36 +107,146 @@
       },
       "reasoning": [
         "Beaten only half a length into 2nd last start — right there.",
-        "Consistent — placed in 2 of last 3.",
-        "Why it can win: placed at this trip before; strong recent form; 18%-strike jockey booked.",
-        "Against it: questions on the going.",
+        "Consistent — placed in 3 of last 4.",
+        "Why it can win: placed at this trip before; strong recent form; handles the Good going.",
         "Jockey R Fourie in form (18% strike).",
-        "Has beaten Pomp It Up before (H2H 1-1 ⚠ small sample)."
+        "Has beaten THREE TIGERS, POMP IT UP, IT IS MY TIME, PROMETTERE before (H2H 4-1)."
       ],
       "_strengths": [
         "distance",
         "form",
-        "jockey"
-      ],
-      "_concerns": [
         "going"
       ],
+      "_concerns": [],
       "_strReasons": [
         "placed at this trip before",
         "strong recent form",
-        "18%-strike jockey booked"
+        "handles the Good going"
       ],
-      "_conReasons": [
-        "questions on the going"
-      ],
-      "rank": 2,
-      "pWin": 0.1828,
-      "pPlace": 0.526,
+      "_conReasons": [],
+      "rank": 1,
+      "pWin": 0.2827,
+      "pPlace": 0.6945,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Viva La Vida",
+      "name": "IT IS MY TIME",
+      "key": "IT IS MY TIME",
+      "draw": 6,
+      "rating": 88,
+      "jockey": "Kabelo Matsunyane",
+      "trainer": "Des McLachlan",
+      "weight": 57,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 70.5,
+      "factors": {
+        "form": 0.665,
+        "rating": 0.744,
+        "distance": 0.653,
+        "going": 0.647,
+        "draw": 0.688,
+        "jockey": 0.581,
+        "trainer": 0.447,
+        "weight": 0.4,
+        "headToHead": 1,
+        "recencyMargin": 0.799
+      },
+      "contrib": {
+        "form": 11.97,
+        "rating": 11.9,
+        "distance": 6.53,
+        "going": 5.18,
+        "draw": 4.13,
+        "jockey": 1.74,
+        "trainer": 2.24,
+        "weight": 2.4,
+        "headToHead": 12,
+        "recencyMargin": 9.59
+      },
+      "knownRuns": 7,
+      "career": null,
+      "h2h": {
+        "record": "5-1",
+        "wins": 5,
+        "losses": 1,
+        "meetings": 6,
+        "smallSample": false,
+        "beats": [
+          "THREE TIGERS",
+          "MENTE ET MANU",
+          "MARCUS AURELIUS",
+          "PROMETTERE",
+          "PROMETTERE"
+        ],
+        "losesTo": [
+          "MENTE ET MANU"
+        ]
+      },
+      "recentForm": [
+        "Beaten only 1L into 4th last start — right there."
+      ],
+      "combo": {
+        "starts": 7,
+        "wins": 1,
+        "places": 2,
+        "winPct": 14,
+        "record": "1-7"
+      },
+      "jockeyRec": {
+        "starts": 37,
+        "wins": 7,
+        "places": 16,
+        "winPct": 19,
+        "placePct": 43,
+        "record": "7-37"
+      },
+      "trainerRec": {
+        "starts": 145,
+        "wins": 13,
+        "places": 41,
+        "winPct": 9,
+        "record": "13-145"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "Beaten only 1L into 4th last start — right there.",
+        "Why it can win: has beaten THREE TIGERS, MENTE ET MANU; strong recent form; acts on the going.",
+        "Jockey Kabelo Matsunyane in form (19% strike).",
+        "Has beaten THREE TIGERS, MENTE ET MANU, MARCUS AURELIUS, PROMETTERE before (H2H 5-1)."
+      ],
+      "_strengths": [
+        "headToHead",
+        "form",
+        "going"
+      ],
+      "_concerns": [],
+      "_strReasons": [
+        "has beaten THREE TIGERS, MENTE ET MANU",
+        "strong recent form",
+        "acts on the going"
+      ],
+      "_conReasons": [],
+      "rank": 2,
+      "pWin": 0.1946,
+      "pPlace": 0.5577,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "VIVA LA VIDA",
       "key": "VIVA LA VIDA",
       "draw": 4,
       "rating": 98,
@@ -247,17 +255,17 @@
       "weight": 59.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 59.9,
+      "score": 62,
       "factors": {
         "form": 0.524,
         "rating": 1,
         "distance": 0.728,
         "going": 0.629,
         "draw": 0.813,
-        "jockey": 0.671,
-        "trainer": 0.452,
+        "jockey": 0.633,
+        "trainer": 0.446,
         "weight": 0.067,
-        "headToHead": 0.265,
+        "headToHead": 0.445,
         "recencyMargin": 0.585
       },
       "contrib": {
@@ -266,10 +274,10 @@
         "distance": 7.28,
         "going": 5.03,
         "draw": 4.88,
-        "jockey": 2.01,
-        "trainer": 2.26,
+        "jockey": 1.9,
+        "trainer": 2.23,
         "weight": 0.4,
-        "headToHead": 3.18,
+        "headToHead": 5.34,
         "recencyMargin": 7.02
       },
       "knownRuns": 3,
@@ -288,26 +296,26 @@
         "Consistent — placed in 2 of last 3."
       ],
       "combo": {
-        "starts": 4,
+        "starts": 10,
         "wins": 1,
-        "places": 2,
-        "winPct": 25,
-        "record": "1-4"
+        "places": 3,
+        "winPct": 10,
+        "record": "1-10"
       },
       "jockeyRec": {
-        "starts": 86,
-        "wins": 21,
-        "places": 40,
-        "winPct": 24,
-        "placePct": 47,
-        "record": "21-86"
+        "starts": 116,
+        "wins": 25,
+        "places": 52,
+        "winPct": 22,
+        "placePct": 45,
+        "record": "25-116"
       },
       "trainerRec": {
-        "starts": 172,
-        "wins": 16,
-        "places": 57,
+        "starts": 212,
+        "wins": 19,
+        "places": 68,
         "winPct": 9,
-        "record": "16-172"
+        "record": "19-212"
       },
       "partnership": {
         "starts": 0,
@@ -323,30 +331,35 @@
       "reasoning": [
         "2nd of 10 last start.",
         "Consistent — placed in 2 of last 3.",
-        "Why it can win: 24%-strike jockey booked; top-rated in the field (MR 98); handles the Good going.",
+        "Why it can win: 22%-strike jockey booked; top-rated in the field (MR 98); placed at this trip before.",
+        "Against it: stable out of form.",
         "Dropping in class: Listed → Stakes since last run.",
-        "Jockey K De Melo in form (24% strike)."
+        "Jockey K De Melo in form (22% strike)."
       ],
       "_strengths": [
         "jockey",
         "rating",
-        "going"
+        "distance"
       ],
-      "_concerns": [],
+      "_concerns": [
+        "trainer"
+      ],
       "_strReasons": [
-        "24%-strike jockey booked",
+        "22%-strike jockey booked",
         "top-rated in the field (MR 98)",
-        "handles the Good going"
+        "placed at this trip before"
       ],
-      "_conReasons": [],
+      "_conReasons": [
+        "stable out of form"
+      ],
       "rank": 3,
-      "pWin": 0.1453,
-      "pPlace": 0.4433,
+      "pWin": 0.122,
+      "pPlace": 0.3922,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Marcus Aurelius",
+      "name": "MARCUS AURELIUS",
       "key": "MARCUS AURELIUS",
       "draw": 7,
       "rating": 59,
@@ -355,17 +368,17 @@
       "weight": 57,
       "odds": null,
       "oddsDecimal": null,
-      "score": 54.9,
+      "score": 58.1,
       "factors": {
         "form": 0.801,
         "rating": 0,
         "distance": 0.886,
         "going": 0.919,
         "draw": 0.625,
-        "jockey": 0.483,
-        "trainer": 0.566,
+        "jockey": 0.478,
+        "trainer": 0.555,
         "weight": 0.4,
-        "headToHead": 0.097,
+        "headToHead": 0.362,
         "recencyMargin": 0.873
       },
       "contrib": {
@@ -374,10 +387,10 @@
         "distance": 8.86,
         "going": 7.35,
         "draw": 3.75,
-        "jockey": 1.45,
-        "trainer": 2.83,
+        "jockey": 1.43,
+        "trainer": 2.77,
         "weight": 2.4,
-        "headToHead": 1.16,
+        "headToHead": 4.35,
         "recencyMargin": 10.47
       },
       "knownRuns": 4,
@@ -389,37 +402,37 @@
         "meetings": 3,
         "smallSample": true,
         "beats": [
-          "Diamond Rock"
+          "DIAMOND ROCK"
         ],
         "losesTo": [
-          "It Is My Time",
-          "Diamond Rock"
+          "IT IS MY TIME",
+          "DIAMOND ROCK"
         ]
       },
       "recentForm": [
         "5th of 11 last start."
       ],
       "combo": {
-        "starts": 29,
+        "starts": 31,
         "wins": 2,
-        "places": 9,
-        "winPct": 7,
-        "record": "2-29"
+        "places": 10,
+        "winPct": 6,
+        "record": "2-31"
       },
       "jockeyRec": {
-        "starts": 176,
-        "wins": 20,
-        "places": 68,
+        "starts": 199,
+        "wins": 22,
+        "places": 74,
         "winPct": 11,
-        "placePct": 39,
-        "record": "20-176"
+        "placePct": 37,
+        "record": "22-199"
       },
       "trainerRec": {
-        "starts": 220,
-        "wins": 37,
-        "places": 87,
-        "winPct": 17,
-        "record": "37-220"
+        "starts": 268,
+        "wins": 43,
+        "places": 104,
+        "winPct": 16,
+        "record": "43-268"
       },
       "partnership": {
         "starts": 0,
@@ -430,9 +443,9 @@
       "classMove": null,
       "reasoning": [
         "5th of 11 last start.",
-        "Why it can win: strong recent form; handles the Good going; stable in form (17%).",
-        "Against it: lower-rated (MR 59); beaten by It Is My Time, Diamond Rock before.",
-        "Has beaten Diamond Rock before (H2H 1-2 ⚠ small sample)."
+        "Why it can win: strong recent form; handles the Good going; stable in form (16%).",
+        "Against it: lower-rated (MR 59).",
+        "Has beaten DIAMOND ROCK before (H2H 1-2 ⚠ small sample)."
       ],
       "_strengths": [
         "form",
@@ -440,26 +453,136 @@
         "trainer"
       ],
       "_concerns": [
-        "rating",
-        "headToHead"
+        "rating"
       ],
       "_strReasons": [
         "strong recent form",
         "handles the Good going",
-        "stable in form (17%)"
+        "stable in form (16%)"
       ],
       "_conReasons": [
-        "lower-rated (MR 59)",
-        "beaten by It Is My Time, Diamond Rock before"
+        "lower-rated (MR 59)"
       ],
       "rank": 4,
-      "pWin": 0.1105,
-      "pPlace": 0.3543,
+      "pWin": 0.0985,
+      "pPlace": 0.327,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Pomp It Up",
+      "name": "DIAMOND ROCK",
+      "key": "DIAMOND ROCK",
+      "draw": 2,
+      "rating": 74,
+      "jockey": "Joshwin Solomons",
+      "trainer": "Des McLachlan",
+      "weight": 52.5,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 58,
+      "factors": {
+        "form": 0.505,
+        "rating": 0.385,
+        "distance": 0.718,
+        "going": 0.641,
+        "draw": 0.938,
+        "jockey": 0.444,
+        "trainer": 0.447,
+        "weight": 1,
+        "headToHead": 0.416,
+        "recencyMargin": 0.66
+      },
+      "contrib": {
+        "form": 9.09,
+        "rating": 6.15,
+        "distance": 7.18,
+        "going": 5.13,
+        "draw": 5.63,
+        "jockey": 1.33,
+        "trainer": 2.24,
+        "weight": 6,
+        "headToHead": 5,
+        "recencyMargin": 7.92
+      },
+      "knownRuns": 7,
+      "career": null,
+      "h2h": {
+        "record": "1-1",
+        "wins": 1,
+        "losses": 1,
+        "meetings": 2,
+        "smallSample": true,
+        "beats": [
+          "MARCUS AURELIUS"
+        ],
+        "losesTo": [
+          "MARCUS AURELIUS"
+        ]
+      },
+      "recentForm": [
+        "Won last start by 1.75L over 1600m at Kenilworth."
+      ],
+      "combo": {
+        "starts": 4,
+        "wins": 1,
+        "places": 2,
+        "winPct": 25,
+        "record": "1-4"
+      },
+      "jockeyRec": {
+        "starts": 26,
+        "wins": 2,
+        "places": 7,
+        "winPct": 8,
+        "placePct": 27,
+        "record": "2-26"
+      },
+      "trainerRec": {
+        "starts": 145,
+        "wins": 13,
+        "places": 41,
+        "winPct": 9,
+        "record": "13-145"
+      },
+      "partnership": {
+        "starts": 2,
+        "wins": 1,
+        "places": 2,
+        "newPartnership": false,
+        "record": "1-2"
+      },
+      "classMove": null,
+      "reasoning": [
+        "Won last start by 1.75L over 1600m at Kenilworth.",
+        "Why it can win: well-in at the weights (52.5kg); drawn 2 — a handy low draw.",
+        "Against it: lower-rated (MR 74); lightly-supported jockey booking.",
+        "Winning partnership: Joshwin Solomons 1-2 on this horse.",
+        "Has beaten MARCUS AURELIUS before (H2H 1-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "weight",
+        "draw"
+      ],
+      "_concerns": [
+        "rating",
+        "jockey"
+      ],
+      "_strReasons": [
+        "well-in at the weights (52.5kg)",
+        "drawn 2 — a handy low draw"
+      ],
+      "_conReasons": [
+        "lower-rated (MR 74)",
+        "lightly-supported jockey booking"
+      ],
+      "rank": 5,
+      "pWin": 0.098,
+      "pPlace": 0.3254,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "POMP IT UP",
       "key": "POMP IT UP",
       "draw": 8,
       "rating": 97,
@@ -468,32 +591,32 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 52.8,
+      "score": 54.2,
       "factors": {
-        "form": 0.39,
+        "form": 0.317,
         "rating": 0.974,
-        "distance": 0.648,
-        "going": 0.611,
+        "distance": 0.601,
+        "going": 0.581,
         "draw": 0.563,
-        "jockey": 0.579,
+        "jockey": 0.595,
         "trainer": 0.535,
         "weight": 0,
-        "headToHead": 0.024,
-        "recencyMargin": 0.722
+        "headToHead": 0.326,
+        "recencyMargin": 0.699
       },
       "contrib": {
-        "form": 7.02,
+        "form": 5.7,
         "rating": 15.59,
-        "distance": 6.48,
-        "going": 4.89,
+        "distance": 6.01,
+        "going": 4.64,
         "draw": 3.38,
-        "jockey": 1.74,
-        "trainer": 2.68,
+        "jockey": 1.78,
+        "trainer": 2.67,
         "weight": 0,
-        "headToHead": 0.28,
-        "recencyMargin": 8.66
+        "headToHead": 3.91,
+        "recencyMargin": 8.39
       },
-      "knownRuns": 4,
+      "knownRuns": 5,
       "career": null,
       "h2h": {
         "record": "0-1",
@@ -503,33 +626,33 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Mente Et Manu"
+          "MENTE ET MANU"
         ]
       },
       "recentForm": [
-        "4th of 8 last start."
+        "6th of 7 last start."
       ],
       "combo": {
-        "starts": 36,
-        "wins": 10,
-        "places": 20,
-        "winPct": 28,
-        "record": "10-36"
+        "starts": 42,
+        "wins": 12,
+        "places": 25,
+        "winPct": 29,
+        "record": "12-42"
       },
       "jockeyRec": {
-        "starts": 158,
-        "wins": 28,
-        "places": 72,
-        "winPct": 18,
-        "placePct": 46,
-        "record": "28-158"
+        "starts": 176,
+        "wins": 33,
+        "places": 84,
+        "winPct": 19,
+        "placePct": 48,
+        "record": "33-176"
       },
       "trainerRec": {
-        "starts": 291,
-        "wins": 43,
-        "places": 117,
+        "starts": 373,
+        "wins": 55,
+        "places": 155,
         "winPct": 15,
-        "record": "43-291"
+        "record": "55-373"
       },
       "partnership": {
         "starts": 0,
@@ -543,38 +666,154 @@
         "direction": "same"
       },
       "reasoning": [
-        "4th of 8 last start.",
-        "Why it can win: well-rated (MR 97); 18%-strike jockey booked; stable in form (15%).",
-        "Against it: top-weight (60kg); beaten by Mente Et Manu before.",
-        "Jockey Craig Zackey in form (18% strike).",
-        "Beaten by Mente Et Manu in the past (H2H 0-1 ⚠ small sample)."
+        "6th of 7 last start.",
+        "Why it can win: 19%-strike jockey booked; well-rated (MR 97); stable in form (15%).",
+        "Against it: top-weight (60kg); patchy recent form.",
+        "Jockey Craig Zackey in form (19% strike).",
+        "Beaten by MENTE ET MANU in the past (H2H 0-1 ⚠ small sample)."
       ],
       "_strengths": [
-        "rating",
         "jockey",
+        "rating",
         "trainer"
       ],
       "_concerns": [
         "weight",
-        "headToHead"
+        "form"
       ],
       "_strReasons": [
+        "19%-strike jockey booked",
         "well-rated (MR 97)",
-        "18%-strike jockey booked",
         "stable in form (15%)"
       ],
       "_conReasons": [
         "top-weight (60kg)",
-        "beaten by Mente Et Manu before"
+        "patchy recent form"
       ],
-      "rank": 5,
-      "pWin": 0.0985,
-      "pPlace": 0.3209,
+      "rank": 6,
+      "pWin": 0.0795,
+      "pPlace": 0.2705,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Three Tigers",
+      "name": "PROMETTERE",
+      "key": "PROMETTERE",
+      "draw": 1,
+      "rating": 98,
+      "jockey": "Callan Murray",
+      "trainer": "Vaughan Marshall",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 51.1,
+      "factors": {
+        "form": 0.245,
+        "rating": 1,
+        "distance": 0.629,
+        "going": 0.629,
+        "draw": 1,
+        "jockey": 0.458,
+        "trainer": 0.446,
+        "weight": 0,
+        "headToHead": 0.118,
+        "recencyMargin": 0.523
+      },
+      "contrib": {
+        "form": 4.41,
+        "rating": 16,
+        "distance": 6.29,
+        "going": 5.03,
+        "draw": 6,
+        "jockey": 1.37,
+        "trainer": 2.23,
+        "weight": 0,
+        "headToHead": 1.42,
+        "recencyMargin": 6.28
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "1-3",
+        "wins": 1,
+        "losses": 3,
+        "meetings": 4,
+        "smallSample": true,
+        "beats": [
+          "THREE TIGERS"
+        ],
+        "losesTo": [
+          "MENTE ET MANU",
+          "IT IS MY TIME",
+          "IT IS MY TIME"
+        ]
+      },
+      "recentForm": [
+        "5th of 8 last start."
+      ],
+      "combo": {
+        "starts": 3,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-3"
+      },
+      "jockeyRec": {
+        "starts": 124,
+        "wins": 12,
+        "places": 37,
+        "winPct": 10,
+        "placePct": 30,
+        "record": "12-124"
+      },
+      "trainerRec": {
+        "starts": 212,
+        "wins": 19,
+        "places": 68,
+        "winPct": 9,
+        "record": "19-212"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "5th of 8 last start.",
+        "Why it can win: drawn 1 — a handy low draw; top-rated in the field (MR 98).",
+        "Against it: patchy recent form; top-weight (60kg).",
+        "Has beaten THREE TIGERS before (H2H 1-3 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "draw",
+        "rating"
+      ],
+      "_concerns": [
+        "form",
+        "weight"
+      ],
+      "_strReasons": [
+        "drawn 1 — a handy low draw",
+        "top-rated in the field (MR 98)"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "top-weight (60kg)"
+      ],
+      "rank": 7,
+      "pWin": 0.0671,
+      "pPlace": 0.2317,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "THREE TIGERS",
       "key": "THREE TIGERS",
       "draw": 3,
       "rating": 96,
@@ -583,44 +822,48 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 50.3,
+      "score": 48.3,
       "factors": {
-        "form": 0.374,
+        "form": 0.345,
         "rating": 0.949,
-        "distance": 0.4,
-        "going": 0.35,
+        "distance": 0.536,
+        "going": 0.412,
         "draw": 0.875,
-        "jockey": 0.389,
-        "trainer": 0.431,
+        "jockey": 0.393,
+        "trainer": 0.437,
         "weight": 0,
-        "headToHead": 0.265,
-        "recencyMargin": 0.65
+        "headToHead": 0,
+        "recencyMargin": 0.641
       },
       "contrib": {
-        "form": 6.74,
+        "form": 6.22,
         "rating": 15.18,
-        "distance": 4,
-        "going": 2.8,
+        "distance": 5.36,
+        "going": 3.3,
         "draw": 5.25,
-        "jockey": 1.17,
-        "trainer": 2.15,
+        "jockey": 1.18,
+        "trainer": 2.18,
         "weight": 0,
-        "headToHead": 3.18,
-        "recencyMargin": 7.79
+        "headToHead": 0,
+        "recencyMargin": 7.69
       },
-      "knownRuns": 4,
+      "knownRuns": 5,
       "career": null,
       "h2h": {
-        "record": "0-0",
+        "record": "0-3",
         "wins": 0,
-        "losses": 0,
-        "meetings": 0,
-        "smallSample": false,
+        "losses": 3,
+        "meetings": 3,
+        "smallSample": true,
         "beats": [],
-        "losesTo": []
+        "losesTo": [
+          "MENTE ET MANU",
+          "IT IS MY TIME",
+          "PROMETTERE"
+        ]
       },
       "recentForm": [
-        "9th of 12 last start."
+        "6th of 8 last start."
       ],
       "combo": {
         "starts": 8,
@@ -630,19 +873,19 @@
         "record": "0-8"
       },
       "jockeyRec": {
-        "starts": 66,
-        "wins": 3,
-        "places": 17,
+        "starts": 80,
+        "wins": 4,
+        "places": 24,
         "winPct": 5,
-        "placePct": 26,
-        "record": "3-66"
+        "placePct": 30,
+        "record": "4-80"
       },
       "trainerRec": {
-        "starts": 91,
-        "wins": 7,
-        "places": 30,
+        "starts": 110,
+        "wins": 9,
+        "places": 38,
         "winPct": 8,
-        "record": "7-91"
+        "record": "9-110"
       },
       "partnership": {
         "starts": 2,
@@ -651,11 +894,16 @@
         "newPartnership": false,
         "record": "0-2"
       },
-      "classMove": null,
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
       "reasoning": [
-        "9th of 12 last start.",
+        "6th of 8 last start.",
         "Why it can win: drawn 3 — a handy low draw.",
-        "Against it: unproven at this trip; questions on the going."
+        "Against it: unproven at this trip; questions on the going.",
+        "Beaten by MENTE ET MANU, IT IS MY TIME, PROMETTERE in the past (H2H 0-3 ⚠ small sample)."
       ],
       "_strengths": [
         "draw"
@@ -671,228 +919,9 @@
         "unproven at this trip",
         "questions on the going"
       ],
-      "rank": 6,
-      "pWin": 0.0859,
-      "pPlace": 0.2845,
-      "pMarket": null,
-      "edge": null
-    },
-    {
-      "name": "Diamond Rock",
-      "key": "DIAMOND ROCK",
-      "draw": 2,
-      "rating": 74,
-      "jockey": "Joshwin Solomons",
-      "trainer": "Des McLachlan",
-      "weight": 52.5,
-      "odds": null,
-      "oddsDecimal": null,
-      "score": 48.7,
-      "factors": {
-        "form": 0.292,
-        "rating": 0.385,
-        "distance": 0.647,
-        "going": 0.522,
-        "draw": 0.938,
-        "jockey": 0.438,
-        "trainer": 0.445,
-        "weight": 1,
-        "headToHead": 0.206,
-        "recencyMargin": 0.585
-      },
-      "contrib": {
-        "form": 5.25,
-        "rating": 6.15,
-        "distance": 6.47,
-        "going": 4.17,
-        "draw": 5.63,
-        "jockey": 1.32,
-        "trainer": 2.23,
-        "weight": 6,
-        "headToHead": 2.48,
-        "recencyMargin": 7.02
-      },
-      "knownRuns": 6,
-      "career": null,
-      "h2h": {
-        "record": "1-1",
-        "wins": 1,
-        "losses": 1,
-        "meetings": 2,
-        "smallSample": true,
-        "beats": [
-          "Marcus Aurelius"
-        ],
-        "losesTo": [
-          "Marcus Aurelius"
-        ]
-      },
-      "recentForm": [
-        "Beaten only 1.50L into 3rd last start — right there."
-      ],
-      "combo": {
-        "starts": 2,
-        "wins": 0,
-        "places": 1,
-        "winPct": 0,
-        "record": "0-2"
-      },
-      "jockeyRec": {
-        "starts": 16,
-        "wins": 1,
-        "places": 4,
-        "winPct": 6,
-        "placePct": 25,
-        "record": "1-16"
-      },
-      "trainerRec": {
-        "starts": 125,
-        "wins": 11,
-        "places": 36,
-        "winPct": 9,
-        "record": "11-125"
-      },
-      "partnership": {
-        "starts": 1,
-        "wins": 0,
-        "places": 1,
-        "newPartnership": false,
-        "record": "0-1"
-      },
-      "classMove": null,
-      "reasoning": [
-        "Beaten only 1.50L into 3rd last start — right there.",
-        "Why it can win: well-in at the weights (52.5kg); drawn 2 — a handy low draw.",
-        "Against it: patchy recent form; lower-rated (MR 74).",
-        "Has beaten Marcus Aurelius before (H2H 1-1 ⚠ small sample)."
-      ],
-      "_strengths": [
-        "weight",
-        "draw"
-      ],
-      "_concerns": [
-        "form",
-        "rating"
-      ],
-      "_strReasons": [
-        "well-in at the weights (52.5kg)",
-        "drawn 2 — a handy low draw"
-      ],
-      "_conReasons": [
-        "patchy recent form",
-        "lower-rated (MR 74)"
-      ],
-      "rank": 7,
-      "pWin": 0.0787,
-      "pPlace": 0.263,
-      "pMarket": null,
-      "edge": null
-    },
-    {
-      "name": "Promettere",
-      "key": "PROMETTERE",
-      "draw": 1,
-      "rating": 98,
-      "jockey": "Callan Murray",
-      "trainer": "Vaughan Marshall",
-      "weight": 60,
-      "odds": null,
-      "oddsDecimal": null,
-      "score": 39.4,
-      "factors": {
-        "form": 0,
-        "rating": 1,
-        "distance": 0.4,
-        "going": 0.5,
-        "draw": 1,
-        "jockey": 0.459,
-        "trainer": 0.452,
-        "weight": 0,
-        "headToHead": 0,
-        "recencyMargin": 0.346
-      },
-      "contrib": {
-        "form": 0,
-        "rating": 16,
-        "distance": 4,
-        "going": 4,
-        "draw": 6,
-        "jockey": 1.38,
-        "trainer": 2.26,
-        "weight": 0,
-        "headToHead": 0,
-        "recencyMargin": 4.15
-      },
-      "knownRuns": 1,
-      "career": null,
-      "h2h": {
-        "record": "0-1",
-        "wins": 0,
-        "losses": 1,
-        "meetings": 1,
-        "smallSample": true,
-        "beats": [],
-        "losesTo": [
-          "It Is My Time"
-        ]
-      },
-      "recentForm": [
-        "7th of 7 last start."
-      ],
-      "combo": {
-        "starts": 3,
-        "wins": 0,
-        "places": 1,
-        "winPct": 0,
-        "record": "0-3"
-      },
-      "jockeyRec": {
-        "starts": 83,
-        "wins": 8,
-        "places": 24,
-        "winPct": 10,
-        "placePct": 29,
-        "record": "8-83"
-      },
-      "trainerRec": {
-        "starts": 172,
-        "wins": 16,
-        "places": 57,
-        "winPct": 9,
-        "record": "16-172"
-      },
-      "partnership": {
-        "starts": 0,
-        "wins": 0,
-        "places": 0,
-        "newPartnership": true
-      },
-      "classMove": null,
-      "reasoning": [
-        "7th of 7 last start.",
-        "Why it can win: drawn 1 — a handy low draw; top-rated in the field (MR 98).",
-        "Against it: patchy recent form; unproven at this trip.",
-        "Beaten by It Is My Time in the past (H2H 0-1 ⚠ small sample)."
-      ],
-      "_strengths": [
-        "draw",
-        "rating"
-      ],
-      "_concerns": [
-        "form",
-        "distance"
-      ],
-      "_strReasons": [
-        "drawn 1 — a handy low draw",
-        "top-rated in the field (MR 98)"
-      ],
-      "_conReasons": [
-        "patchy recent form",
-        "unproven at this trip"
-      ],
       "rank": 8,
-      "pWin": 0.0473,
-      "pPlace": 0.164,
+      "pWin": 0.0575,
+      "pPlace": 0.201,
       "pMarket": null,
       "edge": null
     }
@@ -900,37 +929,9 @@
   "comparison": [
     {
       "no": null,
-      "name": "It Is My Time",
+      "name": "MENTE ET MANU",
       "rank": 1,
-      "score": 69.9,
-      "rating": 88,
-      "draw": 6,
-      "weight": 57,
-      "odds": null,
-      "marketRank": null,
-      "marketDisagree": false,
-      "jockey": "Kabelo Matsunyane",
-      "trainer": "Des McLachlan",
-      "lastFive": "24341",
-      "runsKnown": 6,
-      "factors": {
-        "form": 0.686,
-        "rating": 0.744,
-        "distance": 0.619,
-        "going": 0.622,
-        "draw": 0.688,
-        "jockey": 0.548,
-        "trainer": 0.445,
-        "weight": 0.4,
-        "headToHead": 1,
-        "recencyMargin": 0.773
-      }
-    },
-    {
-      "no": null,
-      "name": "Mente Et Manu",
-      "rank": 2,
-      "score": 64.1,
+      "score": 77.3,
       "rating": 88,
       "draw": 5,
       "weight": 57,
@@ -939,26 +940,54 @@
       "marketDisagree": false,
       "jockey": "R Fourie",
       "trainer": "Justin Snaith",
-      "lastFive": "326",
-      "runsKnown": 3,
+      "lastFive": "2326",
+      "runsKnown": 4,
       "factors": {
-        "form": 0.753,
+        "form": 0.791,
         "rating": 0.744,
         "distance": 0.907,
-        "going": 0.45,
+        "going": 0.907,
         "draw": 0.75,
-        "jockey": 0.587,
+        "jockey": 0.576,
         "trainer": 0.535,
         "weight": 0.4,
-        "headToHead": 0.262,
-        "recencyMargin": 0.742
+        "headToHead": 0.894,
+        "recencyMargin": 0.811
       }
     },
     {
       "no": null,
-      "name": "Viva La Vida",
+      "name": "IT IS MY TIME",
+      "rank": 2,
+      "score": 70.5,
+      "rating": 88,
+      "draw": 6,
+      "weight": 57,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Kabelo Matsunyane",
+      "trainer": "Des McLachlan",
+      "lastFive": "42434",
+      "runsKnown": 7,
+      "factors": {
+        "form": 0.665,
+        "rating": 0.744,
+        "distance": 0.653,
+        "going": 0.647,
+        "draw": 0.688,
+        "jockey": 0.581,
+        "trainer": 0.447,
+        "weight": 0.4,
+        "headToHead": 1,
+        "recencyMargin": 0.799
+      }
+    },
+    {
+      "no": null,
+      "name": "VIVA LA VIDA",
       "rank": 3,
-      "score": 59.9,
+      "score": 62,
       "rating": 98,
       "draw": 4,
       "weight": 59.5,
@@ -975,18 +1004,18 @@
         "distance": 0.728,
         "going": 0.629,
         "draw": 0.813,
-        "jockey": 0.671,
-        "trainer": 0.452,
+        "jockey": 0.633,
+        "trainer": 0.446,
         "weight": 0.067,
-        "headToHead": 0.265,
+        "headToHead": 0.445,
         "recencyMargin": 0.585
       }
     },
     {
       "no": null,
-      "name": "Marcus Aurelius",
+      "name": "MARCUS AURELIUS",
       "rank": 4,
-      "score": 54.9,
+      "score": 58.1,
       "rating": 59,
       "draw": 7,
       "weight": 57,
@@ -1003,74 +1032,18 @@
         "distance": 0.886,
         "going": 0.919,
         "draw": 0.625,
-        "jockey": 0.483,
-        "trainer": 0.566,
+        "jockey": 0.478,
+        "trainer": 0.555,
         "weight": 0.4,
-        "headToHead": 0.097,
+        "headToHead": 0.362,
         "recencyMargin": 0.873
       }
     },
     {
       "no": null,
-      "name": "Pomp It Up",
+      "name": "DIAMOND ROCK",
       "rank": 5,
-      "score": 52.8,
-      "rating": 97,
-      "draw": 8,
-      "weight": 60,
-      "odds": null,
-      "marketRank": null,
-      "marketDisagree": false,
-      "jockey": "Craig Zackey",
-      "trainer": "Justin Snaith",
-      "lastFive": "54116",
-      "runsKnown": 4,
-      "factors": {
-        "form": 0.39,
-        "rating": 0.974,
-        "distance": 0.648,
-        "going": 0.611,
-        "draw": 0.563,
-        "jockey": 0.579,
-        "trainer": 0.535,
-        "weight": 0,
-        "headToHead": 0.024,
-        "recencyMargin": 0.722
-      }
-    },
-    {
-      "no": null,
-      "name": "Three Tigers",
-      "rank": 6,
-      "score": 50.3,
-      "rating": 96,
-      "draw": 3,
-      "weight": 60,
-      "odds": null,
-      "marketRank": null,
-      "marketDisagree": false,
-      "jockey": "M Yeni",
-      "trainer": "Michelle Rix",
-      "lastFive": "35911",
-      "runsKnown": 4,
-      "factors": {
-        "form": 0.374,
-        "rating": 0.949,
-        "distance": 0.4,
-        "going": 0.35,
-        "draw": 0.875,
-        "jockey": 0.389,
-        "trainer": 0.431,
-        "weight": 0,
-        "headToHead": 0.265,
-        "recencyMargin": 0.65
-      }
-    },
-    {
-      "no": null,
-      "name": "Diamond Rock",
-      "rank": 7,
-      "score": 48.7,
+      "score": 58,
       "rating": 74,
       "draw": 2,
       "weight": 52.5,
@@ -1079,26 +1052,54 @@
       "marketDisagree": false,
       "jockey": "Joshwin Solomons",
       "trainer": "Des McLachlan",
-      "lastFive": "912843",
-      "runsKnown": 6,
+      "lastFive": "191284",
+      "runsKnown": 7,
       "factors": {
-        "form": 0.292,
+        "form": 0.505,
         "rating": 0.385,
-        "distance": 0.647,
-        "going": 0.522,
+        "distance": 0.718,
+        "going": 0.641,
         "draw": 0.938,
-        "jockey": 0.438,
-        "trainer": 0.445,
+        "jockey": 0.444,
+        "trainer": 0.447,
         "weight": 1,
-        "headToHead": 0.206,
-        "recencyMargin": 0.585
+        "headToHead": 0.416,
+        "recencyMargin": 0.66
       }
     },
     {
       "no": null,
-      "name": "Promettere",
-      "rank": 8,
-      "score": 39.4,
+      "name": "POMP IT UP",
+      "rank": 6,
+      "score": 54.2,
+      "rating": 97,
+      "draw": 8,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Craig Zackey",
+      "trainer": "Justin Snaith",
+      "lastFive": "654116",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.317,
+        "rating": 0.974,
+        "distance": 0.601,
+        "going": 0.581,
+        "draw": 0.563,
+        "jockey": 0.595,
+        "trainer": 0.535,
+        "weight": 0,
+        "headToHead": 0.326,
+        "recencyMargin": 0.699
+      }
+    },
+    {
+      "no": null,
+      "name": "PROMETTERE",
+      "rank": 7,
+      "score": 51.1,
       "rating": 98,
       "draw": 1,
       "weight": 60,
@@ -1107,53 +1108,92 @@
       "marketDisagree": false,
       "jockey": "Callan Murray",
       "trainer": "Vaughan Marshall",
-      "lastFive": "7",
-      "runsKnown": 1,
+      "lastFive": "57",
+      "runsKnown": 2,
       "factors": {
-        "form": 0,
+        "form": 0.245,
         "rating": 1,
-        "distance": 0.4,
-        "going": 0.5,
+        "distance": 0.629,
+        "going": 0.629,
         "draw": 1,
-        "jockey": 0.459,
-        "trainer": 0.452,
+        "jockey": 0.458,
+        "trainer": 0.446,
+        "weight": 0,
+        "headToHead": 0.118,
+        "recencyMargin": 0.523
+      }
+    },
+    {
+      "no": null,
+      "name": "THREE TIGERS",
+      "rank": 8,
+      "score": 48.3,
+      "rating": 96,
+      "draw": 3,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "M Yeni",
+      "trainer": "Michelle Rix",
+      "lastFive": "635911",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.345,
+        "rating": 0.949,
+        "distance": 0.536,
+        "going": 0.412,
+        "draw": 0.875,
+        "jockey": 0.393,
+        "trainer": 0.437,
         "weight": 0,
         "headToHead": 0,
-        "recencyMargin": 0.346
+        "recencyMargin": 0.641
       }
     }
   ],
   "headToHead": [
     {
-      "name": "It Is My Time",
+      "name": "IT IS MY TIME",
       "key": "IT IS MY TIME",
-      "points": 2.948,
-      "wins": 3,
-      "losses": 0,
-      "meetings": 3,
+      "points": 4.502,
+      "wins": 5,
+      "losses": 1,
+      "meetings": 6,
       "beats": [
-        "Mente Et Manu",
-        "Marcus Aurelius",
-        "Promettere"
+        "THREE TIGERS",
+        "MENTE ET MANU",
+        "MARCUS AURELIUS",
+        "PROMETTERE",
+        "PROMETTERE"
       ],
-      "losesTo": [],
-      "record": "3-0",
-      "smallSample": true
-    },
-    {
-      "name": "Three Tigers",
-      "key": "THREE TIGERS",
-      "points": 0,
-      "wins": 0,
-      "losses": 0,
-      "meetings": 0,
-      "beats": [],
-      "losesTo": [],
-      "record": "0-0",
+      "losesTo": [
+        "MENTE ET MANU"
+      ],
+      "record": "5-1",
       "smallSample": false
     },
     {
-      "name": "Viva La Vida",
+      "name": "MENTE ET MANU",
+      "key": "MENTE ET MANU",
+      "points": 3.642,
+      "wins": 4,
+      "losses": 1,
+      "meetings": 5,
+      "beats": [
+        "THREE TIGERS",
+        "POMP IT UP",
+        "IT IS MY TIME",
+        "PROMETTERE"
+      ],
+      "losesTo": [
+        "IT IS MY TIME"
+      ],
+      "record": "4-1",
+      "smallSample": false
+    },
+    {
+      "name": "VIVA LA VIDA",
       "key": "VIVA LA VIDA",
       "points": 0,
       "wins": 0,
@@ -1165,56 +1205,40 @@
       "smallSample": false
     },
     {
-      "name": "Mente Et Manu",
-      "key": "MENTE ET MANU",
-      "points": -0.011,
-      "wins": 1,
-      "losses": 1,
-      "meetings": 2,
-      "beats": [
-        "Pomp It Up"
-      ],
-      "losesTo": [
-        "It Is My Time"
-      ],
-      "record": "1-1",
-      "smallSample": true
-    },
-    {
-      "name": "Diamond Rock",
+      "name": "DIAMOND ROCK",
       "key": "DIAMOND ROCK",
       "points": -0.234,
       "wins": 1,
       "losses": 1,
       "meetings": 2,
       "beats": [
-        "Marcus Aurelius"
+        "MARCUS AURELIUS"
       ],
       "losesTo": [
-        "Marcus Aurelius"
+        "MARCUS AURELIUS"
       ],
       "record": "1-1",
       "smallSample": true
     },
     {
-      "name": "Marcus Aurelius",
+      "name": "MARCUS AURELIUS",
       "key": "MARCUS AURELIUS",
       "points": -0.673,
       "wins": 1,
       "losses": 2,
       "meetings": 3,
       "beats": [
-        "Diamond Rock"
+        "DIAMOND ROCK"
       ],
       "losesTo": [
-        "It Is My Time",
-        "Diamond Rock"
+        "IT IS MY TIME",
+        "DIAMOND ROCK"
       ],
       "record": "1-2",
       "smallSample": true
     },
     {
-      "name": "Pomp It Up",
+      "name": "POMP IT UP",
       "key": "POMP IT UP",
       "points": -0.967,
       "wins": 0,
@@ -1222,27 +1246,47 @@
       "meetings": 1,
       "beats": [],
       "losesTo": [
-        "Mente Et Manu"
+        "MENTE ET MANU"
       ],
       "record": "0-1",
       "smallSample": true
     },
     {
-      "name": "Promettere",
+      "name": "PROMETTERE",
       "key": "PROMETTERE",
-      "points": -1.062,
+      "points": -2.655,
+      "wins": 1,
+      "losses": 3,
+      "meetings": 4,
+      "beats": [
+        "THREE TIGERS"
+      ],
+      "losesTo": [
+        "MENTE ET MANU",
+        "IT IS MY TIME",
+        "IT IS MY TIME"
+      ],
+      "record": "1-3",
+      "smallSample": true
+    },
+    {
+      "name": "THREE TIGERS",
+      "key": "THREE TIGERS",
+      "points": -3.614,
       "wins": 0,
-      "losses": 1,
-      "meetings": 1,
+      "losses": 3,
+      "meetings": 3,
       "beats": [],
       "losesTo": [
-        "It Is My Time"
+        "MENTE ET MANU",
+        "IT IS MY TIME",
+        "PROMETTERE"
       ],
-      "record": "0-1",
+      "record": "0-3",
       "smallSample": true
     }
   ],
-  "strongest": "It Is My Time",
+  "strongest": "IT IS MY TIME",
   "places": 3,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

@@ -9,297 +9,123 @@
   "surface": null,
   "classLabel": "Maiden Plate",
   "source": "sportinglife",
-  "generated": "2026-11-28T09:04:04.296Z",
+  "generated": "2026-11-28T11:37:30.037Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
   "ranked": [
     {
-      "name": "Heart Of A King",
-      "key": "HEART OF A KING",
-      "draw": 2,
+      "name": "Running Shoes",
+      "key": "RUNNING SHOES",
+      "draw": 13,
       "rating": null,
-      "jockey": "Andrew Fortune",
-      "trainer": "Justin Snaith",
+      "jockey": "Craig Zackey",
+      "trainer": "Dean Kannemeyer",
       "weight": 59,
       "odds": null,
       "oddsDecimal": null,
-      "score": 54.3,
+      "score": 82.3,
       "factors": {
-        "form": 0.4,
+        "form": 0.914,
         "rating": 0.5,
-        "distance": 0.5,
-        "going": 0.5,
-        "draw": 0.962,
-        "jockey": 0.637,
-        "trainer": 0.682,
+        "distance": 0.942,
+        "going": 0.942,
+        "draw": 0.538,
+        "jockey": 0.788,
+        "trainer": 0.62,
         "weight": 1,
-        "headToHead": 0.5,
-        "recencyMargin": 0.4
+        "headToHead": 1,
+        "recencyMargin": 0.905
       },
       "contrib": {
-        "form": 7.2,
+        "form": 16.46,
         "rating": 8,
-        "distance": 5,
-        "going": 4,
-        "draw": 5.77,
-        "jockey": 1.91,
-        "trainer": 3.41,
+        "distance": 9.42,
+        "going": 7.54,
+        "draw": 3.23,
+        "jockey": 2.36,
+        "trainer": 3.1,
         "weight": 6,
-        "headToHead": 6,
-        "recencyMargin": 4.8
+        "headToHead": 12,
+        "recencyMargin": 10.86
       },
-      "knownRuns": 0,
+      "knownRuns": 2,
       "career": null,
       "h2h": {
-        "record": "0-0",
-        "wins": 0,
+        "record": "1-0",
+        "wins": 1,
         "losses": 0,
-        "meetings": 0,
-        "smallSample": false,
-        "beats": [],
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [
+          "John Coltrane"
+        ],
         "losesTo": []
       },
-      "recentForm": [],
+      "recentForm": [
+        "2nd of 16 last start."
+      ],
       "combo": {
-        "starts": 29,
-        "wins": 5,
-        "places": 12,
-        "winPct": 17,
-        "record": "5-29"
+        "starts": 80,
+        "wins": 11,
+        "places": 36,
+        "winPct": 14,
+        "record": "11-80"
       },
       "jockeyRec": {
-        "starts": 73,
-        "wins": 10,
-        "places": 32,
-        "winPct": 14,
-        "placePct": 44,
-        "record": "10-73"
+        "starts": 282,
+        "wins": 54,
+        "places": 137,
+        "winPct": 19,
+        "placePct": 49,
+        "record": "54-282"
       },
       "trainerRec": {
-        "starts": 342,
-        "wins": 51,
-        "places": 140,
-        "winPct": 15,
-        "record": "51-342"
+        "starts": 110,
+        "wins": 14,
+        "places": 50,
+        "winPct": 13,
+        "record": "14-110"
       },
-      "partnership": null,
-      "classMove": null,
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
       "reasoning": [
-        "Why it can win: drawn 2 — a handy low draw.",
-        "Against it: unproven at this trip; questions on the going.",
-        "No form data — scored on today's racecard only."
+        "2nd of 16 last start.",
+        "Why it can win: strong recent form; placed at this trip before; handles the Good going.",
+        "Against it: drawn wide (13).",
+        "Moving in class: Maiden → Maiden Plate since last run.",
+        "Jockey Craig Zackey in form (19% strike).",
+        "Has beaten John Coltrane before (H2H 1-0 ⚠ small sample)."
       ],
       "_strengths": [
-        "draw"
-      ],
-      "_concerns": [
+        "form",
         "distance",
         "going"
       ],
+      "_concerns": [
+        "draw"
+      ],
       "_strReasons": [
-        "drawn 2 — a handy low draw"
+        "strong recent form",
+        "placed at this trip before",
+        "handles the Good going"
       ],
       "_conReasons": [
-        "unproven at this trip",
-        "questions on the going"
+        "drawn wide (13)"
       ],
       "rank": 1,
-      "pWin": 0.0926,
-      "pPlace": 0.2739,
-      "pMarket": null,
-      "edge": null
-    },
-    {
-      "name": "At It Again",
-      "key": "AT IT AGAIN",
-      "draw": 1,
-      "rating": null,
-      "jockey": "Mickaelle Michel",
-      "trainer": "Justin Snaith",
-      "weight": 59,
-      "odds": null,
-      "oddsDecimal": null,
-      "score": 54.3,
-      "factors": {
-        "form": 0.4,
-        "rating": 0.5,
-        "distance": 0.5,
-        "going": 0.5,
-        "draw": 1,
-        "jockey": 0.559,
-        "trainer": 0.682,
-        "weight": 1,
-        "headToHead": 0.5,
-        "recencyMargin": 0.4
-      },
-      "contrib": {
-        "form": 7.2,
-        "rating": 8,
-        "distance": 5,
-        "going": 4,
-        "draw": 6,
-        "jockey": 1.68,
-        "trainer": 3.41,
-        "weight": 6,
-        "headToHead": 6,
-        "recencyMargin": 4.8
-      },
-      "knownRuns": 0,
-      "career": null,
-      "h2h": {
-        "record": "0-0",
-        "wins": 0,
-        "losses": 0,
-        "meetings": 0,
-        "smallSample": false,
-        "beats": [],
-        "losesTo": []
-      },
-      "recentForm": [],
-      "combo": {
-        "starts": 7,
-        "wins": 0,
-        "places": 2,
-        "winPct": 0,
-        "record": "0-7"
-      },
-      "jockeyRec": {
-        "starts": 48,
-        "wins": 5,
-        "places": 13,
-        "winPct": 10,
-        "placePct": 27,
-        "record": "5-48"
-      },
-      "trainerRec": {
-        "starts": 342,
-        "wins": 51,
-        "places": 140,
-        "winPct": 15,
-        "record": "51-342"
-      },
-      "partnership": null,
-      "classMove": null,
-      "reasoning": [
-        "Why it can win: drawn 1 — a handy low draw.",
-        "Against it: unproven at this trip; questions on the going.",
-        "No form data — scored on today's racecard only."
-      ],
-      "_strengths": [
-        "draw"
-      ],
-      "_concerns": [
-        "distance",
-        "going"
-      ],
-      "_strReasons": [
-        "drawn 1 — a handy low draw"
-      ],
-      "_conReasons": [
-        "unproven at this trip",
-        "questions on the going"
-      ],
-      "rank": 2,
-      "pWin": 0.0926,
-      "pPlace": 0.2739,
-      "pMarket": null,
-      "edge": null
-    },
-    {
-      "name": "John Coltrane",
-      "key": "JOHN COLTRANE",
-      "draw": 7,
-      "rating": null,
-      "jockey": "R Fourie",
-      "trainer": "Justin Snaith",
-      "weight": 59,
-      "odds": null,
-      "oddsDecimal": null,
-      "score": 53.6,
-      "factors": {
-        "form": 0.4,
-        "rating": 0.5,
-        "distance": 0.5,
-        "going": 0.5,
-        "draw": 0.769,
-        "jockey": 0.801,
-        "trainer": 0.682,
-        "weight": 1,
-        "headToHead": 0.5,
-        "recencyMargin": 0.4
-      },
-      "contrib": {
-        "form": 7.2,
-        "rating": 8,
-        "distance": 5,
-        "going": 4,
-        "draw": 4.62,
-        "jockey": 2.4,
-        "trainer": 3.41,
-        "weight": 6,
-        "headToHead": 6,
-        "recencyMargin": 4.8
-      },
-      "knownRuns": 0,
-      "career": null,
-      "h2h": {
-        "record": "0-0",
-        "wins": 0,
-        "losses": 0,
-        "meetings": 0,
-        "smallSample": false,
-        "beats": [],
-        "losesTo": []
-      },
-      "recentForm": [],
-      "combo": {
-        "starts": 45,
-        "wins": 8,
-        "places": 24,
-        "winPct": 18,
-        "record": "8-45"
-      },
-      "jockeyRec": {
-        "starts": 191,
-        "wins": 38,
-        "places": 105,
-        "winPct": 20,
-        "placePct": 55,
-        "record": "38-191"
-      },
-      "trainerRec": {
-        "starts": 342,
-        "wins": 51,
-        "places": 140,
-        "winPct": 15,
-        "record": "51-342"
-      },
-      "partnership": null,
-      "classMove": null,
-      "reasoning": [
-        "Why it can win: 20%-strike jockey booked.",
-        "Against it: unproven at this trip; questions on the going.",
-        "Jockey R Fourie in form (20% strike).",
-        "No form data — scored on today's racecard only."
-      ],
-      "_strengths": [
-        "jockey"
-      ],
-      "_concerns": [
-        "distance",
-        "going"
-      ],
-      "_strReasons": [
-        "20%-strike jockey booked"
-      ],
-      "_conReasons": [
-        "unproven at this trip",
-        "questions on the going"
-      ],
-      "rank": 3,
-      "pWin": 0.0892,
-      "pPlace": 0.2647,
+      "pWin": 0.2791,
+      "pPlace": 0.6617,
       "pMarket": null,
       "edge": null
     },
@@ -313,32 +139,32 @@
       "weight": 59,
       "odds": null,
       "oddsDecimal": null,
-      "score": 53.6,
+      "score": 68.2,
       "factors": {
-        "form": 0.4,
+        "form": 0.692,
         "rating": 0.5,
-        "distance": 0.5,
-        "going": 0.5,
+        "distance": 0.8,
+        "going": 0.8,
         "draw": 0.885,
-        "jockey": 0.644,
-        "trainer": 0.634,
+        "jockey": 0.71,
+        "trainer": 0.604,
         "weight": 1,
         "headToHead": 0.5,
-        "recencyMargin": 0.4
+        "recencyMargin": 0.683
       },
       "contrib": {
-        "form": 7.2,
+        "form": 12.46,
         "rating": 8,
-        "distance": 5,
-        "going": 4,
+        "distance": 8,
+        "going": 6.4,
         "draw": 5.31,
-        "jockey": 1.93,
-        "trainer": 3.17,
+        "jockey": 2.13,
+        "trainer": 3.02,
         "weight": 6,
         "headToHead": 6,
-        "recencyMargin": 4.8
+        "recencyMargin": 8.2
       },
-      "knownRuns": 0,
+      "knownRuns": 1,
       "career": null,
       "h2h": {
         "record": "0-0",
@@ -349,49 +175,291 @@
         "beats": [],
         "losesTo": []
       },
-      "recentForm": [],
-      "combo": null,
+      "recentForm": [
+        "5th of 14 last start."
+      ],
+      "combo": {
+        "starts": 4,
+        "wins": 1,
+        "places": 2,
+        "winPct": 25,
+        "record": "1-4"
+      },
       "jockeyRec": {
-        "starts": 26,
-        "wins": 4,
-        "places": 6,
-        "winPct": 15,
-        "placePct": 23,
-        "record": "4-26"
+        "starts": 71,
+        "wins": 12,
+        "places": 27,
+        "winPct": 17,
+        "placePct": 38,
+        "record": "12-71"
       },
       "trainerRec": {
-        "starts": 105,
-        "wins": 14,
-        "places": 34,
-        "winPct": 13,
-        "record": "14-105"
+        "starts": 185,
+        "wins": 22,
+        "places": 62,
+        "winPct": 12,
+        "record": "22-185"
       },
-      "partnership": null,
-      "classMove": null,
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
       "reasoning": [
-        "Why it can win: drawn 4 — a handy low draw; 15%-strike jockey booked.",
-        "Against it: unproven at this trip; questions on the going.",
-        "No form data — scored on today's racecard only."
+        "5th of 14 last start.",
+        "Why it can win: strong recent form; suited to this distance; acts on the going.",
+        "Against it: outclassed by this field."
       ],
       "_strengths": [
-        "draw",
-        "jockey"
-      ],
-      "_concerns": [
+        "form",
         "distance",
         "going"
       ],
+      "_concerns": [
+        "headToHead"
+      ],
       "_strReasons": [
-        "drawn 4 — a handy low draw",
-        "15%-strike jockey booked"
+        "strong recent form",
+        "suited to this distance",
+        "acts on the going"
       ],
       "_conReasons": [
-        "unproven at this trip",
-        "questions on the going"
+        "outclassed by this field"
+      ],
+      "rank": 2,
+      "pWin": 0.1287,
+      "pPlace": 0.3884,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "John Coltrane",
+      "key": "JOHN COLTRANE",
+      "draw": 7,
+      "rating": null,
+      "jockey": "R Fourie",
+      "trainer": "Justin Snaith",
+      "weight": 59,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 64.6,
+      "factors": {
+        "form": 0.733,
+        "rating": 0.5,
+        "distance": 0.827,
+        "going": 0.827,
+        "draw": 0.769,
+        "jockey": 0.848,
+        "trainer": 0.709,
+        "weight": 1,
+        "headToHead": 0,
+        "recencyMargin": 0.767
+      },
+      "contrib": {
+        "form": 13.2,
+        "rating": 8,
+        "distance": 8.27,
+        "going": 6.61,
+        "draw": 4.62,
+        "jockey": 2.54,
+        "trainer": 3.55,
+        "weight": 6,
+        "headToHead": 0,
+        "recencyMargin": 9.2
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "0-1",
+        "wins": 0,
+        "losses": 1,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "Running Shoes"
+        ]
+      },
+      "recentForm": [
+        "5th of 16 last start."
+      ],
+      "combo": {
+        "starts": 112,
+        "wins": 26,
+        "places": 65,
+        "winPct": 23,
+        "record": "26-112"
+      },
+      "jockeyRec": {
+        "starts": 283,
+        "wins": 61,
+        "places": 157,
+        "winPct": 22,
+        "placePct": 55,
+        "record": "61-283"
+      },
+      "trainerRec": {
+        "starts": 624,
+        "wins": 99,
+        "places": 266,
+        "winPct": 16,
+        "record": "99-624"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "5th of 16 last start.",
+        "Why it can win: strong recent form; suited to this distance; acts on the going.",
+        "Against it: beaten by Running Shoes before.",
+        "Moving in class: Maiden → Maiden Plate since last run.",
+        "Jockey R Fourie in form (22% strike).",
+        "Beaten by Running Shoes in the past (H2H 0-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "form",
+        "distance",
+        "going"
+      ],
+      "_concerns": [
+        "headToHead"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "suited to this distance",
+        "acts on the going"
+      ],
+      "_conReasons": [
+        "beaten by Running Shoes before"
+      ],
+      "rank": 3,
+      "pWin": 0.1056,
+      "pPlace": 0.3292,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Heart Of A King",
+      "key": "HEART OF A KING",
+      "draw": 2,
+      "rating": null,
+      "jockey": "Andrew Fortune",
+      "trainer": "Justin Snaith",
+      "weight": 59,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 59.9,
+      "factors": {
+        "form": 0.455,
+        "rating": 0.5,
+        "distance": 0.645,
+        "going": 0.645,
+        "draw": 0.962,
+        "jockey": 0.795,
+        "trainer": 0.709,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.504
+      },
+      "contrib": {
+        "form": 8.18,
+        "rating": 8,
+        "distance": 6.45,
+        "going": 5.16,
+        "draw": 5.77,
+        "jockey": 2.39,
+        "trainer": 3.55,
+        "weight": 6,
+        "headToHead": 6,
+        "recencyMargin": 6.05
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "7th of 12 last start."
+      ],
+      "combo": {
+        "starts": 33,
+        "wins": 6,
+        "places": 14,
+        "winPct": 18,
+        "record": "6-33"
+      },
+      "jockeyRec": {
+        "starts": 99,
+        "wins": 20,
+        "places": 47,
+        "winPct": 20,
+        "placePct": 47,
+        "record": "20-99"
+      },
+      "trainerRec": {
+        "starts": 624,
+        "wins": 99,
+        "places": 266,
+        "winPct": 16,
+        "record": "99-624"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "7th of 12 last start.",
+        "Why it can win: drawn 2 — a handy low draw; 20%-strike jockey booked; suited to this distance.",
+        "Against it: outclassed by this field.",
+        "Jockey Andrew Fortune in form (20% strike)."
+      ],
+      "_strengths": [
+        "draw",
+        "jockey",
+        "distance"
+      ],
+      "_concerns": [
+        "headToHead"
+      ],
+      "_strReasons": [
+        "drawn 2 — a handy low draw",
+        "20%-strike jockey booked",
+        "suited to this distance"
+      ],
+      "_conReasons": [
+        "outclassed by this field"
       ],
       "rank": 4,
-      "pWin": 0.0892,
-      "pPlace": 0.2647,
+      "pWin": 0.0816,
+      "pPlace": 0.2625,
       "pMarket": null,
       "edge": null
     },
@@ -405,15 +473,15 @@
       "weight": 59,
       "odds": null,
       "oddsDecimal": null,
-      "score": 53,
+      "score": 53.6,
       "factors": {
         "form": 0.4,
         "rating": 0.5,
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.923,
-        "jockey": 0.601,
-        "trainer": 0.505,
+        "jockey": 0.856,
+        "trainer": 0.475,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -424,8 +492,8 @@
         "distance": 5,
         "going": 4,
         "draw": 5.54,
-        "jockey": 1.8,
-        "trainer": 2.53,
+        "jockey": 2.57,
+        "trainer": 2.37,
         "weight": 6,
         "headToHead": 6,
         "recencyMargin": 4.8
@@ -444,44 +512,148 @@
       "recentForm": [],
       "combo": null,
       "jockeyRec": {
-        "starts": 57,
-        "wins": 7,
-        "places": 21,
-        "winPct": 12,
-        "placePct": 37,
-        "record": "7-57"
+        "starts": 45,
+        "wins": 11,
+        "places": 23,
+        "winPct": 24,
+        "placePct": 51,
+        "record": "11-45"
       },
       "trainerRec": {
-        "starts": 101,
-        "wins": 8,
-        "places": 32,
-        "winPct": 8,
-        "record": "8-101"
+        "starts": 165,
+        "wins": 11,
+        "places": 53,
+        "winPct": 7,
+        "record": "11-165"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
-        "Why it can win: drawn 3 — a handy low draw.",
-        "Against it: unproven at this trip; questions on the going.",
+        "Why it can win: 24%-strike jockey booked; drawn 3 — a handy low draw.",
+        "Against it: stable out of form; outclassed by this field.",
+        "Jockey Tristan Godden in form (24% strike).",
         "No form data — scored on today's racecard only."
       ],
       "_strengths": [
+        "jockey",
         "draw"
       ],
       "_concerns": [
-        "distance",
-        "going"
+        "trainer",
+        "headToHead"
       ],
       "_strReasons": [
+        "24%-strike jockey booked",
         "drawn 3 — a handy low draw"
       ],
       "_conReasons": [
-        "unproven at this trip",
-        "questions on the going"
+        "stable out of form",
+        "outclassed by this field"
       ],
       "rank": 5,
-      "pWin": 0.0863,
-      "pPlace": 0.2571,
+      "pWin": 0.0577,
+      "pPlace": 0.1912,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Line Them Up",
+      "key": "LINE THEM UP",
+      "draw": 6,
+      "rating": null,
+      "jockey": "Petra Porffy",
+      "trainer": "Patrick Kruyer",
+      "weight": 59,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 52.5,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.808,
+        "jockey": 0.459,
+        "trainer": 0.639,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 4.85,
+        "jockey": 1.38,
+        "trainer": 3.19,
+        "weight": 6,
+        "headToHead": 6,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-1"
+      },
+      "jockeyRec": {
+        "starts": 19,
+        "wins": 1,
+        "places": 6,
+        "winPct": 5,
+        "placePct": 32,
+        "record": "1-19"
+      },
+      "trainerRec": {
+        "starts": 65,
+        "wins": 9,
+        "places": 26,
+        "winPct": 14,
+        "record": "9-65"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "Against it: lightly-supported jockey booking; outclassed by this field.",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [],
+      "_concerns": [
+        "jockey",
+        "headToHead"
+      ],
+      "_strReasons": [],
+      "_conReasons": [
+        "lightly-supported jockey booking",
+        "outclassed by this field"
+      ],
+      "rank": 6,
+      "pWin": 0.0543,
+      "pPlace": 0.1807,
       "pMarket": null,
       "edge": null
     },
@@ -502,8 +674,8 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.731,
-        "jockey": 0.356,
-        "trainer": 0.788,
+        "jockey": 0.388,
+        "trainer": 0.761,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -514,8 +686,8 @@
         "distance": 5,
         "going": 4,
         "draw": 4.38,
-        "jockey": 1.07,
-        "trainer": 3.94,
+        "jockey": 1.16,
+        "trainer": 3.8,
         "weight": 6,
         "headToHead": 6,
         "recencyMargin": 4.8
@@ -534,25 +706,30 @@
       "recentForm": [],
       "combo": null,
       "jockeyRec": {
-        "starts": 72,
-        "wins": 1,
-        "places": 5,
-        "winPct": 1,
-        "placePct": 7,
-        "record": "1-72"
+        "starts": 131,
+        "wins": 4,
+        "places": 14,
+        "winPct": 3,
+        "placePct": 11,
+        "record": "4-131"
       },
       "trainerRec": {
-        "starts": 90,
-        "wins": 18,
-        "places": 45,
-        "winPct": 20,
-        "record": "18-90"
+        "starts": 141,
+        "wins": 26,
+        "places": 62,
+        "winPct": 18,
+        "record": "26-141"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
-        "Why it can win: stable in form (20%).",
-        "Against it: lightly-supported jockey booking; unproven at this trip.",
+        "Why it can win: stable in form (18%).",
+        "Against it: lightly-supported jockey booking; outclassed by this field.",
         "No form data — scored on today's racecard only."
       ],
       "_strengths": [
@@ -560,199 +737,18 @@
       ],
       "_concerns": [
         "jockey",
-        "distance"
+        "headToHead"
       ],
       "_strReasons": [
-        "stable in form (20%)"
+        "stable in form (18%)"
       ],
       "_conReasons": [
         "lightly-supported jockey booking",
-        "unproven at this trip"
-      ],
-      "rank": 6,
-      "pWin": 0.0839,
-      "pPlace": 0.2509,
-      "pMarket": null,
-      "edge": null
-    },
-    {
-      "name": "Line Them Up",
-      "key": "LINE THEM UP",
-      "draw": 6,
-      "rating": null,
-      "jockey": "Petra Porffy",
-      "trainer": "Patrick Kruyer",
-      "weight": 59,
-      "odds": null,
-      "oddsDecimal": null,
-      "score": 52.4,
-      "factors": {
-        "form": 0.4,
-        "rating": 0.5,
-        "distance": 0.5,
-        "going": 0.5,
-        "draw": 0.808,
-        "jockey": 0.454,
-        "trainer": 0.626,
-        "weight": 1,
-        "headToHead": 0.5,
-        "recencyMargin": 0.4
-      },
-      "contrib": {
-        "form": 7.2,
-        "rating": 8,
-        "distance": 5,
-        "going": 4,
-        "draw": 4.85,
-        "jockey": 1.36,
-        "trainer": 3.13,
-        "weight": 6,
-        "headToHead": 6,
-        "recencyMargin": 4.8
-      },
-      "knownRuns": 0,
-      "career": null,
-      "h2h": {
-        "record": "0-0",
-        "wins": 0,
-        "losses": 0,
-        "meetings": 0,
-        "smallSample": false,
-        "beats": [],
-        "losesTo": []
-      },
-      "recentForm": [],
-      "combo": null,
-      "jockeyRec": {
-        "starts": 3,
-        "wins": 0,
-        "places": 1,
-        "winPct": 0,
-        "placePct": 33,
-        "record": "0-3"
-      },
-      "trainerRec": {
-        "starts": 44,
-        "wins": 6,
-        "places": 17,
-        "winPct": 14,
-        "record": "6-44"
-      },
-      "partnership": null,
-      "classMove": null,
-      "reasoning": [
-        "Against it: lightly-supported jockey booking; unproven at this trip.",
-        "No form data — scored on today's racecard only."
-      ],
-      "_strengths": [],
-      "_concerns": [
-        "jockey",
-        "distance"
-      ],
-      "_strReasons": [],
-      "_conReasons": [
-        "lightly-supported jockey booking",
-        "unproven at this trip"
+        "outclassed by this field"
       ],
       "rank": 7,
-      "pWin": 0.0835,
-      "pPlace": 0.2496,
-      "pMarket": null,
-      "edge": null
-    },
-    {
-      "name": "Sport Of Kings",
-      "key": "SPORT OF KINGS",
-      "draw": 10,
-      "rating": null,
-      "jockey": "Kabelo Matsunyane",
-      "trainer": "Vaughan Marshall",
-      "weight": 59,
-      "odds": null,
-      "oddsDecimal": null,
-      "score": 51.7,
-      "factors": {
-        "form": 0.4,
-        "rating": 0.5,
-        "distance": 0.5,
-        "going": 0.5,
-        "draw": 0.654,
-        "jockey": 0.689,
-        "trainer": 0.53,
-        "weight": 1,
-        "headToHead": 0.5,
-        "recencyMargin": 0.4
-      },
-      "contrib": {
-        "form": 7.2,
-        "rating": 8,
-        "distance": 5,
-        "going": 4,
-        "draw": 3.92,
-        "jockey": 2.07,
-        "trainer": 2.65,
-        "weight": 6,
-        "headToHead": 6,
-        "recencyMargin": 4.8
-      },
-      "knownRuns": 0,
-      "career": null,
-      "h2h": {
-        "record": "0-0",
-        "wins": 0,
-        "losses": 0,
-        "meetings": 0,
-        "smallSample": false,
-        "beats": [],
-        "losesTo": []
-      },
-      "recentForm": [],
-      "combo": {
-        "starts": 4,
-        "wins": 1,
-        "places": 1,
-        "winPct": 25,
-        "record": "1-4"
-      },
-      "jockeyRec": {
-        "starts": 62,
-        "wins": 10,
-        "places": 25,
-        "winPct": 16,
-        "placePct": 40,
-        "record": "10-62"
-      },
-      "trainerRec": {
-        "starts": 191,
-        "wins": 17,
-        "places": 65,
-        "winPct": 9,
-        "record": "17-191"
-      },
-      "partnership": null,
-      "classMove": null,
-      "reasoning": [
-        "Why it can win: 16%-strike jockey booked.",
-        "Against it: unproven at this trip; questions on the going.",
-        "No form data — scored on today's racecard only."
-      ],
-      "_strengths": [
-        "jockey"
-      ],
-      "_concerns": [
-        "distance",
-        "going"
-      ],
-      "_strReasons": [
-        "16%-strike jockey booked"
-      ],
-      "_conReasons": [
-        "unproven at this trip",
-        "questions on the going"
-      ],
-      "rank": 8,
-      "pWin": 0.0803,
-      "pPlace": 0.2412,
+      "pWin": 0.0543,
+      "pPlace": 0.1807,
       "pMarket": null,
       "edge": null
     },
@@ -766,15 +762,15 @@
       "weight": 59,
       "odds": null,
       "oddsDecimal": null,
-      "score": 51.4,
+      "score": 51.3,
       "factors": {
         "form": 0.4,
         "rating": 0.5,
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.577,
-        "jockey": 0.596,
-        "trainer": 0.612,
+        "jockey": 0.603,
+        "trainer": 0.602,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -785,8 +781,8 @@
         "distance": 5,
         "going": 4,
         "draw": 3.46,
-        "jockey": 1.79,
-        "trainer": 3.06,
+        "jockey": 1.81,
+        "trainer": 3.01,
         "weight": 6,
         "headToHead": 6,
         "recencyMargin": 4.8
@@ -804,56 +800,61 @@
       },
       "recentForm": [],
       "combo": {
-        "starts": 18,
-        "wins": 1,
-        "places": 4,
-        "winPct": 6,
-        "record": "1-18"
+        "starts": 26,
+        "wins": 2,
+        "places": 6,
+        "winPct": 8,
+        "record": "2-26"
       },
       "jockeyRec": {
-        "starts": 190,
-        "wins": 22,
-        "places": 74,
+        "starts": 288,
+        "wins": 34,
+        "places": 105,
         "winPct": 12,
-        "placePct": 39,
-        "record": "22-190"
+        "placePct": 36,
+        "record": "34-288"
       },
       "trainerRec": {
-        "starts": 155,
-        "wins": 19,
-        "places": 60,
+        "starts": 229,
+        "wins": 27,
+        "places": 83,
         "winPct": 12,
-        "record": "19-155"
+        "record": "27-229"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
-        "Against it: unproven at this trip; questions on the going.",
+        "Against it: outclassed by this field; unproven at this trip.",
         "No form data — scored on today's racecard only."
       ],
       "_strengths": [],
       "_concerns": [
-        "distance",
-        "going"
+        "headToHead",
+        "distance"
       ],
       "_strReasons": [],
       "_conReasons": [
-        "unproven at this trip",
-        "questions on the going"
+        "outclassed by this field",
+        "unproven at this trip"
       ],
-      "rank": 9,
-      "pWin": 0.079,
-      "pPlace": 0.2376,
+      "rank": 8,
+      "pWin": 0.0509,
+      "pPlace": 0.1699,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Running Shoes",
-      "key": "RUNNING SHOES",
-      "draw": 13,
+      "name": "Sport Of Kings",
+      "key": "SPORT OF KINGS",
+      "draw": 10,
       "rating": null,
-      "jockey": "Craig Zackey",
-      "trainer": "Dean Kannemeyer",
+      "jockey": "Kabelo Matsunyane",
+      "trainer": "Vaughan Marshall",
       "weight": 59,
       "odds": null,
       "oddsDecimal": null,
@@ -863,9 +864,9 @@
         "rating": 0.5,
         "distance": 0.5,
         "going": 0.5,
-        "draw": 0.538,
-        "jockey": 0.698,
-        "trainer": 0.567,
+        "draw": 0.654,
+        "jockey": 0.579,
+        "trainer": 0.503,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -875,9 +876,9 @@
         "rating": 8,
         "distance": 5,
         "going": 4,
-        "draw": 3.23,
-        "jockey": 2.09,
-        "trainer": 2.83,
+        "draw": 3.92,
+        "jockey": 1.74,
+        "trainer": 2.52,
         "weight": 6,
         "headToHead": 6,
         "recencyMargin": 4.8
@@ -895,56 +896,56 @@
       },
       "recentForm": [],
       "combo": {
-        "starts": 42,
-        "wins": 5,
-        "places": 15,
-        "winPct": 12,
-        "record": "5-42"
+        "starts": 22,
+        "wins": 1,
+        "places": 6,
+        "winPct": 5,
+        "record": "1-22"
       },
       "jockeyRec": {
-        "starts": 237,
-        "wins": 37,
-        "places": 100,
-        "winPct": 16,
-        "placePct": 42,
-        "record": "37-237"
+        "starts": 137,
+        "wins": 15,
+        "places": 43,
+        "winPct": 11,
+        "placePct": 31,
+        "record": "15-137"
       },
       "trainerRec": {
-        "starts": 56,
-        "wins": 6,
-        "places": 17,
-        "winPct": 11,
-        "record": "6-56"
+        "starts": 320,
+        "wins": 25,
+        "places": 102,
+        "winPct": 8,
+        "record": "25-320"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
-        "Why it can win: 16%-strike jockey booked.",
-        "Against it: drawn wide (13); unproven at this trip.",
+        "Against it: outclassed by this field; stable out of form.",
         "No form data — scored on today's racecard only."
       ],
-      "_strengths": [
-        "jockey"
-      ],
+      "_strengths": [],
       "_concerns": [
-        "draw",
-        "distance"
+        "headToHead",
+        "trainer"
       ],
-      "_strReasons": [
-        "16%-strike jockey booked"
-      ],
+      "_strReasons": [],
       "_conReasons": [
-        "drawn wide (13)",
-        "unproven at this trip"
+        "outclassed by this field",
+        "stable out of form"
       ],
-      "rank": 10,
-      "pWin": 0.0782,
-      "pPlace": 0.2353,
+      "rank": 9,
+      "pWin": 0.0506,
+      "pPlace": 0.169,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Refiner's Fire",
+      "name": "REFINER'S FIRE",
       "key": "REFINERS FIRE",
       "draw": 11,
       "rating": 66,
@@ -953,15 +954,15 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 47,
+      "score": 47.3,
       "factors": {
         "form": 0.355,
         "rating": 0.5,
         "distance": 0.636,
         "going": 0.621,
         "draw": 0.615,
-        "jockey": 0.467,
-        "trainer": 0.407,
+        "jockey": 0.5,
+        "trainer": 0.438,
         "weight": 0,
         "headToHead": 0.5,
         "recencyMargin": 0.525
@@ -972,8 +973,8 @@
         "distance": 6.36,
         "going": 4.97,
         "draw": 3.69,
-        "jockey": 1.4,
-        "trainer": 2.03,
+        "jockey": 1.5,
+        "trainer": 2.19,
         "weight": 0,
         "headToHead": 6,
         "recencyMargin": 6.3
@@ -993,20 +994,13 @@
         "8th of 12 last start."
       ],
       "combo": null,
-      "jockeyRec": {
-        "starts": 2,
-        "wins": 0,
-        "places": 0,
-        "winPct": 0,
-        "placePct": 0,
-        "record": "0-2"
-      },
+      "jockeyRec": null,
       "trainerRec": {
-        "starts": 33,
-        "wins": 1,
-        "places": 6,
-        "winPct": 3,
-        "record": "1-33"
+        "starts": 42,
+        "wins": 2,
+        "places": 7,
+        "winPct": 5,
+        "record": "2-42"
       },
       "partnership": {
         "starts": 0,
@@ -1021,13 +1015,11 @@
       },
       "reasoning": [
         "8th of 12 last start.",
-        "Why it can win: suited to this distance; acts on the going; hitting the line hard lately.",
+        "Why it can win: hitting the line hard lately.",
         "Against it: stable out of form; top-weight (60kg).",
         "Dropping in class: Stakes → Maiden Plate since last run."
       ],
       "_strengths": [
-        "distance",
-        "going",
         "recencyMargin"
       ],
       "_concerns": [
@@ -1035,17 +1027,218 @@
         "weight"
       ],
       "_strReasons": [
-        "suited to this distance",
-        "acts on the going",
         "hitting the line hard lately"
       ],
       "_conReasons": [
         "stable out of form",
         "top-weight (60kg)"
       ],
+      "rank": 10,
+      "pWin": 0.0408,
+      "pPlace": 0.138,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Snow Space",
+      "key": "SNOW SPACE",
+      "draw": 5,
+      "rating": null,
+      "jockey": "Serino Moodley",
+      "trainer": "Greg Ennion",
+      "weight": 59,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 44,
+      "factors": {
+        "form": 0.114,
+        "rating": 0.5,
+        "distance": 0.415,
+        "going": 0.415,
+        "draw": 0.846,
+        "jockey": 0.716,
+        "trainer": 0.526,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.236
+      },
+      "contrib": {
+        "form": 2.06,
+        "rating": 8,
+        "distance": 4.15,
+        "going": 3.32,
+        "draw": 5.08,
+        "jockey": 2.15,
+        "trainer": 2.63,
+        "weight": 6,
+        "headToHead": 6,
+        "recencyMargin": 2.83
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "8th of 8 last start."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 76,
+        "wins": 13,
+        "places": 33,
+        "winPct": 17,
+        "placePct": 43,
+        "record": "13-76"
+      },
+      "trainerRec": {
+        "starts": 194,
+        "wins": 17,
+        "places": 58,
+        "winPct": 9,
+        "record": "17-194"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "8th of 8 last start.",
+        "Against it: unproven at this trip; questions on the going."
+      ],
+      "_strengths": [],
+      "_concerns": [
+        "distance",
+        "going"
+      ],
+      "_strReasons": [],
+      "_conReasons": [
+        "unproven at this trip",
+        "questions on the going"
+      ],
       "rank": 11,
-      "pWin": 0.0621,
-      "pPlace": 0.1906,
+      "pWin": 0.0341,
+      "pPlace": 0.116,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "At It Again",
+      "key": "AT IT AGAIN",
+      "draw": 1,
+      "rating": null,
+      "jockey": "Mickaelle Michel",
+      "trainer": "Justin Snaith",
+      "weight": 59,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 42.4,
+      "factors": {
+        "form": 0.111,
+        "rating": 0.5,
+        "distance": 0.422,
+        "going": 0.422,
+        "draw": 1,
+        "jockey": 0.535,
+        "trainer": 0.709,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0
+      },
+      "contrib": {
+        "form": 2,
+        "rating": 8,
+        "distance": 4.22,
+        "going": 3.38,
+        "draw": 6,
+        "jockey": 1.6,
+        "trainer": 3.55,
+        "weight": 6,
+        "headToHead": 6,
+        "recencyMargin": 0
+      },
+      "knownRuns": 1,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "9th of 10 last start."
+      ],
+      "combo": {
+        "starts": 10,
+        "wins": 1,
+        "places": 4,
+        "winPct": 10,
+        "record": "1-10"
+      },
+      "jockeyRec": {
+        "starts": 65,
+        "wins": 6,
+        "places": 17,
+        "winPct": 9,
+        "placePct": 26,
+        "record": "6-65"
+      },
+      "trainerRec": {
+        "starts": 624,
+        "wins": 99,
+        "places": 266,
+        "winPct": 16,
+        "record": "99-624"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "9th of 10 last start.",
+        "Why it can win: drawn 1 — a handy low draw.",
+        "Against it: well beaten lately; patchy recent form."
+      ],
+      "_strengths": [
+        "draw"
+      ],
+      "_concerns": [
+        "recencyMargin",
+        "form"
+      ],
+      "_strReasons": [
+        "drawn 1 — a handy low draw"
+      ],
+      "_conReasons": [
+        "well beaten lately",
+        "patchy recent form"
+      ],
+      "rank": 12,
+      "pWin": 0.0312,
+      "pPlace": 0.1066,
       "pMarket": null,
       "edge": null
     },
@@ -1059,15 +1252,15 @@
       "weight": 59,
       "odds": null,
       "oddsDecimal": null,
-      "score": 42.1,
+      "score": 42.3,
       "factors": {
         "form": 0.083,
         "rating": 0.5,
         "distance": 0.404,
         "going": 0.404,
         "draw": 0.692,
-        "jockey": 0.558,
-        "trainer": 0.682,
+        "jockey": 0.573,
+        "trainer": 0.709,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.2
@@ -1078,8 +1271,8 @@
         "distance": 4.04,
         "going": 3.23,
         "draw": 4.15,
-        "jockey": 1.67,
-        "trainer": 3.41,
+        "jockey": 1.72,
+        "trainer": 3.55,
         "weight": 6,
         "headToHead": 6,
         "recencyMargin": 2.4
@@ -1099,26 +1292,26 @@
         "12th of 13 last start."
       ],
       "combo": {
-        "starts": 9,
+        "starts": 16,
         "wins": 1,
-        "places": 4,
-        "winPct": 11,
-        "record": "1-9"
+        "places": 6,
+        "winPct": 6,
+        "record": "1-16"
       },
       "jockeyRec": {
-        "starts": 139,
-        "wins": 14,
-        "places": 55,
-        "winPct": 10,
-        "placePct": 40,
-        "record": "14-139"
+        "starts": 188,
+        "wins": 20,
+        "places": 71,
+        "winPct": 11,
+        "placePct": 38,
+        "record": "20-188"
       },
       "trainerRec": {
-        "starts": 342,
-        "wins": 51,
-        "places": 140,
-        "winPct": 15,
-        "record": "51-342"
+        "starts": 624,
+        "wins": 99,
+        "places": 266,
+        "winPct": 16,
+        "record": "99-624"
       },
       "partnership": {
         "starts": 1,
@@ -1146,105 +1339,9 @@
         "patchy recent form",
         "unproven at this trip"
       ],
-      "rank": 12,
-      "pWin": 0.0475,
-      "pPlace": 0.1482,
-      "pMarket": null,
-      "edge": null
-    },
-    {
-      "name": "Snow Space",
-      "key": "SNOW SPACE",
-      "draw": 5,
-      "rating": null,
-      "jockey": "Serino Moodley",
-      "trainer": "Greg Ennion",
-      "weight": 59,
-      "odds": null,
-      "oddsDecimal": null,
-      "score": 36.8,
-      "factors": {
-        "form": 0,
-        "rating": 0.5,
-        "distance": 0.35,
-        "going": 0.35,
-        "draw": 0.846,
-        "jockey": 0.518,
-        "trainer": 0.484,
-        "weight": 1,
-        "headToHead": 0.5,
-        "recencyMargin": 0
-      },
-      "contrib": {
-        "form": 0,
-        "rating": 8,
-        "distance": 3.5,
-        "going": 2.8,
-        "draw": 5.08,
-        "jockey": 1.55,
-        "trainer": 2.42,
-        "weight": 6,
-        "headToHead": 6,
-        "recencyMargin": 0
-      },
-      "knownRuns": 1,
-      "career": null,
-      "h2h": {
-        "record": "0-0",
-        "wins": 0,
-        "losses": 0,
-        "meetings": 0,
-        "smallSample": false,
-        "beats": [],
-        "losesTo": []
-      },
-      "recentForm": [
-        "8th of 8 last start."
-      ],
-      "combo": null,
-      "jockeyRec": {
-        "starts": 47,
-        "wins": 4,
-        "places": 16,
-        "winPct": 9,
-        "placePct": 34,
-        "record": "4-47"
-      },
-      "trainerRec": {
-        "starts": 142,
-        "wins": 10,
-        "places": 41,
-        "winPct": 7,
-        "record": "10-142"
-      },
-      "partnership": {
-        "starts": 0,
-        "wins": 0,
-        "places": 0,
-        "newPartnership": true
-      },
-      "classMove": {
-        "from": "Maiden Plate",
-        "to": "Maiden Plate",
-        "direction": "same"
-      },
-      "reasoning": [
-        "8th of 8 last start.",
-        "Against it: patchy recent form; unproven at this trip."
-      ],
-      "_strengths": [],
-      "_concerns": [
-        "form",
-        "distance"
-      ],
-      "_strReasons": [],
-      "_conReasons": [
-        "patchy recent form",
-        "unproven at this trip"
-      ],
       "rank": 13,
-      "pWin": 0.0355,
-      "pPlace": 0.1123,
+      "pWin": 0.031,
+      "pPlace": 0.106,
       "pMarket": null,
       "edge": null
     }
@@ -1252,93 +1349,37 @@
   "comparison": [
     {
       "no": null,
-      "name": "Heart Of A King",
+      "name": "Running Shoes",
       "rank": 1,
-      "score": 54.3,
+      "score": 82.3,
       "rating": null,
-      "draw": 2,
+      "draw": 13,
       "weight": 59,
       "odds": null,
       "marketRank": null,
       "marketDisagree": false,
-      "jockey": "Andrew Fortune",
-      "trainer": "Justin Snaith",
-      "lastFive": "—",
-      "runsKnown": 0,
+      "jockey": "Craig Zackey",
+      "trainer": "Dean Kannemeyer",
+      "lastFive": "22",
+      "runsKnown": 2,
       "factors": {
-        "form": 0.4,
+        "form": 0.914,
         "rating": 0.5,
-        "distance": 0.5,
-        "going": 0.5,
-        "draw": 0.962,
-        "jockey": 0.637,
-        "trainer": 0.682,
+        "distance": 0.942,
+        "going": 0.942,
+        "draw": 0.538,
+        "jockey": 0.788,
+        "trainer": 0.62,
         "weight": 1,
-        "headToHead": 0.5,
-        "recencyMargin": 0.4
-      }
-    },
-    {
-      "no": null,
-      "name": "At It Again",
-      "rank": 2,
-      "score": 54.3,
-      "rating": null,
-      "draw": 1,
-      "weight": 59,
-      "odds": null,
-      "marketRank": null,
-      "marketDisagree": false,
-      "jockey": "Mickaelle Michel",
-      "trainer": "Justin Snaith",
-      "lastFive": "—",
-      "runsKnown": 0,
-      "factors": {
-        "form": 0.4,
-        "rating": 0.5,
-        "distance": 0.5,
-        "going": 0.5,
-        "draw": 1,
-        "jockey": 0.559,
-        "trainer": 0.682,
-        "weight": 1,
-        "headToHead": 0.5,
-        "recencyMargin": 0.4
-      }
-    },
-    {
-      "no": null,
-      "name": "John Coltrane",
-      "rank": 3,
-      "score": 53.6,
-      "rating": null,
-      "draw": 7,
-      "weight": 59,
-      "odds": null,
-      "marketRank": null,
-      "marketDisagree": false,
-      "jockey": "R Fourie",
-      "trainer": "Justin Snaith",
-      "lastFive": "—",
-      "runsKnown": 0,
-      "factors": {
-        "form": 0.4,
-        "rating": 0.5,
-        "distance": 0.5,
-        "going": 0.5,
-        "draw": 0.769,
-        "jockey": 0.801,
-        "trainer": 0.682,
-        "weight": 1,
-        "headToHead": 0.5,
-        "recencyMargin": 0.4
+        "headToHead": 1,
+        "recencyMargin": 0.905
       }
     },
     {
       "no": null,
       "name": "Masterofphotografy",
-      "rank": 4,
-      "score": 53.6,
+      "rank": 2,
+      "score": 68.2,
       "rating": null,
       "draw": 4,
       "weight": 59,
@@ -1347,26 +1388,82 @@
       "marketDisagree": false,
       "jockey": "A Mgudlwa",
       "trainer": "Lucinda Woodruff",
-      "lastFive": "—",
-      "runsKnown": 0,
+      "lastFive": "5",
+      "runsKnown": 1,
       "factors": {
-        "form": 0.4,
+        "form": 0.692,
         "rating": 0.5,
-        "distance": 0.5,
-        "going": 0.5,
+        "distance": 0.8,
+        "going": 0.8,
         "draw": 0.885,
-        "jockey": 0.644,
-        "trainer": 0.634,
+        "jockey": 0.71,
+        "trainer": 0.604,
         "weight": 1,
         "headToHead": 0.5,
-        "recencyMargin": 0.4
+        "recencyMargin": 0.683
+      }
+    },
+    {
+      "no": null,
+      "name": "John Coltrane",
+      "rank": 3,
+      "score": 64.6,
+      "rating": null,
+      "draw": 7,
+      "weight": 59,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "R Fourie",
+      "trainer": "Justin Snaith",
+      "lastFive": "5",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.733,
+        "rating": 0.5,
+        "distance": 0.827,
+        "going": 0.827,
+        "draw": 0.769,
+        "jockey": 0.848,
+        "trainer": 0.709,
+        "weight": 1,
+        "headToHead": 0,
+        "recencyMargin": 0.767
+      }
+    },
+    {
+      "no": null,
+      "name": "Heart Of A King",
+      "rank": 4,
+      "score": 59.9,
+      "rating": null,
+      "draw": 2,
+      "weight": 59,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Andrew Fortune",
+      "trainer": "Justin Snaith",
+      "lastFive": "7",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.455,
+        "rating": 0.5,
+        "distance": 0.645,
+        "going": 0.645,
+        "draw": 0.962,
+        "jockey": 0.795,
+        "trainer": 0.709,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.504
       }
     },
     {
       "no": null,
       "name": "Umgijimi",
       "rank": 5,
-      "score": 53,
+      "score": 53.6,
       "rating": null,
       "draw": 3,
       "weight": 59,
@@ -1383,8 +1480,36 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.923,
-        "jockey": 0.601,
-        "trainer": 0.505,
+        "jockey": 0.856,
+        "trainer": 0.475,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Line Them Up",
+      "rank": 6,
+      "score": 52.5,
+      "rating": null,
+      "draw": 6,
+      "weight": 59,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Petra Porffy",
+      "trainer": "Patrick Kruyer",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.808,
+        "jockey": 0.459,
+        "trainer": 0.639,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -1393,7 +1518,7 @@
     {
       "no": null,
       "name": "Landed Gentry",
-      "rank": 6,
+      "rank": 7,
       "score": 52.5,
       "rating": null,
       "draw": 8,
@@ -1411,64 +1536,8 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.731,
-        "jockey": 0.356,
-        "trainer": 0.788,
-        "weight": 1,
-        "headToHead": 0.5,
-        "recencyMargin": 0.4
-      }
-    },
-    {
-      "no": null,
-      "name": "Line Them Up",
-      "rank": 7,
-      "score": 52.4,
-      "rating": null,
-      "draw": 6,
-      "weight": 59,
-      "odds": null,
-      "marketRank": null,
-      "marketDisagree": false,
-      "jockey": "Petra Porffy",
-      "trainer": "Patrick Kruyer",
-      "lastFive": "—",
-      "runsKnown": 0,
-      "factors": {
-        "form": 0.4,
-        "rating": 0.5,
-        "distance": 0.5,
-        "going": 0.5,
-        "draw": 0.808,
-        "jockey": 0.454,
-        "trainer": 0.626,
-        "weight": 1,
-        "headToHead": 0.5,
-        "recencyMargin": 0.4
-      }
-    },
-    {
-      "no": null,
-      "name": "Sport Of Kings",
-      "rank": 8,
-      "score": 51.7,
-      "rating": null,
-      "draw": 10,
-      "weight": 59,
-      "odds": null,
-      "marketRank": null,
-      "marketDisagree": false,
-      "jockey": "Kabelo Matsunyane",
-      "trainer": "Vaughan Marshall",
-      "lastFive": "—",
-      "runsKnown": 0,
-      "factors": {
-        "form": 0.4,
-        "rating": 0.5,
-        "distance": 0.5,
-        "going": 0.5,
-        "draw": 0.654,
-        "jockey": 0.689,
-        "trainer": 0.53,
+        "jockey": 0.388,
+        "trainer": 0.761,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -1477,8 +1546,8 @@
     {
       "no": null,
       "name": "Weston County",
-      "rank": 9,
-      "score": 51.4,
+      "rank": 8,
+      "score": 51.3,
       "rating": null,
       "draw": 12,
       "weight": 59,
@@ -1495,8 +1564,8 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.577,
-        "jockey": 0.596,
-        "trainer": 0.612,
+        "jockey": 0.603,
+        "trainer": 0.602,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -1504,17 +1573,17 @@
     },
     {
       "no": null,
-      "name": "Running Shoes",
-      "rank": 10,
+      "name": "Sport Of Kings",
+      "rank": 9,
       "score": 51.2,
       "rating": null,
-      "draw": 13,
+      "draw": 10,
       "weight": 59,
       "odds": null,
       "marketRank": null,
       "marketDisagree": false,
-      "jockey": "Craig Zackey",
-      "trainer": "Dean Kannemeyer",
+      "jockey": "Kabelo Matsunyane",
+      "trainer": "Vaughan Marshall",
       "lastFive": "—",
       "runsKnown": 0,
       "factors": {
@@ -1522,9 +1591,9 @@
         "rating": 0.5,
         "distance": 0.5,
         "going": 0.5,
-        "draw": 0.538,
-        "jockey": 0.698,
-        "trainer": 0.567,
+        "draw": 0.654,
+        "jockey": 0.579,
+        "trainer": 0.503,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -1532,9 +1601,9 @@
     },
     {
       "no": null,
-      "name": "Refiner's Fire",
-      "rank": 11,
-      "score": 47,
+      "name": "REFINER'S FIRE",
+      "rank": 10,
+      "score": 47.3,
       "rating": 66,
       "draw": 11,
       "weight": 60,
@@ -1551,8 +1620,8 @@
         "distance": 0.636,
         "going": 0.621,
         "draw": 0.615,
-        "jockey": 0.467,
-        "trainer": 0.407,
+        "jockey": 0.5,
+        "trainer": 0.438,
         "weight": 0,
         "headToHead": 0.5,
         "recencyMargin": 0.525
@@ -1560,9 +1629,65 @@
     },
     {
       "no": null,
-      "name": "Mountain Music",
+      "name": "Snow Space",
+      "rank": 11,
+      "score": 44,
+      "rating": null,
+      "draw": 5,
+      "weight": 59,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Serino Moodley",
+      "trainer": "Greg Ennion",
+      "lastFive": "98",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.114,
+        "rating": 0.5,
+        "distance": 0.415,
+        "going": 0.415,
+        "draw": 0.846,
+        "jockey": 0.716,
+        "trainer": 0.526,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.236
+      }
+    },
+    {
+      "no": null,
+      "name": "At It Again",
       "rank": 12,
-      "score": 42.1,
+      "score": 42.4,
+      "rating": null,
+      "draw": 1,
+      "weight": 59,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Mickaelle Michel",
+      "trainer": "Justin Snaith",
+      "lastFive": "9",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.111,
+        "rating": 0.5,
+        "distance": 0.422,
+        "going": 0.422,
+        "draw": 1,
+        "jockey": 0.535,
+        "trainer": 0.709,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0
+      }
+    },
+    {
+      "no": null,
+      "name": "Mountain Music",
+      "rank": 13,
+      "score": 42.3,
       "rating": null,
       "draw": 9,
       "weight": 59,
@@ -1579,43 +1704,29 @@
         "distance": 0.404,
         "going": 0.404,
         "draw": 0.692,
-        "jockey": 0.558,
-        "trainer": 0.682,
+        "jockey": 0.573,
+        "trainer": 0.709,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.2
       }
-    },
-    {
-      "no": null,
-      "name": "Snow Space",
-      "rank": 13,
-      "score": 36.8,
-      "rating": null,
-      "draw": 5,
-      "weight": 59,
-      "odds": null,
-      "marketRank": null,
-      "marketDisagree": false,
-      "jockey": "Serino Moodley",
-      "trainer": "Greg Ennion",
-      "lastFive": "8",
-      "runsKnown": 1,
-      "factors": {
-        "form": 0,
-        "rating": 0.5,
-        "distance": 0.35,
-        "going": 0.35,
-        "draw": 0.846,
-        "jockey": 0.518,
-        "trainer": 0.484,
-        "weight": 1,
-        "headToHead": 0.5,
-        "recencyMargin": 0
-      }
     }
   ],
   "headToHead": [
+    {
+      "name": "Running Shoes",
+      "key": "RUNNING SHOES",
+      "points": 1.032,
+      "wins": 1,
+      "losses": 0,
+      "meetings": 1,
+      "beats": [
+        "John Coltrane"
+      ],
+      "losesTo": [],
+      "record": "1-0",
+      "smallSample": true
+    },
     {
       "name": "Weston County",
       "key": "WESTON COUNTY",
@@ -1629,32 +1740,8 @@
       "smallSample": false
     },
     {
-      "name": "Refiner's Fire",
+      "name": "REFINER'S FIRE",
       "key": "REFINERS FIRE",
-      "points": 0,
-      "wins": 0,
-      "losses": 0,
-      "meetings": 0,
-      "beats": [],
-      "losesTo": [],
-      "record": "0-0",
-      "smallSample": false
-    },
-    {
-      "name": "Running Shoes",
-      "key": "RUNNING SHOES",
-      "points": 0,
-      "wins": 0,
-      "losses": 0,
-      "meetings": 0,
-      "beats": [],
-      "losesTo": [],
-      "record": "0-0",
-      "smallSample": false
-    },
-    {
-      "name": "John Coltrane",
-      "key": "JOHN COLTRANE",
       "points": 0,
       "wins": 0,
       "losses": 0,
@@ -1771,9 +1858,23 @@
       "losesTo": [],
       "record": "0-0",
       "smallSample": false
+    },
+    {
+      "name": "John Coltrane",
+      "key": "JOHN COLTRANE",
+      "points": -1.032,
+      "wins": 0,
+      "losses": 1,
+      "meetings": 1,
+      "beats": [],
+      "losesTo": [
+        "Running Shoes"
+      ],
+      "record": "0-1",
+      "smallSample": true
     }
   ],
-  "strongest": "Weston County",
+  "strongest": "Running Shoes",
   "places": 3,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

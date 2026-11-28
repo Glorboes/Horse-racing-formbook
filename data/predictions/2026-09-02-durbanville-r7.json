@@ -9,7 +9,7 @@
   "surface": null,
   "classLabel": "Stakes",
   "source": "sportinglife",
-  "generated": "2026-11-28T09:23:45.725Z",
+  "generated": "2026-11-28T11:37:26.863Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
@@ -24,14 +24,14 @@
       "weight": 62.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 70.6,
+      "score": 70.7,
       "factors": {
         "form": 0.9,
         "rating": 0.5,
         "distance": 0.935,
         "going": 0.935,
         "draw": 0.786,
-        "jockey": 0.548,
+        "jockey": 0.551,
         "trainer": 0.455,
         "weight": 0.143,
         "headToHead": 0.567,
@@ -43,7 +43,7 @@
         "distance": 9.35,
         "going": 7.48,
         "draw": 4.71,
-        "jockey": 1.64,
+        "jockey": 1.65,
         "trainer": 2.27,
         "weight": 0.86,
         "headToHead": 6.8,
@@ -65,12 +65,12 @@
       ],
       "combo": null,
       "jockeyRec": {
-        "starts": 196,
-        "wins": 35,
-        "places": 102,
+        "starts": 171,
+        "wins": 31,
+        "places": 90,
         "winPct": 18,
-        "placePct": 52,
-        "record": "35-196"
+        "placePct": 53,
+        "record": "31-171"
       },
       "trainerRec": {
         "starts": 12,
@@ -109,13 +109,13 @@
         "top-weight (62.5kg)"
       ],
       "rank": 1,
-      "pWin": 0.2336,
-      "pPlace": 0.4472,
+      "pWin": 0.2366,
+      "pPlace": 0.4517,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Pushing Limits",
+      "name": "PUSHING LIMITS",
       "key": "PUSHING LIMITS",
       "draw": 8,
       "rating": 73,
@@ -124,15 +124,15 @@
       "weight": 62.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 68.8,
+      "score": 68.4,
       "factors": {
         "form": 0.667,
         "rating": 1,
         "distance": 0.783,
         "going": 0.45,
         "draw": 0.5,
-        "jockey": 0.439,
-        "trainer": 0.595,
+        "jockey": 0.394,
+        "trainer": 0.538,
         "weight": 0.143,
         "headToHead": 0.567,
         "recencyMargin": 0.975
@@ -143,8 +143,8 @@
         "distance": 7.83,
         "going": 3.6,
         "draw": 3,
-        "jockey": 1.32,
-        "trainer": 2.97,
+        "jockey": 1.18,
+        "trainer": 2.69,
         "weight": 0.86,
         "headToHead": 6.8,
         "recencyMargin": 11.7
@@ -171,19 +171,19 @@
         "record": "0-1"
       },
       "jockeyRec": {
-        "starts": 125,
-        "wins": 12,
-        "places": 45,
-        "winPct": 10,
-        "placePct": 36,
-        "record": "12-125"
+        "starts": 71,
+        "wins": 4,
+        "places": 20,
+        "winPct": 6,
+        "placePct": 28,
+        "record": "4-71"
       },
       "trainerRec": {
-        "starts": 30,
-        "wins": 7,
-        "places": 19,
-        "winPct": 23,
-        "record": "7-30"
+        "starts": 16,
+        "wins": 3,
+        "places": 9,
+        "winPct": 19,
+        "record": "3-16"
       },
       "partnership": {
         "starts": 0,
@@ -194,7 +194,7 @@
       "classMove": null,
       "reasoning": [
         "Beaten only a head into 3rd last start — right there.",
-        "Why it can win: top-rated in the field (MR 73); stable in form (23%); hitting the line hard lately.",
+        "Why it can win: top-rated in the field (MR 73); stable in form (19%); hitting the line hard lately.",
         "Against it: questions on the going; drawn wide (8)."
       ],
       "_strengths": [
@@ -208,7 +208,7 @@
       ],
       "_strReasons": [
         "top-rated in the field (MR 73)",
-        "stable in form (23%)",
+        "stable in form (19%)",
         "hitting the line hard lately"
       ],
       "_conReasons": [
@@ -216,13 +216,13 @@
         "drawn wide (8)"
       ],
       "rank": 2,
-      "pWin": 0.2117,
-      "pPlace": 0.4129,
+      "pWin": 0.2085,
+      "pPlace": 0.4078,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "El Cohete",
+      "name": "EL COHETE",
       "key": "EL COHETE",
       "draw": 1,
       "rating": null,
@@ -231,14 +231,14 @@
       "weight": 56.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 68.6,
+      "score": 68.4,
       "factors": {
         "form": 0.577,
         "rating": 0.5,
         "distance": 0.733,
         "going": 0.791,
         "draw": 1,
-        "jockey": 0.655,
+        "jockey": 0.597,
         "trainer": 0.407,
         "weight": 1,
         "headToHead": 1,
@@ -250,7 +250,7 @@
         "distance": 7.33,
         "going": 6.33,
         "draw": 6,
-        "jockey": 1.96,
+        "jockey": 1.79,
         "trainer": 2.04,
         "weight": 6,
         "headToHead": 12,
@@ -265,7 +265,7 @@
         "meetings": 1,
         "smallSample": true,
         "beats": [
-          "Miss Smiley"
+          "MISS SMILEY"
         ],
         "losesTo": []
       },
@@ -280,12 +280,12 @@
         "record": "1-7"
       },
       "jockeyRec": {
-        "starts": 189,
-        "wins": 49,
-        "places": 89,
-        "winPct": 26,
-        "placePct": 47,
-        "record": "49-189"
+        "starts": 110,
+        "wins": 24,
+        "places": 48,
+        "winPct": 22,
+        "placePct": 44,
+        "record": "24-110"
       },
       "trainerRec": {
         "starts": 139,
@@ -308,10 +308,10 @@
       },
       "reasoning": [
         "7th of 9 last start.",
-        "Why it can win: drawn 1 — a handy low draw; 26%-strike jockey booked; well-in at the weights (56.5kg).",
+        "Why it can win: drawn 1 — a handy low draw; 22%-strike jockey booked; well-in at the weights (56.5kg).",
         "Rising in class: Maiden Plate → Stakes since last run.",
-        "Jockey K De Melo in form (26% strike).",
-        "Has beaten Miss Smiley before (H2H 1-0 ⚠ small sample)."
+        "Jockey K De Melo in form (22% strike).",
+        "Has beaten MISS SMILEY before (H2H 1-0 ⚠ small sample)."
       ],
       "_strengths": [
         "draw",
@@ -321,18 +321,18 @@
       "_concerns": [],
       "_strReasons": [
         "drawn 1 — a handy low draw",
-        "26%-strike jockey booked",
+        "22%-strike jockey booked",
         "well-in at the weights (56.5kg)"
       ],
       "_conReasons": [],
       "rank": 3,
-      "pWin": 0.2094,
-      "pPlace": 0.4092,
+      "pWin": 0.2085,
+      "pPlace": 0.4078,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Miss Smiley",
+      "name": "MISS SMILEY",
       "key": "MISS SMILEY",
       "draw": 5,
       "rating": 69,
@@ -341,14 +341,14 @@
       "weight": 59.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 56.3,
+      "score": 56.2,
       "factors": {
         "form": 0.473,
         "rating": 0.818,
         "distance": 0.733,
         "going": 0.791,
         "draw": 0.714,
-        "jockey": 0.521,
+        "jockey": 0.514,
         "trainer": 0.407,
         "weight": 0.571,
         "headToHead": 0.134,
@@ -360,7 +360,7 @@
         "distance": 7.33,
         "going": 6.32,
         "draw": 4.29,
-        "jockey": 1.56,
+        "jockey": 1.54,
         "trainer": 2.04,
         "weight": 3.43,
         "headToHead": 1.6,
@@ -376,7 +376,7 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "El Cohete"
+          "EL COHETE"
         ]
       },
       "recentForm": [
@@ -384,12 +384,12 @@
       ],
       "combo": null,
       "jockeyRec": {
-        "starts": 94,
-        "wins": 15,
-        "places": 36,
+        "starts": 32,
+        "wins": 5,
+        "places": 12,
         "winPct": 16,
         "placePct": 38,
-        "record": "15-94"
+        "record": "5-32"
       },
       "trainerRec": {
         "starts": 139,
@@ -408,8 +408,8 @@
       "reasoning": [
         "11th of 11 last start.",
         "Why it can win: well-rated (MR 69).",
-        "Against it: patchy recent form; beaten by El Cohete before.",
-        "Beaten by El Cohete in the past (H2H 0-1 ⚠ small sample)."
+        "Against it: patchy recent form; beaten by EL COHETE before.",
+        "Beaten by EL COHETE in the past (H2H 0-1 ⚠ small sample)."
       ],
       "_strengths": [
         "rating"
@@ -423,16 +423,16 @@
       ],
       "_conReasons": [
         "patchy recent form",
-        "beaten by El Cohete before"
+        "beaten by EL COHETE before"
       ],
       "rank": 4,
       "pWin": 0.1067,
-      "pPlace": 0.2242,
+      "pPlace": 0.2241,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Country Time",
+      "name": "COUNTRY TIME",
       "key": "COUNTRY TIME",
       "draw": 2,
       "rating": 52,
@@ -448,7 +448,7 @@
         "distance": 0.675,
         "going": 0.545,
         "draw": 0.929,
-        "jockey": 0.416,
+        "jockey": 0.419,
         "trainer": 0.395,
         "weight": 0.857,
         "headToHead": 0.816,
@@ -460,7 +460,7 @@
         "distance": 6.75,
         "going": 4.36,
         "draw": 5.57,
-        "jockey": 1.25,
+        "jockey": 1.26,
         "trainer": 1.97,
         "weight": 5.14,
         "headToHead": 9.8,
@@ -475,11 +475,11 @@
         "meetings": 3,
         "smallSample": true,
         "beats": [
-          "Gravity",
-          "Gravity"
+          "GRAVITY",
+          "GRAVITY"
         ],
         "losesTo": [
-          "Barney Mcgrew"
+          "BARNEY MCGREW"
         ]
       },
       "recentForm": [
@@ -493,12 +493,12 @@
         "record": "0-3"
       },
       "jockeyRec": {
-        "starts": 128,
+        "starts": 125,
         "wins": 10,
         "places": 35,
         "winPct": 8,
-        "placePct": 27,
-        "record": "10-128"
+        "placePct": 28,
+        "record": "10-125"
       },
       "trainerRec": {
         "starts": 85,
@@ -521,8 +521,8 @@
       "reasoning": [
         "8th of 11 last start.",
         "Why it can win: drawn 2 — a handy low draw; well-in at the weights (57.5kg).",
-        "Against it: lower-rated (MR 52); lightly-supported jockey booking.",
-        "Has beaten Gravity before (H2H 2-1 ⚠ small sample)."
+        "Against it: lower-rated (MR 52); stable out of form.",
+        "Has beaten GRAVITY before (H2H 2-1 ⚠ small sample)."
       ],
       "_strengths": [
         "draw",
@@ -530,7 +530,7 @@
       ],
       "_concerns": [
         "rating",
-        "jockey"
+        "trainer"
       ],
       "_strReasons": [
         "drawn 2 — a handy low draw",
@@ -538,16 +538,16 @@
       ],
       "_conReasons": [
         "lower-rated (MR 52)",
-        "lightly-supported jockey booking"
+        "stable out of form"
       ],
       "rank": 5,
-      "pWin": 0.0983,
-      "pPlace": 0.2075,
+      "pWin": 0.0988,
+      "pPlace": 0.2084,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Barney Mcgrew",
+      "name": "BARNEY MCGREW",
       "key": "BARNEY MCGREW",
       "draw": 3,
       "rating": 51,
@@ -563,7 +563,7 @@
         "distance": 0.772,
         "going": 0.61,
         "draw": 0.857,
-        "jockey": 0.46,
+        "jockey": 0.455,
         "trainer": 0.381,
         "weight": 0,
         "headToHead": 0.884,
@@ -575,7 +575,7 @@
         "distance": 7.72,
         "going": 4.88,
         "draw": 5.14,
-        "jockey": 1.38,
+        "jockey": 1.37,
         "trainer": 1.9,
         "weight": 0,
         "headToHead": 10.61,
@@ -590,11 +590,11 @@
         "meetings": 3,
         "smallSample": true,
         "beats": [
-          "Country Time",
-          "Gravity"
+          "COUNTRY TIME",
+          "GRAVITY"
         ],
         "losesTo": [
-          "Gravity"
+          "GRAVITY"
         ]
       },
       "recentForm": [
@@ -608,12 +608,12 @@
         "record": "0-2"
       },
       "jockeyRec": {
-        "starts": 177,
-        "wins": 20,
-        "places": 70,
+        "starts": 138,
+        "wins": 15,
+        "places": 56,
         "winPct": 11,
-        "placePct": 40,
-        "record": "20-177"
+        "placePct": 41,
+        "record": "15-138"
       },
       "trainerRec": {
         "starts": 32,
@@ -632,9 +632,9 @@
       "classMove": null,
       "reasoning": [
         "2nd of 11 last start.",
-        "Why it can win: has beaten Country Time, Gravity.",
+        "Why it can win: has beaten COUNTRY TIME, GRAVITY.",
         "Against it: lower-rated (MR 51); stable out of form.",
-        "Has beaten Country Time, Gravity before (H2H 2-1 ⚠ small sample)."
+        "Has beaten COUNTRY TIME, GRAVITY before (H2H 2-1 ⚠ small sample)."
       ],
       "_strengths": [
         "headToHead"
@@ -644,20 +644,20 @@
         "trainer"
       ],
       "_strReasons": [
-        "has beaten Country Time, Gravity"
+        "has beaten COUNTRY TIME, GRAVITY"
       ],
       "_conReasons": [
         "lower-rated (MR 51)",
         "stable out of form"
       ],
       "rank": 6,
-      "pWin": 0.0978,
-      "pPlace": 0.2064,
+      "pWin": 0.0983,
+      "pPlace": 0.2074,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Gravity",
+      "name": "GRAVITY",
       "key": "GRAVITY",
       "draw": 6,
       "rating": 62,
@@ -700,12 +700,12 @@
         "meetings": 4,
         "smallSample": true,
         "beats": [
-          "Barney Mcgrew"
+          "BARNEY MCGREW"
         ],
         "losesTo": [
-          "Barney Mcgrew",
-          "Country Time",
-          "Country Time"
+          "BARNEY MCGREW",
+          "COUNTRY TIME",
+          "COUNTRY TIME"
         ]
       },
       "recentForm": [
@@ -747,22 +747,22 @@
       },
       "reasoning": [
         "9th of 11 last start.",
-        "Against it: patchy recent form; lightly-supported jockey booking.",
-        "Has beaten Barney Mcgrew before (H2H 1-3 ⚠ small sample)."
+        "Against it: patchy recent form; beaten by BARNEY MCGREW, COUNTRY TIME before.",
+        "Has beaten BARNEY MCGREW before (H2H 1-3 ⚠ small sample)."
       ],
       "_strengths": [],
       "_concerns": [
         "form",
-        "jockey"
+        "headToHead"
       ],
       "_strReasons": [],
       "_conReasons": [
         "patchy recent form",
-        "lightly-supported jockey booking"
+        "beaten by BARNEY MCGREW, COUNTRY TIME before"
       ],
       "rank": 7,
-      "pWin": 0.0425,
-      "pPlace": 0.0925,
+      "pWin": 0.0426,
+      "pPlace": 0.0927,
       "pMarket": null,
       "edge": null
     }
@@ -772,7 +772,7 @@
       "no": null,
       "name": "Axis Power",
       "rank": 1,
-      "score": 70.6,
+      "score": 70.7,
       "rating": null,
       "draw": 4,
       "weight": 62.5,
@@ -789,7 +789,7 @@
         "distance": 0.935,
         "going": 0.935,
         "draw": 0.786,
-        "jockey": 0.548,
+        "jockey": 0.551,
         "trainer": 0.455,
         "weight": 0.143,
         "headToHead": 0.567,
@@ -798,9 +798,9 @@
     },
     {
       "no": null,
-      "name": "Pushing Limits",
+      "name": "PUSHING LIMITS",
       "rank": 2,
-      "score": 68.8,
+      "score": 68.4,
       "rating": 73,
       "draw": 8,
       "weight": 62.5,
@@ -817,8 +817,8 @@
         "distance": 0.783,
         "going": 0.45,
         "draw": 0.5,
-        "jockey": 0.439,
-        "trainer": 0.595,
+        "jockey": 0.394,
+        "trainer": 0.538,
         "weight": 0.143,
         "headToHead": 0.567,
         "recencyMargin": 0.975
@@ -826,9 +826,9 @@
     },
     {
       "no": null,
-      "name": "El Cohete",
+      "name": "EL COHETE",
       "rank": 3,
-      "score": 68.6,
+      "score": 68.4,
       "rating": null,
       "draw": 1,
       "weight": 56.5,
@@ -845,7 +845,7 @@
         "distance": 0.733,
         "going": 0.791,
         "draw": 1,
-        "jockey": 0.655,
+        "jockey": 0.597,
         "trainer": 0.407,
         "weight": 1,
         "headToHead": 1,
@@ -854,9 +854,9 @@
     },
     {
       "no": null,
-      "name": "Miss Smiley",
+      "name": "MISS SMILEY",
       "rank": 4,
-      "score": 56.3,
+      "score": 56.2,
       "rating": 69,
       "draw": 5,
       "weight": 59.5,
@@ -873,7 +873,7 @@
         "distance": 0.733,
         "going": 0.791,
         "draw": 0.714,
-        "jockey": 0.521,
+        "jockey": 0.514,
         "trainer": 0.407,
         "weight": 0.571,
         "headToHead": 0.134,
@@ -882,7 +882,7 @@
     },
     {
       "no": null,
-      "name": "Country Time",
+      "name": "COUNTRY TIME",
       "rank": 5,
       "score": 54.8,
       "rating": 52,
@@ -901,7 +901,7 @@
         "distance": 0.675,
         "going": 0.545,
         "draw": 0.929,
-        "jockey": 0.416,
+        "jockey": 0.419,
         "trainer": 0.395,
         "weight": 0.857,
         "headToHead": 0.816,
@@ -910,7 +910,7 @@
     },
     {
       "no": null,
-      "name": "Barney Mcgrew",
+      "name": "BARNEY MCGREW",
       "rank": 6,
       "score": 54.7,
       "rating": 51,
@@ -929,7 +929,7 @@
         "distance": 0.772,
         "going": 0.61,
         "draw": 0.857,
-        "jockey": 0.46,
+        "jockey": 0.455,
         "trainer": 0.381,
         "weight": 0,
         "headToHead": 0.884,
@@ -938,7 +938,7 @@
     },
     {
       "no": null,
-      "name": "Gravity",
+      "name": "GRAVITY",
       "rank": 7,
       "score": 39.5,
       "rating": 62,
@@ -967,49 +967,49 @@
   ],
   "headToHead": [
     {
-      "name": "El Cohete",
+      "name": "EL COHETE",
       "key": "EL COHETE",
       "points": 1.748,
       "wins": 1,
       "losses": 0,
       "meetings": 1,
       "beats": [
-        "Miss Smiley"
+        "MISS SMILEY"
       ],
       "losesTo": [],
       "record": "1-0",
       "smallSample": true
     },
     {
-      "name": "Barney Mcgrew",
+      "name": "BARNEY MCGREW",
       "key": "BARNEY MCGREW",
       "points": 1.28,
       "wins": 2,
       "losses": 1,
       "meetings": 3,
       "beats": [
-        "Country Time",
-        "Gravity"
+        "COUNTRY TIME",
+        "GRAVITY"
       ],
       "losesTo": [
-        "Gravity"
+        "GRAVITY"
       ],
       "record": "2-1",
       "smallSample": true
     },
     {
-      "name": "Country Time",
+      "name": "COUNTRY TIME",
       "key": "COUNTRY TIME",
       "points": 1.007,
       "wins": 2,
       "losses": 1,
       "meetings": 3,
       "beats": [
-        "Gravity",
-        "Gravity"
+        "GRAVITY",
+        "GRAVITY"
       ],
       "losesTo": [
-        "Barney Mcgrew"
+        "BARNEY MCGREW"
       ],
       "record": "2-1",
       "smallSample": true
@@ -1027,7 +1027,7 @@
       "smallSample": false
     },
     {
-      "name": "Pushing Limits",
+      "name": "PUSHING LIMITS",
       "key": "PUSHING LIMITS",
       "points": 0,
       "wins": 0,
@@ -1039,7 +1039,7 @@
       "smallSample": false
     },
     {
-      "name": "Miss Smiley",
+      "name": "MISS SMILEY",
       "key": "MISS SMILEY",
       "points": -1.748,
       "wins": 0,
@@ -1047,31 +1047,31 @@
       "meetings": 1,
       "beats": [],
       "losesTo": [
-        "El Cohete"
+        "EL COHETE"
       ],
       "record": "0-1",
       "smallSample": true
     },
     {
-      "name": "Gravity",
+      "name": "GRAVITY",
       "key": "GRAVITY",
       "points": -2.287,
       "wins": 1,
       "losses": 3,
       "meetings": 4,
       "beats": [
-        "Barney Mcgrew"
+        "BARNEY MCGREW"
       ],
       "losesTo": [
-        "Barney Mcgrew",
-        "Country Time",
-        "Country Time"
+        "BARNEY MCGREW",
+        "COUNTRY TIME",
+        "COUNTRY TIME"
       ],
       "record": "1-3",
       "smallSample": true
     }
   ],
-  "strongest": "El Cohete",
+  "strongest": "EL COHETE",
   "places": 2,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

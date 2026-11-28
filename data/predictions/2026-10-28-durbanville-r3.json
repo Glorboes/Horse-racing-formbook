@@ -9,13 +9,129 @@
   "surface": null,
   "classLabel": "Maiden Plate",
   "source": "sportinglife",
-  "generated": "2026-11-28T09:02:53.658Z",
+  "generated": "2026-11-28T11:37:28.654Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
   "ranked": [
     {
-      "name": "Jack A Dandy",
+      "name": "SIGN OF SPRING",
+      "key": "SIGN OF SPRING",
+      "draw": 3,
+      "rating": null,
+      "jockey": "R Fourie",
+      "trainer": "Justin Snaith",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 58.5,
+      "factors": {
+        "form": 0.559,
+        "rating": 0.5,
+        "distance": 0.81,
+        "going": 0.81,
+        "draw": 0.833,
+        "jockey": 0.546,
+        "trainer": 0.488,
+        "weight": 0.5,
+        "headToHead": 0.308,
+        "recencyMargin": 0.645
+      },
+      "contrib": {
+        "form": 10.07,
+        "rating": 8,
+        "distance": 8.1,
+        "going": 6.48,
+        "draw": 5,
+        "jockey": 1.64,
+        "trainer": 2.44,
+        "weight": 3,
+        "headToHead": 3.69,
+        "recencyMargin": 7.74
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "1-1",
+        "wins": 1,
+        "losses": 1,
+        "meetings": 2,
+        "smallSample": true,
+        "beats": [
+          "GIMME PERFECT"
+        ],
+        "losesTo": [
+          "JACK A DANDY"
+        ]
+      },
+      "recentForm": [
+        "Beaten only 1.15L into 4th last start — right there."
+      ],
+      "combo": {
+        "starts": 85,
+        "wins": 21,
+        "places": 50,
+        "winPct": 25,
+        "record": "21-85"
+      },
+      "jockeyRec": {
+        "starts": 242,
+        "wins": 50,
+        "places": 133,
+        "winPct": 21,
+        "placePct": 55,
+        "record": "50-242"
+      },
+      "trainerRec": {
+        "starts": 529,
+        "wins": 83,
+        "places": 223,
+        "winPct": 16,
+        "record": "83-529"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "Beaten only 1.15L into 4th last start — right there.",
+        "Why it can win: strong recent form; placed at this trip before; handles the Good going.",
+        "Against it: beaten by JACK A DANDY before.",
+        "Moving in class: Maiden → Maiden Plate since last run.",
+        "Jockey R Fourie in form (21% strike).",
+        "Has beaten GIMME PERFECT before (H2H 1-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "form",
+        "distance",
+        "going"
+      ],
+      "_concerns": [
+        "headToHead"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "placed at this trip before",
+        "handles the Good going"
+      ],
+      "_conReasons": [
+        "beaten by JACK A DANDY before"
+      ],
+      "rank": 1,
+      "pWin": 0.2237,
+      "pPlace": 0.4305,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "JACK A DANDY",
       "key": "JACK A DANDY",
       "draw": 7,
       "rating": null,
@@ -24,15 +140,15 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 55,
+      "score": 55.3,
       "factors": {
         "form": 0.495,
         "rating": 0.5,
         "distance": 0.4,
         "going": 0.649,
         "draw": 0.5,
-        "jockey": 0.484,
-        "trainer": 0.417,
+        "jockey": 0.533,
+        "trainer": 0.444,
         "weight": 0.5,
         "headToHead": 1,
         "recencyMargin": 0.428
@@ -43,8 +159,8 @@
         "distance": 4,
         "going": 5.19,
         "draw": 3,
-        "jockey": 1.45,
-        "trainer": 2.09,
+        "jockey": 1.6,
+        "trainer": 2.22,
         "weight": 3,
         "headToHead": 12,
         "recencyMargin": 5.13
@@ -58,7 +174,7 @@
         "meetings": 1,
         "smallSample": true,
         "beats": [
-          "Sign Of Spring"
+          "SIGN OF SPRING"
         ],
         "losesTo": []
       },
@@ -66,26 +182,26 @@
         "9th of 13 last start."
       ],
       "combo": {
-        "starts": 36,
-        "wins": 3,
-        "places": 11,
-        "winPct": 8,
-        "record": "3-36"
+        "starts": 62,
+        "wins": 8,
+        "places": 24,
+        "winPct": 13,
+        "record": "8-62"
       },
       "jockeyRec": {
-        "starts": 216,
-        "wins": 33,
-        "places": 91,
-        "winPct": 15,
-        "placePct": 42,
-        "record": "33-216"
+        "starts": 236,
+        "wins": 46,
+        "places": 112,
+        "winPct": 19,
+        "placePct": 47,
+        "record": "46-236"
       },
       "trainerRec": {
-        "starts": 48,
-        "wins": 4,
-        "places": 13,
-        "winPct": 8,
-        "record": "4-48"
+        "starts": 87,
+        "wins": 10,
+        "places": 36,
+        "winPct": 11,
+        "record": "10-87"
       },
       "partnership": {
         "starts": 3,
@@ -101,135 +217,28 @@
       },
       "reasoning": [
         "9th of 13 last start.",
-        "Why it can win: handles the Good going; has beaten Sign Of Spring.",
-        "Against it: drawn wide (7).",
-        "Has beaten Sign Of Spring before (H2H 1-0 ⚠ small sample)."
+        "Why it can win: has beaten SIGN OF SPRING.",
+        "Against it: unproven at this trip; drawn wide (7).",
+        "Jockey Craig Zackey in form (19% strike).",
+        "Has beaten SIGN OF SPRING before (H2H 1-0 ⚠ small sample)."
       ],
       "_strengths": [
-        "going",
         "headToHead"
       ],
       "_concerns": [
+        "distance",
         "draw"
       ],
       "_strReasons": [
-        "handles the Good going",
-        "has beaten Sign Of Spring"
+        "has beaten SIGN OF SPRING"
       ],
       "_conReasons": [
+        "unproven at this trip",
         "drawn wide (7)"
       ],
-      "rank": 1,
-      "pWin": 0.2471,
-      "pPlace": 0.4695,
-      "pMarket": null,
-      "edge": null
-    },
-    {
-      "name": "Gimme Perfect",
-      "key": "GIMME PERFECT",
-      "draw": 2,
-      "rating": 27,
-      "jockey": "A Domeyer",
-      "trainer": "Candice Bass",
-      "weight": 60,
-      "odds": null,
-      "oddsDecimal": null,
-      "score": 52.1,
-      "factors": {
-        "form": 0.521,
-        "rating": 0.5,
-        "distance": 0.4,
-        "going": 0.5,
-        "draw": 0.917,
-        "jockey": 0.633,
-        "trainer": 0.491,
-        "weight": 0.5,
-        "headToHead": 0.5,
-        "recencyMargin": 0.485
-      },
-      "contrib": {
-        "form": 9.38,
-        "rating": 8,
-        "distance": 4,
-        "going": 4,
-        "draw": 5.5,
-        "jockey": 1.9,
-        "trainer": 2.45,
-        "weight": 3,
-        "headToHead": 6,
-        "recencyMargin": 5.82
-      },
-      "knownRuns": 2,
-      "career": null,
-      "h2h": {
-        "record": "0-0",
-        "wins": 0,
-        "losses": 0,
-        "meetings": 0,
-        "smallSample": false,
-        "beats": [],
-        "losesTo": []
-      },
-      "recentForm": [
-        "4th of 8 last start."
-      ],
-      "combo": {
-        "starts": 76,
-        "wins": 23,
-        "places": 47,
-        "winPct": 30,
-        "record": "23-76"
-      },
-      "jockeyRec": {
-        "starts": 97,
-        "wins": 28,
-        "places": 55,
-        "winPct": 29,
-        "placePct": 57,
-        "record": "28-97"
-      },
-      "trainerRec": {
-        "starts": 233,
-        "wins": 37,
-        "places": 90,
-        "winPct": 16,
-        "record": "37-233"
-      },
-      "partnership": {
-        "starts": 0,
-        "wins": 0,
-        "places": 0,
-        "newPartnership": true
-      },
-      "classMove": null,
-      "reasoning": [
-        "4th of 8 last start.",
-        "Why it can win: strong recent form; drawn 2 — a handy low draw; 29%-strike jockey booked.",
-        "Against it: questions on the going; outclassed by this field.",
-        "Jockey A Domeyer in form (29% strike)."
-      ],
-      "_strengths": [
-        "form",
-        "draw",
-        "jockey"
-      ],
-      "_concerns": [
-        "going",
-        "headToHead"
-      ],
-      "_strReasons": [
-        "strong recent form",
-        "drawn 2 — a handy low draw",
-        "29%-strike jockey booked"
-      ],
-      "_conReasons": [
-        "questions on the going",
-        "outclassed by this field"
-      ],
       "rank": 2,
-      "pWin": 0.2108,
-      "pPlace": 0.4135,
+      "pWin": 0.1876,
+      "pPlace": 0.3718,
       "pMarket": null,
       "edge": null
     },
@@ -243,213 +252,30 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 47.8,
+      "score": 53.9,
       "factors": {
-        "form": 0.4,
-        "rating": 0.5,
-        "distance": 0.5,
-        "going": 0.5,
-        "draw": 0.75,
-        "jockey": 0.34,
-        "trainer": 0.466,
-        "weight": 0.5,
-        "headToHead": 0.5,
-        "recencyMargin": 0.4
-      },
-      "contrib": {
-        "form": 7.2,
-        "rating": 8,
-        "distance": 5,
-        "going": 4,
-        "draw": 4.5,
-        "jockey": 1.02,
-        "trainer": 2.33,
-        "weight": 3,
-        "headToHead": 6,
-        "recencyMargin": 4.8
-      },
-      "knownRuns": 0,
-      "career": null,
-      "h2h": {
-        "record": "0-0",
-        "wins": 0,
-        "losses": 0,
-        "meetings": 0,
-        "smallSample": false,
-        "beats": [],
-        "losesTo": []
-      },
-      "recentForm": [],
-      "combo": {
-        "starts": 7,
-        "wins": 0,
-        "places": 0,
-        "winPct": 0,
-        "record": "0-7"
-      },
-      "jockeyRec": {
-        "starts": 70,
-        "wins": 1,
-        "places": 5,
-        "winPct": 1,
-        "placePct": 7,
-        "record": "1-70"
-      },
-      "trainerRec": {
-        "starts": 103,
-        "wins": 14,
-        "places": 34,
-        "winPct": 14,
-        "record": "14-103"
-      },
-      "partnership": null,
-      "classMove": null,
-      "reasoning": [
-        "Against it: lightly-supported jockey booking; questions on the going.",
-        "No form data — scored on today's racecard only."
-      ],
-      "_strengths": [],
-      "_concerns": [
-        "jockey",
-        "going"
-      ],
-      "_strReasons": [],
-      "_conReasons": [
-        "lightly-supported jockey booking",
-        "questions on the going"
-      ],
-      "rank": 3,
-      "pWin": 0.1666,
-      "pPlace": 0.3379,
-      "pMarket": null,
-      "edge": null
-    },
-    {
-      "name": "Learnt To Fly",
-      "key": "LEARNT TO FLY",
-      "draw": 5,
-      "rating": null,
-      "jockey": "Kabelo Matsunyane",
-      "trainer": "James Crawford",
-      "weight": 60,
-      "odds": null,
-      "oddsDecimal": null,
-      "score": 47.7,
-      "factors": {
-        "form": 0.4,
-        "rating": 0.5,
-        "distance": 0.5,
-        "going": 0.5,
-        "draw": 0.667,
-        "jockey": 0.511,
-        "trainer": 0.447,
-        "weight": 0.5,
-        "headToHead": 0.5,
-        "recencyMargin": 0.4
-      },
-      "contrib": {
-        "form": 7.2,
-        "rating": 8,
-        "distance": 5,
-        "going": 4,
-        "draw": 4,
-        "jockey": 1.53,
-        "trainer": 2.23,
-        "weight": 3,
-        "headToHead": 6,
-        "recencyMargin": 4.8
-      },
-      "knownRuns": 0,
-      "career": null,
-      "h2h": {
-        "record": "0-0",
-        "wins": 0,
-        "losses": 0,
-        "meetings": 0,
-        "smallSample": false,
-        "beats": [],
-        "losesTo": []
-      },
-      "recentForm": [],
-      "combo": {
-        "starts": 4,
-        "wins": 0,
-        "places": 0,
-        "winPct": 0,
-        "record": "0-4"
-      },
-      "jockeyRec": {
-        "starts": 45,
-        "wins": 8,
-        "places": 19,
-        "winPct": 18,
-        "placePct": 42,
-        "record": "8-45"
-      },
-      "trainerRec": {
-        "starts": 151,
-        "wins": 18,
-        "places": 59,
-        "winPct": 12,
-        "record": "18-151"
-      },
-      "partnership": null,
-      "classMove": null,
-      "reasoning": [
-        "Against it: questions on the going; outclassed by this field.",
-        "Jockey Kabelo Matsunyane in form (18% strike).",
-        "No form data — scored on today's racecard only."
-      ],
-      "_strengths": [],
-      "_concerns": [
-        "going",
-        "headToHead"
-      ],
-      "_strReasons": [],
-      "_conReasons": [
-        "questions on the going",
-        "outclassed by this field"
-      ],
-      "rank": 4,
-      "pWin": 0.1657,
-      "pPlace": 0.3363,
-      "pMarket": null,
-      "edge": null
-    },
-    {
-      "name": "Spirit Of Life",
-      "key": "SPIRIT OF LIFE",
-      "draw": 6,
-      "rating": null,
-      "jockey": "Mickaelle Michel",
-      "trainer": "James Crawford",
-      "weight": 60,
-      "odds": null,
-      "oddsDecimal": null,
-      "score": 39.4,
-      "factors": {
-        "form": 0.214,
+        "form": 0.529,
         "rating": 0.5,
         "distance": 0.4,
-        "going": 0.45,
-        "draw": 0.583,
-        "jockey": 0.455,
-        "trainer": 0.447,
+        "going": 0.675,
+        "draw": 0.75,
+        "jockey": 0.346,
+        "trainer": 0.458,
         "weight": 0.5,
-        "headToHead": 0.5,
-        "recencyMargin": 0.189
+        "headToHead": 0.436,
+        "recencyMargin": 0.731
       },
       "contrib": {
-        "form": 3.86,
+        "form": 9.51,
         "rating": 8,
         "distance": 4,
-        "going": 3.6,
-        "draw": 3.5,
-        "jockey": 1.36,
-        "trainer": 2.23,
+        "going": 5.4,
+        "draw": 4.5,
+        "jockey": 1.04,
+        "trainer": 2.29,
         "weight": 3,
-        "headToHead": 6,
-        "recencyMargin": 2.27
+        "headToHead": 5.23,
+        "recencyMargin": 8.77
       },
       "knownRuns": 2,
       "career": null,
@@ -463,7 +289,228 @@
         "losesTo": []
       },
       "recentForm": [
-        "7th of 13 last start."
+        "Beaten only 0.90L into 4th last start — right there."
+      ],
+      "combo": {
+        "starts": 12,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-12"
+      },
+      "jockeyRec": {
+        "starts": 113,
+        "wins": 3,
+        "places": 12,
+        "winPct": 3,
+        "placePct": 11,
+        "record": "3-113"
+      },
+      "trainerRec": {
+        "starts": 162,
+        "wins": 21,
+        "places": 58,
+        "winPct": 13,
+        "record": "21-162"
+      },
+      "partnership": {
+        "starts": 2,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-2"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "Beaten only 0.90L into 4th last start — right there.",
+        "Why it can win: hitting the line hard lately.",
+        "Against it: unproven at this trip; lightly-supported jockey booking."
+      ],
+      "_strengths": [
+        "recencyMargin"
+      ],
+      "_concerns": [
+        "distance",
+        "jockey"
+      ],
+      "_strReasons": [
+        "hitting the line hard lately"
+      ],
+      "_conReasons": [
+        "unproven at this trip",
+        "lightly-supported jockey booking"
+      ],
+      "rank": 3,
+      "pWin": 0.1737,
+      "pPlace": 0.3479,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "GIMME PERFECT",
+      "key": "GIMME PERFECT",
+      "draw": 2,
+      "rating": 27,
+      "jockey": "A Domeyer",
+      "trainer": "Candice Bass",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 52.9,
+      "factors": {
+        "form": 0.543,
+        "rating": 0.5,
+        "distance": 0.721,
+        "going": 0.721,
+        "draw": 0.917,
+        "jockey": 0.632,
+        "trainer": 0.491,
+        "weight": 0.5,
+        "headToHead": 0,
+        "recencyMargin": 0.597
+      },
+      "contrib": {
+        "form": 9.77,
+        "rating": 8,
+        "distance": 7.21,
+        "going": 5.77,
+        "draw": 5.5,
+        "jockey": 1.9,
+        "trainer": 2.45,
+        "weight": 3,
+        "headToHead": 0,
+        "recencyMargin": 7.17
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "0-1",
+        "wins": 0,
+        "losses": 1,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "SIGN OF SPRING"
+        ]
+      },
+      "recentForm": [
+        "4th of 8 last start."
+      ],
+      "combo": {
+        "starts": 91,
+        "wins": 26,
+        "places": 53,
+        "winPct": 29,
+        "record": "26-91"
+      },
+      "jockeyRec": {
+        "starts": 119,
+        "wins": 34,
+        "places": 64,
+        "winPct": 29,
+        "placePct": 54,
+        "record": "34-119"
+      },
+      "trainerRec": {
+        "starts": 328,
+        "wins": 52,
+        "places": 124,
+        "winPct": 16,
+        "record": "52-328"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "4th of 8 last start.",
+        "Why it can win: drawn 2 — a handy low draw; 29%-strike jockey booked; strong recent form.",
+        "Against it: beaten by SIGN OF SPRING before.",
+        "Jockey A Domeyer in form (29% strike).",
+        "Beaten by SIGN OF SPRING in the past (H2H 0-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "draw",
+        "jockey",
+        "form"
+      ],
+      "_concerns": [
+        "headToHead"
+      ],
+      "_strReasons": [
+        "drawn 2 — a handy low draw",
+        "29%-strike jockey booked",
+        "strong recent form"
+      ],
+      "_conReasons": [
+        "beaten by SIGN OF SPRING before"
+      ],
+      "rank": 4,
+      "pWin": 0.1645,
+      "pPlace": 0.3315,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "SPIRIT OF LIFE",
+      "key": "SPIRIT OF LIFE",
+      "draw": 6,
+      "rating": null,
+      "jockey": "Mickaelle Michel",
+      "trainer": "James Crawford",
+      "weight": 60,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 49.1,
+      "factors": {
+        "form": 0.369,
+        "rating": 0.5,
+        "distance": 0.721,
+        "going": 0.721,
+        "draw": 0.583,
+        "jockey": 0.455,
+        "trainer": 0.45,
+        "weight": 0.5,
+        "headToHead": 0.436,
+        "recencyMargin": 0.344
+      },
+      "contrib": {
+        "form": 6.64,
+        "rating": 8,
+        "distance": 7.21,
+        "going": 5.77,
+        "draw": 3.5,
+        "jockey": 1.36,
+        "trainer": 2.25,
+        "weight": 3,
+        "headToHead": 5.23,
+        "recencyMargin": 4.12
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "4th of 8 last start."
       ],
       "combo": {
         "starts": 6,
@@ -481,11 +528,11 @@
         "record": "4-34"
       },
       "trainerRec": {
-        "starts": 151,
-        "wins": 18,
-        "places": 59,
+        "starts": 203,
+        "wins": 25,
+        "places": 76,
         "winPct": 12,
-        "record": "18-151"
+        "record": "25-203"
       },
       "partnership": {
         "starts": 0,
@@ -493,99 +540,99 @@
         "places": 0,
         "newPartnership": true
       },
-      "classMove": null,
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
       "reasoning": [
-        "7th of 13 last start.",
-        "Against it: patchy recent form; questions on the going."
+        "4th of 8 last start.",
+        "Against it: patchy recent form; well beaten lately."
       ],
       "_strengths": [],
       "_concerns": [
         "form",
-        "going"
+        "recencyMargin"
       ],
       "_strReasons": [],
       "_conReasons": [
         "patchy recent form",
-        "questions on the going"
+        "well beaten lately"
       ],
       "rank": 5,
-      "pWin": 0.1052,
-      "pPlace": 0.222,
+      "pWin": 0.1335,
+      "pPlace": 0.2748,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Sign Of Spring",
-      "key": "SIGN OF SPRING",
-      "draw": 3,
+      "name": "Learnt To Fly",
+      "key": "LEARNT TO FLY",
+      "draw": 5,
       "rating": null,
-      "jockey": "R Fourie",
-      "trainer": "Justin Snaith",
+      "jockey": "Kabelo Matsunyane",
+      "trainer": "James Crawford",
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 39.3,
+      "score": 46.7,
       "factors": {
-        "form": 0.299,
+        "form": 0.4,
         "rating": 0.5,
-        "distance": 0.4,
+        "distance": 0.5,
         "going": 0.5,
-        "draw": 0.833,
-        "jockey": 0.543,
-        "trainer": 0.482,
+        "draw": 0.667,
+        "jockey": 0.453,
+        "trainer": 0.45,
         "weight": 0.5,
-        "headToHead": 0,
-        "recencyMargin": 0.359
+        "headToHead": 0.436,
+        "recencyMargin": 0.4
       },
       "contrib": {
-        "form": 5.38,
+        "form": 7.2,
         "rating": 8,
-        "distance": 4,
+        "distance": 5,
         "going": 4,
-        "draw": 5,
-        "jockey": 1.63,
-        "trainer": 2.41,
+        "draw": 4,
+        "jockey": 1.36,
+        "trainer": 2.25,
         "weight": 3,
-        "headToHead": 0,
-        "recencyMargin": 4.3
+        "headToHead": 5.23,
+        "recencyMargin": 4.8
       },
-      "knownRuns": 2,
+      "knownRuns": 0,
       "career": null,
       "h2h": {
-        "record": "0-1",
+        "record": "0-0",
         "wins": 0,
-        "losses": 1,
-        "meetings": 1,
-        "smallSample": true,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
         "beats": [],
-        "losesTo": [
-          "Jack A Dandy"
-        ]
+        "losesTo": []
       },
-      "recentForm": [
-        "7th of 10 last start."
-      ],
+      "recentForm": [],
       "combo": {
-        "starts": 41,
-        "wins": 8,
-        "places": 22,
-        "winPct": 20,
-        "record": "8-41"
+        "starts": 14,
+        "wins": 0,
+        "places": 2,
+        "winPct": 0,
+        "record": "0-14"
       },
       "jockeyRec": {
-        "starts": 186,
-        "wins": 38,
-        "places": 102,
-        "winPct": 20,
-        "placePct": 55,
-        "record": "38-186"
+        "starts": 105,
+        "wins": 13,
+        "places": 36,
+        "winPct": 12,
+        "placePct": 34,
+        "record": "13-105"
       },
       "trainerRec": {
-        "starts": 330,
-        "wins": 50,
-        "places": 133,
-        "winPct": 15,
-        "record": "50-330"
+        "starts": 203,
+        "wins": 25,
+        "places": 76,
+        "winPct": 12,
+        "record": "25-203"
       },
       "partnership": {
         "starts": 0,
@@ -595,31 +642,22 @@
       },
       "classMove": null,
       "reasoning": [
-        "7th of 10 last start.",
-        "Why it can win: drawn 3; 20%-strike jockey booked.",
-        "Against it: beaten by Jack A Dandy before; patchy recent form.",
-        "Jockey R Fourie in form (20% strike).",
-        "Beaten by Jack A Dandy in the past (H2H 0-1 ⚠ small sample)."
+        "Against it: questions on the going; patchy recent form.",
+        "No form data — scored on today's racecard only."
       ],
-      "_strengths": [
-        "draw",
-        "jockey"
-      ],
+      "_strengths": [],
       "_concerns": [
-        "headToHead",
+        "going",
         "form"
       ],
-      "_strReasons": [
-        "drawn 3",
-        "20%-strike jockey booked"
-      ],
+      "_strReasons": [],
       "_conReasons": [
-        "beaten by Jack A Dandy before",
+        "questions on the going",
         "patchy recent form"
       ],
       "rank": 6,
-      "pWin": 0.1046,
-      "pPlace": 0.2208,
+      "pWin": 0.117,
+      "pPlace": 0.2434,
       "pMarket": null,
       "edge": null
     }
@@ -627,9 +665,37 @@
   "comparison": [
     {
       "no": null,
-      "name": "Jack A Dandy",
+      "name": "SIGN OF SPRING",
       "rank": 1,
-      "score": 55,
+      "score": 58.5,
+      "rating": null,
+      "draw": 3,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "R Fourie",
+      "trainer": "Justin Snaith",
+      "lastFive": "4397",
+      "runsKnown": 4,
+      "factors": {
+        "form": 0.559,
+        "rating": 0.5,
+        "distance": 0.81,
+        "going": 0.81,
+        "draw": 0.833,
+        "jockey": 0.546,
+        "trainer": 0.488,
+        "weight": 0.5,
+        "headToHead": 0.308,
+        "recencyMargin": 0.645
+      }
+    },
+    {
+      "no": null,
+      "name": "JACK A DANDY",
+      "rank": 2,
+      "score": 55.3,
       "rating": null,
       "draw": 7,
       "weight": 60,
@@ -646,8 +712,8 @@
         "distance": 0.4,
         "going": 0.649,
         "draw": 0.5,
-        "jockey": 0.484,
-        "trainer": 0.417,
+        "jockey": 0.533,
+        "trainer": 0.444,
         "weight": 0.5,
         "headToHead": 1,
         "recencyMargin": 0.428
@@ -655,37 +721,9 @@
     },
     {
       "no": null,
-      "name": "Gimme Perfect",
-      "rank": 2,
-      "score": 52.1,
-      "rating": 27,
-      "draw": 2,
-      "weight": 60,
-      "odds": null,
-      "marketRank": null,
-      "marketDisagree": false,
-      "jockey": "A Domeyer",
-      "trainer": "Candice Bass",
-      "lastFive": "47",
-      "runsKnown": 2,
-      "factors": {
-        "form": 0.521,
-        "rating": 0.5,
-        "distance": 0.4,
-        "going": 0.5,
-        "draw": 0.917,
-        "jockey": 0.633,
-        "trainer": 0.491,
-        "weight": 0.5,
-        "headToHead": 0.5,
-        "recencyMargin": 0.485
-      }
-    },
-    {
-      "no": null,
       "name": "Paradigm Shift",
       "rank": 3,
-      "score": 47.8,
+      "score": 53.9,
       "rating": null,
       "draw": 4,
       "weight": 60,
@@ -694,26 +732,82 @@
       "marketDisagree": false,
       "jockey": "Oswald Noach",
       "trainer": "Lucinda Woodruff",
-      "lastFive": "—",
-      "runsKnown": 0,
+      "lastFive": "48",
+      "runsKnown": 2,
       "factors": {
-        "form": 0.4,
+        "form": 0.529,
         "rating": 0.5,
-        "distance": 0.5,
-        "going": 0.5,
+        "distance": 0.4,
+        "going": 0.675,
         "draw": 0.75,
-        "jockey": 0.34,
-        "trainer": 0.466,
+        "jockey": 0.346,
+        "trainer": 0.458,
         "weight": 0.5,
-        "headToHead": 0.5,
-        "recencyMargin": 0.4
+        "headToHead": 0.436,
+        "recencyMargin": 0.731
+      }
+    },
+    {
+      "no": null,
+      "name": "GIMME PERFECT",
+      "rank": 4,
+      "score": 52.9,
+      "rating": 27,
+      "draw": 2,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "A Domeyer",
+      "trainer": "Candice Bass",
+      "lastFive": "447",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.543,
+        "rating": 0.5,
+        "distance": 0.721,
+        "going": 0.721,
+        "draw": 0.917,
+        "jockey": 0.632,
+        "trainer": 0.491,
+        "weight": 0.5,
+        "headToHead": 0,
+        "recencyMargin": 0.597
+      }
+    },
+    {
+      "no": null,
+      "name": "SPIRIT OF LIFE",
+      "rank": 5,
+      "score": 49.1,
+      "rating": null,
+      "draw": 6,
+      "weight": 60,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "Mickaelle Michel",
+      "trainer": "James Crawford",
+      "lastFive": "477",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.369,
+        "rating": 0.5,
+        "distance": 0.721,
+        "going": 0.721,
+        "draw": 0.583,
+        "jockey": 0.455,
+        "trainer": 0.45,
+        "weight": 0.5,
+        "headToHead": 0.436,
+        "recencyMargin": 0.344
       }
     },
     {
       "no": null,
       "name": "Learnt To Fly",
-      "rank": 4,
-      "score": 47.7,
+      "rank": 6,
+      "score": 46.7,
       "rating": null,
       "draw": 5,
       "weight": 60,
@@ -730,99 +824,31 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.667,
-        "jockey": 0.511,
-        "trainer": 0.447,
+        "jockey": 0.453,
+        "trainer": 0.45,
         "weight": 0.5,
-        "headToHead": 0.5,
+        "headToHead": 0.436,
         "recencyMargin": 0.4
-      }
-    },
-    {
-      "no": null,
-      "name": "Spirit Of Life",
-      "rank": 5,
-      "score": 39.4,
-      "rating": null,
-      "draw": 6,
-      "weight": 60,
-      "odds": null,
-      "marketRank": null,
-      "marketDisagree": false,
-      "jockey": "Mickaelle Michel",
-      "trainer": "James Crawford",
-      "lastFive": "77",
-      "runsKnown": 2,
-      "factors": {
-        "form": 0.214,
-        "rating": 0.5,
-        "distance": 0.4,
-        "going": 0.45,
-        "draw": 0.583,
-        "jockey": 0.455,
-        "trainer": 0.447,
-        "weight": 0.5,
-        "headToHead": 0.5,
-        "recencyMargin": 0.189
-      }
-    },
-    {
-      "no": null,
-      "name": "Sign Of Spring",
-      "rank": 6,
-      "score": 39.3,
-      "rating": null,
-      "draw": 3,
-      "weight": 60,
-      "odds": null,
-      "marketRank": null,
-      "marketDisagree": false,
-      "jockey": "R Fourie",
-      "trainer": "Justin Snaith",
-      "lastFive": "97",
-      "runsKnown": 2,
-      "factors": {
-        "form": 0.299,
-        "rating": 0.5,
-        "distance": 0.4,
-        "going": 0.5,
-        "draw": 0.833,
-        "jockey": 0.543,
-        "trainer": 0.482,
-        "weight": 0.5,
-        "headToHead": 0,
-        "recencyMargin": 0.359
       }
     }
   ],
   "headToHead": [
     {
-      "name": "Jack A Dandy",
+      "name": "JACK A DANDY",
       "key": "JACK A DANDY",
       "points": 1.198,
       "wins": 1,
       "losses": 0,
       "meetings": 1,
       "beats": [
-        "Sign Of Spring"
+        "SIGN OF SPRING"
       ],
       "losesTo": [],
       "record": "1-0",
       "smallSample": true
     },
     {
-      "name": "Gimme Perfect",
-      "key": "GIMME PERFECT",
-      "points": 0,
-      "wins": 0,
-      "losses": 0,
-      "meetings": 0,
-      "beats": [],
-      "losesTo": [],
-      "record": "0-0",
-      "smallSample": false
-    },
-    {
-      "name": "Spirit Of Life",
+      "name": "SPIRIT OF LIFE",
       "key": "SPIRIT OF LIFE",
       "points": 0,
       "wins": 0,
@@ -858,21 +884,37 @@
       "smallSample": false
     },
     {
-      "name": "Sign Of Spring",
+      "name": "SIGN OF SPRING",
       "key": "SIGN OF SPRING",
-      "points": -1.198,
+      "points": -0.272,
+      "wins": 1,
+      "losses": 1,
+      "meetings": 2,
+      "beats": [
+        "GIMME PERFECT"
+      ],
+      "losesTo": [
+        "JACK A DANDY"
+      ],
+      "record": "1-1",
+      "smallSample": true
+    },
+    {
+      "name": "GIMME PERFECT",
+      "key": "GIMME PERFECT",
+      "points": -0.926,
       "wins": 0,
       "losses": 1,
       "meetings": 1,
       "beats": [],
       "losesTo": [
-        "Jack A Dandy"
+        "SIGN OF SPRING"
       ],
       "record": "0-1",
       "smallSample": true
     }
   ],
-  "strongest": "Jack A Dandy",
+  "strongest": "JACK A DANDY",
   "places": 2,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

@@ -9,13 +9,13 @@
   "surface": null,
   "classLabel": "Maiden Plate",
   "source": "sportinglife",
-  "generated": "2026-11-28T09:22:28.918Z",
+  "generated": "2026-11-28T11:37:26.585Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
   "ranked": [
     {
-      "name": "African Wild Dog",
+      "name": "AFRICAN WILD DOG",
       "key": "AFRICAN WILD DOG",
       "draw": 3,
       "rating": null,
@@ -24,15 +24,15 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 72.3,
+      "score": 71.8,
       "factors": {
         "form": 0.792,
         "rating": 0.5,
         "distance": 0.91,
         "going": 0.687,
         "draw": 0.917,
-        "jockey": 0.651,
-        "trainer": 0.657,
+        "jockey": 0.519,
+        "trainer": 0.654,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.816
@@ -43,8 +43,8 @@
         "distance": 9.1,
         "going": 5.5,
         "draw": 5.5,
-        "jockey": 1.95,
-        "trainer": 3.29,
+        "jockey": 1.56,
+        "trainer": 3.27,
         "weight": 6,
         "headToHead": 6,
         "recencyMargin": 9.79
@@ -72,19 +72,19 @@
         "record": "0-2"
       },
       "jockeyRec": {
-        "starts": 64,
-        "wins": 10,
-        "places": 30,
-        "winPct": 16,
-        "placePct": 47,
-        "record": "10-64"
+        "starts": 32,
+        "wins": 3,
+        "places": 13,
+        "winPct": 9,
+        "placePct": 41,
+        "record": "3-32"
       },
       "trainerRec": {
-        "starts": 345,
-        "wins": 52,
-        "places": 141,
+        "starts": 341,
+        "wins": 51,
+        "places": 139,
         "winPct": 15,
-        "record": "52-345"
+        "record": "51-341"
       },
       "partnership": {
         "starts": 0,
@@ -115,13 +115,13 @@
       ],
       "_conReasons": [],
       "rank": 1,
-      "pWin": 0.2264,
-      "pPlace": 0.5736,
+      "pWin": 0.2222,
+      "pPlace": 0.5661,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Rabdan",
+      "name": "RABDAN",
       "key": "RABDAN",
       "draw": 7,
       "rating": null,
@@ -137,8 +137,8 @@
         "distance": 0.805,
         "going": 0.805,
         "draw": 0.75,
-        "jockey": 0.548,
-        "trainer": 0.657,
+        "jockey": 0.549,
+        "trainer": 0.654,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.499
@@ -149,8 +149,8 @@
         "distance": 8.05,
         "going": 6.44,
         "draw": 4.5,
-        "jockey": 1.64,
-        "trainer": 3.29,
+        "jockey": 1.65,
+        "trainer": 3.27,
         "weight": 6,
         "headToHead": 6,
         "recencyMargin": 5.99
@@ -177,19 +177,19 @@
         "record": "9-71"
       },
       "jockeyRec": {
-        "starts": 192,
+        "starts": 191,
         "wins": 20,
         "places": 71,
         "winPct": 10,
         "placePct": 37,
-        "record": "20-192"
+        "record": "20-191"
       },
       "trainerRec": {
-        "starts": 345,
-        "wins": 52,
-        "places": 141,
+        "starts": 341,
+        "wins": 51,
+        "places": 139,
         "winPct": 15,
-        "record": "52-345"
+        "record": "51-341"
       },
       "partnership": {
         "starts": 0,
@@ -215,13 +215,13 @@
       ],
       "_conReasons": [],
       "rank": 2,
-      "pWin": 0.1414,
-      "pPlace": 0.4082,
+      "pWin": 0.1424,
+      "pPlace": 0.41,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Tequila Tango",
+      "name": "TEQUILA TANGO",
       "key": "TEQUILA TANGO",
       "draw": 4,
       "rating": null,
@@ -323,8 +323,8 @@
         "stable out of form"
       ],
       "rank": 3,
-      "pWin": 0.0822,
-      "pPlace": 0.257,
+      "pWin": 0.0827,
+      "pPlace": 0.258,
       "pMarket": null,
       "edge": null
     },
@@ -391,7 +391,12 @@
         "winPct": 8,
         "record": "8-105"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
         "Against it: questions on the going; stable out of form.",
@@ -408,8 +413,112 @@
         "stable out of form"
       ],
       "rank": 4,
-      "pWin": 0.0729,
-      "pPlace": 0.2305,
+      "pWin": 0.0733,
+      "pPlace": 0.2313,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "Viva Asterix",
+      "key": "VIVA ASTERIX",
+      "draw": 14,
+      "rating": null,
+      "jockey": "Craig Zackey",
+      "trainer": "Candice Bass",
+      "weight": 58,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 51.4,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.458,
+        "jockey": 0.72,
+        "trainer": 0.688,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      },
+      "contrib": {
+        "form": 7.2,
+        "rating": 8,
+        "distance": 5,
+        "going": 4,
+        "draw": 2.75,
+        "jockey": 2.16,
+        "trainer": 3.44,
+        "weight": 6,
+        "headToHead": 6,
+        "recencyMargin": 4.8
+      },
+      "knownRuns": 0,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [],
+      "combo": {
+        "starts": 5,
+        "wins": 0,
+        "places": 2,
+        "winPct": 0,
+        "record": "0-5"
+      },
+      "jockeyRec": {
+        "starts": 166,
+        "wins": 30,
+        "places": 79,
+        "winPct": 18,
+        "placePct": 48,
+        "record": "30-166"
+      },
+      "trainerRec": {
+        "starts": 249,
+        "wins": 41,
+        "places": 98,
+        "winPct": 16,
+        "record": "41-249"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "Why it can win: 18%-strike jockey booked; stable in form (16%).",
+        "Against it: questions on the going; drawn wide (14).",
+        "Jockey Craig Zackey in form (18% strike).",
+        "No form data — scored on today's racecard only."
+      ],
+      "_strengths": [
+        "jockey",
+        "trainer"
+      ],
+      "_concerns": [
+        "going",
+        "draw"
+      ],
+      "_strReasons": [
+        "18%-strike jockey booked",
+        "stable in form (16%)"
+      ],
+      "_conReasons": [
+        "questions on the going",
+        "drawn wide (14)"
+      ],
+      "rank": 5,
+      "pWin": 0.0725,
+      "pPlace": 0.229,
       "pMarket": null,
       "edge": null
     },
@@ -423,14 +532,14 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 51.5,
+      "score": 51.4,
       "factors": {
         "form": 0.4,
         "rating": 0.5,
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.708,
-        "jockey": 0.572,
+        "jockey": 0.537,
         "trainer": 0.495,
         "weight": 1,
         "headToHead": 0.5,
@@ -442,7 +551,7 @@
         "distance": 5,
         "going": 4,
         "draw": 4.25,
-        "jockey": 1.72,
+        "jockey": 1.61,
         "trainer": 2.48,
         "weight": 6,
         "headToHead": 6,
@@ -468,12 +577,12 @@
         "record": "4-64"
       },
       "jockeyRec": {
-        "starts": 156,
-        "wins": 18,
-        "places": 65,
-        "winPct": 12,
+        "starts": 130,
+        "wins": 13,
+        "places": 54,
+        "winPct": 10,
         "placePct": 42,
-        "record": "18-156"
+        "record": "13-130"
       },
       "trainerRec": {
         "starts": 197,
@@ -482,10 +591,15 @@
         "winPct": 8,
         "record": "16-197"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
-        "Why it can win: 12%-strike jockey booked.",
+        "Why it can win: 10%-strike jockey booked.",
         "Against it: questions on the going; stable out of form.",
         "No form data — scored on today's racecard only."
       ],
@@ -497,113 +611,15 @@
         "trainer"
       ],
       "_strReasons": [
-        "12%-strike jockey booked"
+        "10%-strike jockey booked"
       ],
       "_conReasons": [
         "questions on the going",
         "stable out of form"
       ],
-      "rank": 5,
-      "pWin": 0.0725,
-      "pPlace": 0.2293,
-      "pMarket": null,
-      "edge": null
-    },
-    {
-      "name": "Viva Asterix",
-      "key": "VIVA ASTERIX",
-      "draw": 14,
-      "rating": null,
-      "jockey": "Craig Zackey",
-      "trainer": "Candice Bass",
-      "weight": 58,
-      "odds": null,
-      "oddsDecimal": null,
-      "score": 51.3,
-      "factors": {
-        "form": 0.4,
-        "rating": 0.5,
-        "distance": 0.5,
-        "going": 0.5,
-        "draw": 0.458,
-        "jockey": 0.705,
-        "trainer": 0.679,
-        "weight": 1,
-        "headToHead": 0.5,
-        "recencyMargin": 0.4
-      },
-      "contrib": {
-        "form": 7.2,
-        "rating": 8,
-        "distance": 5,
-        "going": 4,
-        "draw": 2.75,
-        "jockey": 2.12,
-        "trainer": 3.39,
-        "weight": 6,
-        "headToHead": 6,
-        "recencyMargin": 4.8
-      },
-      "knownRuns": 0,
-      "career": null,
-      "h2h": {
-        "record": "0-0",
-        "wins": 0,
-        "losses": 0,
-        "meetings": 0,
-        "smallSample": false,
-        "beats": [],
-        "losesTo": []
-      },
-      "recentForm": [],
-      "combo": {
-        "starts": 5,
-        "wins": 0,
-        "places": 2,
-        "winPct": 0,
-        "record": "0-5"
-      },
-      "jockeyRec": {
-        "starts": 220,
-        "wins": 38,
-        "places": 103,
-        "winPct": 17,
-        "placePct": 47,
-        "record": "38-220"
-      },
-      "trainerRec": {
-        "starts": 255,
-        "wins": 41,
-        "places": 99,
-        "winPct": 16,
-        "record": "41-255"
-      },
-      "partnership": null,
-      "classMove": null,
-      "reasoning": [
-        "Why it can win: 17%-strike jockey booked; stable in form (16%).",
-        "Against it: questions on the going; drawn wide (14).",
-        "No form data — scored on today's racecard only."
-      ],
-      "_strengths": [
-        "jockey",
-        "trainer"
-      ],
-      "_concerns": [
-        "going",
-        "draw"
-      ],
-      "_strReasons": [
-        "17%-strike jockey booked",
-        "stable in form (16%)"
-      ],
-      "_conReasons": [
-        "questions on the going",
-        "drawn wide (14)"
-      ],
       "rank": 6,
-      "pWin": 0.0717,
-      "pPlace": 0.2271,
+      "pWin": 0.0725,
+      "pPlace": 0.229,
       "pMarket": null,
       "edge": null
     },
@@ -625,7 +641,7 @@
         "going": 0.5,
         "draw": 0.5,
         "jockey": 0.355,
-        "trainer": 0.679,
+        "trainer": 0.688,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -637,7 +653,7 @@
         "going": 4,
         "draw": 3,
         "jockey": 1.06,
-        "trainer": 3.39,
+        "trainer": 3.44,
         "weight": 6,
         "headToHead": 6,
         "recencyMargin": 4.8
@@ -670,11 +686,11 @@
         "record": "1-70"
       },
       "trainerRec": {
-        "starts": 255,
+        "starts": 249,
         "wins": 41,
-        "places": 99,
+        "places": 98,
         "winPct": 16,
-        "record": "41-255"
+        "record": "41-249"
       },
       "partnership": {
         "starts": 0,
@@ -703,8 +719,8 @@
         "lightly-supported jockey booking"
       ],
       "rank": 7,
-      "pWin": 0.0686,
-      "pPlace": 0.2181,
+      "pWin": 0.069,
+      "pPlace": 0.2189,
       "pMarket": null,
       "edge": null
     },
@@ -725,7 +741,7 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 1,
-        "jockey": 0.494,
+        "jockey": 0.498,
         "trainer": 0.512,
         "weight": 0,
         "headToHead": 0.5,
@@ -737,7 +753,7 @@
         "distance": 5,
         "going": 4,
         "draw": 6,
-        "jockey": 1.48,
+        "jockey": 1.5,
         "trainer": 2.56,
         "weight": 0,
         "headToHead": 6,
@@ -757,12 +773,12 @@
       "recentForm": [],
       "combo": null,
       "jockeyRec": {
-        "starts": 124,
+        "starts": 121,
         "wins": 10,
         "places": 34,
         "winPct": 8,
-        "placePct": 27,
-        "record": "10-124"
+        "placePct": 28,
+        "record": "10-121"
       },
       "trainerRec": {
         "starts": 135,
@@ -798,13 +814,13 @@
         "top-weight (60kg)"
       ],
       "rank": 8,
-      "pWin": 0.0563,
-      "pPlace": 0.1817,
+      "pWin": 0.0566,
+      "pPlace": 0.1823,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Bullet Tooth Tony",
+      "name": "BULLET TOOTH TONY",
       "key": "BULLET TOOTH TONY",
       "draw": 10,
       "rating": null,
@@ -821,7 +837,7 @@
         "going": 0.5,
         "draw": 0.625,
         "jockey": 0.425,
-        "trainer": 0.584,
+        "trainer": 0.589,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.538
@@ -833,7 +849,7 @@
         "going": 4,
         "draw": 3.75,
         "jockey": 1.27,
-        "trainer": 2.92,
+        "trainer": 2.94,
         "weight": 6,
         "headToHead": 6,
         "recencyMargin": 6.45
@@ -868,11 +884,11 @@
         "record": "4-83"
       },
       "trainerRec": {
-        "starts": 107,
+        "starts": 105,
         "wins": 13,
-        "places": 37,
+        "places": 36,
         "winPct": 12,
-        "record": "13-107"
+        "record": "13-105"
       },
       "partnership": {
         "starts": 0,
@@ -901,8 +917,8 @@
         "unproven at this trip"
       ],
       "rank": 9,
-      "pWin": 0.0551,
-      "pPlace": 0.178,
+      "pWin": 0.0554,
+      "pPlace": 0.1786,
       "pMarket": null,
       "edge": null
     },
@@ -1002,8 +1018,8 @@
         "top-weight (60kg)"
       ],
       "rank": 10,
-      "pWin": 0.0536,
-      "pPlace": 0.1735,
+      "pWin": 0.0539,
+      "pPlace": 0.174,
       "pMarket": null,
       "edge": null
     },
@@ -1024,7 +1040,7 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.667,
-        "jockey": 0.446,
+        "jockey": 0.453,
         "trainer": 0.52,
         "weight": 0,
         "headToHead": 0.5,
@@ -1036,7 +1052,7 @@
         "distance": 5,
         "going": 4,
         "draw": 4,
-        "jockey": 1.34,
+        "jockey": 1.36,
         "trainer": 2.6,
         "weight": 0,
         "headToHead": 6,
@@ -1062,12 +1078,12 @@
         "record": "0-2"
       },
       "jockeyRec": {
-        "starts": 53,
+        "starts": 50,
         "wins": 3,
         "places": 17,
         "winPct": 6,
-        "placePct": 32,
-        "record": "3-53"
+        "placePct": 34,
+        "record": "3-50"
       },
       "trainerRec": {
         "starts": 10,
@@ -1098,13 +1114,13 @@
         "top-weight (60kg)"
       ],
       "rank": 11,
-      "pWin": 0.0499,
-      "pPlace": 0.1623,
+      "pWin": 0.0502,
+      "pPlace": 0.1627,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Fair Fate",
+      "name": "FAIR FATE",
       "key": "FAIR FATE",
       "draw": 11,
       "rating": null,
@@ -1113,14 +1129,14 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 44.5,
+      "score": 44.4,
       "factors": {
         "form": 0.224,
         "rating": 0.5,
         "distance": 0.4,
         "going": 0.567,
         "draw": 0.583,
-        "jockey": 0.659,
+        "jockey": 0.641,
         "trainer": 0.495,
         "weight": 1,
         "headToHead": 0.5,
@@ -1132,7 +1148,7 @@
         "distance": 4,
         "going": 4.53,
         "draw": 3.5,
-        "jockey": 1.98,
+        "jockey": 1.92,
         "trainer": 2.48,
         "weight": 6,
         "headToHead": 6,
@@ -1160,12 +1176,12 @@
         "record": "1-3"
       },
       "jockeyRec": {
-        "starts": 69,
-        "wins": 11,
-        "places": 25,
-        "winPct": 16,
-        "placePct": 36,
-        "record": "11-69"
+        "starts": 24,
+        "wins": 4,
+        "places": 9,
+        "winPct": 17,
+        "placePct": 38,
+        "record": "4-24"
       },
       "trainerRec": {
         "starts": 197,
@@ -1183,7 +1199,7 @@
       "classMove": null,
       "reasoning": [
         "7th of 8 last start.",
-        "Why it can win: 16%-strike jockey booked; acts on the going.",
+        "Why it can win: 17%-strike jockey booked; acts on the going.",
         "Against it: unproven at this trip; well beaten lately."
       ],
       "_strengths": [
@@ -1195,7 +1211,7 @@
         "recencyMargin"
       ],
       "_strReasons": [
-        "16%-strike jockey booked",
+        "17%-strike jockey booked",
         "acts on the going"
       ],
       "_conReasons": [
@@ -1204,7 +1220,7 @@
       ],
       "rank": 12,
       "pWin": 0.0494,
-      "pPlace": 0.1606,
+      "pPlace": 0.1602,
       "pMarket": null,
       "edge": null
     }
@@ -1212,9 +1228,9 @@
   "comparison": [
     {
       "no": null,
-      "name": "African Wild Dog",
+      "name": "AFRICAN WILD DOG",
       "rank": 1,
-      "score": 72.3,
+      "score": 71.8,
       "rating": null,
       "draw": 3,
       "weight": 58,
@@ -1231,8 +1247,8 @@
         "distance": 0.91,
         "going": 0.687,
         "draw": 0.917,
-        "jockey": 0.651,
-        "trainer": 0.657,
+        "jockey": 0.519,
+        "trainer": 0.654,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.816
@@ -1240,7 +1256,7 @@
     },
     {
       "no": null,
-      "name": "Rabdan",
+      "name": "RABDAN",
       "rank": 2,
       "score": 63.7,
       "rating": null,
@@ -1259,8 +1275,8 @@
         "distance": 0.805,
         "going": 0.805,
         "draw": 0.75,
-        "jockey": 0.548,
-        "trainer": 0.657,
+        "jockey": 0.549,
+        "trainer": 0.654,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.499
@@ -1268,7 +1284,7 @@
     },
     {
       "no": null,
-      "name": "Tequila Tango",
+      "name": "TEQUILA TANGO",
       "rank": 3,
       "score": 53.8,
       "rating": null,
@@ -1324,37 +1340,9 @@
     },
     {
       "no": null,
-      "name": "Maximum Effort",
-      "rank": 5,
-      "score": 51.5,
-      "rating": null,
-      "draw": 8,
-      "weight": 58,
-      "odds": null,
-      "marketRank": null,
-      "marketDisagree": false,
-      "jockey": "S Veale",
-      "trainer": "Vaughan Marshall",
-      "lastFive": "—",
-      "runsKnown": 0,
-      "factors": {
-        "form": 0.4,
-        "rating": 0.5,
-        "distance": 0.5,
-        "going": 0.5,
-        "draw": 0.708,
-        "jockey": 0.572,
-        "trainer": 0.495,
-        "weight": 1,
-        "headToHead": 0.5,
-        "recencyMargin": 0.4
-      }
-    },
-    {
-      "no": null,
       "name": "Viva Asterix",
-      "rank": 6,
-      "score": 51.3,
+      "rank": 5,
+      "score": 51.4,
       "rating": null,
       "draw": 14,
       "weight": 58,
@@ -1371,8 +1359,36 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.458,
-        "jockey": 0.705,
-        "trainer": 0.679,
+        "jockey": 0.72,
+        "trainer": 0.688,
+        "weight": 1,
+        "headToHead": 0.5,
+        "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": null,
+      "name": "Maximum Effort",
+      "rank": 6,
+      "score": 51.4,
+      "rating": null,
+      "draw": 8,
+      "weight": 58,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "S Veale",
+      "trainer": "Vaughan Marshall",
+      "lastFive": "—",
+      "runsKnown": 0,
+      "factors": {
+        "form": 0.4,
+        "rating": 0.5,
+        "distance": 0.5,
+        "going": 0.5,
+        "draw": 0.708,
+        "jockey": 0.537,
+        "trainer": 0.495,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -1400,7 +1416,7 @@
         "going": 0.5,
         "draw": 0.5,
         "jockey": 0.355,
-        "trainer": 0.679,
+        "trainer": 0.688,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.4
@@ -1427,7 +1443,7 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 1,
-        "jockey": 0.494,
+        "jockey": 0.498,
         "trainer": 0.512,
         "weight": 0,
         "headToHead": 0.5,
@@ -1436,7 +1452,7 @@
     },
     {
       "no": null,
-      "name": "Bullet Tooth Tony",
+      "name": "BULLET TOOTH TONY",
       "rank": 9,
       "score": 46.5,
       "rating": null,
@@ -1456,7 +1472,7 @@
         "going": 0.5,
         "draw": 0.625,
         "jockey": 0.425,
-        "trainer": 0.584,
+        "trainer": 0.589,
         "weight": 1,
         "headToHead": 0.5,
         "recencyMargin": 0.538
@@ -1511,7 +1527,7 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.667,
-        "jockey": 0.446,
+        "jockey": 0.453,
         "trainer": 0.52,
         "weight": 0,
         "headToHead": 0.5,
@@ -1520,9 +1536,9 @@
     },
     {
       "no": null,
-      "name": "Fair Fate",
+      "name": "FAIR FATE",
       "rank": 12,
-      "score": 44.5,
+      "score": 44.4,
       "rating": null,
       "draw": 11,
       "weight": 58,
@@ -1539,7 +1555,7 @@
         "distance": 0.4,
         "going": 0.567,
         "draw": 0.583,
-        "jockey": 0.659,
+        "jockey": 0.641,
         "trainer": 0.495,
         "weight": 1,
         "headToHead": 0.5,
@@ -1561,7 +1577,7 @@
       "smallSample": false
     },
     {
-      "name": "African Wild Dog",
+      "name": "AFRICAN WILD DOG",
       "key": "AFRICAN WILD DOG",
       "points": 0,
       "wins": 0,
@@ -1573,7 +1589,7 @@
       "smallSample": false
     },
     {
-      "name": "Bullet Tooth Tony",
+      "name": "BULLET TOOTH TONY",
       "key": "BULLET TOOTH TONY",
       "points": 0,
       "wins": 0,
@@ -1585,7 +1601,7 @@
       "smallSample": false
     },
     {
-      "name": "Tequila Tango",
+      "name": "TEQUILA TANGO",
       "key": "TEQUILA TANGO",
       "points": 0,
       "wins": 0,
@@ -1609,7 +1625,7 @@
       "smallSample": false
     },
     {
-      "name": "Fair Fate",
+      "name": "FAIR FATE",
       "key": "FAIR FATE",
       "points": 0,
       "wins": 0,
@@ -1645,7 +1661,7 @@
       "smallSample": false
     },
     {
-      "name": "Rabdan",
+      "name": "RABDAN",
       "key": "RABDAN",
       "points": 0,
       "wins": 0,
@@ -1695,5 +1711,5 @@
   ],
   "strongest": "Viva Asterix",
   "places": 3,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

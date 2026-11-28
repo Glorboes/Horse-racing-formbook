@@ -9,7 +9,7 @@
   "surface": null,
   "classLabel": "Maiden Plate",
   "source": "sportinglife",
-  "generated": "2026-11-28T09:29:42.367Z",
+  "generated": "2026-11-28T11:37:28.159Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
@@ -24,15 +24,15 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 73.8,
+      "score": 73.2,
       "factors": {
         "form": 0.75,
         "rating": 0.5,
         "distance": 0.838,
         "going": 0.838,
         "draw": 0.55,
-        "jockey": 0.558,
-        "trainer": 0.615,
+        "jockey": 0.461,
+        "trainer": 0.554,
         "weight": 0.5,
         "headToHead": 1,
         "recencyMargin": 0.933
@@ -43,8 +43,8 @@
         "distance": 8.38,
         "going": 6.7,
         "draw": 3.3,
-        "jockey": 1.67,
-        "trainer": 3.07,
+        "jockey": 1.38,
+        "trainer": 2.77,
         "weight": 3,
         "headToHead": 12,
         "recencyMargin": 11.2
@@ -75,19 +75,19 @@
         "record": "2-18"
       },
       "jockeyRec": {
-        "starts": 292,
-        "wins": 38,
-        "places": 121,
-        "winPct": 13,
-        "placePct": 41,
-        "record": "38-292"
+        "starts": 127,
+        "wins": 10,
+        "places": 45,
+        "winPct": 8,
+        "placePct": 35,
+        "record": "10-127"
       },
       "trainerRec": {
-        "starts": 79,
-        "wins": 13,
-        "places": 37,
-        "winPct": 16,
-        "record": "13-79"
+        "starts": 53,
+        "wins": 7,
+        "places": 23,
+        "winPct": 13,
+        "record": "7-53"
       },
       "partnership": {
         "starts": 1,
@@ -104,7 +104,7 @@
       "reasoning": [
         "Beaten only 0.80L into 4th last start — right there.",
         "Why it can win: has beaten Satin Black, Chase The Ace; hitting the line hard lately; strong recent form.",
-        "Against it: drawn wide (10).",
+        "Against it: drawn wide (10); lightly-supported jockey booking.",
         "Has beaten Satin Black, Chase The Ace, Livinginthemoment before (H2H 3-0 ⚠ small sample)."
       ],
       "_strengths": [
@@ -113,7 +113,8 @@
         "form"
       ],
       "_concerns": [
-        "draw"
+        "draw",
+        "jockey"
       ],
       "_strReasons": [
         "has beaten Satin Black, Chase The Ace",
@@ -121,11 +122,12 @@
         "strong recent form"
       ],
       "_conReasons": [
-        "drawn wide (10)"
+        "drawn wide (10)",
+        "lightly-supported jockey booking"
       ],
       "rank": 1,
-      "pWin": 0.238,
-      "pPlace": 0.6115,
+      "pWin": 0.2333,
+      "pPlace": 0.6028,
       "pMarket": null,
       "edge": null
     },
@@ -139,15 +141,15 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 71.2,
+      "score": 70.8,
       "factors": {
         "form": 0.8,
         "rating": 0.5,
         "distance": 0.87,
         "going": 0.87,
         "draw": 0.8,
-        "jockey": 0.664,
-        "trainer": 0.579,
+        "jockey": 0.684,
+        "trainer": 0.49,
         "weight": 0.5,
         "headToHead": 0.596,
         "recencyMargin": 0.871
@@ -158,8 +160,8 @@
         "distance": 8.7,
         "going": 6.96,
         "draw": 4.8,
-        "jockey": 1.99,
-        "trainer": 2.89,
+        "jockey": 2.05,
+        "trainer": 2.45,
         "weight": 3,
         "headToHead": 7.16,
         "recencyMargin": 10.45
@@ -173,7 +175,7 @@
         "meetings": 1,
         "smallSample": true,
         "beats": [
-          "Senorita Lolita"
+          "SENORITA LOLITA"
         ],
         "losesTo": []
       },
@@ -181,26 +183,26 @@
         "3rd of 11 last start."
       ],
       "combo": {
-        "starts": 58,
-        "wins": 6,
-        "places": 20,
+        "starts": 51,
+        "wins": 5,
+        "places": 18,
         "winPct": 10,
-        "record": "6-58"
+        "record": "5-51"
       },
       "jockeyRec": {
-        "starts": 397,
-        "wins": 73,
-        "places": 186,
-        "winPct": 18,
-        "placePct": 47,
-        "record": "73-397"
+        "starts": 219,
+        "wins": 43,
+        "places": 105,
+        "winPct": 20,
+        "placePct": 48,
+        "record": "43-219"
       },
       "trainerRec": {
-        "starts": 112,
-        "wins": 16,
-        "places": 49,
-        "winPct": 14,
-        "record": "16-112"
+        "starts": 74,
+        "wins": 7,
+        "places": 30,
+        "winPct": 9,
+        "record": "7-74"
       },
       "partnership": {
         "starts": 1,
@@ -217,8 +219,8 @@
       "reasoning": [
         "3rd of 11 last start.",
         "Why it can win: strong recent form; placed at this trip before; handles the Good going.",
-        "Jockey Craig Zackey in form (18% strike).",
-        "Has beaten Senorita Lolita before (H2H 1-0 ⚠ small sample)."
+        "Jockey Craig Zackey in form (20% strike).",
+        "Has beaten SENORITA LOLITA before (H2H 1-0 ⚠ small sample)."
       ],
       "_strengths": [
         "form",
@@ -233,8 +235,8 @@
       ],
       "_conReasons": [],
       "rank": 2,
-      "pWin": 0.2064,
-      "pPlace": 0.559,
+      "pWin": 0.2045,
+      "pPlace": 0.5542,
       "pMarket": null,
       "edge": null
     },
@@ -248,14 +250,14 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 56.5,
+      "score": 56.4,
       "factors": {
         "form": 0.583,
         "rating": 0.5,
         "distance": 0.729,
         "going": 0.729,
         "draw": 0.75,
-        "jockey": 0.57,
+        "jockey": 0.522,
         "trainer": 0.483,
         "weight": 0.5,
         "headToHead": 0.505,
@@ -267,7 +269,7 @@
         "distance": 7.29,
         "going": 5.83,
         "draw": 4.5,
-        "jockey": 1.71,
+        "jockey": 1.57,
         "trainer": 2.41,
         "weight": 3,
         "headToHead": 6.07,
@@ -300,12 +302,12 @@
         "record": "1-7"
       },
       "jockeyRec": {
-        "starts": 116,
-        "wins": 16,
-        "places": 40,
-        "winPct": 14,
-        "placePct": 34,
-        "record": "16-116"
+        "starts": 17,
+        "wins": 2,
+        "places": 5,
+        "winPct": 12,
+        "placePct": 29,
+        "record": "2-17"
       },
       "trainerRec": {
         "starts": 187,
@@ -328,14 +330,14 @@
       },
       "reasoning": [
         "6th of 13 last start.",
-        "Why it can win: strong recent form; acts on the going; 14%-strike jockey booked.",
+        "Why it can win: strong recent form; acts on the going; has beaten Chase The Ace, Livinginthemoment.",
         "Against it: stable out of form.",
         "Has beaten Chase The Ace, Livinginthemoment before (H2H 2-1 ⚠ small sample)."
       ],
       "_strengths": [
         "form",
         "going",
-        "jockey"
+        "headToHead"
       ],
       "_concerns": [
         "trainer"
@@ -343,14 +345,14 @@
       "_strReasons": [
         "strong recent form",
         "acts on the going",
-        "14%-strike jockey booked"
+        "has beaten Chase The Ace, Livinginthemoment"
       ],
       "_conReasons": [
         "stable out of form"
       ],
       "rank": 3,
-      "pWin": 0.0923,
-      "pPlace": 0.2964,
+      "pWin": 0.0928,
+      "pPlace": 0.2968,
       "pMarket": null,
       "edge": null
     },
@@ -371,8 +373,8 @@
         "distance": 0.675,
         "going": 0.675,
         "draw": 0.7,
-        "jockey": 0.669,
-        "trainer": 0.609,
+        "jockey": 0.665,
+        "trainer": 0.601,
         "weight": 0.5,
         "headToHead": 0.44,
         "recencyMargin": 0.625
@@ -383,8 +385,8 @@
         "distance": 6.75,
         "going": 5.4,
         "draw": 4.2,
-        "jockey": 2.01,
-        "trainer": 3.05,
+        "jockey": 2,
+        "trainer": 3,
         "weight": 3,
         "headToHead": 5.27,
         "recencyMargin": 7.5
@@ -404,26 +406,26 @@
         "7th of 13 last start."
       ],
       "combo": {
-        "starts": 70,
-        "wins": 15,
-        "places": 39,
-        "winPct": 21,
-        "record": "15-70"
+        "starts": 69,
+        "wins": 14,
+        "places": 38,
+        "winPct": 20,
+        "record": "14-69"
       },
       "jockeyRec": {
-        "starts": 310,
-        "wins": 58,
-        "places": 158,
+        "starts": 220,
+        "wins": 41,
+        "places": 118,
         "winPct": 19,
-        "placePct": 51,
-        "record": "58-310"
+        "placePct": 54,
+        "record": "41-220"
       },
       "trainerRec": {
-        "starts": 501,
-        "wins": 78,
-        "places": 210,
-        "winPct": 16,
-        "record": "78-501"
+        "starts": 489,
+        "wins": 74,
+        "places": 202,
+        "winPct": 15,
+        "record": "74-489"
       },
       "partnership": {
         "starts": 0,
@@ -452,13 +454,13 @@
       ],
       "_conReasons": [],
       "rank": 4,
-      "pWin": 0.0918,
-      "pPlace": 0.295,
+      "pWin": 0.0928,
+      "pPlace": 0.2968,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Cape Town Deern",
+      "name": "CAPE TOWN DEERN",
       "key": "CAPE TOWN DEERN",
       "draw": 4,
       "rating": null,
@@ -474,7 +476,7 @@
         "distance": 0.4,
         "going": 0.645,
         "draw": 0.85,
-        "jockey": 0.457,
+        "jockey": 0.435,
         "trainer": 0.744,
         "weight": 0.5,
         "headToHead": 0.44,
@@ -486,7 +488,7 @@
         "distance": 4,
         "going": 5.16,
         "draw": 5.1,
-        "jockey": 1.37,
+        "jockey": 1.31,
         "trainer": 3.72,
         "weight": 3,
         "headToHead": 5.27,
@@ -514,12 +516,12 @@
         "record": "2-7"
       },
       "jockeyRec": {
-        "starts": 130,
-        "wins": 10,
-        "places": 36,
-        "winPct": 8,
-        "placePct": 28,
-        "record": "10-130"
+        "starts": 123,
+        "wins": 8,
+        "places": 33,
+        "winPct": 7,
+        "placePct": 27,
+        "record": "8-123"
       },
       "trainerRec": {
         "starts": 35,
@@ -560,8 +562,8 @@
         "lightly-supported jockey booking"
       ],
       "rank": 5,
-      "pWin": 0.0709,
-      "pPlace": 0.2341,
+      "pWin": 0.0717,
+      "pPlace": 0.2354,
       "pMarket": null,
       "edge": null
     },
@@ -575,14 +577,14 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 51.1,
+      "score": 51.2,
       "factors": {
         "form": 0.5,
         "rating": 0.5,
         "distance": 0.675,
         "going": 0.675,
         "draw": 1,
-        "jockey": 0.467,
+        "jockey": 0.473,
         "trainer": 0.462,
         "weight": 0.5,
         "headToHead": 0.253,
@@ -594,7 +596,7 @@
         "distance": 6.75,
         "going": 5.4,
         "draw": 6,
-        "jockey": 1.4,
+        "jockey": 1.42,
         "trainer": 2.31,
         "weight": 3,
         "headToHead": 3.03,
@@ -627,12 +629,12 @@
         "record": "2-29"
       },
       "jockeyRec": {
-        "starts": 158,
+        "starts": 152,
         "wins": 13,
-        "places": 44,
-        "winPct": 8,
+        "places": 43,
+        "winPct": 9,
         "placePct": 28,
-        "record": "13-158"
+        "record": "13-152"
       },
       "trainerRec": {
         "starts": 138,
@@ -673,13 +675,13 @@
         "beaten by Satin Black, Cydonia before"
       ],
       "rank": 6,
-      "pWin": 0.0686,
-      "pPlace": 0.2271,
+      "pWin": 0.0697,
+      "pPlace": 0.2296,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Senorita Lolita",
+      "name": "SENORITA LOLITA",
       "key": "SENORITA LOLITA",
       "draw": 9,
       "rating": 27,
@@ -688,15 +690,15 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 50.6,
+      "score": 50.5,
       "factors": {
         "form": 0.541,
         "rating": 0.5,
         "distance": 0.729,
         "going": 0.621,
         "draw": 0.6,
-        "jockey": 0.526,
-        "trainer": 0.577,
+        "jockey": 0.505,
+        "trainer": 0.559,
         "weight": 0.5,
         "headToHead": 0.283,
         "recencyMargin": 0.347
@@ -707,8 +709,8 @@
         "distance": 7.29,
         "going": 4.97,
         "draw": 3.6,
-        "jockey": 1.58,
-        "trainer": 2.89,
+        "jockey": 1.52,
+        "trainer": 2.8,
         "weight": 3,
         "headToHead": 3.39,
         "recencyMargin": 4.16
@@ -737,19 +739,19 @@
         "record": "6-34"
       },
       "jockeyRec": {
-        "starts": 309,
-        "wins": 35,
-        "places": 105,
-        "winPct": 11,
-        "placePct": 34,
-        "record": "35-309"
+        "starts": 185,
+        "wins": 19,
+        "places": 54,
+        "winPct": 10,
+        "placePct": 29,
+        "record": "19-185"
       },
       "trainerRec": {
-        "starts": 156,
-        "wins": 22,
-        "places": 58,
-        "winPct": 14,
-        "record": "22-156"
+        "starts": 152,
+        "wins": 20,
+        "places": 55,
+        "winPct": 13,
+        "record": "20-152"
       },
       "partnership": {
         "starts": 2,
@@ -779,8 +781,8 @@
         "beaten by Getorix Princess before"
       ],
       "rank": 7,
-      "pWin": 0.0668,
-      "pPlace": 0.2215,
+      "pWin": 0.0671,
+      "pPlace": 0.2216,
       "pMarket": null,
       "edge": null
     },
@@ -801,8 +803,8 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.9,
-        "jockey": 0.536,
-        "trainer": 0.609,
+        "jockey": 0.541,
+        "trainer": 0.601,
         "weight": 0.5,
         "headToHead": 0.44,
         "recencyMargin": 0.4
@@ -813,8 +815,8 @@
         "distance": 5,
         "going": 4,
         "draw": 5.4,
-        "jockey": 1.61,
-        "trainer": 3.05,
+        "jockey": 1.62,
+        "trainer": 3,
         "weight": 3,
         "headToHead": 5.27,
         "recencyMargin": 4.8
@@ -839,21 +841,26 @@
         "record": "16-99"
       },
       "jockeyRec": {
-        "starts": 244,
+        "starts": 239,
         "wins": 29,
-        "places": 91,
+        "places": 89,
         "winPct": 12,
         "placePct": 37,
-        "record": "29-244"
+        "record": "29-239"
       },
       "trainerRec": {
-        "starts": 501,
-        "wins": 78,
-        "places": 210,
-        "winPct": 16,
-        "record": "78-501"
+        "starts": 489,
+        "wins": 74,
+        "places": 202,
+        "winPct": 15,
+        "record": "74-489"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
         "Why it can win: drawn 3 — a handy low draw.",
@@ -875,8 +882,8 @@
         "questions on the going"
       ],
       "rank": 8,
-      "pWin": 0.0622,
-      "pPlace": 0.2074,
+      "pWin": 0.0628,
+      "pPlace": 0.2086,
       "pMarket": null,
       "edge": null
     },
@@ -949,7 +956,12 @@
         "winPct": 9,
         "record": "17-187"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
         "Against it: patchy recent form; questions on the going.",
@@ -966,8 +978,8 @@
         "questions on the going"
       ],
       "rank": 9,
-      "pWin": 0.0534,
-      "pPlace": 0.1798,
+      "pWin": 0.0539,
+      "pPlace": 0.1807,
       "pMarket": null,
       "edge": null
     },
@@ -981,15 +993,15 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 45.2,
+      "score": 45.7,
       "factors": {
         "form": 0.417,
         "rating": 0.5,
         "distance": 0.621,
         "going": 0.621,
         "draw": 0.95,
-        "jockey": 0.504,
-        "trainer": 0.61,
+        "jockey": 0.648,
+        "trainer": 0.617,
         "weight": 0.5,
         "headToHead": 0,
         "recencyMargin": 0.287
@@ -1000,8 +1012,8 @@
         "distance": 6.21,
         "going": 4.97,
         "draw": 5.7,
-        "jockey": 1.51,
-        "trainer": 3.05,
+        "jockey": 1.94,
+        "trainer": 3.09,
         "weight": 3,
         "headToHead": 0,
         "recencyMargin": 3.45
@@ -1025,26 +1037,26 @@
         "8th of 13 last start."
       ],
       "combo": {
-        "starts": 32,
+        "starts": 25,
         "wins": 6,
-        "places": 14,
-        "winPct": 19,
-        "record": "6-32"
+        "places": 12,
+        "winPct": 24,
+        "record": "6-25"
       },
       "jockeyRec": {
-        "starts": 98,
-        "wins": 10,
-        "places": 28,
-        "winPct": 10,
-        "placePct": 29,
-        "record": "10-98"
+        "starts": 36,
+        "wins": 7,
+        "places": 17,
+        "winPct": 19,
+        "placePct": 47,
+        "record": "7-36"
       },
       "trainerRec": {
-        "starts": 332,
-        "wins": 52,
-        "places": 125,
+        "starts": 318,
+        "wins": 51,
+        "places": 120,
         "winPct": 16,
-        "record": "52-332"
+        "record": "51-318"
       },
       "partnership": {
         "starts": 0,
@@ -1059,13 +1071,15 @@
       },
       "reasoning": [
         "8th of 13 last start.",
-        "Why it can win: drawn 2 — a handy low draw; stable in form (16%).",
+        "Why it can win: drawn 2 — a handy low draw; stable in form (16%); 19%-strike jockey booked.",
         "Against it: beaten by Satin Black, Chase The Ace before; well beaten lately.",
+        "Jockey A Mgudlwa in form (19% strike).",
         "Beaten by Satin Black, Chase The Ace, Cydonia in the past (H2H 0-3 ⚠ small sample)."
       ],
       "_strengths": [
         "draw",
-        "trainer"
+        "trainer",
+        "jockey"
       ],
       "_concerns": [
         "headToHead",
@@ -1073,15 +1087,16 @@
       ],
       "_strReasons": [
         "drawn 2 — a handy low draw",
-        "stable in form (16%)"
+        "stable in form (16%)",
+        "19%-strike jockey booked"
       ],
       "_conReasons": [
         "beaten by Satin Black, Chase The Ace before",
         "well beaten lately"
       ],
       "rank": 10,
-      "pWin": 0.0497,
-      "pPlace": 0.1681,
+      "pWin": 0.0515,
+      "pPlace": 0.1734,
       "pMarket": null,
       "edge": null
     }
@@ -1091,7 +1106,7 @@
       "no": null,
       "name": "Cydonia",
       "rank": 1,
-      "score": 73.8,
+      "score": 73.2,
       "rating": null,
       "draw": 10,
       "weight": 60,
@@ -1108,8 +1123,8 @@
         "distance": 0.838,
         "going": 0.838,
         "draw": 0.55,
-        "jockey": 0.558,
-        "trainer": 0.615,
+        "jockey": 0.461,
+        "trainer": 0.554,
         "weight": 0.5,
         "headToHead": 1,
         "recencyMargin": 0.933
@@ -1119,7 +1134,7 @@
       "no": null,
       "name": "Getorix Princess",
       "rank": 2,
-      "score": 71.2,
+      "score": 70.8,
       "rating": null,
       "draw": 5,
       "weight": 60,
@@ -1136,8 +1151,8 @@
         "distance": 0.87,
         "going": 0.87,
         "draw": 0.8,
-        "jockey": 0.664,
-        "trainer": 0.579,
+        "jockey": 0.684,
+        "trainer": 0.49,
         "weight": 0.5,
         "headToHead": 0.596,
         "recencyMargin": 0.871
@@ -1147,7 +1162,7 @@
       "no": null,
       "name": "Satin Black",
       "rank": 3,
-      "score": 56.5,
+      "score": 56.4,
       "rating": null,
       "draw": 6,
       "weight": 60,
@@ -1164,7 +1179,7 @@
         "distance": 0.729,
         "going": 0.729,
         "draw": 0.75,
-        "jockey": 0.57,
+        "jockey": 0.522,
         "trainer": 0.483,
         "weight": 0.5,
         "headToHead": 0.505,
@@ -1192,8 +1207,8 @@
         "distance": 0.675,
         "going": 0.675,
         "draw": 0.7,
-        "jockey": 0.669,
-        "trainer": 0.609,
+        "jockey": 0.665,
+        "trainer": 0.601,
         "weight": 0.5,
         "headToHead": 0.44,
         "recencyMargin": 0.625
@@ -1201,7 +1216,7 @@
     },
     {
       "no": null,
-      "name": "Cape Town Deern",
+      "name": "CAPE TOWN DEERN",
       "rank": 5,
       "score": 51.7,
       "rating": null,
@@ -1220,7 +1235,7 @@
         "distance": 0.4,
         "going": 0.645,
         "draw": 0.85,
-        "jockey": 0.457,
+        "jockey": 0.435,
         "trainer": 0.744,
         "weight": 0.5,
         "headToHead": 0.44,
@@ -1231,7 +1246,7 @@
       "no": null,
       "name": "Chase The Ace",
       "rank": 6,
-      "score": 51.1,
+      "score": 51.2,
       "rating": null,
       "draw": 1,
       "weight": 60,
@@ -1248,7 +1263,7 @@
         "distance": 0.675,
         "going": 0.675,
         "draw": 1,
-        "jockey": 0.467,
+        "jockey": 0.473,
         "trainer": 0.462,
         "weight": 0.5,
         "headToHead": 0.253,
@@ -1257,9 +1272,9 @@
     },
     {
       "no": null,
-      "name": "Senorita Lolita",
+      "name": "SENORITA LOLITA",
       "rank": 7,
-      "score": 50.6,
+      "score": 50.5,
       "rating": 27,
       "draw": 9,
       "weight": 60,
@@ -1276,8 +1291,8 @@
         "distance": 0.729,
         "going": 0.621,
         "draw": 0.6,
-        "jockey": 0.526,
-        "trainer": 0.577,
+        "jockey": 0.505,
+        "trainer": 0.559,
         "weight": 0.5,
         "headToHead": 0.283,
         "recencyMargin": 0.347
@@ -1304,8 +1319,8 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.9,
-        "jockey": 0.536,
-        "trainer": 0.609,
+        "jockey": 0.541,
+        "trainer": 0.601,
         "weight": 0.5,
         "headToHead": 0.44,
         "recencyMargin": 0.4
@@ -1343,7 +1358,7 @@
       "no": null,
       "name": "Livinginthemoment",
       "rank": 10,
-      "score": 45.2,
+      "score": 45.7,
       "rating": null,
       "draw": 2,
       "weight": 60,
@@ -1360,8 +1375,8 @@
         "distance": 0.621,
         "going": 0.621,
         "draw": 0.95,
-        "jockey": 0.504,
-        "trainer": 0.61,
+        "jockey": 0.648,
+        "trainer": 0.617,
         "weight": 0.5,
         "headToHead": 0,
         "recencyMargin": 0.287
@@ -1393,7 +1408,7 @@
       "losses": 0,
       "meetings": 1,
       "beats": [
-        "Senorita Lolita"
+        "SENORITA LOLITA"
       ],
       "losesTo": [],
       "record": "1-0",
@@ -1441,7 +1456,7 @@
       "smallSample": false
     },
     {
-      "name": "Cape Town Deern",
+      "name": "CAPE TOWN DEERN",
       "key": "CAPE TOWN DEERN",
       "points": 0,
       "wins": 0,
@@ -1465,7 +1480,7 @@
       "smallSample": false
     },
     {
-      "name": "Senorita Lolita",
+      "name": "SENORITA LOLITA",
       "key": "SENORITA LOLITA",
       "points": -1.364,
       "wins": 0,
@@ -1514,5 +1529,5 @@
   ],
   "strongest": "Cydonia",
   "places": 3,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

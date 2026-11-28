@@ -9,13 +9,13 @@
   "surface": null,
   "classLabel": "Stakes",
   "source": "sportinglife",
-  "generated": "2026-11-28T09:32:35.128Z",
+  "generated": "2026-11-28T11:37:29.241Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
   "ranked": [
     {
-      "name": "Palace Gift",
+      "name": "PALACE GIFT",
       "key": "PALACE GIFT",
       "draw": 12,
       "rating": 83,
@@ -24,14 +24,14 @@
       "weight": 62.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 74.7,
+      "score": 75.2,
       "factors": {
         "form": 0.722,
         "rating": 1,
         "distance": 0.804,
         "going": 0.779,
         "draw": 0.542,
-        "jockey": 0.667,
+        "jockey": 0.836,
         "trainer": 0.439,
         "weight": 0,
         "headToHead": 0.896,
@@ -43,7 +43,7 @@
         "distance": 8.04,
         "going": 6.23,
         "draw": 3.25,
-        "jockey": 2,
+        "jockey": 2.51,
         "trainer": 2.19,
         "weight": 0,
         "headToHead": 10.75,
@@ -58,13 +58,13 @@
         "meetings": 5,
         "smallSample": false,
         "beats": [
-          "Peace Of Mind",
-          "Moody Blue",
-          "My Bonny Boy",
-          "Trailfinder"
+          "PEACE OF MIND",
+          "MOODY BLUE",
+          "MY BONNY BOY",
+          "TRAILFINDER"
         ],
         "losesTo": [
-          "Moody Blue"
+          "MOODY BLUE"
         ]
       },
       "recentForm": [
@@ -74,12 +74,12 @@
       ],
       "combo": null,
       "jockeyRec": {
-        "starts": 211,
-        "wins": 33,
-        "places": 89,
-        "winPct": 16,
-        "placePct": 42,
-        "record": "33-211"
+        "starts": 43,
+        "wins": 11,
+        "places": 23,
+        "winPct": 26,
+        "placePct": 53,
+        "record": "11-43"
       },
       "trainerRec": {
         "starts": 39,
@@ -103,14 +103,15 @@
         "Won last start by 0.75L over 1000m at Kenilworth.",
         "In form — 2 wins from last 5.",
         "Course-and-distance winner — has won here over 1000m.",
-        "Why it can win: top-rated in the field (MR 83); hitting the line hard lately; has beaten Peace Of Mind, Moody Blue.",
+        "Why it can win: top-rated in the field (MR 83); 26%-strike jockey booked; hitting the line hard lately.",
         "Against it: stable out of form; top-weight (62.5kg).",
-        "Has beaten Peace Of Mind, Moody Blue, My Bonny Boy, Trailfinder before (H2H 4-1)."
+        "Jockey Tristan Godden in form (26% strike).",
+        "Has beaten PEACE OF MIND, MOODY BLUE, MY BONNY BOY, TRAILFINDER before (H2H 4-1)."
       ],
       "_strengths": [
         "rating",
-        "recencyMargin",
-        "headToHead"
+        "jockey",
+        "recencyMargin"
       ],
       "_concerns": [
         "trainer",
@@ -118,21 +119,21 @@
       ],
       "_strReasons": [
         "top-rated in the field (MR 83)",
-        "hitting the line hard lately",
-        "has beaten Peace Of Mind, Moody Blue"
+        "26%-strike jockey booked",
+        "hitting the line hard lately"
       ],
       "_conReasons": [
         "stable out of form",
         "top-weight (62.5kg)"
       ],
       "rank": 1,
-      "pWin": 0.143,
-      "pPlace": 0.4038,
+      "pWin": 0.1466,
+      "pPlace": 0.412,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "African Wild Dog",
+      "name": "AFRICAN WILD DOG",
       "key": "AFRICAN WILD DOG",
       "draw": 5,
       "rating": null,
@@ -148,8 +149,8 @@
         "distance": 0.783,
         "going": 0.849,
         "draw": 0.833,
-        "jockey": 0.791,
-        "trainer": 0.673,
+        "jockey": 0.802,
+        "trainer": 0.666,
         "weight": 0.381,
         "headToHead": 0.649,
         "recencyMargin": 0.864
@@ -160,8 +161,8 @@
         "distance": 7.83,
         "going": 6.79,
         "draw": 5,
-        "jockey": 2.37,
-        "trainer": 3.37,
+        "jockey": 2.41,
+        "trainer": 3.33,
         "weight": 2.29,
         "headToHead": 7.79,
         "recencyMargin": 10.37
@@ -182,26 +183,26 @@
         "Consistent — placed in 5 of last 6."
       ],
       "combo": {
-        "starts": 97,
-        "wins": 23,
-        "places": 55,
-        "winPct": 24,
-        "record": "23-97"
+        "starts": 94,
+        "wins": 22,
+        "places": 54,
+        "winPct": 23,
+        "record": "22-94"
       },
       "jockeyRec": {
-        "starts": 385,
-        "wins": 80,
-        "places": 198,
+        "starts": 257,
+        "wins": 55,
+        "places": 143,
         "winPct": 21,
-        "placePct": 51,
-        "record": "80-385"
+        "placePct": 56,
+        "record": "55-257"
       },
       "trainerRec": {
-        "starts": 574,
-        "wins": 90,
-        "places": 244,
-        "winPct": 16,
-        "record": "90-574"
+        "starts": 559,
+        "wins": 86,
+        "places": 236,
+        "winPct": 15,
+        "record": "86-559"
       },
       "partnership": {
         "starts": 1,
@@ -240,13 +241,13 @@
         "up in class"
       ],
       "rank": 2,
-      "pWin": 0.1275,
-      "pPlace": 0.3678,
+      "pWin": 0.1271,
+      "pPlace": 0.3671,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Secret Tactic",
+      "name": "SECRET TACTIC",
       "key": "SECRET TACTIC",
       "draw": 2,
       "rating": null,
@@ -255,15 +256,15 @@
       "weight": 55.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 71.7,
+      "score": 71.6,
       "factors": {
         "form": 0.743,
         "rating": 0.5,
         "distance": 0.805,
         "going": 0.805,
         "draw": 0.958,
-        "jockey": 0.711,
-        "trainer": 0.672,
+        "jockey": 0.749,
+        "trainer": 0.634,
         "weight": 0.667,
         "headToHead": 0.649,
         "recencyMargin": 0.828
@@ -274,8 +275,8 @@
         "distance": 8.05,
         "going": 6.44,
         "draw": 5.75,
-        "jockey": 2.13,
-        "trainer": 3.36,
+        "jockey": 2.25,
+        "trainer": 3.17,
         "weight": 4,
         "headToHead": 7.79,
         "recencyMargin": 9.94
@@ -302,19 +303,19 @@
         "record": "1-2"
       },
       "jockeyRec": {
-        "starts": 480,
-        "wins": 83,
-        "places": 219,
-        "winPct": 17,
-        "placePct": 46,
-        "record": "83-480"
+        "starts": 251,
+        "wins": 48,
+        "places": 120,
+        "winPct": 19,
+        "placePct": 48,
+        "record": "48-251"
       },
       "trainerRec": {
-        "starts": 105,
-        "wins": 17,
-        "places": 47,
-        "winPct": 16,
-        "record": "17-105"
+        "starts": 75,
+        "wins": 11,
+        "places": 31,
+        "winPct": 15,
+        "record": "11-75"
       },
       "partnership": {
         "starts": 1,
@@ -332,7 +333,8 @@
         "Won last start by 1.25L over 1000m at Durbanville.",
         "Why it can win: drawn 2 — a handy low draw; carries 55.5kg; strong recent form.",
         "Against it: up in class.",
-        "Rising in class: Maiden → Stakes since last run."
+        "Rising in class: Maiden → Stakes since last run.",
+        "Jockey Craig Zackey in form (19% strike)."
       ],
       "_strengths": [
         "draw",
@@ -351,13 +353,13 @@
         "up in class"
       ],
       "rank": 3,
-      "pWin": 0.1214,
-      "pPlace": 0.353,
+      "pWin": 0.1203,
+      "pPlace": 0.3507,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Take That",
+      "name": "TAKE THAT",
       "key": "TAKE THAT",
       "draw": 13,
       "rating": 77,
@@ -366,15 +368,15 @@
       "weight": 56.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 67.7,
+      "score": 67.6,
       "factors": {
         "form": 0.591,
         "rating": 0.793,
         "distance": 0.814,
         "going": 0.629,
         "draw": 0.5,
-        "jockey": 0.588,
-        "trainer": 0.597,
+        "jockey": 0.555,
+        "trainer": 0.588,
         "weight": 0.571,
         "headToHead": 0.728,
         "recencyMargin": 0.719
@@ -385,8 +387,8 @@
         "distance": 8.14,
         "going": 5.03,
         "draw": 3,
-        "jockey": 1.76,
-        "trainer": 2.98,
+        "jockey": 1.66,
+        "trainer": 2.94,
         "weight": 3.43,
         "headToHead": 8.73,
         "recencyMargin": 8.63
@@ -401,12 +403,12 @@
         "smallSample": false,
         "beats": [
           "Mexican Pete",
-          "My Bonny Boy",
-          "Trailfinder"
+          "MY BONNY BOY",
+          "TRAILFINDER"
         ],
         "losesTo": [
-          "Peace Of Mind",
-          "Magma Flow"
+          "PEACE OF MIND",
+          "MAGMA FLOW"
         ]
       },
       "recentForm": [
@@ -415,26 +417,26 @@
         "Won by 3.50L recently — has a telling turn of foot."
       ],
       "combo": {
-        "starts": 12,
-        "wins": 2,
-        "places": 4,
-        "winPct": 17,
-        "record": "2-12"
+        "starts": 11,
+        "wins": 1,
+        "places": 3,
+        "winPct": 9,
+        "record": "1-11"
       },
       "jockeyRec": {
-        "starts": 72,
-        "wins": 9,
-        "places": 19,
-        "winPct": 13,
-        "placePct": 26,
-        "record": "9-72"
+        "starts": 45,
+        "wins": 5,
+        "places": 11,
+        "winPct": 11,
+        "placePct": 24,
+        "record": "5-45"
       },
       "trainerRec": {
-        "starts": 215,
-        "wins": 27,
-        "places": 79,
-        "winPct": 13,
-        "record": "27-215"
+        "starts": 214,
+        "wins": 26,
+        "places": 78,
+        "winPct": 12,
+        "record": "26-214"
       },
       "partnership": {
         "starts": 0,
@@ -449,7 +451,7 @@
         "Won by 3.50L recently — has a telling turn of foot.",
         "Why it can win: has won at 1000m; well-rated (MR 77); carries 56.5kg.",
         "Against it: drawn wide (13).",
-        "Has beaten Mexican Pete, My Bonny Boy, Trailfinder before (H2H 3-2)."
+        "Has beaten Mexican Pete, MY BONNY BOY, TRAILFINDER before (H2H 3-2)."
       ],
       "_strengths": [
         "distance",
@@ -468,13 +470,13 @@
         "drawn wide (13)"
       ],
       "rank": 4,
-      "pWin": 0.0975,
-      "pPlace": 0.2926,
+      "pWin": 0.0966,
+      "pPlace": 0.2904,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Peace Of Mind",
+      "name": "PEACE OF MIND",
       "key": "PEACE OF MIND",
       "draw": 6,
       "rating": 54,
@@ -483,14 +485,14 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 65.9,
+      "score": 65.8,
       "factors": {
         "form": 0.796,
         "rating": 0,
         "distance": 0.848,
         "going": 0.874,
         "draw": 0.792,
-        "jockey": 0.719,
+        "jockey": 0.704,
         "trainer": 0.549,
         "weight": 0.429,
         "headToHead": 1,
@@ -502,7 +504,7 @@
         "distance": 8.48,
         "going": 6.99,
         "draw": 4.75,
-        "jockey": 2.16,
+        "jockey": 2.11,
         "trainer": 2.74,
         "weight": 2.57,
         "headToHead": 12,
@@ -517,18 +519,18 @@
         "meetings": 10,
         "smallSample": false,
         "beats": [
-          "Du Maurier",
-          "Du Maurier",
-          "Moody Blue",
-          "Moody Blue",
+          "DU MAURIER",
+          "DU MAURIER",
+          "MOODY BLUE",
+          "MOODY BLUE",
           "Mexican Pete",
-          "My Bonny Boy",
-          "Take That"
+          "MY BONNY BOY",
+          "TAKE THAT"
         ],
         "losesTo": [
-          "Magma Flow",
-          "Palace Gift",
-          "Moody Blue"
+          "MAGMA FLOW",
+          "PALACE GIFT",
+          "MOODY BLUE"
         ]
       },
       "recentForm": [
@@ -543,12 +545,12 @@
         "record": "2-6"
       },
       "jockeyRec": {
-        "starts": 98,
-        "wins": 18,
-        "places": 43,
+        "starts": 84,
+        "wins": 15,
+        "places": 39,
         "winPct": 18,
-        "placePct": 44,
-        "record": "18-98"
+        "placePct": 46,
+        "record": "15-84"
       },
       "trainerRec": {
         "starts": 27,
@@ -568,10 +570,10 @@
       "reasoning": [
         "Beaten only 1.30L into 3rd last start — right there.",
         "In form — 2 wins from last 6.",
-        "Why it can win: has won at 1000m; handles the Good going; has beaten Du Maurier, Moody Blue.",
+        "Why it can win: has won at 1000m; handles the Good going; has beaten DU MAURIER, MOODY BLUE.",
         "Against it: lower-rated (MR 54).",
         "Winning partnership: Andrew Fortune 1-2 on this horse.",
-        "Has beaten Du Maurier, Moody Blue, Mexican Pete, My Bonny Boy, Take That before (H2H 7-3)."
+        "Has beaten DU MAURIER, MOODY BLUE, Mexican Pete, MY BONNY BOY, TAKE THAT before (H2H 7-3)."
       ],
       "_strengths": [
         "distance",
@@ -584,19 +586,19 @@
       "_strReasons": [
         "has won at 1000m",
         "handles the Good going",
-        "has beaten Du Maurier, Moody Blue"
+        "has beaten DU MAURIER, MOODY BLUE"
       ],
       "_conReasons": [
         "lower-rated (MR 54)"
       ],
       "rank": 5,
-      "pWin": 0.0883,
-      "pPlace": 0.2682,
+      "pWin": 0.0875,
+      "pPlace": 0.2661,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Trailfinder",
+      "name": "TRAILFINDER",
       "key": "TRAILFINDER",
       "draw": 3,
       "rating": 82,
@@ -639,12 +641,12 @@
         "meetings": 4,
         "smallSample": true,
         "beats": [
-          "My Bonny Boy"
+          "MY BONNY BOY"
         ],
         "losesTo": [
-          "Palace Gift",
-          "Moody Blue",
-          "Take That"
+          "PALACE GIFT",
+          "MOODY BLUE",
+          "TAKE THAT"
         ]
       },
       "recentForm": [
@@ -688,7 +690,7 @@
         "3rd of 9 last start.",
         "Why it can win: well-rated (MR 82); drawn 3 — a handy low draw.",
         "Against it: lightly-supported jockey booking; stable out of form.",
-        "Has beaten My Bonny Boy before (H2H 1-3 ⚠ small sample)."
+        "Has beaten MY BONNY BOY before (H2H 1-3 ⚠ small sample)."
       ],
       "_strengths": [
         "rating",
@@ -707,13 +709,13 @@
         "stable out of form"
       ],
       "rank": 6,
-      "pWin": 0.0787,
-      "pPlace": 0.242,
+      "pWin": 0.0784,
+      "pPlace": 0.2412,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Moody Blue",
+      "name": "MOODY BLUE",
       "key": "MOODY BLUE",
       "draw": 9,
       "rating": 75,
@@ -729,7 +731,7 @@
         "distance": 0.686,
         "going": 0.742,
         "draw": 0.667,
-        "jockey": 0.591,
+        "jockey": 0.596,
         "trainer": 0.509,
         "weight": 0.238,
         "headToHead": 0.605,
@@ -741,7 +743,7 @@
         "distance": 6.86,
         "going": 5.94,
         "draw": 4,
-        "jockey": 1.77,
+        "jockey": 1.79,
         "trainer": 2.55,
         "weight": 1.43,
         "headToHead": 7.26,
@@ -756,14 +758,14 @@
         "meetings": 6,
         "smallSample": false,
         "beats": [
-          "Peace Of Mind",
-          "Palace Gift",
-          "Trailfinder"
+          "PEACE OF MIND",
+          "PALACE GIFT",
+          "TRAILFINDER"
         ],
         "losesTo": [
-          "Peace Of Mind",
-          "Peace Of Mind",
-          "Palace Gift"
+          "PEACE OF MIND",
+          "PEACE OF MIND",
+          "PALACE GIFT"
         ]
       },
       "recentForm": [
@@ -777,12 +779,12 @@
         "record": "1-5"
       },
       "jockeyRec": {
-        "starts": 269,
+        "starts": 264,
         "wins": 33,
-        "places": 101,
-        "winPct": 12,
+        "places": 99,
+        "winPct": 13,
         "placePct": 38,
-        "record": "33-269"
+        "record": "33-264"
       },
       "trainerRec": {
         "starts": 34,
@@ -806,7 +808,7 @@
         "Beaten only half a length into 2nd last start — right there.",
         "Why it can win: well-rated (MR 75).",
         "Against it: carries 60kg; stable out of form.",
-        "Has beaten Peace Of Mind, Palace Gift, Trailfinder before (H2H 3-3)."
+        "Has beaten PEACE OF MIND, PALACE GIFT, TRAILFINDER before (H2H 3-3)."
       ],
       "_strengths": [
         "rating"
@@ -823,13 +825,13 @@
         "stable out of form"
       ],
       "rank": 7,
-      "pWin": 0.0783,
-      "pPlace": 0.2408,
+      "pWin": 0.078,
+      "pPlace": 0.24,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Magma Flow",
+      "name": "MAGMA FLOW",
       "key": "MAGMA FLOW",
       "draw": 8,
       "rating": null,
@@ -845,7 +847,7 @@
         "distance": 0.79,
         "going": 0.714,
         "draw": 0.708,
-        "jockey": 0.967,
+        "jockey": 0.949,
         "trainer": 0.508,
         "weight": 0.238,
         "headToHead": 0.977,
@@ -857,7 +859,7 @@
         "distance": 7.9,
         "going": 5.71,
         "draw": 4.25,
-        "jockey": 2.9,
+        "jockey": 2.85,
         "trainer": 2.54,
         "weight": 1.43,
         "headToHead": 11.72,
@@ -872,10 +874,10 @@
         "meetings": 4,
         "smallSample": true,
         "beats": [
-          "Peace Of Mind",
+          "PEACE OF MIND",
           "Mexican Pete",
-          "My Bonny Boy",
-          "Take That"
+          "MY BONNY BOY",
+          "TAKE THAT"
         ],
         "losesTo": []
       },
@@ -886,12 +888,12 @@
       ],
       "combo": null,
       "jockeyRec": {
-        "starts": 137,
-        "wins": 40,
-        "places": 75,
-        "winPct": 29,
-        "placePct": 55,
-        "record": "40-137"
+        "starts": 130,
+        "wins": 37,
+        "places": 70,
+        "winPct": 28,
+        "placePct": 54,
+        "record": "37-130"
       },
       "trainerRec": {
         "starts": 161,
@@ -911,10 +913,10 @@
         "Beaten only 1L into 2nd last start — right there.",
         "Course-and-distance winner — has won here over 1000m.",
         "Won by 5.50L recently — has a telling turn of foot.",
-        "Why it can win: 29%-strike jockey booked; has beaten Peace Of Mind, Mexican Pete.",
+        "Why it can win: 28%-strike jockey booked; has beaten PEACE OF MIND, Mexican Pete.",
         "Against it: up in class; carries 60kg.",
-        "Jockey A Domeyer in form (29% strike).",
-        "Has beaten Peace Of Mind, Mexican Pete, My Bonny Boy, Take That before (H2H 4-0 ⚠ small sample)."
+        "Jockey A Domeyer in form (28% strike).",
+        "Has beaten PEACE OF MIND, Mexican Pete, MY BONNY BOY, TAKE THAT before (H2H 4-0 ⚠ small sample)."
       ],
       "_strengths": [
         "jockey",
@@ -925,21 +927,21 @@
         "weight"
       ],
       "_strReasons": [
-        "29%-strike jockey booked",
-        "has beaten Peace Of Mind, Mexican Pete"
+        "28%-strike jockey booked",
+        "has beaten PEACE OF MIND, Mexican Pete"
       ],
       "_conReasons": [
         "up in class",
         "carries 60kg"
       ],
       "rank": 8,
-      "pWin": 0.0745,
-      "pPlace": 0.2302,
+      "pWin": 0.0742,
+      "pPlace": 0.2294,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Du Maurier",
+      "name": "DU MAURIER",
       "key": "DU MAURIER",
       "draw": 4,
       "rating": 74,
@@ -948,15 +950,15 @@
       "weight": 52,
       "odds": null,
       "oddsDecimal": null,
-      "score": 62.3,
+      "score": 62.6,
       "factors": {
         "form": 0.392,
         "rating": 0.69,
         "distance": 0.667,
         "going": 0.643,
         "draw": 0.875,
-        "jockey": 0.548,
-        "trainer": 0.669,
+        "jockey": 0.653,
+        "trainer": 0.679,
         "weight": 1,
         "headToHead": 0.519,
         "recencyMargin": 0.618
@@ -967,8 +969,8 @@
         "distance": 6.67,
         "going": 5.14,
         "draw": 5.25,
-        "jockey": 1.64,
-        "trainer": 3.35,
+        "jockey": 1.96,
+        "trainer": 3.39,
         "weight": 6,
         "headToHead": 6.23,
         "recencyMargin": 7.42
@@ -983,34 +985,34 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Peace Of Mind",
-          "Peace Of Mind"
+          "PEACE OF MIND",
+          "PEACE OF MIND"
         ]
       },
       "recentForm": [
         "6th of 9 last start."
       ],
       "combo": {
-        "starts": 44,
+        "starts": 37,
         "wins": 7,
-        "places": 16,
-        "winPct": 16,
-        "record": "7-44"
+        "places": 14,
+        "winPct": 19,
+        "record": "7-37"
       },
       "jockeyRec": {
-        "starts": 124,
-        "wins": 13,
-        "places": 33,
-        "winPct": 10,
-        "placePct": 27,
-        "record": "13-124"
+        "starts": 50,
+        "wins": 8,
+        "places": 19,
+        "winPct": 16,
+        "placePct": 38,
+        "record": "8-50"
       },
       "trainerRec": {
-        "starts": 366,
-        "wins": 57,
-        "places": 137,
+        "starts": 350,
+        "wins": 56,
+        "places": 132,
         "winPct": 16,
-        "record": "57-366"
+        "record": "56-350"
       },
       "partnership": {
         "starts": 0,
@@ -1025,14 +1027,14 @@
       },
       "reasoning": [
         "6th of 9 last start.",
-        "Why it can win: well-in at the weights (52kg); drawn 4 — a handy low draw; stable in form (16%).",
-        "Against it: beaten by Peace Of Mind before; patchy recent form.",
-        "Beaten by Peace Of Mind in the past (H2H 0-2 ⚠ small sample)."
+        "Why it can win: well-in at the weights (52kg); stable in form (16%); drawn 4 — a handy low draw.",
+        "Against it: beaten by PEACE OF MIND before; patchy recent form.",
+        "Beaten by PEACE OF MIND in the past (H2H 0-2 ⚠ small sample)."
       ],
       "_strengths": [
         "weight",
-        "draw",
-        "trainer"
+        "trainer",
+        "draw"
       ],
       "_concerns": [
         "headToHead",
@@ -1040,16 +1042,16 @@
       ],
       "_strReasons": [
         "well-in at the weights (52kg)",
-        "drawn 4 — a handy low draw",
-        "stable in form (16%)"
+        "stable in form (16%)",
+        "drawn 4 — a handy low draw"
       ],
       "_conReasons": [
-        "beaten by Peace Of Mind before",
+        "beaten by PEACE OF MIND before",
         "patchy recent form"
       ],
       "rank": 9,
-      "pWin": 0.0725,
-      "pPlace": 0.2246,
+      "pWin": 0.0734,
+      "pPlace": 0.2272,
       "pMarket": null,
       "edge": null
     },
@@ -1063,15 +1065,15 @@
       "weight": 58.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 59.8,
+      "score": 60,
       "factors": {
         "form": 0.667,
         "rating": 0.5,
         "distance": 0.783,
         "going": 0.45,
         "draw": 0.75,
-        "jockey": 0.466,
-        "trainer": 0.518,
+        "jockey": 0.488,
+        "trainer": 0.529,
         "weight": 0.381,
         "headToHead": 0.649,
         "recencyMargin": 0.621
@@ -1082,8 +1084,8 @@
         "distance": 7.83,
         "going": 3.6,
         "draw": 4.5,
-        "jockey": 1.4,
-        "trainer": 2.59,
+        "jockey": 1.47,
+        "trainer": 2.64,
         "weight": 2.29,
         "headToHead": 7.79,
         "recencyMargin": 7.45
@@ -1103,26 +1105,26 @@
         "3rd of 7 last start."
       ],
       "combo": {
-        "starts": 82,
-        "wins": 9,
-        "places": 28,
-        "winPct": 11,
-        "record": "9-82"
+        "starts": 68,
+        "wins": 8,
+        "places": 24,
+        "winPct": 12,
+        "record": "8-68"
       },
       "jockeyRec": {
-        "starts": 234,
-        "wins": 16,
-        "places": 57,
-        "winPct": 7,
-        "placePct": 24,
-        "record": "16-234"
+        "starts": 128,
+        "wins": 10,
+        "places": 32,
+        "winPct": 8,
+        "placePct": 25,
+        "record": "10-128"
       },
       "trainerRec": {
-        "starts": 175,
-        "wins": 16,
-        "places": 48,
-        "winPct": 9,
-        "record": "16-175"
+        "starts": 135,
+        "wins": 13,
+        "places": 39,
+        "winPct": 10,
+        "record": "13-135"
       },
       "partnership": {
         "starts": 1,
@@ -1151,8 +1153,8 @@
         "up in class"
       ],
       "rank": 10,
-      "pWin": 0.0632,
-      "pPlace": 0.198,
+      "pWin": 0.0636,
+      "pPlace": 0.1992,
       "pMarket": null,
       "edge": null
     },
@@ -1166,14 +1168,14 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 47.6,
+      "score": 47.5,
       "factors": {
         "form": 0.286,
         "rating": 0.5,
         "distance": 0.536,
         "going": 0.536,
         "draw": 0.625,
-        "jockey": 0.475,
+        "jockey": 0.443,
         "trainer": 0.737,
         "weight": 0.238,
         "headToHead": 0.531,
@@ -1185,7 +1187,7 @@
         "distance": 5.36,
         "going": 4.29,
         "draw": 3.75,
-        "jockey": 1.43,
+        "jockey": 1.33,
         "trainer": 3.69,
         "weight": 1.43,
         "headToHead": 6.37,
@@ -1200,12 +1202,12 @@
         "meetings": 4,
         "smallSample": true,
         "beats": [
-          "My Bonny Boy"
+          "MY BONNY BOY"
         ],
         "losesTo": [
-          "Peace Of Mind",
-          "Magma Flow",
-          "Take That"
+          "PEACE OF MIND",
+          "MAGMA FLOW",
+          "TAKE THAT"
         ]
       },
       "recentForm": [
@@ -1219,12 +1221,12 @@
         "record": "2-12"
       },
       "jockeyRec": {
-        "starts": 152,
-        "wins": 11,
-        "places": 39,
-        "winPct": 7,
-        "placePct": 26,
-        "record": "11-152"
+        "starts": 138,
+        "wins": 8,
+        "places": 34,
+        "winPct": 6,
+        "placePct": 25,
+        "record": "8-138"
       },
       "trainerRec": {
         "starts": 44,
@@ -1245,7 +1247,7 @@
         "6th of 8 last start.",
         "Why it can win: stable in form (20%).",
         "Against it: patchy recent form; unproven at this trip.",
-        "Has beaten My Bonny Boy before (H2H 1-3 ⚠ small sample)."
+        "Has beaten MY BONNY BOY before (H2H 1-3 ⚠ small sample)."
       ],
       "_strengths": [
         "trainer"
@@ -1262,13 +1264,13 @@
         "unproven at this trip"
       ],
       "rank": 11,
-      "pWin": 0.0324,
-      "pPlace": 0.1051,
+      "pWin": 0.032,
+      "pPlace": 0.1039,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "My Bonny Boy",
+      "name": "MY BONNY BOY",
       "key": "MY BONNY BOY",
       "draw": 11,
       "rating": null,
@@ -1277,15 +1279,15 @@
       "weight": 57,
       "odds": null,
       "oddsDecimal": null,
-      "score": 41,
+      "score": 40.8,
       "factors": {
         "form": 0.32,
         "rating": 0.5,
         "distance": 0.615,
         "going": 0.611,
         "draw": 0.583,
-        "jockey": 0.429,
-        "trainer": 0.617,
+        "jockey": 0.415,
+        "trainer": 0.59,
         "weight": 0.524,
         "headToHead": 0,
         "recencyMargin": 0.293
@@ -1296,8 +1298,8 @@
         "distance": 6.15,
         "going": 4.89,
         "draw": 3.5,
-        "jockey": 1.29,
-        "trainer": 3.09,
+        "jockey": 1.24,
+        "trainer": 2.95,
         "weight": 3.14,
         "headToHead": 0,
         "recencyMargin": 3.52
@@ -1312,12 +1314,12 @@
         "smallSample": false,
         "beats": [],
         "losesTo": [
-          "Peace Of Mind",
-          "Magma Flow",
-          "Palace Gift",
+          "PEACE OF MIND",
+          "MAGMA FLOW",
+          "PALACE GIFT",
           "Mexican Pete",
-          "Take That",
-          "Trailfinder"
+          "TAKE THAT",
+          "TRAILFINDER"
         ]
       },
       "recentForm": [
@@ -1331,19 +1333,19 @@
         "record": "2-7"
       },
       "jockeyRec": {
-        "starts": 80,
-        "wins": 4,
-        "places": 20,
-        "winPct": 5,
-        "placePct": 25,
-        "record": "4-80"
+        "starts": 70,
+        "wins": 3,
+        "places": 19,
+        "winPct": 4,
+        "placePct": 27,
+        "record": "3-70"
       },
       "trainerRec": {
-        "starts": 178,
-        "wins": 24,
-        "places": 66,
-        "winPct": 13,
-        "record": "24-178"
+        "starts": 171,
+        "wins": 21,
+        "places": 60,
+        "winPct": 12,
+        "record": "21-171"
       },
       "partnership": {
         "starts": 0,
@@ -1355,8 +1357,8 @@
       "reasoning": [
         "8th of 8 last start.",
         "Why it can win: carries 57kg.",
-        "Against it: beaten by Peace Of Mind, Magma Flow before; well beaten lately.",
-        "Beaten by Peace Of Mind, Magma Flow, Palace Gift, Mexican Pete, Take That, Trailfinder in the past (H2H 0-6)."
+        "Against it: beaten by PEACE OF MIND, MAGMA FLOW before; well beaten lately.",
+        "Beaten by PEACE OF MIND, MAGMA FLOW, PALACE GIFT, Mexican Pete, TAKE THAT, TRAILFINDER in the past (H2H 0-6)."
       ],
       "_strengths": [
         "weight"
@@ -1369,12 +1371,12 @@
         "carries 57kg"
       ],
       "_conReasons": [
-        "beaten by Peace Of Mind, Magma Flow before",
+        "beaten by PEACE OF MIND, MAGMA FLOW before",
         "well beaten lately"
       ],
       "rank": 12,
-      "pWin": 0.0226,
-      "pPlace": 0.074,
+      "pWin": 0.0222,
+      "pPlace": 0.0727,
       "pMarket": null,
       "edge": null
     }
@@ -1382,9 +1384,9 @@
   "comparison": [
     {
       "no": null,
-      "name": "Palace Gift",
+      "name": "PALACE GIFT",
       "rank": 1,
-      "score": 74.7,
+      "score": 75.2,
       "rating": 83,
       "draw": 12,
       "weight": 62.5,
@@ -1401,7 +1403,7 @@
         "distance": 0.804,
         "going": 0.779,
         "draw": 0.542,
-        "jockey": 0.667,
+        "jockey": 0.836,
         "trainer": 0.439,
         "weight": 0,
         "headToHead": 0.896,
@@ -1410,7 +1412,7 @@
     },
     {
       "no": null,
-      "name": "African Wild Dog",
+      "name": "AFRICAN WILD DOG",
       "rank": 2,
       "score": 72.6,
       "rating": null,
@@ -1429,8 +1431,8 @@
         "distance": 0.783,
         "going": 0.849,
         "draw": 0.833,
-        "jockey": 0.791,
-        "trainer": 0.673,
+        "jockey": 0.802,
+        "trainer": 0.666,
         "weight": 0.381,
         "headToHead": 0.649,
         "recencyMargin": 0.864
@@ -1438,9 +1440,9 @@
     },
     {
       "no": null,
-      "name": "Secret Tactic",
+      "name": "SECRET TACTIC",
       "rank": 3,
-      "score": 71.7,
+      "score": 71.6,
       "rating": null,
       "draw": 2,
       "weight": 55.5,
@@ -1457,8 +1459,8 @@
         "distance": 0.805,
         "going": 0.805,
         "draw": 0.958,
-        "jockey": 0.711,
-        "trainer": 0.672,
+        "jockey": 0.749,
+        "trainer": 0.634,
         "weight": 0.667,
         "headToHead": 0.649,
         "recencyMargin": 0.828
@@ -1466,9 +1468,9 @@
     },
     {
       "no": null,
-      "name": "Take That",
+      "name": "TAKE THAT",
       "rank": 4,
-      "score": 67.7,
+      "score": 67.6,
       "rating": 77,
       "draw": 13,
       "weight": 56.5,
@@ -1485,8 +1487,8 @@
         "distance": 0.814,
         "going": 0.629,
         "draw": 0.5,
-        "jockey": 0.588,
-        "trainer": 0.597,
+        "jockey": 0.555,
+        "trainer": 0.588,
         "weight": 0.571,
         "headToHead": 0.728,
         "recencyMargin": 0.719
@@ -1494,9 +1496,9 @@
     },
     {
       "no": null,
-      "name": "Peace Of Mind",
+      "name": "PEACE OF MIND",
       "rank": 5,
-      "score": 65.9,
+      "score": 65.8,
       "rating": 54,
       "draw": 6,
       "weight": 58,
@@ -1513,7 +1515,7 @@
         "distance": 0.848,
         "going": 0.874,
         "draw": 0.792,
-        "jockey": 0.719,
+        "jockey": 0.704,
         "trainer": 0.549,
         "weight": 0.429,
         "headToHead": 1,
@@ -1522,7 +1524,7 @@
     },
     {
       "no": null,
-      "name": "Trailfinder",
+      "name": "TRAILFINDER",
       "rank": 6,
       "score": 63.8,
       "rating": 82,
@@ -1550,7 +1552,7 @@
     },
     {
       "no": null,
-      "name": "Moody Blue",
+      "name": "MOODY BLUE",
       "rank": 7,
       "score": 63.7,
       "rating": 75,
@@ -1569,7 +1571,7 @@
         "distance": 0.686,
         "going": 0.742,
         "draw": 0.667,
-        "jockey": 0.591,
+        "jockey": 0.596,
         "trainer": 0.509,
         "weight": 0.238,
         "headToHead": 0.605,
@@ -1578,7 +1580,7 @@
     },
     {
       "no": null,
-      "name": "Magma Flow",
+      "name": "MAGMA FLOW",
       "rank": 8,
       "score": 62.8,
       "rating": null,
@@ -1597,7 +1599,7 @@
         "distance": 0.79,
         "going": 0.714,
         "draw": 0.708,
-        "jockey": 0.967,
+        "jockey": 0.949,
         "trainer": 0.508,
         "weight": 0.238,
         "headToHead": 0.977,
@@ -1606,9 +1608,9 @@
     },
     {
       "no": null,
-      "name": "Du Maurier",
+      "name": "DU MAURIER",
       "rank": 9,
-      "score": 62.3,
+      "score": 62.6,
       "rating": 74,
       "draw": 4,
       "weight": 52,
@@ -1625,8 +1627,8 @@
         "distance": 0.667,
         "going": 0.643,
         "draw": 0.875,
-        "jockey": 0.548,
-        "trainer": 0.669,
+        "jockey": 0.653,
+        "trainer": 0.679,
         "weight": 1,
         "headToHead": 0.519,
         "recencyMargin": 0.618
@@ -1636,7 +1638,7 @@
       "no": null,
       "name": "Omkhulu Boss",
       "rank": 10,
-      "score": 59.8,
+      "score": 60,
       "rating": null,
       "draw": 7,
       "weight": 58.5,
@@ -1653,8 +1655,8 @@
         "distance": 0.783,
         "going": 0.45,
         "draw": 0.75,
-        "jockey": 0.466,
-        "trainer": 0.518,
+        "jockey": 0.488,
+        "trainer": 0.529,
         "weight": 0.381,
         "headToHead": 0.649,
         "recencyMargin": 0.621
@@ -1664,7 +1666,7 @@
       "no": null,
       "name": "Mexican Pete",
       "rank": 11,
-      "score": 47.6,
+      "score": 47.5,
       "rating": null,
       "draw": 10,
       "weight": 60,
@@ -1681,7 +1683,7 @@
         "distance": 0.536,
         "going": 0.536,
         "draw": 0.625,
-        "jockey": 0.475,
+        "jockey": 0.443,
         "trainer": 0.737,
         "weight": 0.238,
         "headToHead": 0.531,
@@ -1690,9 +1692,9 @@
     },
     {
       "no": null,
-      "name": "My Bonny Boy",
+      "name": "MY BONNY BOY",
       "rank": 12,
-      "score": 41,
+      "score": 40.8,
       "rating": null,
       "draw": 11,
       "weight": 57,
@@ -1709,8 +1711,8 @@
         "distance": 0.615,
         "going": 0.611,
         "draw": 0.583,
-        "jockey": 0.429,
-        "trainer": 0.617,
+        "jockey": 0.415,
+        "trainer": 0.59,
         "weight": 0.524,
         "headToHead": 0,
         "recencyMargin": 0.293
@@ -1719,67 +1721,67 @@
   ],
   "headToHead": [
     {
-      "name": "Peace Of Mind",
+      "name": "PEACE OF MIND",
       "key": "PEACE OF MIND",
       "points": 5.989,
       "wins": 7,
       "losses": 3,
       "meetings": 10,
       "beats": [
-        "Du Maurier",
-        "Du Maurier",
-        "Moody Blue",
-        "Moody Blue",
+        "DU MAURIER",
+        "DU MAURIER",
+        "MOODY BLUE",
+        "MOODY BLUE",
         "Mexican Pete",
-        "My Bonny Boy",
-        "Take That"
+        "MY BONNY BOY",
+        "TAKE THAT"
       ],
       "losesTo": [
-        "Magma Flow",
-        "Palace Gift",
-        "Moody Blue"
+        "MAGMA FLOW",
+        "PALACE GIFT",
+        "MOODY BLUE"
       ],
       "record": "7-3",
       "smallSample": false
     },
     {
-      "name": "Magma Flow",
+      "name": "MAGMA FLOW",
       "key": "MAGMA FLOW",
       "points": 5.588,
       "wins": 4,
       "losses": 0,
       "meetings": 4,
       "beats": [
-        "Peace Of Mind",
+        "PEACE OF MIND",
         "Mexican Pete",
-        "My Bonny Boy",
-        "Take That"
+        "MY BONNY BOY",
+        "TAKE THAT"
       ],
       "losesTo": [],
       "record": "4-0",
       "smallSample": true
     },
     {
-      "name": "Palace Gift",
+      "name": "PALACE GIFT",
       "key": "PALACE GIFT",
       "points": 4.211,
       "wins": 4,
       "losses": 1,
       "meetings": 5,
       "beats": [
-        "Peace Of Mind",
-        "Moody Blue",
-        "My Bonny Boy",
-        "Trailfinder"
+        "PEACE OF MIND",
+        "MOODY BLUE",
+        "MY BONNY BOY",
+        "TRAILFINDER"
       ],
       "losesTo": [
-        "Moody Blue"
+        "MOODY BLUE"
       ],
       "record": "4-1",
       "smallSample": false
     },
     {
-      "name": "Take That",
+      "name": "TAKE THAT",
       "key": "TAKE THAT",
       "points": 1.34,
       "wins": 3,
@@ -1787,18 +1789,18 @@
       "meetings": 5,
       "beats": [
         "Mexican Pete",
-        "My Bonny Boy",
-        "Trailfinder"
+        "MY BONNY BOY",
+        "TRAILFINDER"
       ],
       "losesTo": [
-        "Peace Of Mind",
-        "Magma Flow"
+        "PEACE OF MIND",
+        "MAGMA FLOW"
       ],
       "record": "3-2",
       "smallSample": false
     },
     {
-      "name": "African Wild Dog",
+      "name": "AFRICAN WILD DOG",
       "key": "AFRICAN WILD DOG",
       "points": 0,
       "wins": 0,
@@ -1810,7 +1812,7 @@
       "smallSample": false
     },
     {
-      "name": "Secret Tactic",
+      "name": "SECRET TACTIC",
       "key": "SECRET TACTIC",
       "points": 0,
       "wins": 0,
@@ -1834,39 +1836,39 @@
       "smallSample": false
     },
     {
-      "name": "Moody Blue",
+      "name": "MOODY BLUE",
       "key": "MOODY BLUE",
       "points": -0.753,
       "wins": 3,
       "losses": 3,
       "meetings": 6,
       "beats": [
-        "Peace Of Mind",
-        "Palace Gift",
-        "Trailfinder"
+        "PEACE OF MIND",
+        "PALACE GIFT",
+        "TRAILFINDER"
       ],
       "losesTo": [
-        "Peace Of Mind",
-        "Peace Of Mind",
-        "Palace Gift"
+        "PEACE OF MIND",
+        "PEACE OF MIND",
+        "PALACE GIFT"
       ],
       "record": "3-3",
       "smallSample": false
     },
     {
-      "name": "Trailfinder",
+      "name": "TRAILFINDER",
       "key": "TRAILFINDER",
       "points": -1.023,
       "wins": 1,
       "losses": 3,
       "meetings": 4,
       "beats": [
-        "My Bonny Boy"
+        "MY BONNY BOY"
       ],
       "losesTo": [
-        "Palace Gift",
-        "Moody Blue",
-        "Take That"
+        "PALACE GIFT",
+        "MOODY BLUE",
+        "TAKE THAT"
       ],
       "record": "1-3",
       "smallSample": true
@@ -1879,18 +1881,18 @@
       "losses": 3,
       "meetings": 4,
       "beats": [
-        "My Bonny Boy"
+        "MY BONNY BOY"
       ],
       "losesTo": [
-        "Peace Of Mind",
-        "Magma Flow",
-        "Take That"
+        "PEACE OF MIND",
+        "MAGMA FLOW",
+        "TAKE THAT"
       ],
       "record": "1-3",
       "smallSample": true
     },
     {
-      "name": "Du Maurier",
+      "name": "DU MAURIER",
       "key": "DU MAURIER",
       "points": -2.232,
       "wins": 0,
@@ -1898,14 +1900,14 @@
       "meetings": 2,
       "beats": [],
       "losesTo": [
-        "Peace Of Mind",
-        "Peace Of Mind"
+        "PEACE OF MIND",
+        "PEACE OF MIND"
       ],
       "record": "0-2",
       "smallSample": true
     },
     {
-      "name": "My Bonny Boy",
+      "name": "MY BONNY BOY",
       "key": "MY BONNY BOY",
       "points": -11.097,
       "wins": 0,
@@ -1913,18 +1915,18 @@
       "meetings": 6,
       "beats": [],
       "losesTo": [
-        "Peace Of Mind",
-        "Magma Flow",
-        "Palace Gift",
+        "PEACE OF MIND",
+        "MAGMA FLOW",
+        "PALACE GIFT",
         "Mexican Pete",
-        "Take That",
-        "Trailfinder"
+        "TAKE THAT",
+        "TRAILFINDER"
       ],
       "record": "0-6",
       "smallSample": false
     }
   ],
-  "strongest": "Peace Of Mind",
+  "strongest": "PEACE OF MIND",
   "places": 3,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

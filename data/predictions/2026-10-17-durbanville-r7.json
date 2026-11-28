@@ -9,13 +9,13 @@
   "surface": null,
   "classLabel": null,
   "source": "sportinglife",
-  "generated": "2026-11-28T09:29:42.700Z",
+  "generated": "2026-11-28T11:37:28.263Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
   "ranked": [
     {
-      "name": "Lark's Song",
+      "name": "LARK'S SONG",
       "key": "LARKS SONG",
       "draw": 7,
       "rating": 78,
@@ -24,15 +24,15 @@
       "weight": 59,
       "odds": null,
       "oddsDecimal": null,
-      "score": 82,
+      "score": 81.8,
       "factors": {
         "form": 0.834,
         "rating": 1,
         "distance": 0.97,
         "going": 0.862,
         "draw": 0.5,
-        "jockey": 0.515,
-        "trainer": 0.498,
+        "jockey": 0.498,
+        "trainer": 0.465,
         "weight": 0.409,
         "headToHead": 0.898,
         "recencyMargin": 0.904
@@ -43,8 +43,8 @@
         "distance": 9.7,
         "going": 6.9,
         "draw": 3,
-        "jockey": 1.55,
-        "trainer": 2.49,
+        "jockey": 1.49,
+        "trainer": 2.33,
         "weight": 2.45,
         "headToHead": 10.78,
         "recencyMargin": 10.84
@@ -58,7 +58,7 @@
         "meetings": 1,
         "smallSample": true,
         "beats": [
-          "Who Is She"
+          "WHO IS SHE"
         ],
         "losesTo": []
       },
@@ -74,19 +74,19 @@
         "record": "0-1"
       },
       "jockeyRec": {
-        "starts": 83,
-        "wins": 15,
-        "places": 36,
-        "winPct": 18,
-        "placePct": 43,
-        "record": "15-83"
+        "starts": 73,
+        "wins": 12,
+        "places": 32,
+        "winPct": 16,
+        "placePct": 44,
+        "record": "12-73"
       },
       "trainerRec": {
-        "starts": 79,
-        "wins": 13,
-        "places": 37,
-        "winPct": 16,
-        "record": "13-79"
+        "starts": 53,
+        "wins": 7,
+        "places": 23,
+        "winPct": 13,
+        "record": "7-53"
       },
       "partnership": {
         "starts": 2,
@@ -99,37 +99,37 @@
       "reasoning": [
         "3rd of 7 last start.",
         "Consistent — placed in 3 of last 3.",
-        "Why it can win: 18%-strike jockey booked; top-rated in the field (MR 78); suited to this distance.",
+        "Why it can win: top-rated in the field (MR 78); suited to this distance; has beaten WHO IS SHE.",
         "Against it: drawn wide (7); carries 59kg.",
         "Winning partnership: Andrew Fortune 1-2 on this horse.",
-        "Has beaten Who Is She before (H2H 1-0 ⚠ small sample)."
+        "Has beaten WHO IS SHE before (H2H 1-0 ⚠ small sample)."
       ],
       "_strengths": [
-        "jockey",
         "rating",
-        "distance"
+        "distance",
+        "headToHead"
       ],
       "_concerns": [
         "draw",
         "weight"
       ],
       "_strReasons": [
-        "18%-strike jockey booked",
         "top-rated in the field (MR 78)",
-        "suited to this distance"
+        "suited to this distance",
+        "has beaten WHO IS SHE"
       ],
       "_conReasons": [
         "drawn wide (7)",
         "carries 59kg"
       ],
       "rank": 1,
-      "pWin": 0.2924,
-      "pPlace": 0.5428,
+      "pWin": 0.291,
+      "pPlace": 0.5409,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Verse For Suzanne",
+      "name": "VERSE FOR SUZANNE",
       "key": "VERSE FOR SUZANNE",
       "draw": 4,
       "rating": null,
@@ -145,8 +145,8 @@
         "distance": 1,
         "going": 1,
         "draw": 0.75,
-        "jockey": 0.445,
-        "trainer": 0.487,
+        "jockey": 0.448,
+        "trainer": 0.482,
         "weight": 1,
         "headToHead": 0.633,
         "recencyMargin": 0.969
@@ -157,8 +157,8 @@
         "distance": 10,
         "going": 8,
         "draw": 4.5,
-        "jockey": 1.33,
-        "trainer": 2.44,
+        "jockey": 1.34,
+        "trainer": 2.41,
         "weight": 6,
         "headToHead": 7.59,
         "recencyMargin": 11.63
@@ -185,19 +185,19 @@
         "record": "16-99"
       },
       "jockeyRec": {
-        "starts": 244,
+        "starts": 239,
         "wins": 29,
-        "places": 91,
+        "places": 89,
         "winPct": 12,
         "placePct": 37,
-        "record": "29-244"
+        "record": "29-239"
       },
       "trainerRec": {
-        "starts": 501,
-        "wins": 78,
-        "places": 210,
-        "winPct": 16,
-        "record": "78-501"
+        "starts": 489,
+        "wins": 74,
+        "places": 202,
+        "winPct": 15,
+        "record": "74-489"
       },
       "partnership": {
         "starts": 0,
@@ -228,13 +228,13 @@
         "up in class"
       ],
       "rank": 2,
-      "pWin": 0.2401,
-      "pPlace": 0.469,
+      "pWin": 0.2414,
+      "pPlace": 0.471,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Golden Shimmer",
+      "name": "GOLDEN SHIMMER",
       "key": "GOLDEN SHIMMER",
       "draw": 5,
       "rating": null,
@@ -250,8 +250,8 @@
         "distance": 0.907,
         "going": 1,
         "draw": 0.667,
-        "jockey": 0.405,
-        "trainer": 0.487,
+        "jockey": 0.409,
+        "trainer": 0.482,
         "weight": 1,
         "headToHead": 0.633,
         "recencyMargin": 0.673
@@ -262,8 +262,8 @@
         "distance": 9.07,
         "going": 8,
         "draw": 4,
-        "jockey": 1.21,
-        "trainer": 2.44,
+        "jockey": 1.23,
+        "trainer": 2.41,
         "weight": 6,
         "headToHead": 7.59,
         "recencyMargin": 8.07
@@ -291,19 +291,19 @@
         "record": "1-10"
       },
       "jockeyRec": {
-        "starts": 158,
+        "starts": 152,
         "wins": 13,
-        "places": 44,
-        "winPct": 8,
+        "places": 43,
+        "winPct": 9,
         "placePct": 28,
-        "record": "13-158"
+        "record": "13-152"
       },
       "trainerRec": {
-        "starts": 501,
-        "wins": 78,
-        "places": 210,
-        "winPct": 16,
-        "record": "78-501"
+        "starts": 489,
+        "wins": 74,
+        "places": 202,
+        "winPct": 15,
+        "record": "74-489"
       },
       "partnership": {
         "starts": 0,
@@ -316,14 +316,13 @@
         "Won last start by a nose over 1600m at Kenilworth.",
         "Consistent — placed in 2 of last 3.",
         "Why it can win: handles the Good going; well-in at the weights (52.5kg).",
-        "Against it: lightly-supported jockey booking; up in class."
+        "Against it: up in class."
       ],
       "_strengths": [
         "going",
         "weight"
       ],
       "_concerns": [
-        "jockey",
         "rating"
       ],
       "_strReasons": [
@@ -331,17 +330,16 @@
         "well-in at the weights (52.5kg)"
       ],
       "_conReasons": [
-        "lightly-supported jockey booking",
         "up in class"
       ],
       "rank": 3,
-      "pWin": 0.1636,
-      "pPlace": 0.3394,
+      "pWin": 0.1644,
+      "pPlace": 0.3407,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Who Is She",
+      "name": "WHO IS SHE",
       "key": "WHO IS SHE",
       "draw": 3,
       "rating": 78,
@@ -350,15 +348,15 @@
       "weight": 57,
       "odds": null,
       "oddsDecimal": null,
-      "score": 68.7,
+      "score": 68.6,
       "factors": {
         "form": 0.764,
         "rating": 1,
         "distance": 0.858,
         "going": 0.878,
         "draw": 0.833,
-        "jockey": 0.438,
-        "trainer": 0.459,
+        "jockey": 0.427,
+        "trainer": 0.454,
         "weight": 0.591,
         "headToHead": 0,
         "recencyMargin": 0.701
@@ -369,8 +367,8 @@
         "distance": 8.58,
         "going": 7.03,
         "draw": 5,
-        "jockey": 1.31,
-        "trainer": 2.3,
+        "jockey": 1.28,
+        "trainer": 2.27,
         "weight": 3.55,
         "headToHead": 0,
         "recencyMargin": 8.41
@@ -385,9 +383,9 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Lark's Song",
-          "Miss Attitude",
-          "Miss Attitude"
+          "LARK'S SONG",
+          "MISS ATTITUDE",
+          "MISS ATTITUDE"
         ]
       },
       "recentForm": [
@@ -402,19 +400,19 @@
         "record": "5-30"
       },
       "jockeyRec": {
-        "starts": 309,
-        "wins": 35,
-        "places": 105,
-        "winPct": 11,
-        "placePct": 34,
-        "record": "35-309"
+        "starts": 185,
+        "wins": 19,
+        "places": 54,
+        "winPct": 10,
+        "placePct": 29,
+        "record": "19-185"
       },
       "trainerRec": {
-        "starts": 191,
-        "wins": 25,
-        "places": 74,
+        "starts": 190,
+        "wins": 24,
+        "places": 73,
         "winPct": 13,
-        "record": "25-191"
+        "record": "24-190"
       },
       "partnership": {
         "starts": 2,
@@ -428,9 +426,9 @@
         "3rd of 8 last start.",
         "Consistent — placed in 4 of last 5.",
         "Why it can win: top-rated in the field (MR 78); drawn 3.",
-        "Against it: beaten by Lark's Song, Miss Attitude before.",
+        "Against it: beaten by LARK'S SONG, MISS ATTITUDE before.",
         "Winning partnership: Callan Murray 1-2 on this horse.",
-        "Beaten by Lark's Song, Miss Attitude in the past (H2H 0-3 ⚠ small sample)."
+        "Beaten by LARK'S SONG, MISS ATTITUDE in the past (H2H 0-3 ⚠ small sample)."
       ],
       "_strengths": [
         "rating",
@@ -444,16 +442,16 @@
         "drawn 3"
       ],
       "_conReasons": [
-        "beaten by Lark's Song, Miss Attitude before"
+        "beaten by LARK'S SONG, MISS ATTITUDE before"
       ],
       "rank": 4,
-      "pWin": 0.1411,
-      "pPlace": 0.2971,
+      "pWin": 0.1409,
+      "pPlace": 0.2967,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Miss Attitude",
+      "name": "MISS ATTITUDE",
       "key": "MISS ATTITUDE",
       "draw": 6,
       "rating": 51,
@@ -462,14 +460,14 @@
       "weight": 54.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 65.2,
+      "score": 65.1,
       "factors": {
         "form": 0.843,
         "rating": 0,
         "distance": 0.761,
         "going": 0.826,
         "draw": 0.583,
-        "jockey": 0.499,
+        "jockey": 0.473,
         "trainer": 0.533,
         "weight": 0.818,
         "headToHead": 1,
@@ -481,7 +479,7 @@
         "distance": 7.61,
         "going": 6.6,
         "draw": 3.5,
-        "jockey": 1.5,
+        "jockey": 1.42,
         "trainer": 2.67,
         "weight": 4.91,
         "headToHead": 12,
@@ -496,8 +494,8 @@
         "meetings": 2,
         "smallSample": true,
         "beats": [
-          "Who Is She",
-          "Who Is She"
+          "WHO IS SHE",
+          "WHO IS SHE"
         ],
         "losesTo": []
       },
@@ -514,12 +512,12 @@
         "record": "3-14"
       },
       "jockeyRec": {
-        "starts": 241,
-        "wins": 40,
-        "places": 98,
-        "winPct": 17,
-        "placePct": 41,
-        "record": "40-241"
+        "starts": 92,
+        "wins": 13,
+        "places": 33,
+        "winPct": 14,
+        "placePct": 36,
+        "record": "13-92"
       },
       "trainerRec": {
         "starts": 117,
@@ -539,9 +537,9 @@
         "2nd of 8 last start.",
         "In form — 2 wins from last 6.",
         "Course-and-distance winner — has won here over 1600m.",
-        "Why it can win: has beaten Who Is She; strong recent form.",
+        "Why it can win: has beaten WHO IS SHE; strong recent form.",
         "Against it: lower-rated (MR 51).",
-        "Has beaten Who Is She before (H2H 2-0 ⚠ small sample)."
+        "Has beaten WHO IS SHE before (H2H 2-0 ⚠ small sample)."
       ],
       "_strengths": [
         "headToHead",
@@ -551,15 +549,15 @@
         "rating"
       ],
       "_strReasons": [
-        "has beaten Who Is She",
+        "has beaten WHO IS SHE",
         "strong recent form"
       ],
       "_conReasons": [
         "lower-rated (MR 51)"
       ],
       "rank": 5,
-      "pWin": 0.1165,
-      "pPlace": 0.2491,
+      "pWin": 0.1163,
+      "pPlace": 0.2486,
       "pMarket": null,
       "edge": null
     },
@@ -573,15 +571,15 @@
       "weight": 63.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 48.3,
+      "score": 48.2,
       "factors": {
         "form": 0.4,
         "rating": 0.5,
         "distance": 0.5,
         "going": 0.5,
         "draw": 1,
-        "jockey": 0.429,
-        "trainer": 0.498,
+        "jockey": 0.442,
+        "trainer": 0.465,
         "weight": 0,
         "headToHead": 0.633,
         "recencyMargin": 0.4
@@ -592,8 +590,8 @@
         "distance": 5,
         "going": 4,
         "draw": 6,
-        "jockey": 1.29,
-        "trainer": 2.49,
+        "jockey": 1.32,
+        "trainer": 2.33,
         "weight": 0,
         "headToHead": 7.59,
         "recencyMargin": 4.8
@@ -618,21 +616,26 @@
         "record": "0-2"
       },
       "jockeyRec": {
-        "starts": 145,
-        "wins": 15,
-        "places": 44,
-        "winPct": 10,
-        "placePct": 30,
-        "record": "15-145"
+        "starts": 55,
+        "wins": 6,
+        "places": 18,
+        "winPct": 11,
+        "placePct": 33,
+        "record": "6-55"
       },
       "trainerRec": {
-        "starts": 79,
-        "wins": 13,
-        "places": 37,
-        "winPct": 16,
-        "record": "13-79"
+        "starts": 53,
+        "wins": 7,
+        "places": 23,
+        "winPct": 13,
+        "record": "7-53"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
         "Why it can win: drawn 1 — a handy low draw.",
@@ -654,8 +657,8 @@
         "unproven at this trip"
       ],
       "rank": 6,
-      "pWin": 0.0462,
-      "pPlace": 0.1026,
+      "pWin": 0.046,
+      "pPlace": 0.1021,
       "pMarket": null,
       "edge": null
     }
@@ -663,9 +666,9 @@
   "comparison": [
     {
       "no": null,
-      "name": "Lark's Song",
+      "name": "LARK'S SONG",
       "rank": 1,
-      "score": 82,
+      "score": 81.8,
       "rating": 78,
       "draw": 7,
       "weight": 59,
@@ -682,8 +685,8 @@
         "distance": 0.97,
         "going": 0.862,
         "draw": 0.5,
-        "jockey": 0.515,
-        "trainer": 0.498,
+        "jockey": 0.498,
+        "trainer": 0.465,
         "weight": 0.409,
         "headToHead": 0.898,
         "recencyMargin": 0.904
@@ -691,7 +694,7 @@
     },
     {
       "no": null,
-      "name": "Verse For Suzanne",
+      "name": "VERSE FOR SUZANNE",
       "rank": 2,
       "score": 78.4,
       "rating": null,
@@ -710,8 +713,8 @@
         "distance": 1,
         "going": 1,
         "draw": 0.75,
-        "jockey": 0.445,
-        "trainer": 0.487,
+        "jockey": 0.448,
+        "trainer": 0.482,
         "weight": 1,
         "headToHead": 0.633,
         "recencyMargin": 0.969
@@ -719,7 +722,7 @@
     },
     {
       "no": null,
-      "name": "Golden Shimmer",
+      "name": "GOLDEN SHIMMER",
       "rank": 3,
       "score": 71.4,
       "rating": null,
@@ -738,8 +741,8 @@
         "distance": 0.907,
         "going": 1,
         "draw": 0.667,
-        "jockey": 0.405,
-        "trainer": 0.487,
+        "jockey": 0.409,
+        "trainer": 0.482,
         "weight": 1,
         "headToHead": 0.633,
         "recencyMargin": 0.673
@@ -747,9 +750,9 @@
     },
     {
       "no": null,
-      "name": "Who Is She",
+      "name": "WHO IS SHE",
       "rank": 4,
-      "score": 68.7,
+      "score": 68.6,
       "rating": 78,
       "draw": 3,
       "weight": 57,
@@ -766,8 +769,8 @@
         "distance": 0.858,
         "going": 0.878,
         "draw": 0.833,
-        "jockey": 0.438,
-        "trainer": 0.459,
+        "jockey": 0.427,
+        "trainer": 0.454,
         "weight": 0.591,
         "headToHead": 0,
         "recencyMargin": 0.701
@@ -775,9 +778,9 @@
     },
     {
       "no": null,
-      "name": "Miss Attitude",
+      "name": "MISS ATTITUDE",
       "rank": 5,
-      "score": 65.2,
+      "score": 65.1,
       "rating": 51,
       "draw": 6,
       "weight": 54.5,
@@ -794,7 +797,7 @@
         "distance": 0.761,
         "going": 0.826,
         "draw": 0.583,
-        "jockey": 0.499,
+        "jockey": 0.473,
         "trainer": 0.533,
         "weight": 0.818,
         "headToHead": 1,
@@ -805,7 +808,7 @@
       "no": null,
       "name": "Plum Pudding",
       "rank": 6,
-      "score": 48.3,
+      "score": 48.2,
       "rating": null,
       "draw": 1,
       "weight": 63.5,
@@ -822,8 +825,8 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 1,
-        "jockey": 0.429,
-        "trainer": 0.498,
+        "jockey": 0.442,
+        "trainer": 0.465,
         "weight": 0,
         "headToHead": 0.633,
         "recencyMargin": 0.4
@@ -832,36 +835,36 @@
   ],
   "headToHead": [
     {
-      "name": "Miss Attitude",
+      "name": "MISS ATTITUDE",
       "key": "MISS ATTITUDE",
       "points": 1.763,
       "wins": 2,
       "losses": 0,
       "meetings": 2,
       "beats": [
-        "Who Is She",
-        "Who Is She"
+        "WHO IS SHE",
+        "WHO IS SHE"
       ],
       "losesTo": [],
       "record": "2-0",
       "smallSample": true
     },
     {
-      "name": "Lark's Song",
+      "name": "LARK'S SONG",
       "key": "LARKS SONG",
       "points": 1.274,
       "wins": 1,
       "losses": 0,
       "meetings": 1,
       "beats": [
-        "Who Is She"
+        "WHO IS SHE"
       ],
       "losesTo": [],
       "record": "1-0",
       "smallSample": true
     },
     {
-      "name": "Verse For Suzanne",
+      "name": "VERSE FOR SUZANNE",
       "key": "VERSE FOR SUZANNE",
       "points": 0,
       "wins": 0,
@@ -885,7 +888,7 @@
       "smallSample": false
     },
     {
-      "name": "Golden Shimmer",
+      "name": "GOLDEN SHIMMER",
       "key": "GOLDEN SHIMMER",
       "points": 0,
       "wins": 0,
@@ -897,7 +900,7 @@
       "smallSample": false
     },
     {
-      "name": "Who Is She",
+      "name": "WHO IS SHE",
       "key": "WHO IS SHE",
       "points": -3.037,
       "wins": 0,
@@ -905,15 +908,15 @@
       "meetings": 3,
       "beats": [],
       "losesTo": [
-        "Lark's Song",
-        "Miss Attitude",
-        "Miss Attitude"
+        "LARK'S SONG",
+        "MISS ATTITUDE",
+        "MISS ATTITUDE"
       ],
       "record": "0-3",
       "smallSample": true
     }
   ],
-  "strongest": "Miss Attitude",
+  "strongest": "MISS ATTITUDE",
   "places": 2,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

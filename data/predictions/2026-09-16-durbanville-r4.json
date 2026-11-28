@@ -9,13 +9,13 @@
   "surface": null,
   "classLabel": "Stakes",
   "source": "sportinglife",
-  "generated": "2026-11-28T09:25:14.037Z",
+  "generated": "2026-11-28T11:37:27.184Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
   "ranked": [
     {
-      "name": "Superhero",
+      "name": "SUPERHERO",
       "key": "SUPERHERO",
       "draw": 3,
       "rating": 69,
@@ -24,15 +24,15 @@
       "weight": 57,
       "odds": null,
       "oddsDecimal": null,
-      "score": 73.1,
+      "score": 72.3,
       "factors": {
         "form": 0.795,
         "rating": 0.621,
         "distance": 0.814,
         "going": 0.853,
         "draw": 0.909,
-        "jockey": 0.542,
-        "trainer": 0.696,
+        "jockey": 0.472,
+        "trainer": 0.584,
         "weight": 0.5,
         "headToHead": 0.544,
         "recencyMargin": 0.908
@@ -43,8 +43,8 @@
         "distance": 8.14,
         "going": 6.82,
         "draw": 5.45,
-        "jockey": 1.63,
-        "trainer": 3.48,
+        "jockey": 1.42,
+        "trainer": 2.92,
         "weight": 3,
         "headToHead": 6.53,
         "recencyMargin": 10.9
@@ -58,12 +58,12 @@
         "meetings": 4,
         "smallSample": true,
         "beats": [
-          "Fort Liam",
-          "Waloyo Yamoni"
+          "FORT LIAM",
+          "WALOYO YAMONI"
         ],
         "losesTo": [
-          "Baton Rouge",
-          "Baton Rouge"
+          "BATON ROUGE",
+          "BATON ROUGE"
         ]
       },
       "recentForm": [
@@ -78,19 +78,19 @@
         "record": "1-8"
       },
       "jockeyRec": {
-        "starts": 180,
-        "wins": 20,
-        "places": 71,
-        "winPct": 11,
-        "placePct": 39,
-        "record": "20-180"
+        "starts": 91,
+        "wins": 7,
+        "places": 29,
+        "winPct": 8,
+        "placePct": 32,
+        "record": "7-91"
       },
       "trainerRec": {
-        "starts": 45,
-        "wins": 9,
-        "places": 26,
-        "winPct": 20,
-        "record": "9-45"
+        "starts": 28,
+        "wins": 4,
+        "places": 14,
+        "winPct": 14,
+        "record": "4-28"
       },
       "partnership": {
         "starts": 1,
@@ -108,28 +108,33 @@
         "3rd of 8 last start.",
         "Consistent — placed in 3 of last 4.",
         "Why it can win: hitting the line hard lately; strong recent form; handles the Good to Soft going.",
-        "Has beaten Fort Liam, Waloyo Yamoni before (H2H 2-2 ⚠ small sample)."
+        "Against it: lightly-supported jockey booking.",
+        "Has beaten FORT LIAM, WALOYO YAMONI before (H2H 2-2 ⚠ small sample)."
       ],
       "_strengths": [
         "recencyMargin",
         "form",
         "going"
       ],
-      "_concerns": [],
+      "_concerns": [
+        "jockey"
+      ],
       "_strReasons": [
         "hitting the line hard lately",
         "strong recent form",
         "handles the Good to Soft going"
       ],
-      "_conReasons": [],
+      "_conReasons": [
+        "lightly-supported jockey booking"
+      ],
       "rank": 1,
-      "pWin": 0.1765,
-      "pPlace": 0.4868,
+      "pWin": 0.1706,
+      "pPlace": 0.4744,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Glenalmond",
+      "name": "GLENALMOND",
       "key": "GLENALMOND",
       "draw": 10,
       "rating": 57,
@@ -145,7 +150,7 @@
         "distance": 0.904,
         "going": 0.919,
         "draw": 0.591,
-        "jockey": 0.457,
+        "jockey": 0.442,
         "trainer": 0.492,
         "weight": 0.667,
         "headToHead": 1,
@@ -157,7 +162,7 @@
         "distance": 9.04,
         "going": 7.35,
         "draw": 3.55,
-        "jockey": 1.37,
+        "jockey": 1.33,
         "trainer": 2.46,
         "weight": 4,
         "headToHead": 12,
@@ -172,12 +177,12 @@
         "meetings": 6,
         "smallSample": false,
         "beats": [
-          "Born To Master",
-          "Master Coiner",
-          "Master Coiner",
-          "Master Coiner",
-          "Tothemoonandback",
-          "Etoilefillante"
+          "BORN TO MASTER",
+          "MASTER COINER",
+          "MASTER COINER",
+          "MASTER COINER",
+          "TOTHEMOONANDBACK",
+          "ETOILEFILLANTE"
         ],
         "losesTo": []
       },
@@ -194,12 +199,12 @@
         "record": "4-20"
       },
       "jockeyRec": {
-        "starts": 101,
-        "wins": 7,
-        "places": 29,
-        "winPct": 7,
-        "placePct": 29,
-        "record": "7-101"
+        "starts": 97,
+        "wins": 6,
+        "places": 27,
+        "winPct": 6,
+        "placePct": 28,
+        "record": "6-97"
       },
       "trainerRec": {
         "starts": 115,
@@ -225,7 +230,7 @@
         "Course-and-distance winner — has won here over 2000m.",
         "Why it can win: strong recent form; has won at 2000m; handles the Good to Soft going.",
         "Against it: stable out of form; lower-rated (MR 57).",
-        "Has beaten Born To Master, Master Coiner, Tothemoonandback, Etoilefillante before (H2H 6-0)."
+        "Has beaten BORN TO MASTER, MASTER COINER, TOTHEMOONANDBACK, ETOILEFILLANTE before (H2H 6-0)."
       ],
       "_strengths": [
         "form",
@@ -246,13 +251,13 @@
         "lower-rated (MR 57)"
       ],
       "rank": 2,
-      "pWin": 0.1591,
-      "pPlace": 0.4504,
+      "pWin": 0.1606,
+      "pPlace": 0.4533,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Baton Rouge",
+      "name": "BATON ROUGE",
       "key": "BATON ROUGE",
       "draw": 8,
       "rating": 66,
@@ -261,14 +266,14 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 66.6,
+      "score": 66.7,
       "factors": {
         "form": 0.656,
         "rating": 0.517,
         "distance": 0.783,
         "going": 0.762,
         "draw": 0.682,
-        "jockey": 0.585,
+        "jockey": 0.61,
         "trainer": 0.503,
         "weight": 0.167,
         "headToHead": 0.936,
@@ -280,7 +285,7 @@
         "distance": 7.83,
         "going": 6.09,
         "draw": 4.09,
-        "jockey": 1.75,
+        "jockey": 1.83,
         "trainer": 2.51,
         "weight": 1,
         "headToHead": 11.23,
@@ -295,17 +300,17 @@
         "meetings": 9,
         "smallSample": false,
         "beats": [
-          "Fort Liam",
-          "Fort Liam",
-          "Superhero",
-          "Superhero",
-          "Waloyo Yamoni",
-          "Tothemoonandback",
-          "Etoilefillante"
+          "FORT LIAM",
+          "FORT LIAM",
+          "SUPERHERO",
+          "SUPERHERO",
+          "WALOYO YAMONI",
+          "TOTHEMOONANDBACK",
+          "ETOILEFILLANTE"
         ],
         "losesTo": [
-          "Fort Liam",
-          "Waloyo Yamoni"
+          "FORT LIAM",
+          "WALOYO YAMONI"
         ]
       },
       "recentForm": [
@@ -320,12 +325,12 @@
         "record": "4-20"
       },
       "jockeyRec": {
-        "starts": 82,
-        "wins": 11,
-        "places": 29,
-        "winPct": 13,
-        "placePct": 35,
-        "record": "11-82"
+        "starts": 32,
+        "wins": 5,
+        "places": 14,
+        "winPct": 16,
+        "placePct": 44,
+        "record": "5-32"
       },
       "trainerRec": {
         "starts": 130,
@@ -349,9 +354,9 @@
       "reasoning": [
         "Won last start by 2L over 1800m at Kenilworth.",
         "In form — 2 wins from last 6.",
-        "Why it can win: has beaten Fort Liam, Superhero; strong recent form; hitting the line hard lately.",
+        "Why it can win: has beaten FORT LIAM, SUPERHERO; strong recent form; hitting the line hard lately.",
         "Against it: carries 60kg.",
-        "Has beaten Fort Liam, Superhero, Waloyo Yamoni, Tothemoonandback, Etoilefillante before (H2H 7-2)."
+        "Has beaten FORT LIAM, SUPERHERO, WALOYO YAMONI, TOTHEMOONANDBACK, ETOILEFILLANTE before (H2H 7-2)."
       ],
       "_strengths": [
         "headToHead",
@@ -362,7 +367,7 @@
         "weight"
       ],
       "_strReasons": [
-        "has beaten Fort Liam, Superhero",
+        "has beaten FORT LIAM, SUPERHERO",
         "strong recent form",
         "hitting the line hard lately"
       ],
@@ -370,13 +375,13 @@
         "carries 60kg"
       ],
       "rank": 3,
-      "pWin": 0.1236,
-      "pPlace": 0.3683,
+      "pWin": 0.1254,
+      "pPlace": 0.3724,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Master Coiner",
+      "name": "MASTER COINER",
       "key": "MASTER COINER",
       "draw": 1,
       "rating": 65,
@@ -385,14 +390,14 @@
       "weight": 55.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 65.5,
+      "score": 65.4,
       "factors": {
         "form": 0.635,
         "rating": 0.483,
         "distance": 0.804,
         "going": 0.836,
         "draw": 1,
-        "jockey": 0.538,
+        "jockey": 0.529,
         "trainer": 0.5,
         "weight": 0.667,
         "headToHead": 0.543,
@@ -404,7 +409,7 @@
         "distance": 8.04,
         "going": 6.69,
         "draw": 6,
-        "jockey": 1.61,
+        "jockey": 1.59,
         "trainer": 2.5,
         "weight": 4,
         "headToHead": 6.51,
@@ -419,15 +424,15 @@
         "meetings": 7,
         "smallSample": false,
         "beats": [
-          "Tothemoonandback",
-          "Tothemoonandback",
-          "Etoilefillante"
+          "TOTHEMOONANDBACK",
+          "TOTHEMOONANDBACK",
+          "ETOILEFILLANTE"
         ],
         "losesTo": [
-          "Glenalmond",
-          "Glenalmond",
-          "Glenalmond",
-          "Etoilefillante"
+          "GLENALMOND",
+          "GLENALMOND",
+          "GLENALMOND",
+          "ETOILEFILLANTE"
         ]
       },
       "recentForm": [
@@ -442,12 +447,12 @@
         "record": "0-12"
       },
       "jockeyRec": {
-        "starts": 202,
-        "wins": 22,
-        "places": 64,
+        "starts": 133,
+        "wins": 14,
+        "places": 40,
         "winPct": 11,
-        "placePct": 32,
-        "record": "22-202"
+        "placePct": 30,
+        "record": "14-133"
       },
       "trainerRec": {
         "starts": 154,
@@ -473,7 +478,7 @@
         "Consistent — placed in 4 of last 6.",
         "Why it can win: drawn 1 — a handy low draw; handles the Good to Soft going; strong recent form.",
         "Against it: stable out of form.",
-        "Has beaten Tothemoonandback, Etoilefillante before (H2H 3-4)."
+        "Has beaten TOTHEMOONANDBACK, ETOILEFILLANTE before (H2H 3-4)."
       ],
       "_strengths": [
         "draw",
@@ -492,13 +497,13 @@
         "stable out of form"
       ],
       "rank": 4,
-      "pWin": 0.1164,
-      "pPlace": 0.3502,
+      "pWin": 0.1168,
+      "pPlace": 0.3508,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Waloyo Yamoni",
+      "name": "WALOYO YAMONI",
       "key": "WALOYO YAMONI",
       "draw": 7,
       "rating": 73,
@@ -514,8 +519,8 @@
         "distance": 0.814,
         "going": 0.721,
         "draw": 0.727,
-        "jockey": 0.693,
-        "trainer": 0.642,
+        "jockey": 0.703,
+        "trainer": 0.637,
         "weight": 0.167,
         "headToHead": 0.632,
         "recencyMargin": 0.684
@@ -526,8 +531,8 @@
         "distance": 8.14,
         "going": 5.77,
         "draw": 4.36,
-        "jockey": 2.08,
-        "trainer": 3.21,
+        "jockey": 2.11,
+        "trainer": 3.19,
         "weight": 1,
         "headToHead": 7.58,
         "recencyMargin": 8.21
@@ -541,13 +546,13 @@
         "meetings": 5,
         "smallSample": false,
         "beats": [
-          "Fort Liam",
-          "Fort Liam",
-          "Baton Rouge"
+          "FORT LIAM",
+          "FORT LIAM",
+          "BATON ROUGE"
         ],
         "losesTo": [
-          "Superhero",
-          "Baton Rouge"
+          "SUPERHERO",
+          "BATON ROUGE"
         ]
       },
       "recentForm": [
@@ -555,26 +560,26 @@
         "Won by 3.50L recently — has a telling turn of foot."
       ],
       "combo": {
-        "starts": 45,
-        "wins": 10,
-        "places": 26,
-        "winPct": 22,
-        "record": "10-45"
+        "starts": 44,
+        "wins": 9,
+        "places": 25,
+        "winPct": 20,
+        "record": "9-44"
       },
       "jockeyRec": {
-        "starts": 230,
-        "wins": 42,
-        "places": 120,
-        "winPct": 18,
-        "placePct": 52,
-        "record": "42-230"
+        "starts": 186,
+        "wins": 35,
+        "places": 100,
+        "winPct": 19,
+        "placePct": 54,
+        "record": "35-186"
       },
       "trainerRec": {
-        "starts": 401,
-        "wins": 63,
-        "places": 169,
-        "winPct": 16,
-        "record": "63-401"
+        "starts": 394,
+        "wins": 61,
+        "places": 165,
+        "winPct": 15,
+        "record": "61-394"
       },
       "partnership": {
         "starts": 0,
@@ -590,35 +595,35 @@
       "reasoning": [
         "5th of 8 last start.",
         "Won by 3.50L recently — has a telling turn of foot.",
-        "Why it can win: well-rated (MR 73); has won at 2000m; has beaten Fort Liam, Baton Rouge.",
+        "Why it can win: well-rated (MR 73); 19%-strike jockey booked; has won at 2000m.",
         "Against it: carries 60kg.",
-        "Jockey R Fourie in form (18% strike).",
-        "Has beaten Fort Liam, Baton Rouge before (H2H 3-2)."
+        "Jockey R Fourie in form (19% strike).",
+        "Has beaten FORT LIAM, BATON ROUGE before (H2H 3-2)."
       ],
       "_strengths": [
         "rating",
-        "distance",
-        "headToHead"
+        "jockey",
+        "distance"
       ],
       "_concerns": [
         "weight"
       ],
       "_strReasons": [
         "well-rated (MR 73)",
-        "has won at 2000m",
-        "has beaten Fort Liam, Baton Rouge"
+        "19%-strike jockey booked",
+        "has won at 2000m"
       ],
       "_conReasons": [
         "carries 60kg"
       ],
       "rank": 5,
-      "pWin": 0.1084,
-      "pPlace": 0.3296,
+      "pWin": 0.1094,
+      "pPlace": 0.3318,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Fort Liam",
+      "name": "FORT LIAM",
       "key": "FORT LIAM",
       "draw": 11,
       "rating": 80,
@@ -627,14 +632,14 @@
       "weight": 61.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 62.6,
+      "score": 62.5,
       "factors": {
         "form": 0.567,
         "rating": 1,
         "distance": 0.755,
         "going": 0.715,
         "draw": 0.545,
-        "jockey": 0.802,
+        "jockey": 0.755,
         "trainer": 0.465,
         "weight": 0,
         "headToHead": 0.452,
@@ -646,7 +651,7 @@
         "distance": 7.55,
         "going": 5.72,
         "draw": 3.27,
-        "jockey": 2.41,
+        "jockey": 2.26,
         "trainer": 2.32,
         "weight": 0,
         "headToHead": 5.42,
@@ -661,19 +666,19 @@
         "meetings": 11,
         "smallSample": false,
         "beats": [
-          "Baton Rouge",
-          "Tothemoonandback",
-          "Tothemoonandback",
-          "Tothemoonandback",
-          "Etoilefillante",
-          "Etoilefillante"
+          "BATON ROUGE",
+          "TOTHEMOONANDBACK",
+          "TOTHEMOONANDBACK",
+          "TOTHEMOONANDBACK",
+          "ETOILEFILLANTE",
+          "ETOILEFILLANTE"
         ],
         "losesTo": [
-          "Superhero",
-          "Waloyo Yamoni",
-          "Waloyo Yamoni",
-          "Baton Rouge",
-          "Baton Rouge"
+          "SUPERHERO",
+          "WALOYO YAMONI",
+          "WALOYO YAMONI",
+          "BATON ROUGE",
+          "BATON ROUGE"
         ]
       },
       "recentForm": [
@@ -688,12 +693,12 @@
         "record": "2-9"
       },
       "jockeyRec": {
-        "starts": 235,
-        "wins": 55,
-        "places": 108,
-        "winPct": 23,
+        "starts": 125,
+        "wins": 27,
+        "places": 57,
+        "winPct": 22,
         "placePct": 46,
-        "record": "55-235"
+        "record": "27-125"
       },
       "trainerRec": {
         "starts": 149,
@@ -716,10 +721,10 @@
       "reasoning": [
         "6th of 8 last start.",
         "Course-and-distance winner — has won here over 2000m.",
-        "Why it can win: top-rated in the field (MR 80); 23%-strike jockey booked.",
+        "Why it can win: top-rated in the field (MR 80); 22%-strike jockey booked.",
         "Against it: drawn wide (11); stable out of form.",
-        "Jockey K De Melo in form (23% strike).",
-        "Has beaten Baton Rouge, Tothemoonandback, Etoilefillante before (H2H 6-5)."
+        "Jockey K De Melo in form (22% strike).",
+        "Has beaten BATON ROUGE, TOTHEMOONANDBACK, ETOILEFILLANTE before (H2H 6-5)."
       ],
       "_strengths": [
         "rating",
@@ -731,20 +736,20 @@
       ],
       "_strReasons": [
         "top-rated in the field (MR 80)",
-        "23%-strike jockey booked"
+        "22%-strike jockey booked"
       ],
       "_conReasons": [
         "drawn wide (11)",
         "stable out of form"
       ],
       "rank": 6,
-      "pWin": 0.0993,
-      "pPlace": 0.3056,
+      "pWin": 0.0996,
+      "pPlace": 0.3061,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Born To Master",
+      "name": "BORN TO MASTER",
       "key": "BORN TO MASTER",
       "draw": 5,
       "rating": 59,
@@ -788,7 +793,7 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Glenalmond"
+          "GLENALMOND"
         ]
       },
       "recentForm": [
@@ -833,10 +838,10 @@
         "Won last start by 2.50L over 1800m at Kenilworth.",
         "Won by 2.50L recently — has a telling turn of foot.",
         "Why it can win: stable in form (23%); well-in at the weights (52.5kg).",
-        "Against it: lightly-supported jockey booking; beaten by Glenalmond before.",
+        "Against it: lightly-supported jockey booking; beaten by GLENALMOND before.",
         "Rising in class: Maiden → Stakes since last run.",
         "Winning partnership: Brevan Plaatjies 1-2 on this horse.",
-        "Beaten by Glenalmond in the past (H2H 0-1 ⚠ small sample)."
+        "Beaten by GLENALMOND in the past (H2H 0-1 ⚠ small sample)."
       ],
       "_strengths": [
         "trainer",
@@ -852,16 +857,16 @@
       ],
       "_conReasons": [
         "lightly-supported jockey booking",
-        "beaten by Glenalmond before"
+        "beaten by GLENALMOND before"
       ],
       "rank": 7,
-      "pWin": 0.0692,
-      "pPlace": 0.2211,
+      "pWin": 0.0697,
+      "pPlace": 0.2223,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Tothemoonandback",
+      "name": "TOTHEMOONANDBACK",
       "key": "TOTHEMOONANDBACK",
       "draw": 6,
       "rating": 69,
@@ -870,14 +875,14 @@
       "weight": 55.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 49.8,
+      "score": 49.7,
       "factors": {
         "form": 0.468,
         "rating": 0.621,
         "distance": 0.561,
         "going": 0.567,
         "draw": 0.773,
-        "jockey": 0.718,
+        "jockey": 0.689,
         "trainer": 0.5,
         "weight": 0.667,
         "headToHead": 0.048,
@@ -889,7 +894,7 @@
         "distance": 5.61,
         "going": 4.53,
         "draw": 4.64,
-        "jockey": 2.15,
+        "jockey": 2.07,
         "trainer": 2.5,
         "weight": 4,
         "headToHead": 0.57,
@@ -904,21 +909,21 @@
         "meetings": 13,
         "smallSample": false,
         "beats": [
-          "Etoilefillante",
-          "Etoilefillante",
-          "Etoilefillante",
-          "Etoilefillante"
+          "ETOILEFILLANTE",
+          "ETOILEFILLANTE",
+          "ETOILEFILLANTE",
+          "ETOILEFILLANTE"
         ],
         "losesTo": [
-          "Fort Liam",
-          "Fort Liam",
-          "Fort Liam",
-          "Glenalmond",
-          "Baton Rouge",
-          "Master Coiner",
-          "Master Coiner",
-          "Etoilefillante",
-          "Etoilefillante"
+          "FORT LIAM",
+          "FORT LIAM",
+          "FORT LIAM",
+          "GLENALMOND",
+          "BATON ROUGE",
+          "MASTER COINER",
+          "MASTER COINER",
+          "ETOILEFILLANTE",
+          "ETOILEFILLANTE"
         ]
       },
       "recentForm": [
@@ -932,12 +937,12 @@
         "record": "2-11"
       },
       "jockeyRec": {
-        "starts": 121,
-        "wins": 24,
-        "places": 50,
+        "starts": 46,
+        "wins": 9,
+        "places": 19,
         "winPct": 20,
         "placePct": 41,
-        "record": "24-121"
+        "record": "9-46"
       },
       "trainerRec": {
         "starts": 154,
@@ -959,25 +964,25 @@
       },
       "reasoning": [
         "7th of 13 last start.",
-        "Why it can win: 20%-strike jockey booked; well-rated (MR 69).",
-        "Against it: beaten by Fort Liam, Glenalmond before; well beaten lately.",
+        "Why it can win: well-rated (MR 69); 20%-strike jockey booked.",
+        "Against it: beaten by FORT LIAM, GLENALMOND before; well beaten lately.",
         "Jockey Kabelo Matsunyane in form (20% strike).",
-        "Has beaten Etoilefillante before (H2H 4-9)."
+        "Has beaten ETOILEFILLANTE before (H2H 4-9)."
       ],
       "_strengths": [
-        "jockey",
-        "rating"
+        "rating",
+        "jockey"
       ],
       "_concerns": [
         "headToHead",
         "recencyMargin"
       ],
       "_strReasons": [
-        "20%-strike jockey booked",
-        "well-rated (MR 69)"
+        "well-rated (MR 69)",
+        "20%-strike jockey booked"
       ],
       "_conReasons": [
-        "beaten by Fort Liam, Glenalmond before",
+        "beaten by FORT LIAM, GLENALMOND before",
         "well beaten lately"
       ],
       "rank": 8,
@@ -987,7 +992,7 @@
       "edge": null
     },
     {
-      "name": "Wehaveasituation",
+      "name": "WEHAVEASITUATION",
       "key": "WEHAVEASITUATION",
       "draw": 4,
       "rating": 51,
@@ -1087,13 +1092,13 @@
         "unproven at this trip"
       ],
       "rank": 9,
-      "pWin": 0.0367,
-      "pPlace": 0.1216,
+      "pWin": 0.0369,
+      "pPlace": 0.1221,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Groovejet",
+      "name": "GROOVEJET",
       "key": "GROOVEJET",
       "draw": 9,
       "rating": 61,
@@ -1102,15 +1107,15 @@
       "weight": 61.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 41.8,
+      "score": 41.7,
       "factors": {
         "form": 0.268,
         "rating": 0.345,
         "distance": 0.4,
         "going": 0.526,
         "draw": 0.636,
-        "jockey": 0.703,
-        "trainer": 0.642,
+        "jockey": 0.698,
+        "trainer": 0.637,
         "weight": 0,
         "headToHead": 0.507,
         "recencyMargin": 0.525
@@ -1121,8 +1126,8 @@
         "distance": 4,
         "going": 4.21,
         "draw": 3.82,
-        "jockey": 2.11,
-        "trainer": 3.21,
+        "jockey": 2.09,
+        "trainer": 3.19,
         "weight": 0,
         "headToHead": 6.09,
         "recencyMargin": 6.3
@@ -1149,19 +1154,19 @@
         "record": "12-43"
       },
       "jockeyRec": {
-        "starts": 290,
-        "wins": 54,
-        "places": 138,
+        "starts": 183,
+        "wins": 34,
+        "places": 88,
         "winPct": 19,
         "placePct": 48,
-        "record": "54-290"
+        "record": "34-183"
       },
       "trainerRec": {
-        "starts": 401,
-        "wins": 63,
-        "places": 169,
-        "winPct": 16,
-        "record": "63-401"
+        "starts": 394,
+        "wins": 61,
+        "places": 165,
+        "winPct": 15,
+        "record": "61-394"
       },
       "partnership": {
         "starts": 0,
@@ -1172,7 +1177,7 @@
       "classMove": null,
       "reasoning": [
         "7th of 11 last start.",
-        "Why it can win: 19%-strike jockey booked; stable in form (16%).",
+        "Why it can win: 19%-strike jockey booked; stable in form (15%).",
         "Against it: patchy recent form; unproven at this trip.",
         "Jockey Craig Zackey in form (19% strike)."
       ],
@@ -1186,7 +1191,7 @@
       ],
       "_strReasons": [
         "19%-strike jockey booked",
-        "stable in form (16%)"
+        "stable in form (15%)"
       ],
       "_conReasons": [
         "patchy recent form",
@@ -1194,12 +1199,12 @@
       ],
       "rank": 10,
       "pWin": 0.0318,
-      "pPlace": 0.106,
+      "pPlace": 0.1059,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Etoilefillante",
+      "name": "ETOILEFILLANTE",
       "key": "ETOILEFILLANTE",
       "draw": 2,
       "rating": 51,
@@ -1242,20 +1247,20 @@
         "meetings": 12,
         "smallSample": false,
         "beats": [
-          "Master Coiner",
-          "Tothemoonandback",
-          "Tothemoonandback"
+          "MASTER COINER",
+          "TOTHEMOONANDBACK",
+          "TOTHEMOONANDBACK"
         ],
         "losesTo": [
-          "Fort Liam",
-          "Fort Liam",
-          "Glenalmond",
-          "Baton Rouge",
-          "Master Coiner",
-          "Tothemoonandback",
-          "Tothemoonandback",
-          "Tothemoonandback",
-          "Tothemoonandback"
+          "FORT LIAM",
+          "FORT LIAM",
+          "GLENALMOND",
+          "BATON ROUGE",
+          "MASTER COINER",
+          "TOTHEMOONANDBACK",
+          "TOTHEMOONANDBACK",
+          "TOTHEMOONANDBACK",
+          "TOTHEMOONANDBACK"
         ]
       },
       "recentForm": [
@@ -1297,8 +1302,8 @@
       "reasoning": [
         "8th of 13 last start.",
         "Why it can win: drawn 2 — a handy low draw; well-in at the weights (52.5kg).",
-        "Against it: lower-rated (MR 51); beaten by Fort Liam, Glenalmond before.",
-        "Has beaten Master Coiner, Tothemoonandback before (H2H 3-9)."
+        "Against it: lower-rated (MR 51); beaten by FORT LIAM, GLENALMOND before.",
+        "Has beaten MASTER COINER, TOTHEMOONANDBACK before (H2H 3-9)."
       ],
       "_strengths": [
         "draw",
@@ -1314,11 +1319,11 @@
       ],
       "_conReasons": [
         "lower-rated (MR 51)",
-        "beaten by Fort Liam, Glenalmond before"
+        "beaten by FORT LIAM, GLENALMOND before"
       ],
       "rank": 11,
-      "pWin": 0.0298,
-      "pPlace": 0.0995,
+      "pWin": 0.0299,
+      "pPlace": 0.0999,
       "pMarket": null,
       "edge": null
     }
@@ -1326,9 +1331,9 @@
   "comparison": [
     {
       "no": null,
-      "name": "Superhero",
+      "name": "SUPERHERO",
       "rank": 1,
-      "score": 73.1,
+      "score": 72.3,
       "rating": 69,
       "draw": 3,
       "weight": 57,
@@ -1345,8 +1350,8 @@
         "distance": 0.814,
         "going": 0.853,
         "draw": 0.909,
-        "jockey": 0.542,
-        "trainer": 0.696,
+        "jockey": 0.472,
+        "trainer": 0.584,
         "weight": 0.5,
         "headToHead": 0.544,
         "recencyMargin": 0.908
@@ -1354,7 +1359,7 @@
     },
     {
       "no": null,
-      "name": "Glenalmond",
+      "name": "GLENALMOND",
       "rank": 2,
       "score": 71.2,
       "rating": 57,
@@ -1373,7 +1378,7 @@
         "distance": 0.904,
         "going": 0.919,
         "draw": 0.591,
-        "jockey": 0.457,
+        "jockey": 0.442,
         "trainer": 0.492,
         "weight": 0.667,
         "headToHead": 1,
@@ -1382,9 +1387,9 @@
     },
     {
       "no": null,
-      "name": "Baton Rouge",
+      "name": "BATON ROUGE",
       "rank": 3,
-      "score": 66.6,
+      "score": 66.7,
       "rating": 66,
       "draw": 8,
       "weight": 60,
@@ -1401,7 +1406,7 @@
         "distance": 0.783,
         "going": 0.762,
         "draw": 0.682,
-        "jockey": 0.585,
+        "jockey": 0.61,
         "trainer": 0.503,
         "weight": 0.167,
         "headToHead": 0.936,
@@ -1410,9 +1415,9 @@
     },
     {
       "no": null,
-      "name": "Master Coiner",
+      "name": "MASTER COINER",
       "rank": 4,
-      "score": 65.5,
+      "score": 65.4,
       "rating": 65,
       "draw": 1,
       "weight": 55.5,
@@ -1429,7 +1434,7 @@
         "distance": 0.804,
         "going": 0.836,
         "draw": 1,
-        "jockey": 0.538,
+        "jockey": 0.529,
         "trainer": 0.5,
         "weight": 0.667,
         "headToHead": 0.543,
@@ -1438,7 +1443,7 @@
     },
     {
       "no": null,
-      "name": "Waloyo Yamoni",
+      "name": "WALOYO YAMONI",
       "rank": 5,
       "score": 64.2,
       "rating": 73,
@@ -1457,8 +1462,8 @@
         "distance": 0.814,
         "going": 0.721,
         "draw": 0.727,
-        "jockey": 0.693,
-        "trainer": 0.642,
+        "jockey": 0.703,
+        "trainer": 0.637,
         "weight": 0.167,
         "headToHead": 0.632,
         "recencyMargin": 0.684
@@ -1466,9 +1471,9 @@
     },
     {
       "no": null,
-      "name": "Fort Liam",
+      "name": "FORT LIAM",
       "rank": 6,
-      "score": 62.6,
+      "score": 62.5,
       "rating": 80,
       "draw": 11,
       "weight": 61.5,
@@ -1485,7 +1490,7 @@
         "distance": 0.755,
         "going": 0.715,
         "draw": 0.545,
-        "jockey": 0.802,
+        "jockey": 0.755,
         "trainer": 0.465,
         "weight": 0,
         "headToHead": 0.452,
@@ -1494,7 +1499,7 @@
     },
     {
       "no": null,
-      "name": "Born To Master",
+      "name": "BORN TO MASTER",
       "rank": 7,
       "score": 56,
       "rating": 59,
@@ -1522,9 +1527,9 @@
     },
     {
       "no": null,
-      "name": "Tothemoonandback",
+      "name": "TOTHEMOONANDBACK",
       "rank": 8,
-      "score": 49.8,
+      "score": 49.7,
       "rating": 69,
       "draw": 6,
       "weight": 55.5,
@@ -1541,7 +1546,7 @@
         "distance": 0.561,
         "going": 0.567,
         "draw": 0.773,
-        "jockey": 0.718,
+        "jockey": 0.689,
         "trainer": 0.5,
         "weight": 0.667,
         "headToHead": 0.048,
@@ -1550,7 +1555,7 @@
     },
     {
       "no": null,
-      "name": "Wehaveasituation",
+      "name": "WEHAVEASITUATION",
       "rank": 9,
       "score": 44.4,
       "rating": 51,
@@ -1578,9 +1583,9 @@
     },
     {
       "no": null,
-      "name": "Groovejet",
+      "name": "GROOVEJET",
       "rank": 10,
-      "score": 41.8,
+      "score": 41.7,
       "rating": 61,
       "draw": 9,
       "weight": 61.5,
@@ -1597,8 +1602,8 @@
         "distance": 0.4,
         "going": 0.526,
         "draw": 0.636,
-        "jockey": 0.703,
-        "trainer": 0.642,
+        "jockey": 0.698,
+        "trainer": 0.637,
         "weight": 0,
         "headToHead": 0.507,
         "recencyMargin": 0.525
@@ -1606,7 +1611,7 @@
     },
     {
       "no": null,
-      "name": "Etoilefillante",
+      "name": "ETOILEFILLANTE",
       "rank": 11,
       "score": 40.6,
       "rating": 51,
@@ -1635,107 +1640,107 @@
   ],
   "headToHead": [
     {
-      "name": "Glenalmond",
+      "name": "GLENALMOND",
       "key": "GLENALMOND",
       "points": 7.147,
       "wins": 6,
       "losses": 0,
       "meetings": 6,
       "beats": [
-        "Born To Master",
-        "Master Coiner",
-        "Master Coiner",
-        "Master Coiner",
-        "Tothemoonandback",
-        "Etoilefillante"
+        "BORN TO MASTER",
+        "MASTER COINER",
+        "MASTER COINER",
+        "MASTER COINER",
+        "TOTHEMOONANDBACK",
+        "ETOILEFILLANTE"
       ],
       "losesTo": [],
       "record": "6-0",
       "smallSample": false
     },
     {
-      "name": "Baton Rouge",
+      "name": "BATON ROUGE",
       "key": "BATON ROUGE",
       "points": 6.215,
       "wins": 7,
       "losses": 2,
       "meetings": 9,
       "beats": [
-        "Fort Liam",
-        "Fort Liam",
-        "Superhero",
-        "Superhero",
-        "Waloyo Yamoni",
-        "Tothemoonandback",
-        "Etoilefillante"
+        "FORT LIAM",
+        "FORT LIAM",
+        "SUPERHERO",
+        "SUPERHERO",
+        "WALOYO YAMONI",
+        "TOTHEMOONANDBACK",
+        "ETOILEFILLANTE"
       ],
       "losesTo": [
-        "Fort Liam",
-        "Waloyo Yamoni"
+        "FORT LIAM",
+        "WALOYO YAMONI"
       ],
       "record": "7-2",
       "smallSample": false
     },
     {
-      "name": "Waloyo Yamoni",
+      "name": "WALOYO YAMONI",
       "key": "WALOYO YAMONI",
       "points": 1.807,
       "wins": 3,
       "losses": 2,
       "meetings": 5,
       "beats": [
-        "Fort Liam",
-        "Fort Liam",
-        "Baton Rouge"
+        "FORT LIAM",
+        "FORT LIAM",
+        "BATON ROUGE"
       ],
       "losesTo": [
-        "Superhero",
-        "Baton Rouge"
+        "SUPERHERO",
+        "BATON ROUGE"
       ],
       "record": "3-2",
       "smallSample": false
     },
     {
-      "name": "Superhero",
+      "name": "SUPERHERO",
       "key": "SUPERHERO",
       "points": 0.538,
       "wins": 2,
       "losses": 2,
       "meetings": 4,
       "beats": [
-        "Fort Liam",
-        "Waloyo Yamoni"
+        "FORT LIAM",
+        "WALOYO YAMONI"
       ],
       "losesTo": [
-        "Baton Rouge",
-        "Baton Rouge"
+        "BATON ROUGE",
+        "BATON ROUGE"
       ],
       "record": "2-2",
       "smallSample": true
     },
     {
-      "name": "Master Coiner",
+      "name": "MASTER COINER",
       "key": "MASTER COINER",
       "points": 0.515,
       "wins": 3,
       "losses": 4,
       "meetings": 7,
       "beats": [
-        "Tothemoonandback",
-        "Tothemoonandback",
-        "Etoilefillante"
+        "TOTHEMOONANDBACK",
+        "TOTHEMOONANDBACK",
+        "ETOILEFILLANTE"
       ],
       "losesTo": [
-        "Glenalmond",
-        "Glenalmond",
-        "Glenalmond",
-        "Etoilefillante"
+        "GLENALMOND",
+        "GLENALMOND",
+        "GLENALMOND",
+        "ETOILEFILLANTE"
       ],
       "record": "3-4",
       "smallSample": false
     },
     {
-      "name": "Wehaveasituation",
+      "name": "WEHAVEASITUATION",
       "key": "WEHAVEASITUATION",
       "points": 0,
       "wins": 0,
@@ -1747,7 +1752,7 @@
       "smallSample": false
     },
     {
-      "name": "Groovejet",
+      "name": "GROOVEJET",
       "key": "GROOVEJET",
       "points": 0,
       "wins": 0,
@@ -1759,32 +1764,32 @@
       "smallSample": false
     },
     {
-      "name": "Fort Liam",
+      "name": "FORT LIAM",
       "key": "FORT LIAM",
       "points": -0.808,
       "wins": 6,
       "losses": 5,
       "meetings": 11,
       "beats": [
-        "Baton Rouge",
-        "Tothemoonandback",
-        "Tothemoonandback",
-        "Tothemoonandback",
-        "Etoilefillante",
-        "Etoilefillante"
+        "BATON ROUGE",
+        "TOTHEMOONANDBACK",
+        "TOTHEMOONANDBACK",
+        "TOTHEMOONANDBACK",
+        "ETOILEFILLANTE",
+        "ETOILEFILLANTE"
       ],
       "losesTo": [
-        "Superhero",
-        "Waloyo Yamoni",
-        "Waloyo Yamoni",
-        "Baton Rouge",
-        "Baton Rouge"
+        "SUPERHERO",
+        "WALOYO YAMONI",
+        "WALOYO YAMONI",
+        "BATON ROUGE",
+        "BATON ROUGE"
       ],
       "record": "6-5",
       "smallSample": false
     },
     {
-      "name": "Born To Master",
+      "name": "BORN TO MASTER",
       "key": "BORN TO MASTER",
       "points": -1.382,
       "wins": 0,
@@ -1792,66 +1797,66 @@
       "meetings": 1,
       "beats": [],
       "losesTo": [
-        "Glenalmond"
+        "GLENALMOND"
       ],
       "record": "0-1",
       "smallSample": true
     },
     {
-      "name": "Tothemoonandback",
+      "name": "TOTHEMOONANDBACK",
       "key": "TOTHEMOONANDBACK",
       "points": -6.67,
       "wins": 4,
       "losses": 9,
       "meetings": 13,
       "beats": [
-        "Etoilefillante",
-        "Etoilefillante",
-        "Etoilefillante",
-        "Etoilefillante"
+        "ETOILEFILLANTE",
+        "ETOILEFILLANTE",
+        "ETOILEFILLANTE",
+        "ETOILEFILLANTE"
       ],
       "losesTo": [
-        "Fort Liam",
-        "Fort Liam",
-        "Fort Liam",
-        "Glenalmond",
-        "Baton Rouge",
-        "Master Coiner",
-        "Master Coiner",
-        "Etoilefillante",
-        "Etoilefillante"
+        "FORT LIAM",
+        "FORT LIAM",
+        "FORT LIAM",
+        "GLENALMOND",
+        "BATON ROUGE",
+        "MASTER COINER",
+        "MASTER COINER",
+        "ETOILEFILLANTE",
+        "ETOILEFILLANTE"
       ],
       "record": "4-9",
       "smallSample": false
     },
     {
-      "name": "Etoilefillante",
+      "name": "ETOILEFILLANTE",
       "key": "ETOILEFILLANTE",
       "points": -7.361,
       "wins": 3,
       "losses": 9,
       "meetings": 12,
       "beats": [
-        "Master Coiner",
-        "Tothemoonandback",
-        "Tothemoonandback"
+        "MASTER COINER",
+        "TOTHEMOONANDBACK",
+        "TOTHEMOONANDBACK"
       ],
       "losesTo": [
-        "Fort Liam",
-        "Fort Liam",
-        "Glenalmond",
-        "Baton Rouge",
-        "Master Coiner",
-        "Tothemoonandback",
-        "Tothemoonandback",
-        "Tothemoonandback",
-        "Tothemoonandback"
+        "FORT LIAM",
+        "FORT LIAM",
+        "GLENALMOND",
+        "BATON ROUGE",
+        "MASTER COINER",
+        "TOTHEMOONANDBACK",
+        "TOTHEMOONANDBACK",
+        "TOTHEMOONANDBACK",
+        "TOTHEMOONANDBACK"
       ],
       "record": "3-9",
       "smallSample": false
     }
   ],
-  "strongest": "Glenalmond",
+  "strongest": "GLENALMOND",
   "places": 3,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

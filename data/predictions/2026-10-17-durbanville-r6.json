@@ -9,13 +9,13 @@
   "surface": null,
   "classLabel": "Stakes",
   "source": "sportinglife",
-  "generated": "2026-11-28T09:29:42.635Z",
+  "generated": "2026-11-28T11:37:28.241Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
   "ranked": [
     {
-      "name": "Loving Prague",
+      "name": "LOVING PRAGUE",
       "key": "LOVING PRAGUE",
       "draw": 7,
       "rating": 83,
@@ -24,15 +24,15 @@
       "weight": 61.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 78,
+      "score": 77.4,
       "factors": {
         "form": 0.713,
         "rating": 1,
         "distance": 0.758,
         "going": 0.766,
         "draw": 0.667,
-        "jockey": 0.533,
-        "trainer": 0.585,
+        "jockey": 0.446,
+        "trainer": 0.532,
         "weight": 0.25,
         "headToHead": 1,
         "recencyMargin": 0.859
@@ -43,8 +43,8 @@
         "distance": 7.58,
         "going": 6.13,
         "draw": 4,
-        "jockey": 1.6,
-        "trainer": 2.93,
+        "jockey": 1.34,
+        "trainer": 2.66,
         "weight": 1.5,
         "headToHead": 12,
         "recencyMargin": 10.31
@@ -58,8 +58,8 @@
         "meetings": 3,
         "smallSample": true,
         "beats": [
-          "Ferryman",
-          "Dawn's Early Light",
+          "FERRYMAN",
+          "DAWN'S EARLY LIGHT",
           "Sutherland"
         ],
         "losesTo": []
@@ -75,19 +75,19 @@
         "record": "2-18"
       },
       "jockeyRec": {
-        "starts": 292,
-        "wins": 38,
-        "places": 121,
-        "winPct": 13,
-        "placePct": 41,
-        "record": "38-292"
+        "starts": 127,
+        "wins": 10,
+        "places": 45,
+        "winPct": 8,
+        "placePct": 35,
+        "record": "10-127"
       },
       "trainerRec": {
-        "starts": 79,
-        "wins": 13,
-        "places": 37,
-        "winPct": 16,
-        "record": "13-79"
+        "starts": 53,
+        "wins": 7,
+        "places": 23,
+        "winPct": 13,
+        "record": "7-53"
       },
       "partnership": {
         "starts": 3,
@@ -103,29 +103,31 @@
       },
       "reasoning": [
         "Beaten only a head into 2nd last start — right there.",
-        "Why it can win: top-rated in the field (MR 83); stable in form (16%); has beaten Ferryman, Dawn's Early Light.",
-        "Against it: carries 61.5kg.",
-        "Has beaten Ferryman, Dawn's Early Light, Sutherland before (H2H 3-0 ⚠ small sample)."
+        "Why it can win: top-rated in the field (MR 83); has beaten FERRYMAN, DAWN'S EARLY LIGHT; hitting the line hard lately.",
+        "Against it: lightly-supported jockey booking; carries 61.5kg.",
+        "Has beaten FERRYMAN, DAWN'S EARLY LIGHT, Sutherland before (H2H 3-0 ⚠ small sample)."
       ],
       "_strengths": [
         "rating",
-        "trainer",
-        "headToHead"
+        "headToHead",
+        "recencyMargin"
       ],
       "_concerns": [
+        "jockey",
         "weight"
       ],
       "_strReasons": [
         "top-rated in the field (MR 83)",
-        "stable in form (16%)",
-        "has beaten Ferryman, Dawn's Early Light"
+        "has beaten FERRYMAN, DAWN'S EARLY LIGHT",
+        "hitting the line hard lately"
       ],
       "_conReasons": [
+        "lightly-supported jockey booking",
         "carries 61.5kg"
       ],
       "rank": 1,
-      "pWin": 0.2397,
-      "pPlace": 0.6297,
+      "pWin": 0.236,
+      "pPlace": 0.6228,
       "pMarket": null,
       "edge": null
     },
@@ -139,15 +141,15 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 76.9,
+      "score": 76.5,
       "factors": {
         "form": 1,
         "rating": 0.5,
         "distance": 1,
         "going": 1,
         "draw": 0.722,
-        "jockey": 0.628,
-        "trainer": 0.552,
+        "jockey": 0.647,
+        "trainer": 0.474,
         "weight": 0.5,
         "headToHead": 0.487,
         "recencyMargin": 1
@@ -158,8 +160,8 @@
         "distance": 10,
         "going": 8,
         "draw": 4.33,
-        "jockey": 1.88,
-        "trainer": 2.76,
+        "jockey": 1.94,
+        "trainer": 2.37,
         "weight": 3,
         "headToHead": 5.84,
         "recencyMargin": 12
@@ -180,26 +182,26 @@
         "Course-and-distance winner — has won here over 1400m."
       ],
       "combo": {
-        "starts": 58,
-        "wins": 6,
-        "places": 20,
+        "starts": 51,
+        "wins": 5,
+        "places": 18,
         "winPct": 10,
-        "record": "6-58"
+        "record": "5-51"
       },
       "jockeyRec": {
-        "starts": 397,
-        "wins": 73,
-        "places": 186,
-        "winPct": 18,
-        "placePct": 47,
-        "record": "73-397"
+        "starts": 219,
+        "wins": 43,
+        "places": 105,
+        "winPct": 20,
+        "placePct": 48,
+        "record": "43-219"
       },
       "trainerRec": {
-        "starts": 112,
-        "wins": 16,
-        "places": 49,
-        "winPct": 14,
-        "record": "16-112"
+        "starts": 74,
+        "wins": 7,
+        "places": 30,
+        "winPct": 9,
+        "record": "7-74"
       },
       "partnership": {
         "starts": 1,
@@ -217,9 +219,9 @@
         "Won last start by 1.50L over 1400m at Durbanville.",
         "Course-and-distance winner — has won here over 1400m.",
         "Why it can win: strong recent form; has won at 1400m; handles the Good going.",
-        "Against it: up in class; carries 60kg.",
+        "Against it: up in class; stable out of form.",
         "Rising in class: Maiden Plate → Stakes since last run.",
-        "Jockey Craig Zackey in form (18% strike)."
+        "Jockey Craig Zackey in form (20% strike)."
       ],
       "_strengths": [
         "form",
@@ -228,7 +230,7 @@
       ],
       "_concerns": [
         "rating",
-        "weight"
+        "trainer"
       ],
       "_strReasons": [
         "strong recent form",
@@ -237,16 +239,16 @@
       ],
       "_conReasons": [
         "up in class",
-        "carries 60kg"
+        "stable out of form"
       ],
       "rank": 2,
-      "pWin": 0.2257,
-      "pPlace": 0.6074,
+      "pWin": 0.2246,
+      "pPlace": 0.6045,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "It'sgood It'snice",
+      "name": "IT'SGOOD IT'SNICE",
       "key": "ITSGOOD ITSNICE",
       "draw": 5,
       "rating": null,
@@ -255,14 +257,14 @@
       "weight": 58.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 65.7,
+      "score": 65.5,
       "factors": {
         "form": 0.655,
         "rating": 0.5,
         "distance": 0.784,
         "going": 0.726,
         "draw": 0.778,
-        "jockey": 0.595,
+        "jockey": 0.549,
         "trainer": 0.445,
         "weight": 0.75,
         "headToHead": 0.617,
@@ -274,7 +276,7 @@
         "distance": 7.84,
         "going": 5.81,
         "draw": 4.67,
-        "jockey": 1.78,
+        "jockey": 1.65,
         "trainer": 2.23,
         "weight": 4.5,
         "headToHead": 7.41,
@@ -289,7 +291,7 @@
         "meetings": 1,
         "smallSample": true,
         "beats": [
-          "Royal Light"
+          "ROYAL LIGHT"
         ],
         "losesTo": []
       },
@@ -305,12 +307,12 @@
         "record": "1-18"
       },
       "jockeyRec": {
-        "starts": 241,
-        "wins": 40,
-        "places": 98,
-        "winPct": 17,
-        "placePct": 41,
-        "record": "40-241"
+        "starts": 92,
+        "wins": 13,
+        "places": 33,
+        "winPct": 14,
+        "placePct": 36,
+        "record": "13-92"
       },
       "trainerRec": {
         "starts": 264,
@@ -334,10 +336,10 @@
       "reasoning": [
         "Won last start by a nose over 1400m at HOLLYWOODBETS KENILWORTH.",
         "Consistent — placed in 4 of last 5.",
-        "Why it can win: has won at 1400m; 17%-strike jockey booked; has beaten Royal Light.",
+        "Why it can win: has won at 1400m; 14%-strike jockey booked; has beaten ROYAL LIGHT.",
         "Against it: stable out of form; up in class.",
         "Rising in class: Maiden Plate → Stakes since last run.",
-        "Has beaten Royal Light before (H2H 1-0 ⚠ small sample)."
+        "Has beaten ROYAL LIGHT before (H2H 1-0 ⚠ small sample)."
       ],
       "_strengths": [
         "distance",
@@ -350,21 +352,21 @@
       ],
       "_strReasons": [
         "has won at 1400m",
-        "17%-strike jockey booked",
-        "has beaten Royal Light"
+        "14%-strike jockey booked",
+        "has beaten ROYAL LIGHT"
       ],
       "_conReasons": [
         "stable out of form",
         "up in class"
       ],
       "rank": 3,
-      "pWin": 0.1222,
-      "pPlace": 0.3881,
+      "pWin": 0.1228,
+      "pPlace": 0.3886,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Le Soleil",
+      "name": "LE SOLEIL",
       "key": "LE SOLEIL",
       "draw": 9,
       "rating": null,
@@ -373,15 +375,15 @@
       "weight": 58.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 64.2,
+      "score": 64.1,
       "factors": {
         "form": 0.732,
         "rating": 0.5,
         "distance": 0.797,
         "going": 0.865,
         "draw": 0.556,
-        "jockey": 0.633,
-        "trainer": 0.579,
+        "jockey": 0.63,
+        "trainer": 0.571,
         "weight": 0.75,
         "headToHead": 0.487,
         "recencyMargin": 0.59
@@ -392,8 +394,8 @@
         "distance": 7.97,
         "going": 6.92,
         "draw": 3.33,
-        "jockey": 1.9,
-        "trainer": 2.89,
+        "jockey": 1.89,
+        "trainer": 2.85,
         "weight": 4.5,
         "headToHead": 5.84,
         "recencyMargin": 7.08
@@ -413,26 +415,26 @@
         "Won last start by 1L over 1250m at Durbanville."
       ],
       "combo": {
-        "starts": 70,
-        "wins": 15,
-        "places": 39,
-        "winPct": 21,
-        "record": "15-70"
+        "starts": 69,
+        "wins": 14,
+        "places": 38,
+        "winPct": 20,
+        "record": "14-69"
       },
       "jockeyRec": {
-        "starts": 310,
-        "wins": 58,
-        "places": 158,
+        "starts": 220,
+        "wins": 41,
+        "places": 118,
         "winPct": 19,
-        "placePct": 51,
-        "record": "58-310"
+        "placePct": 54,
+        "record": "41-220"
       },
       "trainerRec": {
-        "starts": 501,
-        "wins": 78,
-        "places": 210,
-        "winPct": 16,
-        "record": "78-501"
+        "starts": 489,
+        "wins": 74,
+        "places": 202,
+        "winPct": 15,
+        "record": "74-489"
       },
       "partnership": {
         "starts": 1,
@@ -448,35 +450,35 @@
       },
       "reasoning": [
         "Won last start by 1L over 1250m at Durbanville.",
-        "Why it can win: 19%-strike jockey booked; strong recent form; has won at 1400m.",
+        "Why it can win: strong recent form; has won at 1400m; handles the Good going.",
         "Against it: up in class.",
         "Rising in class: Maiden Plate → Stakes since last run.",
         "Jockey R Fourie in form (19% strike)."
       ],
       "_strengths": [
-        "jockey",
         "form",
-        "distance"
+        "distance",
+        "going"
       ],
       "_concerns": [
         "rating"
       ],
       "_strReasons": [
-        "19%-strike jockey booked",
         "strong recent form",
-        "has won at 1400m"
+        "has won at 1400m",
+        "handles the Good going"
       ],
       "_conReasons": [
         "up in class"
       ],
       "rank": 4,
-      "pWin": 0.1126,
-      "pPlace": 0.3623,
+      "pWin": 0.1137,
+      "pPlace": 0.3644,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Royal Light",
+      "name": "ROYAL LIGHT",
       "key": "ROYAL LIGHT",
       "draw": 4,
       "rating": null,
@@ -492,8 +494,8 @@
         "distance": 0.759,
         "going": 0.856,
         "draw": 0.833,
-        "jockey": 0.513,
-        "trainer": 0.579,
+        "jockey": 0.518,
+        "trainer": 0.571,
         "weight": 0.75,
         "headToHead": 0.357,
         "recencyMargin": 0.625
@@ -504,8 +506,8 @@
         "distance": 7.59,
         "going": 6.84,
         "draw": 5,
-        "jockey": 1.54,
-        "trainer": 2.89,
+        "jockey": 1.55,
+        "trainer": 2.85,
         "weight": 4.5,
         "headToHead": 4.28,
         "recencyMargin": 7.5
@@ -520,7 +522,7 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "It'sgood It'snice"
+          "IT'SGOOD IT'SNICE"
         ]
       },
       "recentForm": [
@@ -535,19 +537,19 @@
         "record": "16-99"
       },
       "jockeyRec": {
-        "starts": 244,
+        "starts": 239,
         "wins": 29,
-        "places": 91,
+        "places": 89,
         "winPct": 12,
         "placePct": 37,
-        "record": "29-244"
+        "record": "29-239"
       },
       "trainerRec": {
-        "starts": 501,
-        "wins": 78,
-        "places": 210,
-        "winPct": 16,
-        "record": "78-501"
+        "starts": 489,
+        "wins": 74,
+        "places": 202,
+        "winPct": 15,
+        "record": "74-489"
       },
       "partnership": {
         "starts": 1,
@@ -560,34 +562,34 @@
       "reasoning": [
         "Won last start by 2.50L over 1600m at HOLLYWOODBETS DURBANVILLE.",
         "Won by 2.50L recently — has a telling turn of foot.",
-        "Why it can win: handles the Good going; stable in form (16%).",
-        "Against it: up in class; lightly-supported jockey booking.",
-        "Beaten by It'sgood It'snice in the past (H2H 0-1 ⚠ small sample)."
+        "Why it can win: stable in form (15%); handles the Good going.",
+        "Against it: up in class; beaten by IT'SGOOD IT'SNICE before.",
+        "Beaten by IT'SGOOD IT'SNICE in the past (H2H 0-1 ⚠ small sample)."
       ],
       "_strengths": [
-        "going",
-        "trainer"
+        "trainer",
+        "going"
       ],
       "_concerns": [
         "rating",
-        "jockey"
+        "headToHead"
       ],
       "_strReasons": [
-        "handles the Good going",
-        "stable in form (16%)"
+        "stable in form (15%)",
+        "handles the Good going"
       ],
       "_conReasons": [
         "up in class",
-        "lightly-supported jockey booking"
+        "beaten by IT'SGOOD IT'SNICE before"
       ],
       "rank": 5,
-      "pWin": 0.0955,
-      "pPlace": 0.3145,
+      "pWin": 0.0969,
+      "pPlace": 0.3178,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Ferryman",
+      "name": "FERRYMAN",
       "key": "FERRYMAN",
       "draw": 8,
       "rating": 80,
@@ -596,14 +598,14 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 60.6,
+      "score": 60.5,
       "factors": {
         "form": 0.418,
         "rating": 0.727,
         "distance": 0.649,
         "going": 0.765,
         "draw": 0.611,
-        "jockey": 0.504,
+        "jockey": 0.486,
         "trainer": 0.544,
         "weight": 0.5,
         "headToHead": 0.668,
@@ -615,7 +617,7 @@
         "distance": 6.49,
         "going": 6.12,
         "draw": 3.67,
-        "jockey": 1.51,
+        "jockey": 1.46,
         "trainer": 2.72,
         "weight": 3,
         "headToHead": 8.01,
@@ -630,11 +632,11 @@
         "meetings": 3,
         "smallSample": true,
         "beats": [
-          "Dawn's Early Light",
+          "DAWN'S EARLY LIGHT",
           "Sutherland"
         ],
         "losesTo": [
-          "Loving Prague"
+          "LOVING PRAGUE"
         ]
       },
       "recentForm": [
@@ -649,12 +651,12 @@
         "record": "1-26"
       },
       "jockeyRec": {
-        "starts": 309,
-        "wins": 35,
-        "places": 105,
-        "winPct": 11,
-        "placePct": 34,
-        "record": "35-309"
+        "starts": 185,
+        "wins": 19,
+        "places": 54,
+        "winPct": 10,
+        "placePct": 29,
+        "record": "19-185"
       },
       "trainerRec": {
         "starts": 72,
@@ -678,13 +680,14 @@
       "reasoning": [
         "7th of 10 last start.",
         "Won by 2.50L recently — has a telling turn of foot.",
-        "Why it can win: well-rated (MR 80); has beaten Dawn's Early Light, Sutherland.",
+        "Why it can win: well-rated (MR 80); has beaten DAWN'S EARLY LIGHT, Sutherland; stable in form (14%).",
         "Against it: lightly-supported jockey booking; carries 60kg.",
-        "Has beaten Dawn's Early Light, Sutherland before (H2H 2-1 ⚠ small sample)."
+        "Has beaten DAWN'S EARLY LIGHT, Sutherland before (H2H 2-1 ⚠ small sample)."
       ],
       "_strengths": [
         "rating",
-        "headToHead"
+        "headToHead",
+        "trainer"
       ],
       "_concerns": [
         "jockey",
@@ -692,15 +695,16 @@
       ],
       "_strReasons": [
         "well-rated (MR 80)",
-        "has beaten Dawn's Early Light, Sutherland"
+        "has beaten DAWN'S EARLY LIGHT, Sutherland",
+        "stable in form (14%)"
       ],
       "_conReasons": [
         "lightly-supported jockey booking",
         "carries 60kg"
       ],
       "rank": 6,
-      "pWin": 0.0924,
-      "pPlace": 0.3056,
+      "pWin": 0.0933,
+      "pPlace": 0.3073,
       "pMarket": null,
       "edge": null
     },
@@ -714,15 +718,15 @@
       "weight": 57.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 52,
+      "score": 51.9,
       "factors": {
         "form": 0.4,
         "rating": 0.5,
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.889,
-        "jockey": 0.515,
-        "trainer": 0.534,
+        "jockey": 0.498,
+        "trainer": 0.526,
         "weight": 0.917,
         "headToHead": 0.487,
         "recencyMargin": 0.4
@@ -733,8 +737,8 @@
         "distance": 5,
         "going": 4,
         "draw": 5.33,
-        "jockey": 1.54,
-        "trainer": 2.67,
+        "jockey": 1.49,
+        "trainer": 2.63,
         "weight": 5.5,
         "headToHead": 5.84,
         "recencyMargin": 4.8
@@ -759,21 +763,26 @@
         "record": "3-10"
       },
       "jockeyRec": {
-        "starts": 259,
-        "wins": 31,
-        "places": 105,
-        "winPct": 12,
-        "placePct": 41,
-        "record": "31-259"
+        "starts": 173,
+        "wins": 19,
+        "places": 69,
+        "winPct": 11,
+        "placePct": 40,
+        "record": "19-173"
       },
       "trainerRec": {
-        "starts": 191,
-        "wins": 25,
-        "places": 74,
+        "starts": 190,
+        "wins": 24,
+        "places": 73,
         "winPct": 13,
-        "record": "25-191"
+        "record": "24-190"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
         "Why it can win: well-in at the weights (57.5kg); drawn 3 — a handy low draw.",
@@ -797,8 +806,8 @@
         "up in class"
       ],
       "rank": 7,
-      "pWin": 0.0577,
-      "pPlace": 0.1992,
+      "pWin": 0.0582,
+      "pPlace": 0.2001,
       "pMarket": null,
       "edge": null
     },
@@ -847,8 +856,8 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Ferryman",
-          "Loving Prague"
+          "FERRYMAN",
+          "LOVING PRAGUE"
         ]
       },
       "recentForm": [
@@ -885,7 +894,7 @@
         "6th of 11 last start.",
         "Why it can win: drawn 2 — a handy low draw.",
         "Against it: lightly-supported jockey booking; top-weight (63kg).",
-        "Beaten by Ferryman, Loving Prague in the past (H2H 0-2 ⚠ small sample)."
+        "Beaten by FERRYMAN, LOVING PRAGUE in the past (H2H 0-2 ⚠ small sample)."
       ],
       "_strengths": [
         "draw"
@@ -902,13 +911,13 @@
         "top-weight (63kg)"
       ],
       "rank": 8,
-      "pWin": 0.0294,
-      "pPlace": 0.1048,
+      "pWin": 0.0298,
+      "pPlace": 0.1057,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Dawn's Early Light",
+      "name": "DAWN'S EARLY LIGHT",
       "key": "DAWNS EARLY LIGHT",
       "draw": 1,
       "rating": 72,
@@ -917,14 +926,14 @@
       "weight": 57,
       "odds": null,
       "oddsDecimal": null,
-      "score": 36.5,
+      "score": 36.4,
       "factors": {
         "form": 0.134,
         "rating": 0,
         "distance": 0.433,
         "going": 0.433,
         "draw": 1,
-        "jockey": 0.544,
+        "jockey": 0.507,
         "trainer": 0.465,
         "weight": 1,
         "headToHead": 0.28,
@@ -936,7 +945,7 @@
         "distance": 4.33,
         "going": 3.46,
         "draw": 6,
-        "jockey": 1.63,
+        "jockey": 1.52,
         "trainer": 2.33,
         "weight": 6,
         "headToHead": 3.36,
@@ -952,8 +961,8 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Ferryman",
-          "Loving Prague"
+          "FERRYMAN",
+          "LOVING PRAGUE"
         ]
       },
       "recentForm": [
@@ -967,12 +976,12 @@
         "record": "1-7"
       },
       "jockeyRec": {
-        "starts": 116,
-        "wins": 16,
-        "places": 40,
-        "winPct": 14,
-        "placePct": 34,
-        "record": "16-116"
+        "starts": 17,
+        "wins": 2,
+        "places": 5,
+        "winPct": 12,
+        "placePct": 29,
+        "record": "2-17"
       },
       "trainerRec": {
         "starts": 187,
@@ -992,7 +1001,7 @@
         "7th of 8 last start.",
         "Why it can win: drawn 1 — a handy low draw; well-in at the weights (57kg).",
         "Against it: patchy recent form; lower-rated (MR 72).",
-        "Beaten by Ferryman, Loving Prague in the past (H2H 0-2 ⚠ small sample)."
+        "Beaten by FERRYMAN, LOVING PRAGUE in the past (H2H 0-2 ⚠ small sample)."
       ],
       "_strengths": [
         "draw",
@@ -1011,8 +1020,8 @@
         "lower-rated (MR 72)"
       ],
       "rank": 9,
-      "pWin": 0.0247,
-      "pPlace": 0.0884,
+      "pWin": 0.0248,
+      "pPlace": 0.0887,
       "pMarket": null,
       "edge": null
     }
@@ -1020,9 +1029,9 @@
   "comparison": [
     {
       "no": null,
-      "name": "Loving Prague",
+      "name": "LOVING PRAGUE",
       "rank": 1,
-      "score": 78,
+      "score": 77.4,
       "rating": 83,
       "draw": 7,
       "weight": 61.5,
@@ -1039,8 +1048,8 @@
         "distance": 0.758,
         "going": 0.766,
         "draw": 0.667,
-        "jockey": 0.533,
-        "trainer": 0.585,
+        "jockey": 0.446,
+        "trainer": 0.532,
         "weight": 0.25,
         "headToHead": 1,
         "recencyMargin": 0.859
@@ -1050,7 +1059,7 @@
       "no": null,
       "name": "Continue The Dream",
       "rank": 2,
-      "score": 76.9,
+      "score": 76.5,
       "rating": null,
       "draw": 6,
       "weight": 60,
@@ -1067,8 +1076,8 @@
         "distance": 1,
         "going": 1,
         "draw": 0.722,
-        "jockey": 0.628,
-        "trainer": 0.552,
+        "jockey": 0.647,
+        "trainer": 0.474,
         "weight": 0.5,
         "headToHead": 0.487,
         "recencyMargin": 1
@@ -1076,9 +1085,9 @@
     },
     {
       "no": null,
-      "name": "It'sgood It'snice",
+      "name": "IT'SGOOD IT'SNICE",
       "rank": 3,
-      "score": 65.7,
+      "score": 65.5,
       "rating": null,
       "draw": 5,
       "weight": 58.5,
@@ -1095,7 +1104,7 @@
         "distance": 0.784,
         "going": 0.726,
         "draw": 0.778,
-        "jockey": 0.595,
+        "jockey": 0.549,
         "trainer": 0.445,
         "weight": 0.75,
         "headToHead": 0.617,
@@ -1104,9 +1113,9 @@
     },
     {
       "no": null,
-      "name": "Le Soleil",
+      "name": "LE SOLEIL",
       "rank": 4,
-      "score": 64.2,
+      "score": 64.1,
       "rating": null,
       "draw": 9,
       "weight": 58.5,
@@ -1123,8 +1132,8 @@
         "distance": 0.797,
         "going": 0.865,
         "draw": 0.556,
-        "jockey": 0.633,
-        "trainer": 0.579,
+        "jockey": 0.63,
+        "trainer": 0.571,
         "weight": 0.75,
         "headToHead": 0.487,
         "recencyMargin": 0.59
@@ -1132,7 +1141,7 @@
     },
     {
       "no": null,
-      "name": "Royal Light",
+      "name": "ROYAL LIGHT",
       "rank": 5,
       "score": 61.2,
       "rating": null,
@@ -1151,8 +1160,8 @@
         "distance": 0.759,
         "going": 0.856,
         "draw": 0.833,
-        "jockey": 0.513,
-        "trainer": 0.579,
+        "jockey": 0.518,
+        "trainer": 0.571,
         "weight": 0.75,
         "headToHead": 0.357,
         "recencyMargin": 0.625
@@ -1160,9 +1169,9 @@
     },
     {
       "no": null,
-      "name": "Ferryman",
+      "name": "FERRYMAN",
       "rank": 6,
-      "score": 60.6,
+      "score": 60.5,
       "rating": 80,
       "draw": 8,
       "weight": 60,
@@ -1179,7 +1188,7 @@
         "distance": 0.649,
         "going": 0.765,
         "draw": 0.611,
-        "jockey": 0.504,
+        "jockey": 0.486,
         "trainer": 0.544,
         "weight": 0.5,
         "headToHead": 0.668,
@@ -1190,7 +1199,7 @@
       "no": null,
       "name": "Fashion News",
       "rank": 7,
-      "score": 52,
+      "score": 51.9,
       "rating": null,
       "draw": 3,
       "weight": 57.5,
@@ -1207,8 +1216,8 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.889,
-        "jockey": 0.515,
-        "trainer": 0.534,
+        "jockey": 0.498,
+        "trainer": 0.526,
         "weight": 0.917,
         "headToHead": 0.487,
         "recencyMargin": 0.4
@@ -1244,9 +1253,9 @@
     },
     {
       "no": null,
-      "name": "Dawn's Early Light",
+      "name": "DAWN'S EARLY LIGHT",
       "rank": 9,
-      "score": 36.5,
+      "score": 36.4,
       "rating": 72,
       "draw": 1,
       "weight": 57,
@@ -1263,7 +1272,7 @@
         "distance": 0.433,
         "going": 0.433,
         "draw": 1,
-        "jockey": 0.544,
+        "jockey": 0.507,
         "trainer": 0.465,
         "weight": 1,
         "headToHead": 0.28,
@@ -1273,15 +1282,15 @@
   ],
   "headToHead": [
     {
-      "name": "Loving Prague",
+      "name": "LOVING PRAGUE",
       "key": "LOVING PRAGUE",
       "points": 3.975,
       "wins": 3,
       "losses": 0,
       "meetings": 3,
       "beats": [
-        "Ferryman",
-        "Dawn's Early Light",
+        "FERRYMAN",
+        "DAWN'S EARLY LIGHT",
         "Sutherland"
       ],
       "losesTo": [],
@@ -1289,31 +1298,31 @@
       "smallSample": true
     },
     {
-      "name": "Ferryman",
+      "name": "FERRYMAN",
       "key": "FERRYMAN",
       "points": 1.402,
       "wins": 2,
       "losses": 1,
       "meetings": 3,
       "beats": [
-        "Dawn's Early Light",
+        "DAWN'S EARLY LIGHT",
         "Sutherland"
       ],
       "losesTo": [
-        "Loving Prague"
+        "LOVING PRAGUE"
       ],
       "record": "2-1",
       "smallSample": true
     },
     {
-      "name": "It'sgood It'snice",
+      "name": "IT'SGOOD IT'SNICE",
       "key": "ITSGOOD ITSNICE",
       "points": 1.009,
       "wins": 1,
       "losses": 0,
       "meetings": 1,
       "beats": [
-        "Royal Light"
+        "ROYAL LIGHT"
       ],
       "losesTo": [],
       "record": "1-0",
@@ -1332,7 +1341,7 @@
       "smallSample": false
     },
     {
-      "name": "Le Soleil",
+      "name": "LE SOLEIL",
       "key": "LE SOLEIL",
       "points": 0,
       "wins": 0,
@@ -1356,7 +1365,7 @@
       "smallSample": false
     },
     {
-      "name": "Royal Light",
+      "name": "ROYAL LIGHT",
       "key": "ROYAL LIGHT",
       "points": -1.009,
       "wins": 0,
@@ -1364,13 +1373,13 @@
       "meetings": 1,
       "beats": [],
       "losesTo": [
-        "It'sgood It'snice"
+        "IT'SGOOD IT'SNICE"
       ],
       "record": "0-1",
       "smallSample": true
     },
     {
-      "name": "Dawn's Early Light",
+      "name": "DAWN'S EARLY LIGHT",
       "key": "DAWNS EARLY LIGHT",
       "points": -1.605,
       "wins": 0,
@@ -1378,8 +1387,8 @@
       "meetings": 2,
       "beats": [],
       "losesTo": [
-        "Ferryman",
-        "Loving Prague"
+        "FERRYMAN",
+        "LOVING PRAGUE"
       ],
       "record": "0-2",
       "smallSample": true
@@ -1393,14 +1402,14 @@
       "meetings": 2,
       "beats": [],
       "losesTo": [
-        "Ferryman",
-        "Loving Prague"
+        "FERRYMAN",
+        "LOVING PRAGUE"
       ],
       "record": "0-2",
       "smallSample": true
     }
   ],
-  "strongest": "Loving Prague",
+  "strongest": "LOVING PRAGUE",
   "places": 3,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

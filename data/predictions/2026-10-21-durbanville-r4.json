@@ -9,13 +9,13 @@
   "surface": null,
   "classLabel": "Maiden Plate",
   "source": "sportinglife",
-  "generated": "2026-11-28T09:30:06.692Z",
+  "generated": "2026-11-28T11:37:28.431Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
   "ranked": [
     {
-      "name": "Virginia Bluebell",
+      "name": "VIRGINIA BLUEBELL",
       "key": "VIRGINIA BLUEBELL",
       "draw": 9,
       "rating": null,
@@ -31,8 +31,8 @@
         "distance": 0.91,
         "going": 0.91,
         "draw": 0.636,
-        "jockey": 0.567,
-        "trainer": 0.575,
+        "jockey": 0.572,
+        "trainer": 0.566,
         "weight": 1,
         "headToHead": 1,
         "recencyMargin": 0.662
@@ -43,8 +43,8 @@
         "distance": 9.1,
         "going": 7.28,
         "draw": 3.82,
-        "jockey": 1.7,
-        "trainer": 2.88,
+        "jockey": 1.72,
+        "trainer": 2.83,
         "weight": 6,
         "headToHead": 12,
         "recencyMargin": 7.94
@@ -59,11 +59,11 @@
         "smallSample": true,
         "beats": [
           "Beautiful Stranger",
-          "Be Rational",
-          "Lady Sunshine"
+          "BE RATIONAL",
+          "LADY SUNSHINE"
         ],
         "losesTo": [
-          "Lady Sunshine"
+          "LADY SUNSHINE"
         ]
       },
       "recentForm": [
@@ -78,19 +78,19 @@
         "record": "1-22"
       },
       "jockeyRec": {
-        "starts": 253,
+        "starts": 248,
         "wins": 31,
-        "places": 95,
-        "winPct": 12,
+        "places": 93,
+        "winPct": 13,
         "placePct": 38,
-        "record": "31-253"
+        "record": "31-248"
       },
       "trainerRec": {
-        "starts": 197,
-        "wins": 25,
-        "places": 75,
-        "winPct": 13,
-        "record": "25-197"
+        "starts": 196,
+        "wins": 24,
+        "places": 74,
+        "winPct": 12,
+        "record": "24-196"
       },
       "partnership": {
         "starts": 3,
@@ -107,8 +107,8 @@
       "reasoning": [
         "Beaten only half a length into 3rd last start — right there.",
         "Consistent — placed in 2 of last 3.",
-        "Why it can win: placed at this trip before; handles the Good going; has beaten Beautiful Stranger, Be Rational.",
-        "Has beaten Beautiful Stranger, Be Rational, Lady Sunshine before (H2H 3-1 ⚠ small sample)."
+        "Why it can win: placed at this trip before; handles the Good going; has beaten Beautiful Stranger, BE RATIONAL.",
+        "Has beaten Beautiful Stranger, BE RATIONAL, LADY SUNSHINE before (H2H 3-1 ⚠ small sample)."
       ],
       "_strengths": [
         "distance",
@@ -119,17 +119,135 @@
       "_strReasons": [
         "placed at this trip before",
         "handles the Good going",
-        "has beaten Beautiful Stranger, Be Rational"
+        "has beaten Beautiful Stranger, BE RATIONAL"
       ],
       "_conReasons": [],
       "rank": 1,
-      "pWin": 0.1663,
-      "pPlace": 0.4653,
+      "pWin": 0.1679,
+      "pPlace": 0.4684,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Jane Austen",
+      "name": "LADY SUNSHINE",
+      "key": "LADY SUNSHINE",
+      "draw": 7,
+      "rating": null,
+      "jockey": "Craig Zackey",
+      "trainer": "Dean Kannemeyer",
+      "weight": 58,
+      "odds": null,
+      "oddsDecimal": null,
+      "score": 69.4,
+      "factors": {
+        "form": 0.661,
+        "rating": 0.5,
+        "distance": 0.762,
+        "going": 0.783,
+        "draw": 0.727,
+        "jockey": 0.724,
+        "trainer": 0.542,
+        "weight": 1,
+        "headToHead": 0.993,
+        "recencyMargin": 0.471
+      },
+      "contrib": {
+        "form": 11.9,
+        "rating": 8,
+        "distance": 7.62,
+        "going": 6.27,
+        "draw": 4.36,
+        "jockey": 2.17,
+        "trainer": 2.71,
+        "weight": 6,
+        "headToHead": 11.92,
+        "recencyMargin": 5.65
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "3-1",
+        "wins": 3,
+        "losses": 1,
+        "meetings": 4,
+        "smallSample": true,
+        "beats": [
+          "VIRGINIA BLUEBELL",
+          "Beautiful Stranger",
+          "BE RATIONAL"
+        ],
+        "losesTo": [
+          "VIRGINIA BLUEBELL"
+        ]
+      },
+      "recentForm": [
+        "5th of 13 last start."
+      ],
+      "combo": {
+        "starts": 57,
+        "wins": 7,
+        "places": 22,
+        "winPct": 12,
+        "record": "7-57"
+      },
+      "jockeyRec": {
+        "starts": 228,
+        "wins": 45,
+        "places": 109,
+        "winPct": 20,
+        "placePct": 48,
+        "record": "45-228"
+      },
+      "trainerRec": {
+        "starts": 80,
+        "wins": 9,
+        "places": 34,
+        "winPct": 11,
+        "record": "9-80"
+      },
+      "partnership": {
+        "starts": 3,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-3"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "5th of 13 last start.",
+        "Why it can win: 20%-strike jockey booked; has beaten VIRGINIA BLUEBELL, Beautiful Stranger; strong recent form.",
+        "Against it: stable out of form.",
+        "Jockey Craig Zackey in form (20% strike).",
+        "Has beaten VIRGINIA BLUEBELL, Beautiful Stranger, BE RATIONAL before (H2H 3-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "jockey",
+        "headToHead",
+        "form"
+      ],
+      "_concerns": [
+        "trainer"
+      ],
+      "_strReasons": [
+        "20%-strike jockey booked",
+        "has beaten VIRGINIA BLUEBELL, Beautiful Stranger",
+        "strong recent form"
+      ],
+      "_conReasons": [
+        "stable out of form"
+      ],
+      "rank": 2,
+      "pWin": 0.1363,
+      "pPlace": 0.3981,
+      "pMarket": null,
+      "edge": null
+    },
+    {
+      "name": "JANE AUSTEN",
       "key": "JANE AUSTEN",
       "draw": 12,
       "rating": null,
@@ -138,14 +256,14 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 69.7,
+      "score": 69.3,
       "factors": {
         "form": 0.704,
         "rating": 0.5,
         "distance": 0.894,
         "going": 0.894,
         "draw": 0.5,
-        "jockey": 0.586,
+        "jockey": 0.469,
         "trainer": 0.475,
         "weight": 1,
         "headToHead": 0.711,
@@ -157,7 +275,7 @@
         "distance": 8.94,
         "going": 7.16,
         "draw": 3,
-        "jockey": 1.76,
+        "jockey": 1.41,
         "trainer": 2.37,
         "weight": 6,
         "headToHead": 8.53,
@@ -188,12 +306,12 @@
         "record": "1-11"
       },
       "jockeyRec": {
-        "starts": 305,
-        "wins": 40,
-        "places": 127,
-        "winPct": 13,
-        "placePct": 42,
-        "record": "40-305"
+        "starts": 132,
+        "wins": 10,
+        "places": 46,
+        "winPct": 8,
+        "placePct": 35,
+        "record": "10-132"
       },
       "trainerRec": {
         "starts": 140,
@@ -239,9 +357,9 @@
         "drawn wide (12)",
         "stable out of form"
       ],
-      "rank": 2,
-      "pWin": 0.1373,
-      "pPlace": 0.4008,
+      "rank": 3,
+      "pWin": 0.1355,
+      "pPlace": 0.3964,
       "pMarket": null,
       "edge": null
     },
@@ -255,15 +373,15 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 69.7,
+      "score": 69.1,
       "factors": {
         "form": 0.7,
         "rating": 0.5,
         "distance": 0.816,
         "going": 0.816,
         "draw": 0.545,
-        "jockey": 0.771,
-        "trainer": 0.625,
+        "jockey": 0.724,
+        "trainer": 0.542,
         "weight": 1,
         "headToHead": 0.623,
         "recencyMargin": 0.784
@@ -274,8 +392,8 @@
         "distance": 8.16,
         "going": 6.53,
         "draw": 3.27,
-        "jockey": 2.31,
-        "trainer": 3.13,
+        "jockey": 2.17,
+        "trainer": 2.71,
         "weight": 6,
         "headToHead": 7.47,
         "recencyMargin": 9.41
@@ -292,33 +410,33 @@
           "Heavenly Host"
         ],
         "losesTo": [
-          "Jane Austen"
+          "JANE AUSTEN"
         ]
       },
       "recentForm": [
         "Beaten only 1L into 3rd last start — right there."
       ],
       "combo": {
-        "starts": 11,
-        "wins": 2,
-        "places": 10,
-        "winPct": 18,
-        "record": "2-11"
+        "starts": 6,
+        "wins": 1,
+        "places": 6,
+        "winPct": 17,
+        "record": "1-6"
       },
       "jockeyRec": {
-        "starts": 354,
-        "wins": 77,
-        "places": 173,
-        "winPct": 22,
-        "placePct": 49,
-        "record": "77-354"
+        "starts": 166,
+        "wins": 33,
+        "places": 85,
+        "winPct": 20,
+        "placePct": 51,
+        "record": "33-166"
       },
       "trainerRec": {
-        "starts": 118,
-        "wins": 18,
-        "places": 53,
-        "winPct": 15,
-        "record": "18-118"
+        "starts": 80,
+        "wins": 9,
+        "places": 34,
+        "winPct": 11,
+        "record": "9-80"
       },
       "partnership": {
         "starts": 0,
@@ -333,9 +451,9 @@
       },
       "reasoning": [
         "Beaten only 1L into 3rd last start — right there.",
-        "Why it can win: 22%-strike jockey booked; hitting the line hard lately; strong recent form.",
-        "Against it: drawn wide (11).",
-        "Jockey K De Melo in form (22% strike).",
+        "Why it can win: 20%-strike jockey booked; hitting the line hard lately; strong recent form.",
+        "Against it: drawn wide (11); stable out of form.",
+        "Jockey K De Melo in form (20% strike).",
         "Has beaten Heavenly Host before (H2H 1-1 ⚠ small sample)."
       ],
       "_strengths": [
@@ -344,137 +462,26 @@
         "form"
       ],
       "_concerns": [
-        "draw"
+        "draw",
+        "trainer"
       ],
       "_strReasons": [
-        "22%-strike jockey booked",
+        "20%-strike jockey booked",
         "hitting the line hard lately",
         "strong recent form"
       ],
       "_conReasons": [
-        "drawn wide (11)"
+        "drawn wide (11)",
+        "stable out of form"
       ],
-      "rank": 3,
-      "pWin": 0.1373,
-      "pPlace": 0.4008,
-      "pMarket": null,
-      "edge": null
-    },
-    {
-      "name": "Lady Sunshine",
-      "key": "LADY SUNSHINE",
-      "draw": 7,
-      "rating": null,
-      "jockey": "Craig Zackey",
-      "trainer": "Dean Kannemeyer",
-      "weight": 58,
-      "odds": null,
-      "oddsDecimal": null,
-      "score": 69.7,
-      "factors": {
-        "form": 0.661,
-        "rating": 0.5,
-        "distance": 0.762,
-        "going": 0.783,
-        "draw": 0.727,
-        "jockey": 0.697,
-        "trainer": 0.625,
-        "weight": 1,
-        "headToHead": 0.993,
-        "recencyMargin": 0.471
-      },
-      "contrib": {
-        "form": 11.9,
-        "rating": 8,
-        "distance": 7.62,
-        "going": 6.27,
-        "draw": 4.36,
-        "jockey": 2.09,
-        "trainer": 3.13,
-        "weight": 6,
-        "headToHead": 11.92,
-        "recencyMargin": 5.65
-      },
-      "knownRuns": 3,
-      "career": null,
-      "h2h": {
-        "record": "3-1",
-        "wins": 3,
-        "losses": 1,
-        "meetings": 4,
-        "smallSample": true,
-        "beats": [
-          "Virginia Bluebell",
-          "Beautiful Stranger",
-          "Be Rational"
-        ],
-        "losesTo": [
-          "Virginia Bluebell"
-        ]
-      },
-      "recentForm": [
-        "5th of 13 last start."
-      ],
-      "combo": {
-        "starts": 64,
-        "wins": 8,
-        "places": 24,
-        "winPct": 13,
-        "record": "8-64"
-      },
-      "jockeyRec": {
-        "starts": 411,
-        "wins": 75,
-        "places": 192,
-        "winPct": 18,
-        "placePct": 47,
-        "record": "75-411"
-      },
-      "trainerRec": {
-        "starts": 118,
-        "wins": 18,
-        "places": 53,
-        "winPct": 15,
-        "record": "18-118"
-      },
-      "partnership": {
-        "starts": 3,
-        "wins": 0,
-        "places": 0,
-        "newPartnership": false,
-        "record": "0-3"
-      },
-      "classMove": {
-        "from": "Maiden Plate",
-        "to": "Maiden Plate",
-        "direction": "same"
-      },
-      "reasoning": [
-        "5th of 13 last start.",
-        "Why it can win: has beaten Virginia Bluebell, Beautiful Stranger; 18%-strike jockey booked; strong recent form.",
-        "Jockey Craig Zackey in form (18% strike).",
-        "Has beaten Virginia Bluebell, Beautiful Stranger, Be Rational before (H2H 3-1 ⚠ small sample)."
-      ],
-      "_strengths": [
-        "headToHead",
-        "jockey",
-        "form"
-      ],
-      "_concerns": [],
-      "_strReasons": [
-        "has beaten Virginia Bluebell, Beautiful Stranger",
-        "18%-strike jockey booked",
-        "strong recent form"
-      ],
-      "_conReasons": [],
       "rank": 4,
-      "pWin": 0.1373,
-      "pPlace": 0.4008,
+      "pWin": 0.1341,
+      "pPlace": 0.3929,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Spurious",
+      "name": "SPURIOUS",
       "key": "SPURIOUS",
       "draw": 10,
       "rating": 33,
@@ -490,8 +497,8 @@
         "distance": 0.864,
         "going": 0.907,
         "draw": 0.591,
-        "jockey": 0.725,
-        "trainer": 0.64,
+        "jockey": 0.721,
+        "trainer": 0.631,
         "weight": 0,
         "headToHead": 0.744,
         "recencyMargin": 0.827
@@ -502,8 +509,8 @@
         "distance": 8.64,
         "going": 7.26,
         "draw": 3.55,
-        "jockey": 2.17,
-        "trainer": 3.2,
+        "jockey": 2.16,
+        "trainer": 3.15,
         "weight": 0,
         "headToHead": 8.93,
         "recencyMargin": 9.92
@@ -517,7 +524,7 @@
         "meetings": 1,
         "smallSample": true,
         "beats": [
-          "Victoria Cross"
+          "VICTORIA CROSS"
         ],
         "losesTo": []
       },
@@ -526,26 +533,26 @@
         "Consistent — placed in 2 of last 3."
       ],
       "combo": {
-        "starts": 76,
-        "wins": 17,
-        "places": 43,
-        "winPct": 22,
-        "record": "17-76"
+        "starts": 75,
+        "wins": 16,
+        "places": 42,
+        "winPct": 21,
+        "record": "16-75"
       },
       "jockeyRec": {
-        "starts": 326,
-        "wins": 64,
-        "places": 166,
+        "starts": 230,
+        "wins": 45,
+        "places": 124,
         "winPct": 20,
-        "placePct": 51,
-        "record": "64-326"
+        "placePct": 54,
+        "record": "45-230"
       },
       "trainerRec": {
-        "starts": 520,
-        "wins": 81,
-        "places": 218,
-        "winPct": 16,
-        "record": "81-520"
+        "starts": 508,
+        "wins": 77,
+        "places": 210,
+        "winPct": 15,
+        "record": "77-508"
       },
       "partnership": {
         "starts": 0,
@@ -564,7 +571,7 @@
         "Why it can win: strong recent form; hitting the line hard lately; handles the Good going.",
         "Against it: top-weight (60kg).",
         "Jockey R Fourie in form (20% strike).",
-        "Has beaten Victoria Cross before (H2H 1-0 ⚠ small sample)."
+        "Has beaten VICTORIA CROSS before (H2H 1-0 ⚠ small sample)."
       ],
       "_strengths": [
         "form",
@@ -583,8 +590,8 @@
         "top-weight (60kg)"
       ],
       "rank": 5,
-      "pWin": 0.1293,
-      "pPlace": 0.3816,
+      "pWin": 0.1304,
+      "pPlace": 0.3842,
       "pMarket": null,
       "edge": null
     },
@@ -598,15 +605,15 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 56.1,
+      "score": 56.2,
       "factors": {
         "form": 0.4,
         "rating": 0.5,
         "distance": 0.621,
         "going": 0.621,
         "draw": 0.864,
-        "jockey": 0.453,
-        "trainer": 0.488,
+        "jockey": 0.47,
+        "trainer": 0.503,
         "weight": 1,
         "headToHead": 0.557,
         "recencyMargin": 0.483
@@ -617,8 +624,8 @@
         "distance": 6.21,
         "going": 4.97,
         "draw": 5.18,
-        "jockey": 1.36,
-        "trainer": 2.44,
+        "jockey": 1.41,
+        "trainer": 2.52,
         "weight": 6,
         "headToHead": 6.69,
         "recencyMargin": 5.8
@@ -638,26 +645,26 @@
         "8th of 11 last start."
       ],
       "combo": {
-        "starts": 73,
-        "wins": 8,
-        "places": 26,
+        "starts": 61,
+        "wins": 7,
+        "places": 22,
         "winPct": 11,
-        "record": "8-73"
+        "record": "7-61"
       },
       "jockeyRec": {
-        "starts": 205,
-        "wins": 14,
-        "places": 52,
-        "winPct": 7,
+        "starts": 118,
+        "wins": 9,
+        "places": 29,
+        "winPct": 8,
         "placePct": 25,
-        "record": "14-205"
+        "record": "9-118"
       },
       "trainerRec": {
-        "starts": 153,
-        "wins": 13,
-        "places": 42,
-        "winPct": 8,
-        "record": "13-153"
+        "starts": 119,
+        "wins": 11,
+        "places": 34,
+        "winPct": 9,
+        "record": "11-119"
       },
       "partnership": {
         "starts": 2,
@@ -674,30 +681,30 @@
       "reasoning": [
         "8th of 11 last start.",
         "Why it can win: drawn 4 — a handy low draw.",
-        "Against it: lightly-supported jockey booking; stable out of form."
+        "Against it: stable out of form; patchy recent form."
       ],
       "_strengths": [
         "draw"
       ],
       "_concerns": [
-        "jockey",
-        "trainer"
+        "trainer",
+        "form"
       ],
       "_strReasons": [
         "drawn 4 — a handy low draw"
       ],
       "_conReasons": [
-        "lightly-supported jockey booking",
-        "stable out of form"
+        "stable out of form",
+        "patchy recent form"
       ],
       "rank": 6,
-      "pWin": 0.0652,
-      "pPlace": 0.209,
+      "pWin": 0.066,
+      "pPlace": 0.2113,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Victoria Cross",
+      "name": "VICTORIA CROSS",
       "key": "VICTORIA CROSS",
       "draw": 1,
       "rating": null,
@@ -706,15 +713,15 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 54.8,
+      "score": 55.3,
       "factors": {
         "form": 0.387,
         "rating": 0.5,
         "distance": 0.584,
         "going": 0.664,
         "draw": 1,
-        "jockey": 0.518,
-        "trainer": 0.637,
+        "jockey": 0.662,
+        "trainer": 0.645,
         "weight": 1,
         "headToHead": 0.371,
         "recencyMargin": 0.445
@@ -725,8 +732,8 @@
         "distance": 5.84,
         "going": 5.31,
         "draw": 6,
-        "jockey": 1.55,
-        "trainer": 3.19,
+        "jockey": 1.99,
+        "trainer": 3.23,
         "weight": 6,
         "headToHead": 4.45,
         "recencyMargin": 5.34
@@ -741,33 +748,33 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Spurious"
+          "SPURIOUS"
         ]
       },
       "recentForm": [
         "5th of 8 last start."
       ],
       "combo": {
-        "starts": 34,
+        "starts": 27,
         "wins": 6,
-        "places": 14,
-        "winPct": 18,
-        "record": "6-34"
+        "places": 12,
+        "winPct": 22,
+        "record": "6-27"
       },
       "jockeyRec": {
-        "starts": 100,
-        "wins": 10,
-        "places": 28,
-        "winPct": 10,
-        "placePct": 28,
-        "record": "10-100"
+        "starts": 38,
+        "wins": 7,
+        "places": 17,
+        "winPct": 18,
+        "placePct": 45,
+        "record": "7-38"
       },
       "trainerRec": {
-        "starts": 335,
-        "wins": 52,
-        "places": 125,
+        "starts": 321,
+        "wins": 51,
+        "places": 120,
         "winPct": 16,
-        "record": "52-335"
+        "record": "51-321"
       },
       "partnership": {
         "starts": 0,
@@ -782,29 +789,32 @@
       },
       "reasoning": [
         "5th of 8 last start.",
-        "Why it can win: drawn 1 — a handy low draw; stable in form (16%).",
-        "Against it: patchy recent form; lightly-supported jockey booking.",
-        "Beaten by Spurious in the past (H2H 0-1 ⚠ small sample)."
+        "Why it can win: drawn 1 — a handy low draw; stable in form (16%); 18%-strike jockey booked.",
+        "Against it: patchy recent form; beaten by SPURIOUS before.",
+        "Jockey A Mgudlwa in form (18% strike).",
+        "Beaten by SPURIOUS in the past (H2H 0-1 ⚠ small sample)."
       ],
       "_strengths": [
         "draw",
-        "trainer"
+        "trainer",
+        "jockey"
       ],
       "_concerns": [
         "form",
-        "jockey"
+        "headToHead"
       ],
       "_strReasons": [
         "drawn 1 — a handy low draw",
-        "stable in form (16%)"
+        "stable in form (16%)",
+        "18%-strike jockey booked"
       ],
       "_conReasons": [
         "patchy recent form",
-        "lightly-supported jockey booking"
+        "beaten by SPURIOUS before"
       ],
       "rank": 7,
-      "pWin": 0.0607,
-      "pPlace": 0.1957,
+      "pWin": 0.0628,
+      "pPlace": 0.2019,
       "pMarket": null,
       "edge": null
     },
@@ -818,15 +828,15 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 52.4,
+      "score": 52.3,
       "factors": {
         "form": 0.4,
         "rating": 0.5,
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.682,
-        "jockey": 0.559,
-        "trainer": 0.575,
+        "jockey": 0.537,
+        "trainer": 0.566,
         "weight": 1,
         "headToHead": 0.557,
         "recencyMargin": 0.4
@@ -837,8 +847,8 @@
         "distance": 5,
         "going": 4,
         "draw": 4.09,
-        "jockey": 1.68,
-        "trainer": 2.88,
+        "jockey": 1.61,
+        "trainer": 2.83,
         "weight": 6,
         "headToHead": 6.69,
         "recencyMargin": 4.8
@@ -863,21 +873,26 @@
         "record": "3-11"
       },
       "jockeyRec": {
-        "starts": 261,
-        "wins": 31,
-        "places": 105,
-        "winPct": 12,
-        "placePct": 40,
-        "record": "31-261"
+        "starts": 175,
+        "wins": 19,
+        "places": 69,
+        "winPct": 11,
+        "placePct": 39,
+        "record": "19-175"
       },
       "trainerRec": {
-        "starts": 197,
-        "wins": 25,
-        "places": 75,
-        "winPct": 13,
-        "record": "25-197"
+        "starts": 196,
+        "wins": 24,
+        "places": 74,
+        "winPct": 12,
+        "record": "24-196"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
         "Against it: unproven at this trip; questions on the going.",
@@ -894,13 +909,13 @@
         "questions on the going"
       ],
       "rank": 8,
-      "pWin": 0.0532,
+      "pWin": 0.0533,
       "pPlace": 0.1731,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Be Rational",
+      "name": "BE RATIONAL",
       "key": "BE RATIONAL",
       "draw": 2,
       "rating": null,
@@ -944,8 +959,8 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Virginia Bluebell",
-          "Lady Sunshine"
+          "VIRGINIA BLUEBELL",
+          "LADY SUNSHINE"
         ]
       },
       "recentForm": [
@@ -988,7 +1003,7 @@
         "7th of 12 last start.",
         "Why it can win: drawn 2 — a handy low draw.",
         "Against it: lightly-supported jockey booking; stable out of form.",
-        "Beaten by Virginia Bluebell, Lady Sunshine in the past (H2H 0-2 ⚠ small sample)."
+        "Beaten by VIRGINIA BLUEBELL, LADY SUNSHINE in the past (H2H 0-2 ⚠ small sample)."
       ],
       "_strengths": [
         "draw"
@@ -1005,8 +1020,8 @@
         "stable out of form"
       ],
       "rank": 9,
-      "pWin": 0.0482,
-      "pPlace": 0.1577,
+      "pWin": 0.0485,
+      "pPlace": 0.1586,
       "pMarket": null,
       "edge": null
     },
@@ -1020,15 +1035,15 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 49.9,
+      "score": 49.8,
       "factors": {
         "form": 0.25,
         "rating": 0.5,
         "distance": 0.512,
         "going": 0.512,
         "draw": 0.909,
-        "jockey": 0.542,
-        "trainer": 0.64,
+        "jockey": 0.517,
+        "trainer": 0.631,
         "weight": 1,
         "headToHead": 0.338,
         "recencyMargin": 0.487
@@ -1039,8 +1054,8 @@
         "distance": 5.13,
         "going": 4.1,
         "draw": 5.45,
-        "jockey": 1.63,
-        "trainer": 3.2,
+        "jockey": 1.55,
+        "trainer": 3.15,
         "weight": 6,
         "headToHead": 4.05,
         "recencyMargin": 5.85
@@ -1069,19 +1084,19 @@
         "record": "1-11"
       },
       "jockeyRec": {
-        "starts": 316,
-        "wins": 35,
-        "places": 109,
-        "winPct": 11,
-        "placePct": 34,
-        "record": "35-316"
+        "starts": 192,
+        "wins": 19,
+        "places": 58,
+        "winPct": 10,
+        "placePct": 30,
+        "record": "19-192"
       },
       "trainerRec": {
-        "starts": 520,
-        "wins": 81,
-        "places": 218,
-        "winPct": 16,
-        "record": "81-520"
+        "starts": 508,
+        "wins": 77,
+        "places": 210,
+        "winPct": 15,
+        "record": "77-508"
       },
       "partnership": {
         "starts": 0,
@@ -1096,7 +1111,7 @@
       },
       "reasoning": [
         "10th of 13 last start.",
-        "Why it can win: drawn 3 — a handy low draw; stable in form (16%).",
+        "Why it can win: drawn 3 — a handy low draw; stable in form (15%).",
         "Against it: patchy recent form; unproven at this trip.",
         "Beaten by One Dawn in the past (H2H 0-1 ⚠ small sample)."
       ],
@@ -1110,14 +1125,14 @@
       ],
       "_strReasons": [
         "drawn 3 — a handy low draw",
-        "stable in form (16%)"
+        "stable in form (15%)"
       ],
       "_conReasons": [
         "patchy recent form",
         "unproven at this trip"
       ],
       "rank": 10,
-      "pWin": 0.0464,
+      "pWin": 0.0465,
       "pPlace": 0.1521,
       "pMarket": null,
       "edge": null
@@ -1132,15 +1147,15 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 33.3,
+      "score": 33.2,
       "factors": {
         "form": 0.083,
         "rating": 0.5,
         "distance": 0.404,
         "going": 0.404,
         "draw": 0.773,
-        "jockey": 0.464,
-        "trainer": 0.64,
+        "jockey": 0.441,
+        "trainer": 0.631,
         "weight": 1,
         "headToHead": 0,
         "recencyMargin": 0
@@ -1151,8 +1166,8 @@
         "distance": 4.04,
         "going": 3.23,
         "draw": 4.64,
-        "jockey": 1.39,
-        "trainer": 3.2,
+        "jockey": 1.32,
+        "trainer": 3.15,
         "weight": 6,
         "headToHead": 0,
         "recencyMargin": 0
@@ -1167,8 +1182,8 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Virginia Bluebell",
-          "Lady Sunshine"
+          "VIRGINIA BLUEBELL",
+          "LADY SUNSHINE"
         ]
       },
       "recentForm": [
@@ -1182,19 +1197,19 @@
         "record": "0-7"
       },
       "jockeyRec": {
-        "starts": 136,
-        "wins": 10,
-        "places": 37,
-        "winPct": 7,
-        "placePct": 27,
-        "record": "10-136"
+        "starts": 129,
+        "wins": 8,
+        "places": 34,
+        "winPct": 6,
+        "placePct": 26,
+        "record": "8-129"
       },
       "trainerRec": {
-        "starts": 520,
-        "wins": 81,
-        "places": 218,
-        "winPct": 16,
-        "record": "81-520"
+        "starts": 508,
+        "wins": 77,
+        "places": 210,
+        "winPct": 15,
+        "record": "77-508"
       },
       "partnership": {
         "starts": 0,
@@ -1209,9 +1224,9 @@
       },
       "reasoning": [
         "12th of 13 last start.",
-        "Why it can win: stable in form (16%).",
+        "Why it can win: stable in form (15%).",
         "Against it: patchy recent form; unproven at this trip.",
-        "Beaten by Virginia Bluebell, Lady Sunshine in the past (H2H 0-2 ⚠ small sample)."
+        "Beaten by VIRGINIA BLUEBELL, LADY SUNSHINE in the past (H2H 0-2 ⚠ small sample)."
       ],
       "_strengths": [
         "trainer"
@@ -1221,7 +1236,7 @@
         "distance"
       ],
       "_strReasons": [
-        "stable in form (16%)"
+        "stable in form (15%)"
       ],
       "_conReasons": [
         "patchy recent form",
@@ -1229,7 +1244,7 @@
       ],
       "rank": 11,
       "pWin": 0.0187,
-      "pPlace": 0.0632,
+      "pPlace": 0.063,
       "pMarket": null,
       "edge": null
     }
@@ -1237,7 +1252,7 @@
   "comparison": [
     {
       "no": null,
-      "name": "Virginia Bluebell",
+      "name": "VIRGINIA BLUEBELL",
       "rank": 1,
       "score": 73.2,
       "rating": null,
@@ -1256,8 +1271,8 @@
         "distance": 0.91,
         "going": 0.91,
         "draw": 0.636,
-        "jockey": 0.567,
-        "trainer": 0.575,
+        "jockey": 0.572,
+        "trainer": 0.566,
         "weight": 1,
         "headToHead": 1,
         "recencyMargin": 0.662
@@ -1265,65 +1280,9 @@
     },
     {
       "no": null,
-      "name": "Jane Austen",
+      "name": "LADY SUNSHINE",
       "rank": 2,
-      "score": 69.7,
-      "rating": null,
-      "draw": 12,
-      "weight": 58,
-      "odds": null,
-      "marketRank": null,
-      "marketDisagree": false,
-      "jockey": "M Yeni",
-      "trainer": "Michelle Rix",
-      "lastFive": "239",
-      "runsKnown": 3,
-      "factors": {
-        "form": 0.704,
-        "rating": 0.5,
-        "distance": 0.894,
-        "going": 0.894,
-        "draw": 0.5,
-        "jockey": 0.586,
-        "trainer": 0.475,
-        "weight": 1,
-        "headToHead": 0.711,
-        "recencyMargin": 0.705
-      }
-    },
-    {
-      "no": null,
-      "name": "One Dawn",
-      "rank": 3,
-      "score": 69.7,
-      "rating": null,
-      "draw": 11,
-      "weight": 58,
-      "odds": null,
-      "marketRank": null,
-      "marketDisagree": false,
-      "jockey": "K De Melo",
-      "trainer": "Dean Kannemeyer",
-      "lastFive": "53",
-      "runsKnown": 2,
-      "factors": {
-        "form": 0.7,
-        "rating": 0.5,
-        "distance": 0.816,
-        "going": 0.816,
-        "draw": 0.545,
-        "jockey": 0.771,
-        "trainer": 0.625,
-        "weight": 1,
-        "headToHead": 0.623,
-        "recencyMargin": 0.784
-      }
-    },
-    {
-      "no": null,
-      "name": "Lady Sunshine",
-      "rank": 4,
-      "score": 69.7,
+      "score": 69.4,
       "rating": null,
       "draw": 7,
       "weight": 58,
@@ -1340,8 +1299,8 @@
         "distance": 0.762,
         "going": 0.783,
         "draw": 0.727,
-        "jockey": 0.697,
-        "trainer": 0.625,
+        "jockey": 0.724,
+        "trainer": 0.542,
         "weight": 1,
         "headToHead": 0.993,
         "recencyMargin": 0.471
@@ -1349,7 +1308,63 @@
     },
     {
       "no": null,
-      "name": "Spurious",
+      "name": "JANE AUSTEN",
+      "rank": 3,
+      "score": 69.3,
+      "rating": null,
+      "draw": 12,
+      "weight": 58,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "M Yeni",
+      "trainer": "Michelle Rix",
+      "lastFive": "239",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.704,
+        "rating": 0.5,
+        "distance": 0.894,
+        "going": 0.894,
+        "draw": 0.5,
+        "jockey": 0.469,
+        "trainer": 0.475,
+        "weight": 1,
+        "headToHead": 0.711,
+        "recencyMargin": 0.705
+      }
+    },
+    {
+      "no": null,
+      "name": "One Dawn",
+      "rank": 4,
+      "score": 69.1,
+      "rating": null,
+      "draw": 11,
+      "weight": 58,
+      "odds": null,
+      "marketRank": null,
+      "marketDisagree": false,
+      "jockey": "K De Melo",
+      "trainer": "Dean Kannemeyer",
+      "lastFive": "53",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.7,
+        "rating": 0.5,
+        "distance": 0.816,
+        "going": 0.816,
+        "draw": 0.545,
+        "jockey": 0.724,
+        "trainer": 0.542,
+        "weight": 1,
+        "headToHead": 0.623,
+        "recencyMargin": 0.784
+      }
+    },
+    {
+      "no": null,
+      "name": "SPURIOUS",
       "rank": 5,
       "score": 68.6,
       "rating": 33,
@@ -1368,8 +1383,8 @@
         "distance": 0.864,
         "going": 0.907,
         "draw": 0.591,
-        "jockey": 0.725,
-        "trainer": 0.64,
+        "jockey": 0.721,
+        "trainer": 0.631,
         "weight": 0,
         "headToHead": 0.744,
         "recencyMargin": 0.827
@@ -1379,7 +1394,7 @@
       "no": null,
       "name": "Peace Moon",
       "rank": 6,
-      "score": 56.1,
+      "score": 56.2,
       "rating": null,
       "draw": 4,
       "weight": 58,
@@ -1396,8 +1411,8 @@
         "distance": 0.621,
         "going": 0.621,
         "draw": 0.864,
-        "jockey": 0.453,
-        "trainer": 0.488,
+        "jockey": 0.47,
+        "trainer": 0.503,
         "weight": 1,
         "headToHead": 0.557,
         "recencyMargin": 0.483
@@ -1405,9 +1420,9 @@
     },
     {
       "no": null,
-      "name": "Victoria Cross",
+      "name": "VICTORIA CROSS",
       "rank": 7,
-      "score": 54.8,
+      "score": 55.3,
       "rating": null,
       "draw": 1,
       "weight": 58,
@@ -1424,8 +1439,8 @@
         "distance": 0.584,
         "going": 0.664,
         "draw": 1,
-        "jockey": 0.518,
-        "trainer": 0.637,
+        "jockey": 0.662,
+        "trainer": 0.645,
         "weight": 1,
         "headToHead": 0.371,
         "recencyMargin": 0.445
@@ -1435,7 +1450,7 @@
       "no": null,
       "name": "Pinto",
       "rank": 8,
-      "score": 52.4,
+      "score": 52.3,
       "rating": null,
       "draw": 8,
       "weight": 58,
@@ -1452,8 +1467,8 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.682,
-        "jockey": 0.559,
-        "trainer": 0.575,
+        "jockey": 0.537,
+        "trainer": 0.566,
         "weight": 1,
         "headToHead": 0.557,
         "recencyMargin": 0.4
@@ -1461,7 +1476,7 @@
     },
     {
       "no": null,
-      "name": "Be Rational",
+      "name": "BE RATIONAL",
       "rank": 9,
       "score": 50.6,
       "rating": null,
@@ -1491,7 +1506,7 @@
       "no": null,
       "name": "Heavenly Host",
       "rank": 10,
-      "score": 49.9,
+      "score": 49.8,
       "rating": null,
       "draw": 3,
       "weight": 58,
@@ -1508,8 +1523,8 @@
         "distance": 0.512,
         "going": 0.512,
         "draw": 0.909,
-        "jockey": 0.542,
-        "trainer": 0.64,
+        "jockey": 0.517,
+        "trainer": 0.631,
         "weight": 1,
         "headToHead": 0.338,
         "recencyMargin": 0.487
@@ -1519,7 +1534,7 @@
       "no": null,
       "name": "Beautiful Stranger",
       "rank": 11,
-      "score": 33.3,
+      "score": 33.2,
       "rating": null,
       "draw": 6,
       "weight": 58,
@@ -1536,8 +1551,8 @@
         "distance": 0.404,
         "going": 0.404,
         "draw": 0.773,
-        "jockey": 0.464,
-        "trainer": 0.64,
+        "jockey": 0.441,
+        "trainer": 0.631,
         "weight": 1,
         "headToHead": 0,
         "recencyMargin": 0
@@ -1546,7 +1561,7 @@
   ],
   "headToHead": [
     {
-      "name": "Virginia Bluebell",
+      "name": "VIRGINIA BLUEBELL",
       "key": "VIRGINIA BLUEBELL",
       "points": 2.901,
       "wins": 3,
@@ -1554,49 +1569,49 @@
       "meetings": 4,
       "beats": [
         "Beautiful Stranger",
-        "Be Rational",
-        "Lady Sunshine"
+        "BE RATIONAL",
+        "LADY SUNSHINE"
       ],
       "losesTo": [
-        "Lady Sunshine"
+        "LADY SUNSHINE"
       ],
       "record": "3-1",
       "smallSample": true
     },
     {
-      "name": "Lady Sunshine",
+      "name": "LADY SUNSHINE",
       "key": "LADY SUNSHINE",
       "points": 2.857,
       "wins": 3,
       "losses": 1,
       "meetings": 4,
       "beats": [
-        "Virginia Bluebell",
+        "VIRGINIA BLUEBELL",
         "Beautiful Stranger",
-        "Be Rational"
+        "BE RATIONAL"
       ],
       "losesTo": [
-        "Virginia Bluebell"
+        "VIRGINIA BLUEBELL"
       ],
       "record": "3-1",
       "smallSample": true
     },
     {
-      "name": "Spurious",
+      "name": "SPURIOUS",
       "key": "SPURIOUS",
       "points": 1.223,
       "wins": 1,
       "losses": 0,
       "meetings": 1,
       "beats": [
-        "Victoria Cross"
+        "VICTORIA CROSS"
       ],
       "losesTo": [],
       "record": "1-0",
       "smallSample": true
     },
     {
-      "name": "Jane Austen",
+      "name": "JANE AUSTEN",
       "key": "JANE AUSTEN",
       "points": 1.007,
       "wins": 1,
@@ -1620,7 +1635,7 @@
         "Heavenly Host"
       ],
       "losesTo": [
-        "Jane Austen"
+        "JANE AUSTEN"
       ],
       "record": "1-1",
       "smallSample": true
@@ -1650,7 +1665,7 @@
       "smallSample": false
     },
     {
-      "name": "Victoria Cross",
+      "name": "VICTORIA CROSS",
       "key": "VICTORIA CROSS",
       "points": -1.223,
       "wins": 0,
@@ -1658,7 +1673,7 @@
       "meetings": 1,
       "beats": [],
       "losesTo": [
-        "Spurious"
+        "SPURIOUS"
       ],
       "record": "0-1",
       "smallSample": true
@@ -1678,7 +1693,7 @@
       "smallSample": true
     },
     {
-      "name": "Be Rational",
+      "name": "BE RATIONAL",
       "key": "BE RATIONAL",
       "points": -2.108,
       "wins": 0,
@@ -1686,8 +1701,8 @@
       "meetings": 2,
       "beats": [],
       "losesTo": [
-        "Virginia Bluebell",
-        "Lady Sunshine"
+        "VIRGINIA BLUEBELL",
+        "LADY SUNSHINE"
       ],
       "record": "0-2",
       "smallSample": true
@@ -1701,14 +1716,14 @@
       "meetings": 2,
       "beats": [],
       "losesTo": [
-        "Virginia Bluebell",
-        "Lady Sunshine"
+        "VIRGINIA BLUEBELL",
+        "LADY SUNSHINE"
       ],
       "record": "0-2",
       "smallSample": true
     }
   ],
-  "strongest": "Virginia Bluebell",
+  "strongest": "VIRGINIA BLUEBELL",
   "places": 3,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

@@ -4,7 +4,7 @@ Private SA horse-racing formbook: **8-factor + head-to-head** predictions, an
 **auto-updating** results database, and a **password-gated, phone-friendly**
 dashboard served from GitHub Pages.
 
-Tracks: Turffontein · Vaal · Fairview (incl. Polytrack) · Scottsville · Greyville.
+**Cape circuit only** (Kenilworth · Durbanville). Other circuits' meetings are kept out so they don't skew strike rates, calibration or jockey/trainer records; Cape horses keep their runs elsewhere as form. `node scripts/keep-circuit.js` re-applies this (dry run first, `--apply` to commit).
 
 ---
 

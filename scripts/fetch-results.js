@@ -145,7 +145,10 @@ async function main() {
   const noPush = args.includes('--no-push'), dry = args.includes('--dry-run');
   const noBackfill = args.includes('--no-backfill'), refresh = args.includes('--refresh');
   const enrichOnly = args.includes('--enrich-only');
-  const trackFilter = (opt('--track') || '').split(',').map((s) => s.trim()).filter(Boolean);
+  // Cape circuit only by default (the formbook is Cape-focused — see
+  // scripts/keep-circuit.js); --all-tracks for every SA meeting.
+  const trackFilter = args.includes('--all-tracks') ? []
+    : (opt('--track') || 'kenilworth,durbanville').split(',').map((s) => s.trim()).filter(Boolean);
 
   const book = fb.load();
   const last = lastLoggedDate(book);
@@ -177,7 +180,8 @@ async function main() {
       await sl.sleep(200);
     }
     console.log(`Crawling for hidden meetings from ${seeds.length} seed races…`);
-    const found = await sl.discoverMeetings({ seeds, from, to, knownKeys: known, canon: canonicalTrack, log: console.log });
+    const found = (await sl.discoverMeetings({ seeds, from, to, knownKeys: known, canon: canonicalTrack, log: console.log }))
+      .filter((m) => !trackFilter.length || trackFilter.some((t) => canonicalTrack(m.course).toLowerCase().includes(t.toLowerCase())));
     for (const m of found) (extra[m.date] = extra[m.date] || []).push(m);
     console.log(`  ${found.length} hidden meeting(s) found.`);
   }

@@ -9,13 +9,13 @@
   "surface": null,
   "classLabel": "Stakes",
   "source": "sportinglife",
-  "generated": "2026-11-28T09:25:14.268Z",
+  "generated": "2026-11-28T11:37:27.269Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
   "ranked": [
     {
-      "name": "Pink Pigeon",
+      "name": "PINK PIGEON",
       "key": "PINK PIGEON",
       "draw": 4,
       "rating": 97,
@@ -24,15 +24,15 @@
       "weight": 57.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 78.4,
+      "score": 78.3,
       "factors": {
         "form": 0.673,
         "rating": 1,
         "distance": 0.805,
         "going": 0.848,
         "draw": 0.864,
-        "jockey": 0.802,
-        "trainer": 0.642,
+        "jockey": 0.755,
+        "trainer": 0.637,
         "weight": 0.4,
         "headToHead": 0.822,
         "recencyMargin": 0.775
@@ -43,8 +43,8 @@
         "distance": 8.05,
         "going": 6.79,
         "draw": 5.18,
-        "jockey": 2.41,
-        "trainer": 3.21,
+        "jockey": 2.26,
+        "trainer": 3.19,
         "weight": 2.4,
         "headToHead": 9.86,
         "recencyMargin": 9.3
@@ -58,13 +58,13 @@
         "meetings": 5,
         "smallSample": false,
         "beats": [
-          "Magical Place",
-          "All About Al",
-          "Flying Finley"
+          "MAGICAL PLACE",
+          "ALL ABOUT AL",
+          "FLYING FINLEY"
         ],
         "losesTo": [
-          "Shesgotclass",
-          "Shesgotclass"
+          "SHESGOTCLASS",
+          "SHESGOTCLASS"
         ]
       },
       "recentForm": [
@@ -72,26 +72,26 @@
         "Consistent — placed in 2 of last 3."
       ],
       "combo": {
-        "starts": 20,
-        "wins": 7,
-        "places": 12,
+        "starts": 17,
+        "wins": 6,
+        "places": 10,
         "winPct": 35,
-        "record": "7-20"
+        "record": "6-17"
       },
       "jockeyRec": {
-        "starts": 235,
-        "wins": 55,
-        "places": 108,
-        "winPct": 23,
+        "starts": 125,
+        "wins": 27,
+        "places": 57,
+        "winPct": 22,
         "placePct": 46,
-        "record": "55-235"
+        "record": "27-125"
       },
       "trainerRec": {
-        "starts": 401,
-        "wins": 63,
-        "places": 169,
-        "winPct": 16,
-        "record": "63-401"
+        "starts": 394,
+        "wins": 61,
+        "places": 165,
+        "winPct": 15,
+        "record": "61-394"
       },
       "partnership": {
         "starts": 0,
@@ -103,35 +103,35 @@
       "reasoning": [
         "Beaten only a head into 2nd last start — right there.",
         "Consistent — placed in 2 of last 3.",
-        "Why it can win: top-rated in the field (MR 97); 23%-strike jockey booked; handles the Good to Soft going.",
+        "Why it can win: top-rated in the field (MR 97); handles the Good to Soft going; 22%-strike jockey booked.",
         "Against it: carries 57.5kg.",
-        "Jockey K De Melo in form (23% strike).",
-        "Has beaten Magical Place, All About Al, Flying Finley before (H2H 3-2)."
+        "Jockey K De Melo in form (22% strike).",
+        "Has beaten MAGICAL PLACE, ALL ABOUT AL, FLYING FINLEY before (H2H 3-2)."
       ],
       "_strengths": [
         "rating",
-        "jockey",
-        "going"
+        "going",
+        "jockey"
       ],
       "_concerns": [
         "weight"
       ],
       "_strReasons": [
         "top-rated in the field (MR 97)",
-        "23%-strike jockey booked",
-        "handles the Good to Soft going"
+        "handles the Good to Soft going",
+        "22%-strike jockey booked"
       ],
       "_conReasons": [
         "carries 57.5kg"
       ],
       "rank": 1,
-      "pWin": 0.1766,
-      "pPlace": 0.4858,
+      "pWin": 0.1763,
+      "pPlace": 0.485,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Shesgotclass",
+      "name": "SHESGOTCLASS",
       "key": "SHESGOTCLASS",
       "draw": 9,
       "rating": 89,
@@ -147,7 +147,7 @@
         "distance": 0.81,
         "going": 0.749,
         "draw": 0.636,
-        "jockey": 0.457,
+        "jockey": 0.442,
         "trainer": 0.5,
         "weight": 0.7,
         "headToHead": 1,
@@ -159,7 +159,7 @@
         "distance": 8.1,
         "going": 6,
         "draw": 3.82,
-        "jockey": 1.37,
+        "jockey": 1.33,
         "trainer": 2.5,
         "weight": 4.2,
         "headToHead": 12,
@@ -174,9 +174,9 @@
         "meetings": 3,
         "smallSample": true,
         "beats": [
-          "Pink Pigeon",
-          "Pink Pigeon",
-          "October Storm"
+          "PINK PIGEON",
+          "PINK PIGEON",
+          "OCTOBER STORM"
         ],
         "losesTo": []
       },
@@ -192,12 +192,12 @@
         "record": "1-23"
       },
       "jockeyRec": {
-        "starts": 101,
-        "wins": 7,
-        "places": 29,
-        "winPct": 7,
-        "placePct": 29,
-        "record": "7-101"
+        "starts": 97,
+        "wins": 6,
+        "places": 27,
+        "winPct": 6,
+        "placePct": 28,
+        "record": "6-97"
       },
       "trainerRec": {
         "starts": 154,
@@ -221,9 +221,9 @@
       "reasoning": [
         "Beaten only 0.80L into 3rd last start — right there.",
         "Consistent — placed in 3 of last 5.",
-        "Why it can win: has beaten Pink Pigeon, October Storm; well-rated (MR 89); strong recent form.",
+        "Why it can win: has beaten PINK PIGEON, OCTOBER STORM; well-rated (MR 89); strong recent form.",
         "Against it: lightly-supported jockey booking; stable out of form.",
-        "Has beaten Pink Pigeon, October Storm before (H2H 3-0 ⚠ small sample)."
+        "Has beaten PINK PIGEON, OCTOBER STORM before (H2H 3-0 ⚠ small sample)."
       ],
       "_strengths": [
         "headToHead",
@@ -235,7 +235,7 @@
         "trainer"
       ],
       "_strReasons": [
-        "has beaten Pink Pigeon, October Storm",
+        "has beaten PINK PIGEON, OCTOBER STORM",
         "well-rated (MR 89)",
         "strong recent form"
       ],
@@ -244,13 +244,13 @@
         "stable out of form"
       ],
       "rank": 2,
-      "pWin": 0.1515,
-      "pPlace": 0.4326,
+      "pWin": 0.152,
+      "pPlace": 0.4336,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Flying Finley",
+      "name": "FLYING FINLEY",
       "key": "FLYING FINLEY",
       "draw": 5,
       "rating": 88,
@@ -259,14 +259,14 @@
       "weight": 58.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 75.1,
+      "score": 74.8,
       "factors": {
         "form": 0.716,
         "rating": 0.8,
         "distance": 0.896,
         "going": 0.847,
         "draw": 0.818,
-        "jockey": 0.542,
+        "jockey": 0.472,
         "trainer": 0.427,
         "weight": 0.3,
         "headToHead": 0.787,
@@ -278,7 +278,7 @@
         "distance": 8.96,
         "going": 6.77,
         "draw": 4.91,
-        "jockey": 1.63,
+        "jockey": 1.42,
         "trainer": 2.14,
         "weight": 1.8,
         "headToHead": 9.45,
@@ -293,17 +293,17 @@
         "meetings": 9,
         "smallSample": false,
         "beats": [
-          "Magical Place",
-          "Magical Place",
-          "Magical Place",
-          "Trois Sept Huit",
-          "All About Al"
+          "MAGICAL PLACE",
+          "MAGICAL PLACE",
+          "MAGICAL PLACE",
+          "TROIS SEPT HUIT",
+          "ALL ABOUT AL"
         ],
         "losesTo": [
-          "Magical Place",
-          "Pink Pigeon",
-          "All About Al",
-          "All About Al"
+          "MAGICAL PLACE",
+          "PINK PIGEON",
+          "ALL ABOUT AL",
+          "ALL ABOUT AL"
         ]
       },
       "recentForm": [
@@ -318,12 +318,12 @@
         "record": "0-1"
       },
       "jockeyRec": {
-        "starts": 180,
-        "wins": 20,
-        "places": 71,
-        "winPct": 11,
-        "placePct": 39,
-        "record": "20-180"
+        "starts": 91,
+        "wins": 7,
+        "places": 29,
+        "winPct": 8,
+        "placePct": 32,
+        "record": "7-91"
       },
       "trainerRec": {
         "starts": 92,
@@ -343,8 +343,8 @@
         "5th of 11 last start.",
         "In form — 2 wins from last 6.",
         "Why it can win: strong recent form; has won at 1000m; well-rated (MR 88).",
-        "Against it: stable out of form; carries 58.5kg.",
-        "Has beaten Magical Place, Trois Sept Huit, All About Al before (H2H 5-4)."
+        "Against it: stable out of form; lightly-supported jockey booking.",
+        "Has beaten MAGICAL PLACE, TROIS SEPT HUIT, ALL ABOUT AL before (H2H 5-4)."
       ],
       "_strengths": [
         "form",
@@ -353,7 +353,7 @@
       ],
       "_concerns": [
         "trainer",
-        "weight"
+        "jockey"
       ],
       "_strReasons": [
         "strong recent form",
@@ -362,16 +362,16 @@
       ],
       "_conReasons": [
         "stable out of form",
-        "carries 58.5kg"
+        "lightly-supported jockey booking"
       ],
       "rank": 3,
-      "pWin": 0.1474,
-      "pPlace": 0.4235,
+      "pWin": 0.1455,
+      "pPlace": 0.4189,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "All About Al",
+      "name": "ALL ABOUT AL",
       "key": "ALL ABOUT AL",
       "draw": 2,
       "rating": 54,
@@ -387,7 +387,7 @@
         "distance": 0.846,
         "going": 0.834,
         "draw": 0.955,
-        "jockey": 0.703,
+        "jockey": 0.698,
         "trainer": 0.718,
         "weight": 0.45,
         "headToHead": 0.947,
@@ -399,7 +399,7 @@
         "distance": 8.46,
         "going": 6.67,
         "draw": 5.73,
-        "jockey": 2.11,
+        "jockey": 2.09,
         "trainer": 3.59,
         "weight": 2.7,
         "headToHead": 11.36,
@@ -414,16 +414,16 @@
         "meetings": 8,
         "smallSample": false,
         "beats": [
-          "Magical Place",
-          "Magical Place",
-          "Trois Sept Huit",
-          "Flying Finley",
-          "Flying Finley"
+          "MAGICAL PLACE",
+          "MAGICAL PLACE",
+          "TROIS SEPT HUIT",
+          "FLYING FINLEY",
+          "FLYING FINLEY"
         ],
         "losesTo": [
-          "Pink Pigeon",
-          "Trois Sept Huit",
-          "Flying Finley"
+          "PINK PIGEON",
+          "TROIS SEPT HUIT",
+          "FLYING FINLEY"
         ]
       },
       "recentForm": [
@@ -439,12 +439,12 @@
         "record": "8-21"
       },
       "jockeyRec": {
-        "starts": 290,
-        "wins": 54,
-        "places": 138,
+        "starts": 183,
+        "wins": 34,
+        "places": 88,
         "winPct": 19,
         "placePct": 48,
-        "record": "54-290"
+        "record": "34-183"
       },
       "trainerRec": {
         "starts": 100,
@@ -468,7 +468,7 @@
         "Why it can win: stable in form (20%); hitting the line hard lately; drawn 2 — a handy low draw.",
         "Against it: lower-rated (MR 54).",
         "Winning partnership: Craig Zackey 2-3 on this horse.",
-        "Has beaten Magical Place, Trois Sept Huit, Flying Finley before (H2H 5-3)."
+        "Has beaten MAGICAL PLACE, TROIS SEPT HUIT, FLYING FINLEY before (H2H 5-3)."
       ],
       "_strengths": [
         "trainer",
@@ -487,13 +487,13 @@
         "lower-rated (MR 54)"
       ],
       "rank": 4,
-      "pWin": 0.101,
-      "pPlace": 0.3093,
+      "pWin": 0.1013,
+      "pPlace": 0.3098,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Trois Sept Huit",
+      "name": "TROIS SEPT HUIT",
       "key": "TROIS SEPT HUIT",
       "draw": 8,
       "rating": 52,
@@ -502,15 +502,15 @@
       "weight": 57,
       "odds": null,
       "oddsDecimal": null,
-      "score": 66.9,
+      "score": 67.2,
       "factors": {
         "form": 0.94,
         "rating": 0,
         "distance": 0.926,
         "going": 0.969,
         "draw": 0.682,
-        "jockey": 0.718,
-        "trainer": 0.583,
+        "jockey": 0.832,
+        "trainer": 0.559,
         "weight": 0.45,
         "headToHead": 0.646,
         "recencyMargin": 0.893
@@ -521,8 +521,8 @@
         "distance": 9.26,
         "going": 7.75,
         "draw": 4.09,
-        "jockey": 2.15,
-        "trainer": 2.92,
+        "jockey": 2.5,
+        "trainer": 2.8,
         "weight": 2.7,
         "headToHead": 7.76,
         "recencyMargin": 10.71
@@ -536,12 +536,12 @@
         "meetings": 4,
         "smallSample": true,
         "beats": [
-          "Magical Place",
-          "All About Al"
+          "MAGICAL PLACE",
+          "ALL ABOUT AL"
         ],
         "losesTo": [
-          "All About Al",
-          "Flying Finley"
+          "ALL ABOUT AL",
+          "FLYING FINLEY"
         ]
       },
       "recentForm": [
@@ -549,26 +549,26 @@
         "In form — 2 wins from last 4."
       ],
       "combo": {
-        "starts": 6,
-        "wins": 2,
-        "places": 3,
-        "winPct": 33,
-        "record": "2-6"
+        "starts": 5,
+        "wins": 1,
+        "places": 2,
+        "winPct": 20,
+        "record": "1-5"
       },
       "jockeyRec": {
-        "starts": 137,
-        "wins": 27,
-        "places": 68,
-        "winPct": 20,
-        "placePct": 50,
-        "record": "27-137"
+        "starts": 31,
+        "wins": 9,
+        "places": 19,
+        "winPct": 29,
+        "placePct": 61,
+        "record": "9-31"
       },
       "trainerRec": {
-        "starts": 129,
-        "wins": 17,
-        "places": 45,
-        "winPct": 13,
-        "record": "17-129"
+        "starts": 125,
+        "wins": 15,
+        "places": 42,
+        "winPct": 12,
+        "record": "15-125"
       },
       "partnership": {
         "starts": 0,
@@ -582,8 +582,8 @@
         "In form — 2 wins from last 4.",
         "Why it can win: strong recent form; has won at 1000m; handles the Good to Soft going.",
         "Against it: lower-rated (MR 52).",
-        "Jockey G Lerena in form (20% strike).",
-        "Has beaten Magical Place, All About Al before (H2H 2-2 ⚠ small sample)."
+        "Jockey G Lerena in form (29% strike).",
+        "Has beaten MAGICAL PLACE, ALL ABOUT AL before (H2H 2-2 ⚠ small sample)."
       ],
       "_strengths": [
         "form",
@@ -602,13 +602,13 @@
         "lower-rated (MR 52)"
       ],
       "rank": 5,
-      "pWin": 0.0941,
-      "pPlace": 0.2907,
+      "pWin": 0.0958,
+      "pPlace": 0.2953,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "October Storm",
+      "name": "OCTOBER STORM",
       "key": "OCTOBER STORM",
       "draw": 3,
       "rating": 86,
@@ -617,14 +617,14 @@
       "weight": 55.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 63.5,
+      "score": 63.4,
       "factors": {
         "form": 0.46,
         "rating": 0.756,
         "distance": 0.82,
         "going": 0.787,
         "draw": 0.909,
-        "jockey": 0.718,
+        "jockey": 0.689,
         "trainer": 0.497,
         "weight": 0.6,
         "headToHead": 0.524,
@@ -636,7 +636,7 @@
         "distance": 8.2,
         "going": 6.3,
         "draw": 5.45,
-        "jockey": 2.15,
+        "jockey": 2.07,
         "trainer": 2.49,
         "weight": 3.6,
         "headToHead": 6.29,
@@ -652,7 +652,7 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Shesgotclass"
+          "SHESGOTCLASS"
         ]
       },
       "recentForm": [
@@ -666,12 +666,12 @@
         "record": "1-7"
       },
       "jockeyRec": {
-        "starts": 121,
-        "wins": 24,
-        "places": 50,
+        "starts": 46,
+        "wins": 9,
+        "places": 19,
         "winPct": 20,
         "placePct": 41,
-        "record": "24-121"
+        "record": "9-46"
       },
       "trainerRec": {
         "starts": 223,
@@ -689,15 +689,15 @@
       "classMove": null,
       "reasoning": [
         "4th of 8 last start.",
-        "Why it can win: drawn 3 — a handy low draw; 20%-strike jockey booked; well-rated (MR 86).",
-        "Against it: stable out of form; beaten by Shesgotclass before.",
+        "Why it can win: drawn 3 — a handy low draw; well-rated (MR 86); suited to this distance.",
+        "Against it: stable out of form; beaten by SHESGOTCLASS before.",
         "Jockey Kabelo Matsunyane in form (20% strike).",
-        "Beaten by Shesgotclass in the past (H2H 0-1 ⚠ small sample)."
+        "Beaten by SHESGOTCLASS in the past (H2H 0-1 ⚠ small sample)."
       ],
       "_strengths": [
         "draw",
-        "jockey",
-        "rating"
+        "rating",
+        "distance"
       ],
       "_concerns": [
         "trainer",
@@ -705,21 +705,21 @@
       ],
       "_strReasons": [
         "drawn 3 — a handy low draw",
-        "20%-strike jockey booked",
-        "well-rated (MR 86)"
+        "well-rated (MR 86)",
+        "suited to this distance"
       ],
       "_conReasons": [
         "stable out of form",
-        "beaten by Shesgotclass before"
+        "beaten by SHESGOTCLASS before"
       ],
       "rank": 6,
-      "pWin": 0.0781,
-      "pPlace": 0.2462,
+      "pWin": 0.0778,
+      "pPlace": 0.2452,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Magma Flow",
+      "name": "MAGMA FLOW",
       "key": "MAGMA FLOW",
       "draw": 11,
       "rating": null,
@@ -728,14 +728,14 @@
       "weight": 52.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 62.7,
+      "score": 62.8,
       "factors": {
         "form": 0.553,
         "rating": 0.5,
         "distance": 0.789,
         "going": 0.766,
         "draw": 0.545,
-        "jockey": 0.585,
+        "jockey": 0.61,
         "trainer": 0.503,
         "weight": 0.9,
         "headToHead": 0.675,
@@ -747,7 +747,7 @@
         "distance": 7.89,
         "going": 6.13,
         "draw": 3.27,
-        "jockey": 1.75,
+        "jockey": 1.83,
         "trainer": 2.51,
         "weight": 5.4,
         "headToHead": 8.1,
@@ -777,12 +777,12 @@
         "record": "4-20"
       },
       "jockeyRec": {
-        "starts": 82,
-        "wins": 11,
-        "places": 29,
-        "winPct": 13,
-        "placePct": 35,
-        "record": "11-82"
+        "starts": 32,
+        "wins": 5,
+        "places": 14,
+        "winPct": 16,
+        "placePct": 44,
+        "record": "5-32"
       },
       "trainerRec": {
         "starts": 130,
@@ -825,8 +825,8 @@
         "up in class"
       ],
       "rank": 7,
-      "pWin": 0.0748,
-      "pPlace": 0.2366,
+      "pWin": 0.0753,
+      "pPlace": 0.238,
       "pMarket": null,
       "edge": null
     },
@@ -840,14 +840,14 @@
       "weight": 61.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 60.6,
+      "score": 60.5,
       "factors": {
         "form": 0.5,
         "rating": 0.5,
         "distance": 0.675,
         "going": 0.675,
         "draw": 1,
-        "jockey": 0.554,
+        "jockey": 0.531,
         "trainer": 0.497,
         "weight": 0,
         "headToHead": 0.675,
@@ -859,7 +859,7 @@
         "distance": 6.75,
         "going": 5.4,
         "draw": 6,
-        "jockey": 1.66,
+        "jockey": 1.59,
         "trainer": 2.49,
         "weight": 0,
         "headToHead": 8.1,
@@ -887,12 +887,12 @@
         "record": "5-71"
       },
       "jockeyRec": {
-        "starts": 206,
-        "wins": 24,
-        "places": 84,
-        "winPct": 12,
-        "placePct": 41,
-        "record": "24-206"
+        "starts": 151,
+        "wins": 16,
+        "places": 61,
+        "winPct": 11,
+        "placePct": 40,
+        "record": "16-151"
       },
       "trainerRec": {
         "starts": 223,
@@ -935,8 +935,8 @@
         "stable out of form"
       ],
       "rank": 8,
-      "pWin": 0.0666,
-      "pPlace": 0.213,
+      "pWin": 0.0663,
+      "pPlace": 0.212,
       "pMarket": null,
       "edge": null
     },
@@ -950,14 +950,14 @@
       "weight": 51.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 52.1,
+      "score": 52.2,
       "factors": {
         "form": 0.4,
         "rating": 0.5,
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.5,
-        "jockey": 0.482,
+        "jockey": 0.486,
         "trainer": 0.503,
         "weight": 1,
         "headToHead": 0.675,
@@ -969,7 +969,7 @@
         "distance": 5,
         "going": 4,
         "draw": 3,
-        "jockey": 1.45,
+        "jockey": 1.46,
         "trainer": 2.51,
         "weight": 6,
         "headToHead": 8.1,
@@ -995,12 +995,12 @@
         "record": "3-20"
       },
       "jockeyRec": {
-        "starts": 134,
+        "starts": 131,
         "wins": 11,
         "places": 37,
         "winPct": 8,
         "placePct": 28,
-        "record": "11-134"
+        "record": "11-131"
       },
       "trainerRec": {
         "starts": 130,
@@ -1009,7 +1009,12 @@
         "winPct": 9,
         "record": "12-130"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
         "Why it can win: well-in at the weights (51.5kg).",
@@ -1031,8 +1036,8 @@
         "questions on the going"
       ],
       "rank": 9,
-      "pWin": 0.0418,
-      "pPlace": 0.1376,
+      "pWin": 0.0421,
+      "pPlace": 0.1382,
       "pMarket": null,
       "edge": null
     },
@@ -1054,7 +1059,7 @@
         "going": 0.594,
         "draw": 0.773,
         "jockey": 0.37,
-        "trainer": 0.642,
+        "trainer": 0.637,
         "weight": 0.85,
         "headToHead": 0.675,
         "recencyMargin": 0.146
@@ -1066,7 +1071,7 @@
         "going": 4.75,
         "draw": 4.64,
         "jockey": 1.11,
-        "trainer": 3.21,
+        "trainer": 3.19,
         "weight": 5.1,
         "headToHead": 8.1,
         "recencyMargin": 1.75
@@ -1101,11 +1106,11 @@
         "record": "2-82"
       },
       "trainerRec": {
-        "starts": 401,
-        "wins": 63,
-        "places": 169,
-        "winPct": 16,
-        "record": "63-401"
+        "starts": 394,
+        "wins": 61,
+        "places": 165,
+        "winPct": 15,
+        "record": "61-394"
       },
       "partnership": {
         "starts": 0,
@@ -1120,7 +1125,7 @@
       },
       "reasoning": [
         "6th of 9 last start.",
-        "Why it can win: stable in form (16%); carries 53kg.",
+        "Why it can win: stable in form (15%); carries 53kg.",
         "Against it: patchy recent form; lightly-supported jockey booking."
       ],
       "_strengths": [
@@ -1132,7 +1137,7 @@
         "jockey"
       ],
       "_strReasons": [
-        "stable in form (16%)",
+        "stable in form (15%)",
         "carries 53kg"
       ],
       "_conReasons": [
@@ -1140,13 +1145,13 @@
         "lightly-supported jockey booking"
       ],
       "rank": 10,
-      "pWin": 0.0403,
-      "pPlace": 0.1326,
+      "pWin": 0.0402,
+      "pPlace": 0.1325,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Magical Place",
+      "name": "MAGICAL PLACE",
       "key": "MAGICAL PLACE",
       "draw": 7,
       "rating": 53,
@@ -1155,14 +1160,14 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 44.5,
+      "score": 44.4,
       "factors": {
         "form": 0.527,
         "rating": 0.022,
         "distance": 0.783,
         "going": 0.783,
         "draw": 0.727,
-        "jockey": 0.538,
+        "jockey": 0.529,
         "trainer": 0.595,
         "weight": 0.15,
         "headToHead": 0,
@@ -1174,7 +1179,7 @@
         "distance": 7.83,
         "going": 6.27,
         "draw": 4.36,
-        "jockey": 1.61,
+        "jockey": 1.59,
         "trainer": 2.97,
         "weight": 0.9,
         "headToHead": 0,
@@ -1189,16 +1194,16 @@
         "meetings": 8,
         "smallSample": false,
         "beats": [
-          "Flying Finley"
+          "FLYING FINLEY"
         ],
         "losesTo": [
-          "Pink Pigeon",
-          "Trois Sept Huit",
-          "All About Al",
-          "All About Al",
-          "Flying Finley",
-          "Flying Finley",
-          "Flying Finley"
+          "PINK PIGEON",
+          "TROIS SEPT HUIT",
+          "ALL ABOUT AL",
+          "ALL ABOUT AL",
+          "FLYING FINLEY",
+          "FLYING FINLEY",
+          "FLYING FINLEY"
         ]
       },
       "recentForm": [
@@ -1213,12 +1218,12 @@
         "record": "0-19"
       },
       "jockeyRec": {
-        "starts": 202,
-        "wins": 22,
-        "places": 64,
+        "starts": 133,
+        "wins": 14,
+        "places": 40,
         "winPct": 11,
-        "placePct": 32,
-        "record": "22-202"
+        "placePct": 30,
+        "record": "14-133"
       },
       "trainerRec": {
         "starts": 64,
@@ -1239,8 +1244,8 @@
         "6th of 11 last start.",
         "Won by 3L recently — has a telling turn of foot.",
         "Why it can win: stable in form (14%).",
-        "Against it: beaten by Pink Pigeon, Trois Sept Huit before; lower-rated (MR 53).",
-        "Has beaten Flying Finley before (H2H 1-7)."
+        "Against it: beaten by PINK PIGEON, TROIS SEPT HUIT before; lower-rated (MR 53).",
+        "Has beaten FLYING FINLEY before (H2H 1-7)."
       ],
       "_strengths": [
         "trainer"
@@ -1253,12 +1258,12 @@
         "stable in form (14%)"
       ],
       "_conReasons": [
-        "beaten by Pink Pigeon, Trois Sept Huit before",
+        "beaten by PINK PIGEON, TROIS SEPT HUIT before",
         "lower-rated (MR 53)"
       ],
       "rank": 11,
-      "pWin": 0.0276,
-      "pPlace": 0.0922,
+      "pWin": 0.0274,
+      "pPlace": 0.0915,
       "pMarket": null,
       "edge": null
     }
@@ -1266,9 +1271,9 @@
   "comparison": [
     {
       "no": null,
-      "name": "Pink Pigeon",
+      "name": "PINK PIGEON",
       "rank": 1,
-      "score": 78.4,
+      "score": 78.3,
       "rating": 97,
       "draw": 4,
       "weight": 57.5,
@@ -1285,8 +1290,8 @@
         "distance": 0.805,
         "going": 0.848,
         "draw": 0.864,
-        "jockey": 0.802,
-        "trainer": 0.642,
+        "jockey": 0.755,
+        "trainer": 0.637,
         "weight": 0.4,
         "headToHead": 0.822,
         "recencyMargin": 0.775
@@ -1294,7 +1299,7 @@
     },
     {
       "no": null,
-      "name": "Shesgotclass",
+      "name": "SHESGOTCLASS",
       "rank": 2,
       "score": 75.6,
       "rating": 89,
@@ -1313,7 +1318,7 @@
         "distance": 0.81,
         "going": 0.749,
         "draw": 0.636,
-        "jockey": 0.457,
+        "jockey": 0.442,
         "trainer": 0.5,
         "weight": 0.7,
         "headToHead": 1,
@@ -1322,9 +1327,9 @@
     },
     {
       "no": null,
-      "name": "Flying Finley",
+      "name": "FLYING FINLEY",
       "rank": 3,
-      "score": 75.1,
+      "score": 74.8,
       "rating": 88,
       "draw": 5,
       "weight": 58.5,
@@ -1341,7 +1346,7 @@
         "distance": 0.896,
         "going": 0.847,
         "draw": 0.818,
-        "jockey": 0.542,
+        "jockey": 0.472,
         "trainer": 0.427,
         "weight": 0.3,
         "headToHead": 0.787,
@@ -1350,7 +1355,7 @@
     },
     {
       "no": null,
-      "name": "All About Al",
+      "name": "ALL ABOUT AL",
       "rank": 4,
       "score": 68.2,
       "rating": 54,
@@ -1369,7 +1374,7 @@
         "distance": 0.846,
         "going": 0.834,
         "draw": 0.955,
-        "jockey": 0.703,
+        "jockey": 0.698,
         "trainer": 0.718,
         "weight": 0.45,
         "headToHead": 0.947,
@@ -1378,9 +1383,9 @@
     },
     {
       "no": null,
-      "name": "Trois Sept Huit",
+      "name": "TROIS SEPT HUIT",
       "rank": 5,
-      "score": 66.9,
+      "score": 67.2,
       "rating": 52,
       "draw": 8,
       "weight": 57,
@@ -1397,8 +1402,8 @@
         "distance": 0.926,
         "going": 0.969,
         "draw": 0.682,
-        "jockey": 0.718,
-        "trainer": 0.583,
+        "jockey": 0.832,
+        "trainer": 0.559,
         "weight": 0.45,
         "headToHead": 0.646,
         "recencyMargin": 0.893
@@ -1406,9 +1411,9 @@
     },
     {
       "no": null,
-      "name": "October Storm",
+      "name": "OCTOBER STORM",
       "rank": 6,
-      "score": 63.5,
+      "score": 63.4,
       "rating": 86,
       "draw": 3,
       "weight": 55.5,
@@ -1425,7 +1430,7 @@
         "distance": 0.82,
         "going": 0.787,
         "draw": 0.909,
-        "jockey": 0.718,
+        "jockey": 0.689,
         "trainer": 0.497,
         "weight": 0.6,
         "headToHead": 0.524,
@@ -1434,9 +1439,9 @@
     },
     {
       "no": null,
-      "name": "Magma Flow",
+      "name": "MAGMA FLOW",
       "rank": 7,
-      "score": 62.7,
+      "score": 62.8,
       "rating": null,
       "draw": 11,
       "weight": 52.5,
@@ -1453,7 +1458,7 @@
         "distance": 0.789,
         "going": 0.766,
         "draw": 0.545,
-        "jockey": 0.585,
+        "jockey": 0.61,
         "trainer": 0.503,
         "weight": 0.9,
         "headToHead": 0.675,
@@ -1464,7 +1469,7 @@
       "no": null,
       "name": "Dreamworld",
       "rank": 8,
-      "score": 60.6,
+      "score": 60.5,
       "rating": null,
       "draw": 1,
       "weight": 61.5,
@@ -1481,7 +1486,7 @@
         "distance": 0.675,
         "going": 0.675,
         "draw": 1,
-        "jockey": 0.554,
+        "jockey": 0.531,
         "trainer": 0.497,
         "weight": 0,
         "headToHead": 0.675,
@@ -1492,7 +1497,7 @@
       "no": null,
       "name": "Papillon Blu",
       "rank": 9,
-      "score": 52.1,
+      "score": 52.2,
       "rating": null,
       "draw": null,
       "weight": 51.5,
@@ -1509,7 +1514,7 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.5,
-        "jockey": 0.482,
+        "jockey": 0.486,
         "trainer": 0.503,
         "weight": 1,
         "headToHead": 0.675,
@@ -1538,7 +1543,7 @@
         "going": 0.594,
         "draw": 0.773,
         "jockey": 0.37,
-        "trainer": 0.642,
+        "trainer": 0.637,
         "weight": 0.85,
         "headToHead": 0.675,
         "recencyMargin": 0.146
@@ -1546,9 +1551,9 @@
     },
     {
       "no": null,
-      "name": "Magical Place",
+      "name": "MAGICAL PLACE",
       "rank": 11,
-      "score": 44.5,
+      "score": 44.4,
       "rating": 53,
       "draw": 7,
       "weight": 60,
@@ -1565,7 +1570,7 @@
         "distance": 0.783,
         "going": 0.783,
         "draw": 0.727,
-        "jockey": 0.538,
+        "jockey": 0.529,
         "trainer": 0.595,
         "weight": 0.15,
         "headToHead": 0,
@@ -1575,87 +1580,87 @@
   ],
   "headToHead": [
     {
-      "name": "Shesgotclass",
+      "name": "SHESGOTCLASS",
       "key": "SHESGOTCLASS",
       "points": 3.281,
       "wins": 3,
       "losses": 0,
       "meetings": 3,
       "beats": [
-        "Pink Pigeon",
-        "Pink Pigeon",
-        "October Storm"
+        "PINK PIGEON",
+        "PINK PIGEON",
+        "OCTOBER STORM"
       ],
       "losesTo": [],
       "record": "3-0",
       "smallSample": true
     },
     {
-      "name": "All About Al",
+      "name": "ALL ABOUT AL",
       "key": "ALL ABOUT AL",
       "points": 2.744,
       "wins": 5,
       "losses": 3,
       "meetings": 8,
       "beats": [
-        "Magical Place",
-        "Magical Place",
-        "Trois Sept Huit",
-        "Flying Finley",
-        "Flying Finley"
+        "MAGICAL PLACE",
+        "MAGICAL PLACE",
+        "TROIS SEPT HUIT",
+        "FLYING FINLEY",
+        "FLYING FINLEY"
       ],
       "losesTo": [
-        "Pink Pigeon",
-        "Trois Sept Huit",
-        "Flying Finley"
+        "PINK PIGEON",
+        "TROIS SEPT HUIT",
+        "FLYING FINLEY"
       ],
       "record": "5-3",
       "smallSample": false
     },
     {
-      "name": "Pink Pigeon",
+      "name": "PINK PIGEON",
       "key": "PINK PIGEON",
       "points": 1.479,
       "wins": 3,
       "losses": 2,
       "meetings": 5,
       "beats": [
-        "Magical Place",
-        "All About Al",
-        "Flying Finley"
+        "MAGICAL PLACE",
+        "ALL ABOUT AL",
+        "FLYING FINLEY"
       ],
       "losesTo": [
-        "Shesgotclass",
-        "Shesgotclass"
+        "SHESGOTCLASS",
+        "SHESGOTCLASS"
       ],
       "record": "3-2",
       "smallSample": false
     },
     {
-      "name": "Flying Finley",
+      "name": "FLYING FINLEY",
       "key": "FLYING FINLEY",
       "points": 1.131,
       "wins": 5,
       "losses": 4,
       "meetings": 9,
       "beats": [
-        "Magical Place",
-        "Magical Place",
-        "Magical Place",
-        "Trois Sept Huit",
-        "All About Al"
+        "MAGICAL PLACE",
+        "MAGICAL PLACE",
+        "MAGICAL PLACE",
+        "TROIS SEPT HUIT",
+        "ALL ABOUT AL"
       ],
       "losesTo": [
-        "Magical Place",
-        "Pink Pigeon",
-        "All About Al",
-        "All About Al"
+        "MAGICAL PLACE",
+        "PINK PIGEON",
+        "ALL ABOUT AL",
+        "ALL ABOUT AL"
       ],
       "record": "5-4",
       "smallSample": false
     },
     {
-      "name": "Magma Flow",
+      "name": "MAGMA FLOW",
       "key": "MAGMA FLOW",
       "points": 0,
       "wins": 0,
@@ -1703,25 +1708,25 @@
       "smallSample": false
     },
     {
-      "name": "Trois Sept Huit",
+      "name": "TROIS SEPT HUIT",
       "key": "TROIS SEPT HUIT",
       "points": -0.29,
       "wins": 2,
       "losses": 2,
       "meetings": 4,
       "beats": [
-        "Magical Place",
-        "All About Al"
+        "MAGICAL PLACE",
+        "ALL ABOUT AL"
       ],
       "losesTo": [
-        "All About Al",
-        "Flying Finley"
+        "ALL ABOUT AL",
+        "FLYING FINLEY"
       ],
       "record": "2-2",
       "smallSample": true
     },
     {
-      "name": "October Storm",
+      "name": "OCTOBER STORM",
       "key": "OCTOBER STORM",
       "points": -1.527,
       "wins": 0,
@@ -1729,35 +1734,35 @@
       "meetings": 1,
       "beats": [],
       "losesTo": [
-        "Shesgotclass"
+        "SHESGOTCLASS"
       ],
       "record": "0-1",
       "smallSample": true
     },
     {
-      "name": "Magical Place",
+      "name": "MAGICAL PLACE",
       "key": "MAGICAL PLACE",
       "points": -6.817,
       "wins": 1,
       "losses": 7,
       "meetings": 8,
       "beats": [
-        "Flying Finley"
+        "FLYING FINLEY"
       ],
       "losesTo": [
-        "Pink Pigeon",
-        "Trois Sept Huit",
-        "All About Al",
-        "All About Al",
-        "Flying Finley",
-        "Flying Finley",
-        "Flying Finley"
+        "PINK PIGEON",
+        "TROIS SEPT HUIT",
+        "ALL ABOUT AL",
+        "ALL ABOUT AL",
+        "FLYING FINLEY",
+        "FLYING FINLEY",
+        "FLYING FINLEY"
       ],
       "record": "1-7",
       "smallSample": false
     }
   ],
-  "strongest": "Shesgotclass",
+  "strongest": "SHESGOTCLASS",
   "places": 3,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

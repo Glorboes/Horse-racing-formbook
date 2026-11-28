@@ -9,7 +9,7 @@
   "surface": null,
   "classLabel": "Maiden",
   "source": "sportinglife",
-  "generated": "2026-11-28T09:32:56.257Z",
+  "generated": "2026-11-28T11:37:29.330Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
@@ -24,18 +24,18 @@
       "weight": 58.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 71.6,
+      "score": 70.5,
       "factors": {
         "form": 0.7,
         "rating": 0.5,
         "distance": 0.813,
         "going": 0.794,
         "draw": 0.8,
-        "jockey": 0.839,
-        "trainer": 0.604,
+        "jockey": 0.824,
+        "trainer": 0.612,
         "weight": 0.235,
         "headToHead": 1,
-        "recencyMargin": 0.824
+        "recencyMargin": 0.738
       },
       "contrib": {
         "form": 12.6,
@@ -43,11 +43,11 @@
         "distance": 8.13,
         "going": 6.35,
         "draw": 4.8,
-        "jockey": 2.52,
-        "trainer": 3.02,
+        "jockey": 2.47,
+        "trainer": 3.06,
         "weight": 1.41,
         "headToHead": 12,
-        "recencyMargin": 9.89
+        "recencyMargin": 8.85
       },
       "knownRuns": 2,
       "career": null,
@@ -75,19 +75,19 @@
         "record": "29-104"
       },
       "jockeyRec": {
-        "starts": 142,
-        "wins": 40,
-        "places": 78,
-        "winPct": 28,
-        "placePct": 55,
-        "record": "40-142"
+        "starts": 135,
+        "wins": 37,
+        "places": 73,
+        "winPct": 27,
+        "placePct": 54,
+        "record": "37-135"
       },
       "trainerRec": {
-        "starts": 378,
-        "wins": 58,
-        "places": 142,
-        "winPct": 15,
-        "record": "58-378"
+        "starts": 362,
+        "wins": 57,
+        "places": 137,
+        "winPct": 16,
+        "record": "57-362"
       },
       "partnership": {
         "starts": 0,
@@ -105,7 +105,7 @@
         "Why it can win: strong recent form; suited to this distance; handles the Good going.",
         "Against it: carries 58.5kg.",
         "Moving in class: Maiden Plate → Maiden since last run.",
-        "Jockey A Domeyer in form (28% strike).",
+        "Jockey A Domeyer in form (27% strike).",
         "Has beaten Future Call, Gather Quick, Warrior's Legacy before (H2H 3-0 ⚠ small sample)."
       ],
       "_strengths": [
@@ -125,13 +125,13 @@
         "carries 58.5kg"
       ],
       "rank": 1,
-      "pWin": 0.2834,
-      "pPlace": 0.6774,
+      "pWin": 0.2745,
+      "pPlace": 0.6636,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Eyecatcher",
+      "name": "EYECATCHER",
       "key": "EYECATCHER",
       "draw": 11,
       "rating": null,
@@ -140,14 +140,14 @@
       "weight": 52.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 57.6,
+      "score": 57.5,
       "factors": {
         "form": 0.447,
         "rating": 0.5,
         "distance": 0.664,
         "going": 0.664,
         "draw": 0.5,
-        "jockey": 0.544,
+        "jockey": 0.529,
         "trainer": 0.478,
         "weight": 0.941,
         "headToHead": 0.677,
@@ -159,7 +159,7 @@
         "distance": 6.64,
         "going": 5.31,
         "draw": 3,
-        "jockey": 1.63,
+        "jockey": 1.59,
         "trainer": 2.39,
         "weight": 5.65,
         "headToHead": 8.13,
@@ -174,7 +174,7 @@
         "meetings": 1,
         "smallSample": true,
         "beats": [
-          "Runway Romance"
+          "RUNWAY ROMANCE"
         ],
         "losesTo": []
       },
@@ -189,12 +189,12 @@
         "record": "1-12"
       },
       "jockeyRec": {
-        "starts": 162,
-        "wins": 20,
-        "places": 57,
+        "starts": 25,
+        "wins": 3,
+        "places": 7,
         "winPct": 12,
-        "placePct": 35,
-        "record": "20-162"
+        "placePct": 28,
+        "record": "3-25"
       },
       "trainerRec": {
         "starts": 203,
@@ -216,29 +216,27 @@
       },
       "reasoning": [
         "8th of 11 last start.",
-        "Why it can win: has beaten Runway Romance; 12%-strike jockey booked; well-in at the weights (52.5kg).",
+        "Why it can win: has beaten RUNWAY ROMANCE; well-in at the weights (52.5kg).",
         "Against it: drawn wide (11).",
-        "Has beaten Runway Romance before (H2H 1-0 ⚠ small sample)."
+        "Has beaten RUNWAY ROMANCE before (H2H 1-0 ⚠ small sample)."
       ],
       "_strengths": [
         "headToHead",
-        "jockey",
         "weight"
       ],
       "_concerns": [
         "draw"
       ],
       "_strReasons": [
-        "has beaten Runway Romance",
-        "12%-strike jockey booked",
+        "has beaten RUNWAY ROMANCE",
         "well-in at the weights (52.5kg)"
       ],
       "_conReasons": [
         "drawn wide (11)"
       ],
       "rank": 2,
-      "pWin": 0.1317,
-      "pPlace": 0.4033,
+      "pWin": 0.1344,
+      "pPlace": 0.408,
       "pMarket": null,
       "edge": null
     },
@@ -252,18 +250,18 @@
       "weight": 58.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 56.2,
+      "score": 55.4,
       "factors": {
         "form": 0.571,
         "rating": 0.5,
         "distance": 0.729,
         "going": 0.711,
         "draw": 0.5,
-        "jockey": 0.51,
+        "jockey": 0.59,
         "trainer": 0.547,
         "weight": 0.235,
         "headToHead": 0.432,
-        "recencyMargin": 0.738
+        "recencyMargin": 0.65
       },
       "contrib": {
         "form": 10.29,
@@ -271,11 +269,11 @@
         "distance": 7.29,
         "going": 5.69,
         "draw": 3,
-        "jockey": 1.53,
+        "jockey": 1.77,
         "trainer": 2.74,
         "weight": 1.41,
         "headToHead": 5.18,
-        "recencyMargin": 8.85
+        "recencyMargin": 7.81
       },
       "knownRuns": 2,
       "career": null,
@@ -297,12 +295,12 @@
       ],
       "combo": null,
       "jockeyRec": {
-        "starts": 133,
-        "wins": 14,
-        "places": 36,
-        "winPct": 11,
-        "placePct": 27,
-        "record": "14-133"
+        "starts": 59,
+        "wins": 9,
+        "places": 22,
+        "winPct": 15,
+        "placePct": 37,
+        "record": "9-59"
       },
       "trainerRec": {
         "starts": 79,
@@ -324,7 +322,7 @@
       },
       "reasoning": [
         "5th of 9 last start.",
-        "Why it can win: strong recent form; suited to this distance; hitting the line hard lately.",
+        "Why it can win: strong recent form; suited to this distance; acts on the going.",
         "Against it: awkward draw; carries 58.5kg.",
         "Moving in class: Maiden Plate → Maiden since last run.",
         "Has beaten Future Call before (H2H 1-1 ⚠ small sample)."
@@ -332,7 +330,7 @@
       "_strengths": [
         "form",
         "distance",
-        "recencyMargin"
+        "going"
       ],
       "_concerns": [
         "draw",
@@ -341,15 +339,15 @@
       "_strReasons": [
         "strong recent form",
         "suited to this distance",
-        "hitting the line hard lately"
+        "acts on the going"
       ],
       "_conReasons": [
         "awkward draw",
         "carries 58.5kg"
       ],
       "rank": 3,
-      "pWin": 0.1219,
-      "pPlace": 0.3789,
+      "pWin": 0.1198,
+      "pPlace": 0.3713,
       "pMarket": null,
       "edge": null
     },
@@ -363,14 +361,14 @@
       "weight": 56,
       "odds": null,
       "oddsDecimal": null,
-      "score": 49.4,
+      "score": 49.5,
       "factors": {
         "form": 0.379,
         "rating": 0.5,
         "distance": 0.577,
         "going": 0.443,
         "draw": 0.7,
-        "jockey": 0.538,
+        "jockey": 0.542,
         "trainer": 0.645,
         "weight": 0.529,
         "headToHead": 0.339,
@@ -382,7 +380,7 @@
         "distance": 5.77,
         "going": 3.54,
         "draw": 4.2,
-        "jockey": 1.61,
+        "jockey": 1.63,
         "trainer": 3.22,
         "weight": 3.18,
         "headToHead": 4.06,
@@ -410,12 +408,12 @@
         "record": "0-1"
       },
       "jockeyRec": {
-        "starts": 276,
+        "starts": 271,
         "wins": 33,
-        "places": 102,
+        "places": 100,
         "winPct": 12,
         "placePct": 37,
-        "record": "33-276"
+        "record": "33-271"
       },
       "trainerRec": {
         "starts": 48,
@@ -453,8 +451,8 @@
         "questions on the going"
       ],
       "rank": 4,
-      "pWin": 0.084,
-      "pPlace": 0.2748,
+      "pWin": 0.0866,
+      "pPlace": 0.2808,
       "pMarket": null,
       "edge": null
     },
@@ -468,18 +466,18 @@
       "weight": 58.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 48.6,
+      "score": 47.8,
       "factors": {
         "form": 0.444,
         "rating": 0.5,
         "distance": 0.603,
         "going": 0.603,
         "draw": 0.9,
-        "jockey": 0.714,
-        "trainer": 0.615,
+        "jockey": 0.723,
+        "trainer": 0.61,
         "weight": 0.235,
         "headToHead": 0.074,
-        "recencyMargin": 0.577
+        "recencyMargin": 0.512
       },
       "contrib": {
         "form": 8,
@@ -487,11 +485,11 @@
         "distance": 6.03,
         "going": 4.82,
         "draw": 5.4,
-        "jockey": 2.14,
-        "trainer": 3.08,
+        "jockey": 2.17,
+        "trainer": 3.05,
         "weight": 1.41,
         "headToHead": 0.88,
-        "recencyMargin": 6.93
+        "recencyMargin": 6.14
       },
       "knownRuns": 2,
       "career": null,
@@ -513,26 +511,26 @@
         "Beaten only half a length into 3rd last start — right there."
       ],
       "combo": {
-        "starts": 103,
-        "wins": 25,
-        "places": 58,
+        "starts": 100,
+        "wins": 24,
+        "places": 57,
         "winPct": 24,
-        "record": "25-103"
+        "record": "24-100"
       },
       "jockeyRec": {
-        "starts": 396,
-        "wins": 83,
-        "places": 202,
-        "winPct": 21,
-        "placePct": 51,
-        "record": "83-396"
+        "starts": 264,
+        "wins": 57,
+        "places": 146,
+        "winPct": 22,
+        "placePct": 55,
+        "record": "57-264"
       },
       "trainerRec": {
-        "starts": 593,
-        "wins": 94,
-        "places": 252,
+        "starts": 578,
+        "wins": 90,
+        "places": 244,
         "winPct": 16,
-        "record": "94-593"
+        "record": "90-578"
       },
       "partnership": {
         "starts": 0,
@@ -547,10 +545,10 @@
       },
       "reasoning": [
         "Beaten only half a length into 3rd last start — right there.",
-        "Why it can win: drawn 3 — a handy low draw; 21%-strike jockey booked; stable in form (16%).",
+        "Why it can win: drawn 3 — a handy low draw; 22%-strike jockey booked; stable in form (16%).",
         "Against it: beaten by Red Hot Rifle, Gather Quick before; carries 58.5kg.",
         "Moving in class: Maiden Plate → Maiden since last run.",
-        "Jockey R Fourie in form (21% strike).",
+        "Jockey R Fourie in form (22% strike).",
         "Has beaten Velorian King before (H2H 1-2 ⚠ small sample)."
       ],
       "_strengths": [
@@ -564,7 +562,7 @@
       ],
       "_strReasons": [
         "drawn 3 — a handy low draw",
-        "21%-strike jockey booked",
+        "22%-strike jockey booked",
         "stable in form (16%)"
       ],
       "_conReasons": [
@@ -572,13 +570,13 @@
         "carries 58.5kg"
       ],
       "rank": 5,
-      "pWin": 0.0804,
-      "pPlace": 0.2642,
+      "pWin": 0.0789,
+      "pPlace": 0.2583,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Speak No Evil",
+      "name": "SPEAK NO EVIL",
       "key": "SPEAK NO EVIL",
       "draw": 6,
       "rating": null,
@@ -681,8 +679,8 @@
         "stable out of form"
       ],
       "rank": 6,
-      "pWin": 0.0749,
-      "pPlace": 0.2478,
+      "pWin": 0.0768,
+      "pPlace": 0.2519,
       "pMarket": null,
       "edge": null
     },
@@ -773,15 +771,15 @@
       },
       "reasoning": [
         "7th of 10 last start.",
-        "Why it can win: handles the Good going; strong recent form; hitting the line hard lately.",
+        "Why it can win: handles the Good going; hitting the line hard lately; strong recent form.",
         "Against it: drawn wide (13); lightly-supported jockey booking.",
         "Moving in class: Maiden Plate → Maiden since last run.",
         "Beaten by Future Call in the past (H2H 0-1 ⚠ small sample)."
       ],
       "_strengths": [
         "going",
-        "form",
-        "recencyMargin"
+        "recencyMargin",
+        "form"
       ],
       "_concerns": [
         "draw",
@@ -789,21 +787,21 @@
       ],
       "_strReasons": [
         "handles the Good going",
-        "strong recent form",
-        "hitting the line hard lately"
+        "hitting the line hard lately",
+        "strong recent form"
       ],
       "_conReasons": [
         "drawn wide (13)",
         "lightly-supported jockey booking"
       ],
       "rank": 7,
-      "pWin": 0.0709,
-      "pPlace": 0.2357,
+      "pWin": 0.0727,
+      "pPlace": 0.2397,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Wild Streak",
+      "name": "WILD STREAK",
       "key": "WILD STREAK",
       "draw": 1,
       "rating": null,
@@ -819,7 +817,7 @@
         "distance": 0.431,
         "going": 0.551,
         "draw": 1,
-        "jockey": 0.41,
+        "jockey": 0.399,
         "trainer": 0.451,
         "weight": 0.941,
         "headToHead": 0.339,
@@ -831,7 +829,7 @@
         "distance": 4.31,
         "going": 4.41,
         "draw": 6,
-        "jockey": 1.23,
+        "jockey": 1.2,
         "trainer": 2.25,
         "weight": 5.65,
         "headToHead": 4.06,
@@ -859,12 +857,12 @@
         "record": "0-12"
       },
       "jockeyRec": {
-        "starts": 81,
-        "wins": 4,
-        "places": 20,
-        "winPct": 5,
-        "placePct": 25,
-        "record": "4-81"
+        "starts": 71,
+        "wins": 3,
+        "places": 19,
+        "winPct": 4,
+        "placePct": 27,
+        "record": "3-71"
       },
       "trainerRec": {
         "starts": 96,
@@ -907,8 +905,8 @@
         "stable out of form"
       ],
       "rank": 8,
-      "pWin": 0.0679,
-      "pPlace": 0.2265,
+      "pWin": 0.0695,
+      "pPlace": 0.2303,
       "pMarket": null,
       "edge": null
     },
@@ -929,7 +927,7 @@
         "distance": 0.502,
         "going": 0.506,
         "draw": 0.85,
-        "jockey": 0.459,
+        "jockey": 0.468,
         "trainer": 0.478,
         "weight": 0.235,
         "headToHead": 0.097,
@@ -941,7 +939,7 @@
         "distance": 5.02,
         "going": 4.05,
         "draw": 5.1,
-        "jockey": 1.38,
+        "jockey": 1.4,
         "trainer": 2.39,
         "weight": 1.41,
         "headToHead": 1.16,
@@ -971,12 +969,12 @@
         "record": "0-2"
       },
       "jockeyRec": {
-        "starts": 179,
+        "starts": 169,
         "wins": 14,
-        "places": 49,
+        "places": 48,
         "winPct": 8,
-        "placePct": 27,
-        "record": "14-179"
+        "placePct": 28,
+        "record": "14-169"
       },
       "trainerRec": {
         "starts": 203,
@@ -1018,13 +1016,13 @@
         "unproven at this trip"
       ],
       "rank": 9,
-      "pWin": 0.0473,
-      "pPlace": 0.1617,
+      "pWin": 0.0484,
+      "pPlace": 0.1643,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Runway Romance",
+      "name": "RUNWAY ROMANCE",
       "key": "RUNWAY ROMANCE",
       "draw": 8,
       "rating": null,
@@ -1068,7 +1066,7 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Eyecatcher"
+          "EYECATCHER"
         ]
       },
       "recentForm": [
@@ -1105,7 +1103,7 @@
         "11th of 11 last start.",
         "Why it can win: well-in at the weights (52kg).",
         "Against it: patchy recent form; questions on the going.",
-        "Beaten by Eyecatcher in the past (H2H 0-1 ⚠ small sample)."
+        "Beaten by EYECATCHER in the past (H2H 0-1 ⚠ small sample)."
       ],
       "_strengths": [
         "weight"
@@ -1122,8 +1120,8 @@
         "questions on the going"
       ],
       "rank": 10,
-      "pWin": 0.0376,
-      "pPlace": 0.1299,
+      "pWin": 0.0384,
+      "pPlace": 0.132,
       "pMarket": null,
       "edge": null
     }
@@ -1133,7 +1131,7 @@
       "no": null,
       "name": "Red Hot Rifle",
       "rank": 1,
-      "score": 71.6,
+      "score": 70.5,
       "rating": null,
       "draw": 5,
       "weight": 58.5,
@@ -1150,18 +1148,18 @@
         "distance": 0.813,
         "going": 0.794,
         "draw": 0.8,
-        "jockey": 0.839,
-        "trainer": 0.604,
+        "jockey": 0.824,
+        "trainer": 0.612,
         "weight": 0.235,
         "headToHead": 1,
-        "recencyMargin": 0.824
+        "recencyMargin": 0.738
       }
     },
     {
       "no": null,
-      "name": "Eyecatcher",
+      "name": "EYECATCHER",
       "rank": 2,
-      "score": 57.6,
+      "score": 57.5,
       "rating": null,
       "draw": 11,
       "weight": 52.5,
@@ -1178,7 +1176,7 @@
         "distance": 0.664,
         "going": 0.664,
         "draw": 0.5,
-        "jockey": 0.544,
+        "jockey": 0.529,
         "trainer": 0.478,
         "weight": 0.941,
         "headToHead": 0.677,
@@ -1189,7 +1187,7 @@
       "no": null,
       "name": "Gather Quick",
       "rank": 3,
-      "score": 56.2,
+      "score": 55.4,
       "rating": null,
       "draw": null,
       "weight": 58.5,
@@ -1206,18 +1204,18 @@
         "distance": 0.729,
         "going": 0.711,
         "draw": 0.5,
-        "jockey": 0.51,
+        "jockey": 0.59,
         "trainer": 0.547,
         "weight": 0.235,
         "headToHead": 0.432,
-        "recencyMargin": 0.738
+        "recencyMargin": 0.65
       }
     },
     {
       "no": null,
       "name": "Chakalaka",
       "rank": 4,
-      "score": 49.4,
+      "score": 49.5,
       "rating": null,
       "draw": 7,
       "weight": 56,
@@ -1234,7 +1232,7 @@
         "distance": 0.577,
         "going": 0.443,
         "draw": 0.7,
-        "jockey": 0.538,
+        "jockey": 0.542,
         "trainer": 0.645,
         "weight": 0.529,
         "headToHead": 0.339,
@@ -1245,7 +1243,7 @@
       "no": null,
       "name": "Future Call",
       "rank": 5,
-      "score": 48.6,
+      "score": 47.8,
       "rating": null,
       "draw": 3,
       "weight": 58.5,
@@ -1262,16 +1260,16 @@
         "distance": 0.603,
         "going": 0.603,
         "draw": 0.9,
-        "jockey": 0.714,
-        "trainer": 0.615,
+        "jockey": 0.723,
+        "trainer": 0.61,
         "weight": 0.235,
         "headToHead": 0.074,
-        "recencyMargin": 0.577
+        "recencyMargin": 0.512
       }
     },
     {
       "no": null,
-      "name": "Speak No Evil",
+      "name": "SPEAK NO EVIL",
       "rank": 6,
       "score": 47.3,
       "rating": null,
@@ -1327,7 +1325,7 @@
     },
     {
       "no": null,
-      "name": "Wild Streak",
+      "name": "WILD STREAK",
       "rank": 8,
       "score": 45.5,
       "rating": null,
@@ -1346,7 +1344,7 @@
         "distance": 0.431,
         "going": 0.551,
         "draw": 1,
-        "jockey": 0.41,
+        "jockey": 0.399,
         "trainer": 0.451,
         "weight": 0.941,
         "headToHead": 0.339,
@@ -1374,7 +1372,7 @@
         "distance": 0.502,
         "going": 0.506,
         "draw": 0.85,
-        "jockey": 0.459,
+        "jockey": 0.468,
         "trainer": 0.478,
         "weight": 0.235,
         "headToHead": 0.097,
@@ -1383,7 +1381,7 @@
     },
     {
       "no": null,
-      "name": "Runway Romance",
+      "name": "RUNWAY ROMANCE",
       "rank": 10,
       "score": 34.7,
       "rating": null,
@@ -1428,14 +1426,14 @@
       "smallSample": true
     },
     {
-      "name": "Eyecatcher",
+      "name": "EYECATCHER",
       "key": "EYECATCHER",
       "points": 1.9,
       "wins": 1,
       "losses": 0,
       "meetings": 1,
       "beats": [
-        "Runway Romance"
+        "RUNWAY ROMANCE"
       ],
       "losesTo": [],
       "record": "1-0",
@@ -1470,7 +1468,7 @@
       "smallSample": false
     },
     {
-      "name": "Wild Streak",
+      "name": "WILD STREAK",
       "key": "WILD STREAK",
       "points": 0,
       "wins": 0,
@@ -1482,7 +1480,7 @@
       "smallSample": false
     },
     {
-      "name": "Speak No Evil",
+      "name": "SPEAK NO EVIL",
       "key": "SPEAK NO EVIL",
       "points": 0,
       "wins": 0,
@@ -1539,7 +1537,7 @@
       "smallSample": true
     },
     {
-      "name": "Runway Romance",
+      "name": "RUNWAY ROMANCE",
       "key": "RUNWAY ROMANCE",
       "points": -1.9,
       "wins": 0,
@@ -1547,7 +1545,7 @@
       "meetings": 1,
       "beats": [],
       "losesTo": [
-        "Eyecatcher"
+        "EYECATCHER"
       ],
       "record": "0-1",
       "smallSample": true
@@ -1555,5 +1553,5 @@
   ],
   "strongest": "Red Hot Rifle",
   "places": 3,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

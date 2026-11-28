@@ -9,7 +9,7 @@
   "surface": null,
   "classLabel": "Stakes",
   "source": "sportinglife",
-  "generated": "2026-11-28T09:33:47.450Z",
+  "generated": "2026-11-28T11:37:29.682Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
@@ -24,15 +24,15 @@
       "weight": 54,
       "odds": null,
       "oddsDecimal": null,
-      "score": 75.7,
+      "score": 76.6,
       "factors": {
         "form": 1,
         "rating": 0.5,
         "distance": 1,
         "going": 1,
         "draw": 0.643,
-        "jockey": 0.581,
-        "trainer": 0.508,
+        "jockey": 0.554,
+        "trainer": 0.7,
         "weight": 0.75,
         "headToHead": 0.335,
         "recencyMargin": 1
@@ -43,8 +43,8 @@
         "distance": 10,
         "going": 8,
         "draw": 3.86,
-        "jockey": 1.74,
-        "trainer": 2.54,
+        "jockey": 1.66,
+        "trainer": 3.5,
         "weight": 4.5,
         "headToHead": 4.02,
         "recencyMargin": 12
@@ -65,26 +65,26 @@
         "In form — 2 wins from last 2."
       ],
       "combo": {
-        "starts": 7,
-        "wins": 3,
-        "places": 5,
-        "winPct": 43,
-        "record": "3-7"
+        "starts": 1,
+        "wins": 1,
+        "places": 1,
+        "winPct": 100,
+        "record": "1-1"
       },
       "jockeyRec": {
-        "starts": 460,
-        "wins": 93,
-        "places": 221,
-        "winPct": 20,
-        "placePct": 48,
-        "record": "93-460"
+        "starts": 202,
+        "wins": 37,
+        "places": 105,
+        "winPct": 18,
+        "placePct": 52,
+        "record": "37-202"
       },
       "trainerRec": {
-        "starts": 40,
-        "wins": 6,
-        "places": 16,
-        "winPct": 15,
-        "record": "6-40"
+        "starts": 2,
+        "wins": 2,
+        "places": 2,
+        "winPct": 100,
+        "record": "2-2"
       },
       "partnership": {
         "starts": 1,
@@ -103,7 +103,7 @@
         "In form — 2 wins from last 2.",
         "Why it can win: strong recent form; has won at 1400m; handles the Good going.",
         "Moving in class: MR 95 Handicap → Stakes since last run.",
-        "Jockey K De Melo in form (20% strike)."
+        "Jockey K De Melo in form (18% strike)."
       ],
       "_strengths": [
         "form",
@@ -118,13 +118,13 @@
       ],
       "_conReasons": [],
       "rank": 1,
-      "pWin": 0.3145,
-      "pPlace": 0.5645,
+      "pWin": 0.3257,
+      "pPlace": 0.5796,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Blind Date",
+      "name": "BLIND DATE",
       "key": "BLIND DATE",
       "draw": 5,
       "rating": 88,
@@ -140,8 +140,8 @@
         "distance": 0.928,
         "going": 0.892,
         "draw": 0.714,
-        "jockey": 0.471,
-        "trainer": 0.521,
+        "jockey": 0.474,
+        "trainer": 0.517,
         "weight": 0.375,
         "headToHead": 1,
         "recencyMargin": 0.899
@@ -152,8 +152,8 @@
         "distance": 9.28,
         "going": 7.13,
         "draw": 4.29,
-        "jockey": 1.41,
-        "trainer": 2.6,
+        "jockey": 1.42,
+        "trainer": 2.59,
         "weight": 2.25,
         "headToHead": 12,
         "recencyMargin": 10.79
@@ -167,9 +167,9 @@
         "meetings": 3,
         "smallSample": true,
         "beats": [
-          "It Is My Time",
+          "IT IS MY TIME",
           "Voorloopertjie",
-          "Better Man"
+          "BETTER MAN"
         ],
         "losesTo": []
       },
@@ -185,19 +185,19 @@
         "record": "19-119"
       },
       "jockeyRec": {
-        "starts": 280,
+        "starts": 275,
         "wins": 34,
-        "places": 104,
+        "places": 102,
         "winPct": 12,
         "placePct": 37,
-        "record": "34-280"
+        "record": "34-275"
       },
       "trainerRec": {
-        "starts": 614,
-        "wins": 97,
-        "places": 261,
+        "starts": 598,
+        "wins": 93,
+        "places": 252,
         "winPct": 16,
-        "record": "97-614"
+        "record": "93-598"
       },
       "partnership": {
         "starts": 0,
@@ -213,34 +213,34 @@
       "reasoning": [
         "Beaten only 1.50L into 3rd last start — right there.",
         "In form — 2 wins from last 4.",
-        "Why it can win: stable in form (16%); has beaten It Is My Time, Voorloopertjie; strong recent form.",
+        "Why it can win: has beaten IT IS MY TIME, Voorloopertjie; strong recent form; suited to this distance.",
         "Against it: lightly-supported jockey booking.",
-        "Has beaten It Is My Time, Voorloopertjie, Better Man before (H2H 3-0 ⚠ small sample)."
+        "Has beaten IT IS MY TIME, Voorloopertjie, BETTER MAN before (H2H 3-0 ⚠ small sample)."
       ],
       "_strengths": [
-        "trainer",
         "headToHead",
-        "form"
+        "form",
+        "distance"
       ],
       "_concerns": [
         "jockey"
       ],
       "_strReasons": [
-        "stable in form (16%)",
-        "has beaten It Is My Time, Voorloopertjie",
-        "strong recent form"
+        "has beaten IT IS MY TIME, Voorloopertjie",
+        "strong recent form",
+        "suited to this distance"
       ],
       "_conReasons": [
         "lightly-supported jockey booking"
       ],
       "rank": 2,
-      "pWin": 0.2167,
-      "pPlace": 0.4285,
+      "pWin": 0.2134,
+      "pPlace": 0.4249,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Better Man",
+      "name": "BETTER MAN",
       "key": "BETTER MAN",
       "draw": 3,
       "rating": 105,
@@ -256,7 +256,7 @@
         "distance": 0.633,
         "going": 0.57,
         "draw": 0.857,
-        "jockey": 0.593,
+        "jockey": 0.603,
         "trainer": 0.409,
         "weight": 0,
         "headToHead": 0.298,
@@ -268,7 +268,7 @@
         "distance": 6.33,
         "going": 4.56,
         "draw": 5.14,
-        "jockey": 1.78,
+        "jockey": 1.81,
         "trainer": 2.04,
         "weight": 0,
         "headToHead": 3.58,
@@ -286,7 +286,7 @@
           "Voorloopertjie"
         ],
         "losesTo": [
-          "Blind Date"
+          "BLIND DATE"
         ]
       },
       "recentForm": [
@@ -300,12 +300,12 @@
         "record": "9-41"
       },
       "jockeyRec": {
-        "starts": 418,
-        "wins": 88,
-        "places": 213,
-        "winPct": 21,
-        "placePct": 51,
-        "record": "88-418"
+        "starts": 274,
+        "wins": 60,
+        "places": 152,
+        "winPct": 22,
+        "placePct": 55,
+        "record": "60-274"
       },
       "trainerRec": {
         "starts": 304,
@@ -327,9 +327,9 @@
       },
       "reasoning": [
         "5th of 7 last start.",
-        "Why it can win: top-rated in the field (MR 105); 21%-strike jockey booked.",
+        "Why it can win: top-rated in the field (MR 105); 22%-strike jockey booked.",
         "Against it: patchy recent form; stable out of form.",
-        "Jockey R Fourie in form (21% strike).",
+        "Jockey R Fourie in form (22% strike).",
         "Has beaten Voorloopertjie before (H2H 1-1 ⚠ small sample)."
       ],
       "_strengths": [
@@ -342,15 +342,15 @@
       ],
       "_strReasons": [
         "top-rated in the field (MR 105)",
-        "21%-strike jockey booked"
+        "22%-strike jockey booked"
       ],
       "_conReasons": [
         "patchy recent form",
         "stable out of form"
       ],
       "rank": 3,
-      "pWin": 0.1069,
-      "pPlace": 0.2282,
+      "pWin": 0.1051,
+      "pPlace": 0.2254,
       "pMarket": null,
       "edge": null
     },
@@ -364,14 +364,14 @@
       "weight": 58.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 54.9,
+      "score": 55,
       "factors": {
         "form": 0.524,
         "rating": 0.5,
         "distance": 0.729,
         "going": 0.639,
         "draw": 0.786,
-        "jockey": 0.542,
+        "jockey": 0.557,
         "trainer": 0.478,
         "weight": 0.188,
         "headToHead": 0.274,
@@ -383,7 +383,7 @@
         "distance": 7.29,
         "going": 5.11,
         "draw": 4.71,
-        "jockey": 1.63,
+        "jockey": 1.67,
         "trainer": 2.39,
         "weight": 1.13,
         "headToHead": 3.28,
@@ -398,12 +398,12 @@
         "meetings": 4,
         "smallSample": true,
         "beats": [
-          "Witch Hazel",
-          "It Is My Time"
+          "WITCH HAZEL",
+          "IT IS MY TIME"
         ],
         "losesTo": [
-          "Better Man",
-          "Blind Date"
+          "BETTER MAN",
+          "BLIND DATE"
         ]
       },
       "recentForm": [
@@ -418,12 +418,12 @@
         "record": "3-11"
       },
       "jockeyRec": {
-        "starts": 513,
-        "wins": 89,
-        "places": 235,
-        "winPct": 17,
-        "placePct": 46,
-        "record": "89-513"
+        "starts": 265,
+        "wins": 49,
+        "places": 124,
+        "winPct": 18,
+        "placePct": 47,
+        "record": "49-265"
       },
       "trainerRec": {
         "starts": 80,
@@ -446,27 +446,33 @@
       "reasoning": [
         "6th of 7 last start.",
         "Course-and-distance winner — has won here over 1400m.",
+        "Why it can win: 18%-strike jockey booked.",
         "Against it: patchy recent form; carries 58.5kg.",
-        "Has beaten Witch Hazel, It Is My Time before (H2H 2-2 ⚠ small sample)."
+        "Jockey Craig Zackey in form (18% strike).",
+        "Has beaten WITCH HAZEL, IT IS MY TIME before (H2H 2-2 ⚠ small sample)."
       ],
-      "_strengths": [],
+      "_strengths": [
+        "jockey"
+      ],
       "_concerns": [
         "form",
         "weight"
       ],
-      "_strReasons": [],
+      "_strReasons": [
+        "18%-strike jockey booked"
+      ],
       "_conReasons": [
         "patchy recent form",
         "carries 58.5kg"
       ],
       "rank": 4,
-      "pWin": 0.1007,
-      "pPlace": 0.2156,
+      "pWin": 0.0995,
+      "pPlace": 0.2141,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Kattekwaadkwadraad",
+      "name": "KATTEKWAADKWADRAAD",
       "key": "KATTEKWAADKWADRAAD",
       "draw": 7,
       "rating": 87,
@@ -482,8 +488,8 @@
         "distance": 0.773,
         "going": 0.749,
         "draw": 0.571,
-        "jockey": 0.509,
-        "trainer": 0.473,
+        "jockey": 0.535,
+        "trainer": 0.468,
         "weight": 1,
         "headToHead": 0.335,
         "recencyMargin": 0.837
@@ -494,8 +500,8 @@
         "distance": 7.73,
         "going": 5.99,
         "draw": 3.43,
-        "jockey": 1.53,
-        "trainer": 2.37,
+        "jockey": 1.61,
+        "trainer": 2.34,
         "weight": 6,
         "headToHead": 4.02,
         "recencyMargin": 10.04
@@ -516,19 +522,19 @@
       ],
       "combo": null,
       "jockeyRec": {
-        "starts": 207,
-        "wins": 31,
-        "places": 86,
-        "winPct": 15,
-        "placePct": 42,
-        "record": "31-207"
+        "starts": 64,
+        "wins": 11,
+        "places": 29,
+        "winPct": 17,
+        "placePct": 45,
+        "record": "11-64"
       },
       "trainerRec": {
-        "starts": 220,
-        "wins": 27,
-        "places": 80,
+        "starts": 219,
+        "wins": 26,
+        "places": 79,
         "winPct": 12,
-        "record": "27-220"
+        "record": "26-219"
       },
       "partnership": {
         "starts": 0,
@@ -559,13 +565,13 @@
         "lower-rated (MR 87)"
       ],
       "rank": 5,
-      "pWin": 0.0974,
-      "pPlace": 0.209,
+      "pWin": 0.0957,
+      "pPlace": 0.2064,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Witch Hazel",
+      "name": "WITCH HAZEL",
       "key": "WITCH HAZEL",
       "draw": 1,
       "rating": 87,
@@ -574,15 +580,15 @@
       "weight": 55.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 51.8,
+      "score": 51.9,
       "factors": {
         "form": 0.586,
         "rating": 0,
         "distance": 0.801,
         "going": 0.775,
         "draw": 1,
-        "jockey": 0.456,
-        "trainer": 0.484,
+        "jockey": 0.503,
+        "trainer": 0.468,
         "weight": 0.563,
         "headToHead": 0.104,
         "recencyMargin": 0.882
@@ -593,8 +599,8 @@
         "distance": 8.01,
         "going": 6.2,
         "draw": 6,
-        "jockey": 1.37,
-        "trainer": 2.42,
+        "jockey": 1.51,
+        "trainer": 2.34,
         "weight": 3.38,
         "headToHead": 1.25,
         "recencyMargin": 10.58
@@ -608,10 +614,10 @@
         "meetings": 3,
         "smallSample": true,
         "beats": [
-          "It Is My Time"
+          "IT IS MY TIME"
         ],
         "losesTo": [
-          "It Is My Time",
+          "IT IS MY TIME",
           "Voorloopertjie"
         ]
       },
@@ -621,26 +627,26 @@
         "Won by 10L recently — has a telling turn of foot."
       ],
       "combo": {
-        "starts": 4,
+        "starts": 3,
         "wins": 0,
-        "places": 2,
+        "places": 1,
         "winPct": 0,
-        "record": "0-4"
+        "record": "0-3"
       },
       "jockeyRec": {
-        "starts": 137,
-        "wins": 15,
-        "places": 38,
-        "winPct": 11,
-        "placePct": 28,
-        "record": "15-137"
+        "starts": 62,
+        "wins": 9,
+        "places": 23,
+        "winPct": 15,
+        "placePct": 37,
+        "record": "9-62"
       },
       "trainerRec": {
-        "starts": 184,
-        "wins": 24,
-        "places": 66,
-        "winPct": 13,
-        "record": "24-184"
+        "starts": 177,
+        "wins": 21,
+        "places": 60,
+        "winPct": 12,
+        "record": "21-177"
       },
       "partnership": {
         "starts": 0,
@@ -658,31 +664,31 @@
         "In form — 2 wins from last 5.",
         "Won by 10L recently — has a telling turn of foot.",
         "Why it can win: drawn 1 — a handy low draw.",
-        "Against it: lower-rated (MR 87); lightly-supported jockey booking.",
-        "Has beaten It Is My Time before (H2H 1-2 ⚠ small sample)."
+        "Against it: lower-rated (MR 87); beaten by IT IS MY TIME, Voorloopertjie before.",
+        "Has beaten IT IS MY TIME before (H2H 1-2 ⚠ small sample)."
       ],
       "_strengths": [
         "draw"
       ],
       "_concerns": [
         "rating",
-        "jockey"
+        "headToHead"
       ],
       "_strReasons": [
         "drawn 1 — a handy low draw"
       ],
       "_conReasons": [
         "lower-rated (MR 87)",
-        "lightly-supported jockey booking"
+        "beaten by IT IS MY TIME, Voorloopertjie before"
       ],
       "rank": 6,
-      "pWin": 0.085,
-      "pPlace": 0.1836,
+      "pWin": 0.0839,
+      "pPlace": 0.1821,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "It Is My Time",
+      "name": "IT IS MY TIME",
       "key": "IT IS MY TIME",
       "draw": 2,
       "rating": 88,
@@ -691,14 +697,14 @@
       "weight": 52.5,
       "odds": null,
       "oddsDecimal": null,
-      "score": 50.4,
+      "score": 50.3,
       "factors": {
         "form": 0.631,
         "rating": 0.056,
         "distance": 0.673,
         "going": 0.675,
         "draw": 0.929,
-        "jockey": 0.495,
+        "jockey": 0.464,
         "trainer": 0.422,
         "weight": 0.938,
         "headToHead": 0,
@@ -710,7 +716,7 @@
         "distance": 6.73,
         "going": 5.4,
         "draw": 5.57,
-        "jockey": 1.48,
+        "jockey": 1.39,
         "trainer": 2.11,
         "weight": 5.63,
         "headToHead": 0,
@@ -725,12 +731,12 @@
         "meetings": 4,
         "smallSample": true,
         "beats": [
-          "Witch Hazel"
+          "WITCH HAZEL"
         ],
         "losesTo": [
-          "Witch Hazel",
+          "WITCH HAZEL",
           "Voorloopertjie",
-          "Blind Date"
+          "BLIND DATE"
         ]
       },
       "recentForm": [
@@ -744,12 +750,12 @@
         "record": "2-15"
       },
       "jockeyRec": {
-        "starts": 338,
-        "wins": 47,
-        "places": 134,
-        "winPct": 14,
-        "placePct": 40,
-        "record": "47-338"
+        "starts": 122,
+        "wins": 14,
+        "places": 40,
+        "winPct": 11,
+        "placePct": 33,
+        "record": "14-122"
       },
       "trainerRec": {
         "starts": 213,
@@ -773,28 +779,28 @@
       "reasoning": [
         "2nd of 6 last start.",
         "Why it can win: drawn 2 — a handy low draw; well-in at the weights (52.5kg).",
-        "Against it: beaten by Witch Hazel, Voorloopertjie before; stable out of form.",
-        "Has beaten Witch Hazel before (H2H 1-3 ⚠ small sample)."
+        "Against it: lightly-supported jockey booking; beaten by WITCH HAZEL, Voorloopertjie before.",
+        "Has beaten WITCH HAZEL before (H2H 1-3 ⚠ small sample)."
       ],
       "_strengths": [
         "draw",
         "weight"
       ],
       "_concerns": [
-        "headToHead",
-        "trainer"
+        "jockey",
+        "headToHead"
       ],
       "_strReasons": [
         "drawn 2 — a handy low draw",
         "well-in at the weights (52.5kg)"
       ],
       "_conReasons": [
-        "beaten by Witch Hazel, Voorloopertjie before",
-        "stable out of form"
+        "lightly-supported jockey booking",
+        "beaten by WITCH HAZEL, Voorloopertjie before"
       ],
       "rank": 7,
-      "pWin": 0.0787,
-      "pPlace": 0.1706,
+      "pWin": 0.0768,
+      "pPlace": 0.1675,
       "pMarket": null,
       "edge": null
     }
@@ -804,7 +810,7 @@
       "no": null,
       "name": "Coast Of The Sun",
       "rank": 1,
-      "score": 75.7,
+      "score": 76.6,
       "rating": null,
       "draw": 6,
       "weight": 54,
@@ -821,8 +827,8 @@
         "distance": 1,
         "going": 1,
         "draw": 0.643,
-        "jockey": 0.581,
-        "trainer": 0.508,
+        "jockey": 0.554,
+        "trainer": 0.7,
         "weight": 0.75,
         "headToHead": 0.335,
         "recencyMargin": 1
@@ -830,7 +836,7 @@
     },
     {
       "no": null,
-      "name": "Blind Date",
+      "name": "BLIND DATE",
       "rank": 2,
       "score": 68.9,
       "rating": 88,
@@ -849,8 +855,8 @@
         "distance": 0.928,
         "going": 0.892,
         "draw": 0.714,
-        "jockey": 0.471,
-        "trainer": 0.521,
+        "jockey": 0.474,
+        "trainer": 0.517,
         "weight": 0.375,
         "headToHead": 1,
         "recencyMargin": 0.899
@@ -858,7 +864,7 @@
     },
     {
       "no": null,
-      "name": "Better Man",
+      "name": "BETTER MAN",
       "rank": 3,
       "score": 56,
       "rating": 105,
@@ -877,7 +883,7 @@
         "distance": 0.633,
         "going": 0.57,
         "draw": 0.857,
-        "jockey": 0.593,
+        "jockey": 0.603,
         "trainer": 0.409,
         "weight": 0,
         "headToHead": 0.298,
@@ -888,7 +894,7 @@
       "no": null,
       "name": "Voorloopertjie",
       "rank": 4,
-      "score": 54.9,
+      "score": 55,
       "rating": null,
       "draw": 4,
       "weight": 58.5,
@@ -905,7 +911,7 @@
         "distance": 0.729,
         "going": 0.639,
         "draw": 0.786,
-        "jockey": 0.542,
+        "jockey": 0.557,
         "trainer": 0.478,
         "weight": 0.188,
         "headToHead": 0.274,
@@ -914,7 +920,7 @@
     },
     {
       "no": null,
-      "name": "Kattekwaadkwadraad",
+      "name": "KATTEKWAADKWADRAAD",
       "rank": 5,
       "score": 54.3,
       "rating": 87,
@@ -933,8 +939,8 @@
         "distance": 0.773,
         "going": 0.749,
         "draw": 0.571,
-        "jockey": 0.509,
-        "trainer": 0.473,
+        "jockey": 0.535,
+        "trainer": 0.468,
         "weight": 1,
         "headToHead": 0.335,
         "recencyMargin": 0.837
@@ -942,9 +948,9 @@
     },
     {
       "no": null,
-      "name": "Witch Hazel",
+      "name": "WITCH HAZEL",
       "rank": 6,
-      "score": 51.8,
+      "score": 51.9,
       "rating": 87,
       "draw": 1,
       "weight": 55.5,
@@ -961,8 +967,8 @@
         "distance": 0.801,
         "going": 0.775,
         "draw": 1,
-        "jockey": 0.456,
-        "trainer": 0.484,
+        "jockey": 0.503,
+        "trainer": 0.468,
         "weight": 0.563,
         "headToHead": 0.104,
         "recencyMargin": 0.882
@@ -970,9 +976,9 @@
     },
     {
       "no": null,
-      "name": "It Is My Time",
+      "name": "IT IS MY TIME",
       "rank": 7,
-      "score": 50.4,
+      "score": 50.3,
       "rating": 88,
       "draw": 2,
       "weight": 52.5,
@@ -989,7 +995,7 @@
         "distance": 0.673,
         "going": 0.675,
         "draw": 0.929,
-        "jockey": 0.495,
+        "jockey": 0.464,
         "trainer": 0.422,
         "weight": 0.938,
         "headToHead": 0,
@@ -999,23 +1005,23 @@
   ],
   "headToHead": [
     {
-      "name": "Blind Date",
+      "name": "BLIND DATE",
       "key": "BLIND DATE",
       "points": 3.262,
       "wins": 3,
       "losses": 0,
       "meetings": 3,
       "beats": [
-        "It Is My Time",
+        "IT IS MY TIME",
         "Voorloopertjie",
-        "Better Man"
+        "BETTER MAN"
       ],
       "losesTo": [],
       "record": "3-0",
       "smallSample": true
     },
     {
-      "name": "Kattekwaadkwadraad",
+      "name": "KATTEKWAADKWADRAAD",
       "key": "KATTEKWAADKWADRAAD",
       "points": 0,
       "wins": 0,
@@ -1039,7 +1045,7 @@
       "smallSample": false
     },
     {
-      "name": "Better Man",
+      "name": "BETTER MAN",
       "key": "BETTER MAN",
       "points": -0.181,
       "wins": 1,
@@ -1049,7 +1055,7 @@
         "Voorloopertjie"
       ],
       "losesTo": [
-        "Blind Date"
+        "BLIND DATE"
       ],
       "record": "1-1",
       "smallSample": true
@@ -1062,53 +1068,53 @@
       "losses": 2,
       "meetings": 4,
       "beats": [
-        "Witch Hazel",
-        "It Is My Time"
+        "WITCH HAZEL",
+        "IT IS MY TIME"
       ],
       "losesTo": [
-        "Better Man",
-        "Blind Date"
+        "BETTER MAN",
+        "BLIND DATE"
       ],
       "record": "2-2",
       "smallSample": true
     },
     {
-      "name": "Witch Hazel",
+      "name": "WITCH HAZEL",
       "key": "WITCH HAZEL",
       "points": -1.135,
       "wins": 1,
       "losses": 2,
       "meetings": 3,
       "beats": [
-        "It Is My Time"
+        "IT IS MY TIME"
       ],
       "losesTo": [
-        "It Is My Time",
+        "IT IS MY TIME",
         "Voorloopertjie"
       ],
       "record": "1-2",
       "smallSample": true
     },
     {
-      "name": "It Is My Time",
+      "name": "IT IS MY TIME",
       "key": "IT IS MY TIME",
       "points": -1.644,
       "wins": 1,
       "losses": 3,
       "meetings": 4,
       "beats": [
-        "Witch Hazel"
+        "WITCH HAZEL"
       ],
       "losesTo": [
-        "Witch Hazel",
+        "WITCH HAZEL",
         "Voorloopertjie",
-        "Blind Date"
+        "BLIND DATE"
       ],
       "record": "1-3",
       "smallSample": true
     }
   ],
-  "strongest": "Blind Date",
+  "strongest": "BLIND DATE",
   "places": 2,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }

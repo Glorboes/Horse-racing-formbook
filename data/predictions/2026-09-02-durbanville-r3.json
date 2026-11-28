@@ -9,13 +9,13 @@
   "surface": null,
   "classLabel": "Maiden",
   "source": "sportinglife",
-  "generated": "2026-11-28T09:23:45.546Z",
+  "generated": "2026-11-28T11:37:26.764Z",
   "settled": false,
   "marketPriced": false,
   "backfilled": true,
   "ranked": [
     {
-      "name": "Love Her Madly",
+      "name": "LOVE HER MADLY",
       "key": "LOVE HER MADLY",
       "draw": 10,
       "rating": 34,
@@ -31,7 +31,7 @@
         "distance": 0.856,
         "going": 0.935,
         "draw": 0.5,
-        "jockey": 0.616,
+        "jockey": 0.619,
         "trainer": 0.416,
         "weight": 0,
         "headToHead": 1,
@@ -43,7 +43,7 @@
         "distance": 8.56,
         "going": 7.48,
         "draw": 3,
-        "jockey": 1.85,
+        "jockey": 1.86,
         "trainer": 2.08,
         "weight": 0,
         "headToHead": 12,
@@ -58,8 +58,8 @@
         "meetings": 2,
         "smallSample": true,
         "beats": [
-          "Kim Chanel",
-          "Mac D"
+          "KIM CHANEL",
+          "MAC D"
         ],
         "losesTo": []
       },
@@ -74,12 +74,12 @@
         "record": "1-8"
       },
       "jockeyRec": {
-        "starts": 196,
-        "wins": 35,
-        "places": 102,
+        "starts": 171,
+        "wins": 31,
+        "places": 90,
         "winPct": 18,
-        "placePct": 52,
-        "record": "35-196"
+        "placePct": 53,
+        "record": "31-171"
       },
       "trainerRec": {
         "starts": 85,
@@ -97,10 +97,10 @@
       "classMove": null,
       "reasoning": [
         "Beaten only 0.80L into 3rd last start — right there.",
-        "Why it can win: handles the Good going; has beaten Kim Chanel, Mac D; hitting the line hard lately.",
+        "Why it can win: handles the Good going; has beaten KIM CHANEL, MAC D; hitting the line hard lately.",
         "Against it: drawn wide (10); top-weight (60kg).",
         "Jockey R Fourie in form (18% strike).",
-        "Has beaten Kim Chanel, Mac D before (H2H 2-0 ⚠ small sample)."
+        "Has beaten KIM CHANEL, MAC D before (H2H 2-0 ⚠ small sample)."
       ],
       "_strengths": [
         "going",
@@ -113,7 +113,7 @@
       ],
       "_strReasons": [
         "handles the Good going",
-        "has beaten Kim Chanel, Mac D",
+        "has beaten KIM CHANEL, MAC D",
         "hitting the line hard lately"
       ],
       "_conReasons": [
@@ -121,8 +121,8 @@
         "top-weight (60kg)"
       ],
       "rank": 1,
-      "pWin": 0.1781,
-      "pPlace": 0.4907,
+      "pWin": 0.1782,
+      "pPlace": 0.491,
       "pMarket": null,
       "edge": null
     },
@@ -136,14 +136,14 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 51.2,
+      "score": 51.3,
       "factors": {
         "form": 0.4,
         "rating": 0.5,
         "distance": 0.5,
         "going": 0.5,
         "draw": 1,
-        "jockey": 0.47,
+        "jockey": 0.472,
         "trainer": 0.556,
         "weight": 1,
         "headToHead": 0.334,
@@ -181,12 +181,12 @@
         "record": "0-16"
       },
       "jockeyRec": {
-        "starts": 161,
-        "wins": 15,
-        "places": 48,
+        "starts": 117,
+        "wins": 11,
+        "places": 35,
         "winPct": 9,
         "placePct": 30,
-        "record": "15-161"
+        "record": "11-117"
       },
       "trainerRec": {
         "starts": 61,
@@ -195,7 +195,12 @@
         "winPct": 15,
         "record": "9-61"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
         "Why it can win: drawn 1 — a handy low draw; stable in form (15%).",
@@ -219,13 +224,13 @@
         "questions on the going"
       ],
       "rank": 2,
-      "pWin": 0.1275,
-      "pPlace": 0.3783,
+      "pWin": 0.1281,
+      "pPlace": 0.3799,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Miss Arizona",
+      "name": "MISS ARIZONA",
       "key": "MISS ARIZONA",
       "draw": 6,
       "rating": 24,
@@ -234,15 +239,15 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 49.1,
+      "score": 49.3,
       "factors": {
         "form": 0.482,
         "rating": 0,
         "distance": 0.907,
         "going": 0.5,
         "draw": 0.722,
-        "jockey": 0.709,
-        "trainer": 0.569,
+        "jockey": 0.782,
+        "trainer": 0.563,
         "weight": 1,
         "headToHead": 0.334,
         "recencyMargin": 0.506
@@ -253,8 +258,8 @@
         "distance": 9.07,
         "going": 4,
         "draw": 4.33,
-        "jockey": 2.13,
-        "trainer": 2.84,
+        "jockey": 2.35,
+        "trainer": 2.82,
         "weight": 6,
         "headToHead": 4.01,
         "recencyMargin": 6.07
@@ -274,26 +279,26 @@
         "Beaten only half a length into 2nd last start — right there."
       ],
       "combo": {
-        "starts": 8,
+        "starts": 7,
         "wins": 2,
         "places": 4,
-        "winPct": 25,
-        "record": "2-8"
+        "winPct": 29,
+        "record": "2-7"
       },
       "jockeyRec": {
-        "starts": 96,
-        "wins": 23,
-        "places": 46,
-        "winPct": 24,
-        "placePct": 48,
-        "record": "23-96"
+        "starts": 24,
+        "wins": 8,
+        "places": 13,
+        "winPct": 33,
+        "placePct": 54,
+        "record": "8-24"
       },
       "trainerRec": {
-        "starts": 359,
-        "wins": 54,
-        "places": 147,
+        "starts": 353,
+        "wins": 52,
+        "places": 144,
         "winPct": 15,
-        "record": "54-359"
+        "record": "52-353"
       },
       "partnership": {
         "starts": 0,
@@ -304,9 +309,9 @@
       "classMove": null,
       "reasoning": [
         "Beaten only half a length into 2nd last start — right there.",
-        "Why it can win: placed at this trip before; 24%-strike jockey booked; stable in form (15%).",
+        "Why it can win: placed at this trip before; 33%-strike jockey booked; stable in form (15%).",
         "Against it: lower-rated (MR 24); questions on the going.",
-        "Jockey G Lerena in form (24% strike)."
+        "Jockey G Lerena in form (33% strike)."
       ],
       "_strengths": [
         "distance",
@@ -319,7 +324,7 @@
       ],
       "_strReasons": [
         "placed at this trip before",
-        "24%-strike jockey booked",
+        "33%-strike jockey booked",
         "stable in form (15%)"
       ],
       "_conReasons": [
@@ -327,13 +332,13 @@
         "questions on the going"
       ],
       "rank": 3,
-      "pWin": 0.1136,
-      "pPlace": 0.3436,
+      "pWin": 0.1148,
+      "pPlace": 0.3467,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "One Step",
+      "name": "ONE STEP",
       "key": "ONE STEP",
       "draw": 4,
       "rating": null,
@@ -342,14 +347,14 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 49,
+      "score": 48.9,
       "factors": {
         "form": 0.364,
         "rating": 0.5,
         "distance": 0.605,
         "going": 0.48,
         "draw": 0.833,
-        "jockey": 0.579,
+        "jockey": 0.562,
         "trainer": 0.457,
         "weight": 1,
         "headToHead": 0.334,
@@ -361,7 +366,7 @@
         "distance": 6.05,
         "going": 3.84,
         "draw": 5,
-        "jockey": 1.74,
+        "jockey": 1.69,
         "trainer": 2.29,
         "weight": 6,
         "headToHead": 4.01,
@@ -389,12 +394,12 @@
         "record": "0-5"
       },
       "jockeyRec": {
-        "starts": 94,
-        "wins": 15,
-        "places": 36,
+        "starts": 32,
+        "wins": 5,
+        "places": 12,
         "winPct": 16,
         "placePct": 38,
-        "record": "15-94"
+        "record": "5-32"
       },
       "trainerRec": {
         "starts": 140,
@@ -437,8 +442,8 @@
         "questions on the going"
       ],
       "rank": 4,
-      "pWin": 0.113,
-      "pPlace": 0.342,
+      "pWin": 0.1123,
+      "pPlace": 0.3403,
       "pMarket": null,
       "edge": null
     },
@@ -459,7 +464,7 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.667,
-        "jockey": 0.409,
+        "jockey": 0.415,
         "trainer": 0.537,
         "weight": 1,
         "headToHead": 0.334,
@@ -471,7 +476,7 @@
         "distance": 5,
         "going": 4,
         "draw": 4,
-        "jockey": 1.23,
+        "jockey": 1.25,
         "trainer": 2.69,
         "weight": 6,
         "headToHead": 4.01,
@@ -491,12 +496,12 @@
       "recentForm": [],
       "combo": null,
       "jockeyRec": {
-        "starts": 25,
+        "starts": 23,
         "wins": 1,
-        "places": 6,
+        "places": 4,
         "winPct": 4,
-        "placePct": 24,
-        "record": "1-25"
+        "placePct": 17,
+        "record": "1-23"
       },
       "trainerRec": {
         "starts": 44,
@@ -505,25 +510,35 @@
         "winPct": 14,
         "record": "6-44"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
+        "Why it can win: stable in form (14%).",
         "Against it: up in class; questions on the going.",
         "No form data — scored on today's racecard only."
       ],
-      "_strengths": [],
+      "_strengths": [
+        "trainer"
+      ],
       "_concerns": [
         "rating",
         "going"
       ],
-      "_strReasons": [],
+      "_strReasons": [
+        "stable in form (14%)"
+      ],
       "_conReasons": [
         "up in class",
         "questions on the going"
       ],
       "rank": 5,
-      "pWin": 0.1124,
-      "pPlace": 0.3404,
+      "pWin": 0.1123,
+      "pPlace": 0.3403,
       "pMarket": null,
       "edge": null
     },
@@ -537,7 +552,7 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 48.2,
+      "score": 48.1,
       "factors": {
         "form": 0.4,
         "rating": 0.5,
@@ -545,7 +560,7 @@
         "going": 0.5,
         "draw": 0.556,
         "jockey": 0.394,
-        "trainer": 0.55,
+        "trainer": 0.529,
         "weight": 1,
         "headToHead": 0.334,
         "recencyMargin": 0.4
@@ -557,7 +572,7 @@
         "going": 4,
         "draw": 3.33,
         "jockey": 1.18,
-        "trainer": 2.75,
+        "trainer": 2.64,
         "weight": 6,
         "headToHead": 4.01,
         "recencyMargin": 4.8
@@ -590,13 +605,18 @@
         "record": "4-88"
       },
       "trainerRec": {
-        "starts": 113,
-        "wins": 16,
-        "places": 42,
-        "winPct": 14,
-        "record": "16-113"
+        "starts": 109,
+        "wins": 14,
+        "places": 39,
+        "winPct": 13,
+        "record": "14-109"
       },
-      "partnership": null,
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
       "classMove": null,
       "reasoning": [
         "Against it: lightly-supported jockey booking; up in class.",
@@ -613,13 +633,13 @@
         "up in class"
       ],
       "rank": 6,
-      "pWin": 0.1082,
-      "pPlace": 0.3295,
+      "pWin": 0.1075,
+      "pPlace": 0.3277,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Kim Chanel",
+      "name": "KIM CHANEL",
       "key": "KIM CHANEL",
       "draw": 5,
       "rating": 65,
@@ -635,7 +655,7 @@
         "distance": 0.35,
         "going": 0.458,
         "draw": 0.778,
-        "jockey": 0.445,
+        "jockey": 0.448,
         "trainer": 0.441,
         "weight": 0,
         "headToHead": 0.002,
@@ -647,7 +667,7 @@
         "distance": 3.5,
         "going": 3.67,
         "draw": 4.67,
-        "jockey": 1.33,
+        "jockey": 1.34,
         "trainer": 2.21,
         "weight": 0,
         "headToHead": 0.02,
@@ -663,7 +683,7 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Love Her Madly"
+          "LOVE HER MADLY"
         ]
       },
       "recentForm": [
@@ -677,12 +697,12 @@
         "record": "1-20"
       },
       "jockeyRec": {
-        "starts": 128,
+        "starts": 125,
         "wins": 10,
         "places": 35,
         "winPct": 8,
-        "placePct": 27,
-        "record": "10-128"
+        "placePct": 28,
+        "record": "10-125"
       },
       "trainerRec": {
         "starts": 106,
@@ -708,7 +728,7 @@
         "Why it can win: top-rated in the field (MR 65).",
         "Against it: unproven at this trip; questions on the going.",
         "Moving in class: Maiden Plate → Maiden since last run.",
-        "Beaten by Love Her Madly in the past (H2H 0-1 ⚠ small sample)."
+        "Beaten by LOVE HER MADLY in the past (H2H 0-1 ⚠ small sample)."
       ],
       "_strengths": [
         "rating"
@@ -725,13 +745,13 @@
         "questions on the going"
       ],
       "rank": 7,
-      "pWin": 0.0996,
-      "pPlace": 0.3069,
+      "pWin": 0.0995,
+      "pPlace": 0.3067,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Summer Lake",
+      "name": "SUMMER LAKE",
       "key": "SUMMER LAKE",
       "draw": 2,
       "rating": null,
@@ -740,7 +760,7 @@
       "weight": 58,
       "odds": null,
       "oddsDecimal": null,
-      "score": 43.8,
+      "score": 43.7,
       "factors": {
         "form": 0.364,
         "rating": 0.5,
@@ -748,7 +768,7 @@
         "going": 0.5,
         "draw": 0.944,
         "jockey": 0.367,
-        "trainer": 0.55,
+        "trainer": 0.529,
         "weight": 1,
         "headToHead": 0.334,
         "recencyMargin": 0
@@ -760,7 +780,7 @@
         "going": 4,
         "draw": 5.67,
         "jockey": 1.1,
-        "trainer": 2.75,
+        "trainer": 2.64,
         "weight": 6,
         "headToHead": 4.01,
         "recencyMargin": 0
@@ -795,11 +815,11 @@
         "record": "2-73"
       },
       "trainerRec": {
-        "starts": 113,
-        "wins": 16,
-        "places": 42,
-        "winPct": 14,
-        "record": "16-113"
+        "starts": 109,
+        "wins": 14,
+        "places": 39,
+        "winPct": 13,
+        "record": "14-109"
       },
       "partnership": {
         "starts": 0,
@@ -828,13 +848,13 @@
         "well beaten lately"
       ],
       "rank": 8,
-      "pWin": 0.085,
-      "pPlace": 0.2668,
+      "pWin": 0.0844,
+      "pPlace": 0.2651,
       "pMarket": null,
       "edge": null
     },
     {
-      "name": "Mac D",
+      "name": "MAC D",
       "key": "MAC D",
       "draw": 3,
       "rating": null,
@@ -843,14 +863,14 @@
       "weight": 60,
       "odds": null,
       "oddsDecimal": null,
-      "score": 38.2,
+      "score": 38.3,
       "factors": {
         "form": 0.222,
         "rating": 0.5,
         "distance": 0.494,
         "going": 0.5,
         "draw": 0.889,
-        "jockey": 0.41,
+        "jockey": 0.416,
         "trainer": 0.39,
         "weight": 0,
         "headToHead": 0,
@@ -862,7 +882,7 @@
         "distance": 4.94,
         "going": 4,
         "draw": 5.33,
-        "jockey": 1.23,
+        "jockey": 1.25,
         "trainer": 1.95,
         "weight": 0,
         "headToHead": 0,
@@ -878,7 +898,7 @@
         "smallSample": true,
         "beats": [],
         "losesTo": [
-          "Love Her Madly"
+          "LOVE HER MADLY"
         ]
       },
       "recentForm": [
@@ -892,12 +912,12 @@
         "record": "0-5"
       },
       "jockeyRec": {
-        "starts": 57,
+        "starts": 54,
         "wins": 3,
         "places": 17,
-        "winPct": 5,
-        "placePct": 30,
-        "record": "3-57"
+        "winPct": 6,
+        "placePct": 31,
+        "record": "3-54"
       },
       "trainerRec": {
         "starts": 32,
@@ -918,7 +938,7 @@
         "8th of 10 last start.",
         "Why it can win: hitting the line hard lately; drawn 3 — a handy low draw.",
         "Against it: patchy recent form; stable out of form.",
-        "Beaten by Love Her Madly in the past (H2H 0-1 ⚠ small sample)."
+        "Beaten by LOVE HER MADLY in the past (H2H 0-1 ⚠ small sample)."
       ],
       "_strengths": [
         "recencyMargin",
@@ -937,8 +957,8 @@
         "stable out of form"
       ],
       "rank": 9,
-      "pWin": 0.0626,
-      "pPlace": 0.2017,
+      "pWin": 0.0628,
+      "pPlace": 0.2023,
       "pMarket": null,
       "edge": null
     }
@@ -946,7 +966,7 @@
   "comparison": [
     {
       "no": null,
-      "name": "Love Her Madly",
+      "name": "LOVE HER MADLY",
       "rank": 1,
       "score": 57.3,
       "rating": 34,
@@ -965,7 +985,7 @@
         "distance": 0.856,
         "going": 0.935,
         "draw": 0.5,
-        "jockey": 0.616,
+        "jockey": 0.619,
         "trainer": 0.416,
         "weight": 0,
         "headToHead": 1,
@@ -976,7 +996,7 @@
       "no": null,
       "name": "Wild Weather",
       "rank": 2,
-      "score": 51.2,
+      "score": 51.3,
       "rating": null,
       "draw": 1,
       "weight": 58,
@@ -993,7 +1013,7 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 1,
-        "jockey": 0.47,
+        "jockey": 0.472,
         "trainer": 0.556,
         "weight": 1,
         "headToHead": 0.334,
@@ -1002,9 +1022,9 @@
     },
     {
       "no": null,
-      "name": "Miss Arizona",
+      "name": "MISS ARIZONA",
       "rank": 3,
-      "score": 49.1,
+      "score": 49.3,
       "rating": 24,
       "draw": 6,
       "weight": 58,
@@ -1021,8 +1041,8 @@
         "distance": 0.907,
         "going": 0.5,
         "draw": 0.722,
-        "jockey": 0.709,
-        "trainer": 0.569,
+        "jockey": 0.782,
+        "trainer": 0.563,
         "weight": 1,
         "headToHead": 0.334,
         "recencyMargin": 0.506
@@ -1030,9 +1050,9 @@
     },
     {
       "no": null,
-      "name": "One Step",
+      "name": "ONE STEP",
       "rank": 4,
-      "score": 49,
+      "score": 48.9,
       "rating": null,
       "draw": 4,
       "weight": 58,
@@ -1049,7 +1069,7 @@
         "distance": 0.605,
         "going": 0.48,
         "draw": 0.833,
-        "jockey": 0.579,
+        "jockey": 0.562,
         "trainer": 0.457,
         "weight": 1,
         "headToHead": 0.334,
@@ -1077,7 +1097,7 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.667,
-        "jockey": 0.409,
+        "jockey": 0.415,
         "trainer": 0.537,
         "weight": 1,
         "headToHead": 0.334,
@@ -1088,7 +1108,7 @@
       "no": null,
       "name": "Venus",
       "rank": 6,
-      "score": 48.2,
+      "score": 48.1,
       "rating": null,
       "draw": 9,
       "weight": 58,
@@ -1106,7 +1126,7 @@
         "going": 0.5,
         "draw": 0.556,
         "jockey": 0.394,
-        "trainer": 0.55,
+        "trainer": 0.529,
         "weight": 1,
         "headToHead": 0.334,
         "recencyMargin": 0.4
@@ -1114,7 +1134,7 @@
     },
     {
       "no": null,
-      "name": "Kim Chanel",
+      "name": "KIM CHANEL",
       "rank": 7,
       "score": 46.7,
       "rating": 65,
@@ -1133,7 +1153,7 @@
         "distance": 0.35,
         "going": 0.458,
         "draw": 0.778,
-        "jockey": 0.445,
+        "jockey": 0.448,
         "trainer": 0.441,
         "weight": 0,
         "headToHead": 0.002,
@@ -1142,9 +1162,9 @@
     },
     {
       "no": null,
-      "name": "Summer Lake",
+      "name": "SUMMER LAKE",
       "rank": 8,
-      "score": 43.8,
+      "score": 43.7,
       "rating": null,
       "draw": 2,
       "weight": 58,
@@ -1162,7 +1182,7 @@
         "going": 0.5,
         "draw": 0.944,
         "jockey": 0.367,
-        "trainer": 0.55,
+        "trainer": 0.529,
         "weight": 1,
         "headToHead": 0.334,
         "recencyMargin": 0
@@ -1170,9 +1190,9 @@
     },
     {
       "no": null,
-      "name": "Mac D",
+      "name": "MAC D",
       "rank": 9,
-      "score": 38.2,
+      "score": 38.3,
       "rating": null,
       "draw": 3,
       "weight": 60,
@@ -1189,7 +1209,7 @@
         "distance": 0.494,
         "going": 0.5,
         "draw": 0.889,
-        "jockey": 0.41,
+        "jockey": 0.416,
         "trainer": 0.39,
         "weight": 0,
         "headToHead": 0,
@@ -1199,22 +1219,22 @@
   ],
   "headToHead": [
     {
-      "name": "Love Her Madly",
+      "name": "LOVE HER MADLY",
       "key": "LOVE HER MADLY",
       "points": 2.55,
       "wins": 2,
       "losses": 0,
       "meetings": 2,
       "beats": [
-        "Kim Chanel",
-        "Mac D"
+        "KIM CHANEL",
+        "MAC D"
       ],
       "losesTo": [],
       "record": "2-0",
       "smallSample": true
     },
     {
-      "name": "One Step",
+      "name": "ONE STEP",
       "key": "ONE STEP",
       "points": 0,
       "wins": 0,
@@ -1226,7 +1246,7 @@
       "smallSample": false
     },
     {
-      "name": "Miss Arizona",
+      "name": "MISS ARIZONA",
       "key": "MISS ARIZONA",
       "points": 0,
       "wins": 0,
@@ -1262,7 +1282,7 @@
       "smallSample": false
     },
     {
-      "name": "Summer Lake",
+      "name": "SUMMER LAKE",
       "key": "SUMMER LAKE",
       "points": 0,
       "wins": 0,
@@ -1286,7 +1306,7 @@
       "smallSample": false
     },
     {
-      "name": "Kim Chanel",
+      "name": "KIM CHANEL",
       "key": "KIM CHANEL",
       "points": -1.272,
       "wins": 0,
@@ -1294,13 +1314,13 @@
       "meetings": 1,
       "beats": [],
       "losesTo": [
-        "Love Her Madly"
+        "LOVE HER MADLY"
       ],
       "record": "0-1",
       "smallSample": true
     },
     {
-      "name": "Mac D",
+      "name": "MAC D",
       "key": "MAC D",
       "points": -1.278,
       "wins": 0,
@@ -1308,13 +1328,13 @@
       "meetings": 1,
       "beats": [],
       "losesTo": [
-        "Love Her Madly"
+        "LOVE HER MADLY"
       ],
       "record": "0-1",
       "smallSample": true
     }
   ],
-  "strongest": "Love Her Madly",
+  "strongest": "LOVE HER MADLY",
   "places": 3,
-  "probTemp": 18.26
+  "probTemp": 18.21
 }
