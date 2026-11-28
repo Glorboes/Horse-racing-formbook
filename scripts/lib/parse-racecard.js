@@ -167,6 +167,16 @@ function parseComputaform(text) {
     const rc = parseRaceBlock(block, starts[i].no);
     if (rc && rc.runners.length) races.push({ date, track: (track || '').trim() || null, time: starts[i].time, ...rc });
   }
+  // The same "N / HH:MM - TITLE" pattern also appears in the trainers'-comments
+  // and tips pages, which can yield a bogus second copy of a race (e.g. one
+  // "runner" lifted from a comment). Keep the copy with the most runners.
+  const byNo = new Map();
+  for (const r of races) {
+    const prev = byNo.get(r.race);
+    if (!prev || r.runners.length > prev.runners.length) byNo.set(r.race, r);
+  }
+  races.length = 0;
+  races.push(...[...byNo.values()].sort((a, b) => a.race - b.race));
 
   // enrich runners with career record + trainer/jockey from the detailed pages
   const detail = parseDetailedForm(text);

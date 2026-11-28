@@ -1,0 +1,1606 @@
+{
+  "id": "2026-11-29-hollywoodbets-kenilworth-r4",
+  "date": "2026-11-29",
+  "track": "HOLLYWOODBETS KENILWORTH",
+  "race": 4,
+  "time": "14:20",
+  "distance": 1400,
+  "going": null,
+  "surface": "Turf",
+  "classLabel": "Stakes",
+  "generated": "2026-11-28T11:32:56.441Z",
+  "settled": false,
+  "marketPriced": true,
+  "ranked": [
+    {
+      "name": "AYZAL",
+      "key": "AYZAL",
+      "draw": 3,
+      "rating": null,
+      "jockey": "K Steyn",
+      "trainer": "G S Kotzen",
+      "weight": 58,
+      "odds": "12/1",
+      "oddsDecimal": 12,
+      "score": 61.4,
+      "factors": {
+        "form": 0.625,
+        "rating": 0.5,
+        "distance": 0.75,
+        "going": 0.5,
+        "draw": 0.9,
+        "jockey": 0.328,
+        "trainer": 0.496,
+        "weight": 0.5,
+        "headToHead": 0.733,
+        "recencyMargin": 0.623
+      },
+      "contrib": {
+        "form": 11.25,
+        "rating": 8,
+        "distance": 7.5,
+        "going": 4,
+        "draw": 5.4,
+        "jockey": 0.98,
+        "trainer": 2.48,
+        "weight": 3,
+        "headToHead": 8.79,
+        "recencyMargin": 7.48
+      },
+      "knownRuns": 4,
+      "career": {
+        "starts": 7,
+        "wins": 1,
+        "seconds": 1,
+        "thirds": 0
+      },
+      "h2h": {
+        "record": "1-0",
+        "wins": 1,
+        "losses": 0,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [
+          "MEET THE KING"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "6th of 9 last start."
+      ],
+      "combo": {
+        "starts": 5,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-5"
+      },
+      "jockeyRec": {
+        "starts": 61,
+        "wins": 0,
+        "places": 4,
+        "winPct": 0,
+        "placePct": 7,
+        "record": "0-61"
+      },
+      "trainerRec": {
+        "starts": 214,
+        "wins": 21,
+        "places": 59,
+        "winPct": 10,
+        "record": "21-214"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Handicap",
+        "to": "Stakes",
+        "direction": "up"
+      },
+      "reasoning": [
+        "6th of 9 last start.",
+        "Why it can win: strong recent form; suited to this distance; higher class.",
+        "Against it: lightly-supported jockey booking.",
+        "Rising in class: Handicap → Stakes since last run.",
+        "Has beaten MEET THE KING before (H2H 1-0 ⚠ small sample).",
+        "Model/market disagree: model rank 1 vs market rank 9 (12/1)."
+      ],
+      "_strengths": [
+        "form",
+        "distance",
+        "rating"
+      ],
+      "_concerns": [
+        "jockey"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "suited to this distance",
+        "higher class"
+      ],
+      "_conReasons": [
+        "lightly-supported jockey booking"
+      ],
+      "marketRank": 9,
+      "rank": 1,
+      "marketDisagree": true,
+      "pWin": 0.1186,
+      "pPlace": 0.3486,
+      "pMarket": 0.0628,
+      "edge": 0.1116
+    },
+    {
+      "name": "LOVERS LANE",
+      "key": "LOVERS LANE",
+      "draw": 2,
+      "rating": 58,
+      "jockey": "G Wright",
+      "trainer": "P D Reeves",
+      "weight": 57,
+      "odds": "7/1",
+      "oddsDecimal": 7,
+      "score": 60.1,
+      "factors": {
+        "form": 0.554,
+        "rating": 0.31,
+        "distance": 0.871,
+        "going": 0.5,
+        "draw": 0.95,
+        "jockey": 0.438,
+        "trainer": 0.409,
+        "weight": 0.667,
+        "headToHead": 0.76,
+        "recencyMargin": 0.657
+      },
+      "contrib": {
+        "form": 9.97,
+        "rating": 4.97,
+        "distance": 8.71,
+        "going": 4,
+        "draw": 5.7,
+        "jockey": 1.31,
+        "trainer": 2.04,
+        "weight": 4,
+        "headToHead": 9.12,
+        "recencyMargin": 7.88
+      },
+      "knownRuns": 5,
+      "career": {
+        "starts": 44,
+        "wins": 3,
+        "seconds": 8,
+        "thirds": 4
+      },
+      "h2h": {
+        "record": "3-2",
+        "wins": 3,
+        "losses": 2,
+        "meetings": 5,
+        "smallSample": false,
+        "beats": [
+          "PACIFIC WATERS",
+          "DAWN’S EARLY LIGHT",
+          "HIAWATHA GOLDBERG"
+        ],
+        "losesTo": [
+          "DISTRICT MASTER",
+          "HIAWATHA GOLDBERG"
+        ]
+      },
+      "recentForm": [
+        "4th of 12 last start."
+      ],
+      "combo": {
+        "starts": 4,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-4"
+      },
+      "jockeyRec": {
+        "starts": 179,
+        "wins": 12,
+        "places": 46,
+        "winPct": 7,
+        "placePct": 26,
+        "record": "12-179"
+      },
+      "trainerRec": {
+        "starts": 119,
+        "wins": 6,
+        "places": 34,
+        "winPct": 5,
+        "record": "6-119"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "4th of 12 last start.",
+        "Why it can win: placed at this trip before; drawn 2 — a handy low draw; has beaten PACIFIC WATERS, DAWN’S EARLY LIGHT.",
+        "Against it: stable out of form; lightly-supported jockey booking.",
+        "Has beaten PACIFIC WATERS, DAWN’S EARLY LIGHT, HIAWATHA GOLDBERG before (H2H 3-2).",
+        "Model/market disagree: model rank 2 vs market rank 5 (7/1)."
+      ],
+      "_strengths": [
+        "distance",
+        "draw",
+        "headToHead"
+      ],
+      "_concerns": [
+        "trainer",
+        "jockey"
+      ],
+      "_strReasons": [
+        "placed at this trip before",
+        "drawn 2 — a handy low draw",
+        "has beaten PACIFIC WATERS, DAWN’S EARLY LIGHT"
+      ],
+      "_conReasons": [
+        "stable out of form",
+        "lightly-supported jockey booking"
+      ],
+      "marketRank": 5,
+      "rank": 2,
+      "marketDisagree": true,
+      "pWin": 0.1322,
+      "pPlace": 0.3815,
+      "pMarket": 0.102,
+      "edge": 0.0604
+    },
+    {
+      "name": "OH ISABELLA",
+      "key": "OH ISABELLA",
+      "draw": 6,
+      "rating": 55,
+      "jockey": "G Lerena",
+      "trainer": "L V Woodruff",
+      "weight": 58,
+      "odds": "6/1",
+      "oddsDecimal": 6,
+      "score": 53.3,
+      "factors": {
+        "form": 0.56,
+        "rating": 0.207,
+        "distance": 0.739,
+        "going": 0.5,
+        "draw": 0.75,
+        "jockey": 0.67,
+        "trainer": 0.571,
+        "weight": 0.5,
+        "headToHead": 0.52,
+        "recencyMargin": 0.651
+      },
+      "contrib": {
+        "form": 10.08,
+        "rating": 3.31,
+        "distance": 7.39,
+        "going": 4,
+        "draw": 4.5,
+        "jockey": 2.01,
+        "trainer": 2.85,
+        "weight": 3,
+        "headToHead": 6.23,
+        "recencyMargin": 7.81
+      },
+      "knownRuns": 5,
+      "career": {
+        "starts": 5,
+        "wins": 1,
+        "seconds": 0,
+        "thirds": 0
+      },
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "6th of 7 last start."
+      ],
+      "combo": {
+        "starts": 8,
+        "wins": 3,
+        "places": 5,
+        "winPct": 38,
+        "record": "3-8"
+      },
+      "jockeyRec": {
+        "starts": 163,
+        "wins": 31,
+        "places": 86,
+        "winPct": 19,
+        "placePct": 53,
+        "record": "31-163"
+      },
+      "trainerRec": {
+        "starts": 197,
+        "wins": 27,
+        "places": 70,
+        "winPct": 14,
+        "record": "27-197"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 1,
+        "places": 1,
+        "newPartnership": false,
+        "record": "1-1"
+      },
+      "classMove": {
+        "from": "Handicap",
+        "to": "Stakes",
+        "direction": "up"
+      },
+      "reasoning": [
+        "6th of 7 last start.",
+        "Why it can win: strong recent form; suited to this distance; 19%-strike jockey booked.",
+        "Rising in class: Handicap → Stakes since last run.",
+        "Jockey G Lerena in form (19% strike)."
+      ],
+      "_strengths": [
+        "form",
+        "distance",
+        "jockey"
+      ],
+      "_concerns": [],
+      "_strReasons": [
+        "strong recent form",
+        "suited to this distance",
+        "19%-strike jockey booked"
+      ],
+      "_conReasons": [],
+      "marketRank": 2,
+      "rank": 3,
+      "marketDisagree": false,
+      "pWin": 0.1143,
+      "pPlace": 0.3378,
+      "pMarket": 0.1166,
+      "edge": -0.0047
+    },
+    {
+      "name": "NOON DAY GUN",
+      "key": "NOON DAY GUN",
+      "draw": 8,
+      "rating": 54,
+      "jockey": "A Mgudlwa",
+      "trainer": "P D Reeves",
+      "weight": 61,
+      "odds": "7/1",
+      "oddsDecimal": 7,
+      "score": 51.9,
+      "factors": {
+        "form": 0.491,
+        "rating": 0.172,
+        "distance": 0.646,
+        "going": 0.5,
+        "draw": 0.65,
+        "jockey": 0.531,
+        "trainer": 0.409,
+        "weight": 0,
+        "headToHead": 1,
+        "recencyMargin": 0.69
+      },
+      "contrib": {
+        "form": 8.83,
+        "rating": 2.76,
+        "distance": 6.46,
+        "going": 4,
+        "draw": 3.9,
+        "jockey": 1.59,
+        "trainer": 2.04,
+        "weight": 0,
+        "headToHead": 12,
+        "recencyMargin": 8.28
+      },
+      "knownRuns": 9,
+      "career": {
+        "starts": 35,
+        "wins": 3,
+        "seconds": 3,
+        "thirds": 5
+      },
+      "h2h": {
+        "record": "4-1",
+        "wins": 4,
+        "losses": 1,
+        "meetings": 5,
+        "smallSample": false,
+        "beats": [
+          "DISTRICT MASTER",
+          "PACIFIC WATERS",
+          "MEET THE KING",
+          "MEET THE KING"
+        ],
+        "losesTo": [
+          "DISTRICT MASTER"
+        ]
+      },
+      "recentForm": [
+        "5th of 8 last start."
+      ],
+      "combo": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "winPct": 0,
+        "record": "0-1"
+      },
+      "jockeyRec": {
+        "starts": 172,
+        "wins": 20,
+        "places": 45,
+        "winPct": 12,
+        "placePct": 26,
+        "record": "20-172"
+      },
+      "trainerRec": {
+        "starts": 119,
+        "wins": 6,
+        "places": 34,
+        "winPct": 5,
+        "record": "6-119"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "5th of 8 last start.",
+        "Why it can win: has beaten DISTRICT MASTER, PACIFIC WATERS; hitting the line hard lately.",
+        "Against it: stable out of form; top-weight (61kg).",
+        "Has beaten DISTRICT MASTER, PACIFIC WATERS, MEET THE KING before (H2H 4-1)."
+      ],
+      "_strengths": [
+        "headToHead",
+        "recencyMargin"
+      ],
+      "_concerns": [
+        "trainer",
+        "weight"
+      ],
+      "_strReasons": [
+        "has beaten DISTRICT MASTER, PACIFIC WATERS",
+        "hitting the line hard lately"
+      ],
+      "_conReasons": [
+        "stable out of form",
+        "top-weight (61kg)"
+      ],
+      "marketRank": 6,
+      "rank": 4,
+      "marketDisagree": false,
+      "pWin": 0.1028,
+      "pPlace": 0.3087,
+      "pMarket": 0.102,
+      "edge": 0.0016
+    },
+    {
+      "name": "HIAWATHA GOLDBERG",
+      "key": "HIAWATHA GOLDBERG",
+      "draw": 10,
+      "rating": 57,
+      "jockey": "J P v’d Merwe",
+      "trainer": "R J Barrett",
+      "weight": 55,
+      "odds": "14/1",
+      "oddsDecimal": 14,
+      "score": 48.3,
+      "factors": {
+        "form": 0.344,
+        "rating": 0.276,
+        "distance": 0.522,
+        "going": 0.5,
+        "draw": 0.55,
+        "jockey": 0.533,
+        "trainer": 0.599,
+        "weight": 1,
+        "headToHead": 0.572,
+        "recencyMargin": 0.478
+      },
+      "contrib": {
+        "form": 6.19,
+        "rating": 4.41,
+        "distance": 5.22,
+        "going": 4,
+        "draw": 3.3,
+        "jockey": 1.6,
+        "trainer": 2.99,
+        "weight": 6,
+        "headToHead": 6.86,
+        "recencyMargin": 5.74
+      },
+      "knownRuns": 6,
+      "career": {
+        "starts": 37,
+        "wins": 2,
+        "seconds": 3,
+        "thirds": 2
+      },
+      "h2h": {
+        "record": "3-2",
+        "wins": 3,
+        "losses": 2,
+        "meetings": 5,
+        "smallSample": false,
+        "beats": [
+          "LOVERS LANE",
+          "PACIFIC WATERS",
+          "GRAVITY"
+        ],
+        "losesTo": [
+          "LOVERS LANE",
+          "GRAVITY"
+        ]
+      },
+      "recentForm": [
+        "8th of 8 last start."
+      ],
+      "combo": {
+        "starts": 4,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0,
+        "record": "0-4"
+      },
+      "jockeyRec": {
+        "starts": 299,
+        "wins": 35,
+        "places": 111,
+        "winPct": 12,
+        "placePct": 37,
+        "record": "35-299"
+      },
+      "trainerRec": {
+        "starts": 57,
+        "wins": 9,
+        "places": 22,
+        "winPct": 16,
+        "record": "9-57"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "8th of 8 last start.",
+        "Why it can win: well-in at the weights (55kg); stable in form (16%).",
+        "Against it: drawn wide (10); well beaten lately.",
+        "Has beaten LOVERS LANE, PACIFIC WATERS, GRAVITY before (H2H 3-2).",
+        "Model/market disagree: model rank 5 vs market rank 10 (14/1)."
+      ],
+      "_strengths": [
+        "weight",
+        "trainer"
+      ],
+      "_concerns": [
+        "draw",
+        "recencyMargin"
+      ],
+      "_strReasons": [
+        "well-in at the weights (55kg)",
+        "stable in form (16%)"
+      ],
+      "_conReasons": [
+        "drawn wide (10)",
+        "well beaten lately"
+      ],
+      "marketRank": 10,
+      "rank": 5,
+      "marketDisagree": true,
+      "pWin": 0.0698,
+      "pPlace": 0.2182,
+      "pMarket": 0.0544,
+      "edge": 0.0307
+    },
+    {
+      "name": "GRAVITY",
+      "key": "GRAVITY",
+      "draw": 5,
+      "rating": 62,
+      "jockey": "T Godden",
+      "trainer": "P Botha",
+      "weight": 58,
+      "odds": "6/1",
+      "oddsDecimal": 6,
+      "score": 47.9,
+      "factors": {
+        "form": 0.303,
+        "rating": 0.448,
+        "distance": 0.396,
+        "going": 0.5,
+        "draw": 0.8,
+        "jockey": 0.599,
+        "trainer": 0.476,
+        "weight": 0.5,
+        "headToHead": 0.544,
+        "recencyMargin": 0.575
+      },
+      "contrib": {
+        "form": 5.46,
+        "rating": 7.17,
+        "distance": 3.96,
+        "going": 4,
+        "draw": 4.8,
+        "jockey": 1.8,
+        "trainer": 2.38,
+        "weight": 3,
+        "headToHead": 6.52,
+        "recencyMargin": 6.91
+      },
+      "knownRuns": 8,
+      "career": {
+        "starts": 47,
+        "wins": 3,
+        "seconds": 4,
+        "thirds": 7
+      },
+      "h2h": {
+        "record": "1-1",
+        "wins": 1,
+        "losses": 1,
+        "meetings": 2,
+        "smallSample": true,
+        "beats": [
+          "HIAWATHA GOLDBERG"
+        ],
+        "losesTo": [
+          "HIAWATHA GOLDBERG"
+        ]
+      },
+      "recentForm": [
+        "6th of 10 last start."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 278,
+        "wins": 42,
+        "places": 111,
+        "winPct": 15,
+        "placePct": 40,
+        "record": "42-278"
+      },
+      "trainerRec": {
+        "starts": 172,
+        "wins": 15,
+        "places": 41,
+        "winPct": 9,
+        "record": "15-172"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "6th of 10 last start.",
+        "Against it: unproven at this trip; patchy recent form.",
+        "Has beaten HIAWATHA GOLDBERG before (H2H 1-1 ⚠ small sample).",
+        "Model/market disagree: model rank 6 vs market rank 3 (6/1)."
+      ],
+      "_strengths": [],
+      "_concerns": [
+        "distance",
+        "form"
+      ],
+      "_strReasons": [],
+      "_conReasons": [
+        "unproven at this trip",
+        "patchy recent form"
+      ],
+      "marketRank": 3,
+      "rank": 6,
+      "marketDisagree": true,
+      "pWin": 0.0999,
+      "pPlace": 0.3011,
+      "pMarket": 0.1166,
+      "edge": -0.0334
+    },
+    {
+      "name": "DAWN’S EARLY LIGHT",
+      "key": "DAWNS EARLY LIGHT",
+      "draw": 9,
+      "rating": 72,
+      "jockey": "K de Melo",
+      "trainer": "D A McLachlan",
+      "weight": 61,
+      "odds": "7/1",
+      "oddsDecimal": 7,
+      "score": 47.5,
+      "factors": {
+        "form": 0.281,
+        "rating": 0.793,
+        "distance": 0.533,
+        "going": 0.5,
+        "draw": 0.6,
+        "jockey": 0.704,
+        "trainer": 0.465,
+        "weight": 0,
+        "headToHead": 0.353,
+        "recencyMargin": 0.519
+      },
+      "contrib": {
+        "form": 5.06,
+        "rating": 12.69,
+        "distance": 5.33,
+        "going": 4,
+        "draw": 3.6,
+        "jockey": 2.11,
+        "trainer": 2.33,
+        "weight": 0,
+        "headToHead": 4.24,
+        "recencyMargin": 6.23
+      },
+      "knownRuns": 6,
+      "career": {
+        "starts": 22,
+        "wins": 2,
+        "seconds": 1,
+        "thirds": 2
+      },
+      "h2h": {
+        "record": "0-1",
+        "wins": 0,
+        "losses": 1,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "LOVERS LANE"
+        ]
+      },
+      "recentForm": [
+        "7th of 9 last start."
+      ],
+      "combo": {
+        "starts": 3,
+        "wins": 1,
+        "places": 3,
+        "winPct": 33,
+        "record": "1-3"
+      },
+      "jockeyRec": {
+        "starts": 495,
+        "wins": 101,
+        "places": 241,
+        "winPct": 20,
+        "placePct": 49,
+        "record": "101-495"
+      },
+      "trainerRec": {
+        "starts": 220,
+        "wins": 18,
+        "places": 59,
+        "winPct": 8,
+        "record": "18-220"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "7th of 9 last start.",
+        "Why it can win: 20%-strike jockey booked; well-rated (MR 72).",
+        "Against it: top-weight (61kg); patchy recent form.",
+        "Jockey K de Melo in form (20% strike).",
+        "Beaten by LOVERS LANE in the past (H2H 0-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "jockey",
+        "rating"
+      ],
+      "_concerns": [
+        "weight",
+        "form"
+      ],
+      "_strReasons": [
+        "20%-strike jockey booked",
+        "well-rated (MR 72)"
+      ],
+      "_conReasons": [
+        "top-weight (61kg)",
+        "patchy recent form"
+      ],
+      "marketRank": 7,
+      "rank": 7,
+      "marketDisagree": false,
+      "pWin": 0.0917,
+      "pPlace": 0.2793,
+      "pMarket": 0.102,
+      "edge": -0.0206
+    },
+    {
+      "name": "MEET THE KING",
+      "key": "MEET THE KING",
+      "draw": 7,
+      "rating": 78,
+      "jockey": "A Fortune",
+      "trainer": "J S Snaith",
+      "weight": 61,
+      "odds": "6/1",
+      "oddsDecimal": 6,
+      "score": 44.8,
+      "factors": {
+        "form": 0.26,
+        "rating": 1,
+        "distance": 0.457,
+        "going": 0.5,
+        "draw": 0.7,
+        "jockey": 0.703,
+        "trainer": 0.622,
+        "weight": 0,
+        "headToHead": 0,
+        "recencyMargin": 0.365
+      },
+      "contrib": {
+        "form": 4.67,
+        "rating": 16,
+        "distance": 4.57,
+        "going": 4,
+        "draw": 4.2,
+        "jockey": 2.11,
+        "trainer": 3.11,
+        "weight": 0,
+        "headToHead": 0,
+        "recencyMargin": 4.39
+      },
+      "knownRuns": 6,
+      "career": {
+        "starts": 12,
+        "wins": 1,
+        "seconds": 0,
+        "thirds": 2
+      },
+      "h2h": {
+        "record": "0-3",
+        "wins": 0,
+        "losses": 3,
+        "meetings": 3,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "AYZAL",
+          "NOON DAY GUN",
+          "NOON DAY GUN"
+        ]
+      },
+      "recentForm": [
+        "6th of 6 last start."
+      ],
+      "combo": {
+        "starts": 35,
+        "wins": 6,
+        "places": 14,
+        "winPct": 17,
+        "record": "6-35"
+      },
+      "jockeyRec": {
+        "starts": 129,
+        "wins": 27,
+        "places": 63,
+        "winPct": 21,
+        "placePct": 49,
+        "record": "27-129"
+      },
+      "trainerRec": {
+        "starts": 661,
+        "wins": 107,
+        "places": 283,
+        "winPct": 16,
+        "record": "107-661"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": null,
+      "reasoning": [
+        "6th of 6 last start.",
+        "Why it can win: top-rated in the field (MR 78); stable in form (16%); 21%-strike jockey booked.",
+        "Against it: patchy recent form; top-weight (61kg).",
+        "Jockey A Fortune in form (21% strike).",
+        "Beaten by AYZAL, NOON DAY GUN in the past (H2H 0-3 ⚠ small sample).",
+        "Model/market disagree: model rank 8 vs market rank 4 (6/1)."
+      ],
+      "_strengths": [
+        "rating",
+        "trainer",
+        "jockey"
+      ],
+      "_concerns": [
+        "form",
+        "weight"
+      ],
+      "_strReasons": [
+        "top-rated in the field (MR 78)",
+        "stable in form (16%)",
+        "21%-strike jockey booked"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "top-weight (61kg)"
+      ],
+      "marketRank": 4,
+      "rank": 8,
+      "marketDisagree": true,
+      "pWin": 0.0934,
+      "pPlace": 0.2839,
+      "pMarket": 0.1166,
+      "edge": -0.0464
+    },
+    {
+      "name": "DISTRICT MASTER",
+      "key": "DISTRICT MASTER",
+      "draw": 1,
+      "rating": 49,
+      "jockey": null,
+      "trainer": null,
+      "weight": 57,
+      "odds": "8/1",
+      "oddsDecimal": 8,
+      "score": 44.2,
+      "factors": {
+        "form": 0.35,
+        "rating": 0,
+        "distance": 0.502,
+        "going": 0.5,
+        "draw": 1,
+        "jockey": 0.5,
+        "trainer": 0.5,
+        "weight": 0.667,
+        "headToHead": 0.57,
+        "recencyMargin": 0.522
+      },
+      "contrib": {
+        "form": 6.31,
+        "rating": 0,
+        "distance": 5.02,
+        "going": 4,
+        "draw": 6,
+        "jockey": 1.5,
+        "trainer": 2.5,
+        "weight": 4,
+        "headToHead": 6.84,
+        "recencyMargin": 6.27
+      },
+      "knownRuns": 9,
+      "career": null,
+      "h2h": {
+        "record": "2-1",
+        "wins": 2,
+        "losses": 1,
+        "meetings": 3,
+        "smallSample": true,
+        "beats": [
+          "LOVERS LANE",
+          "NOON DAY GUN"
+        ],
+        "losesTo": [
+          "NOON DAY GUN"
+        ]
+      },
+      "recentForm": [
+        "6th of 7 last start."
+      ],
+      "combo": null,
+      "jockeyRec": null,
+      "trainerRec": null,
+      "partnership": null,
+      "classMove": {
+        "from": "MR 74 Handicap",
+        "to": "Stakes",
+        "direction": "change"
+      },
+      "reasoning": [
+        "6th of 7 last start.",
+        "Why it can win: drawn 1 — a handy low draw; carries 57kg.",
+        "Against it: lower-rated (MR 49); unproven at this trip.",
+        "Moving in class: MR 74 Handicap → Stakes since last run.",
+        "Has beaten LOVERS LANE, NOON DAY GUN before (H2H 2-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "draw",
+        "weight"
+      ],
+      "_concerns": [
+        "rating",
+        "distance"
+      ],
+      "_strReasons": [
+        "drawn 1 — a handy low draw",
+        "carries 57kg"
+      ],
+      "_conReasons": [
+        "lower-rated (MR 49)",
+        "unproven at this trip"
+      ],
+      "marketRank": 8,
+      "rank": 9,
+      "marketDisagree": false,
+      "pWin": 0.0793,
+      "pPlace": 0.2453,
+      "pMarket": 0.0907,
+      "edge": -0.0227
+    },
+    {
+      "name": "PACIFIC WATERS",
+      "key": "PACIFIC WATERS",
+      "draw": 4,
+      "rating": 51,
+      "jockey": null,
+      "trainer": null,
+      "weight": 59,
+      "odds": "5/1",
+      "oddsDecimal": 5,
+      "score": 41.8,
+      "factors": {
+        "form": 0.437,
+        "rating": 0.069,
+        "distance": 0.662,
+        "going": 0.5,
+        "draw": 0.85,
+        "jockey": 0.5,
+        "trainer": 0.5,
+        "weight": 0.333,
+        "headToHead": 0.145,
+        "recencyMargin": 0.644
+      },
+      "contrib": {
+        "form": 7.87,
+        "rating": 1.1,
+        "distance": 6.62,
+        "going": 4,
+        "draw": 5.1,
+        "jockey": 1.5,
+        "trainer": 2.5,
+        "weight": 2,
+        "headToHead": 1.74,
+        "recencyMargin": 7.72
+      },
+      "knownRuns": 9,
+      "career": null,
+      "h2h": {
+        "record": "0-3",
+        "wins": 0,
+        "losses": 3,
+        "meetings": 3,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "LOVERS LANE",
+          "NOON DAY GUN",
+          "HIAWATHA GOLDBERG"
+        ]
+      },
+      "recentForm": [
+        "Beaten only a head into 2nd last start — right there."
+      ],
+      "combo": null,
+      "jockeyRec": null,
+      "trainerRec": null,
+      "partnership": null,
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "Beaten only a head into 2nd last start — right there.",
+        "Against it: lower-rated (MR 51); beaten by LOVERS LANE, NOON DAY GUN before.",
+        "Beaten by LOVERS LANE, NOON DAY GUN, HIAWATHA GOLDBERG in the past (H2H 0-3 ⚠ small sample).",
+        "Model/market disagree: model rank 10 vs market rank 1 (5/1)."
+      ],
+      "_strengths": [],
+      "_concerns": [
+        "rating",
+        "headToHead"
+      ],
+      "_strReasons": [],
+      "_conReasons": [
+        "lower-rated (MR 51)",
+        "beaten by LOVERS LANE, NOON DAY GUN before"
+      ],
+      "marketRank": 1,
+      "rank": 10,
+      "marketDisagree": true,
+      "pWin": 0.0978,
+      "pPlace": 0.2956,
+      "pMarket": 0.1361,
+      "edge": -0.0764
+    }
+  ],
+  "comparison": [
+    {
+      "no": 3,
+      "name": "AYZAL",
+      "rank": 1,
+      "score": 61.4,
+      "rating": null,
+      "draw": 3,
+      "weight": 58,
+      "odds": "12/1",
+      "marketRank": 9,
+      "marketDisagree": true,
+      "jockey": "K Steyn",
+      "trainer": "G S Kotzen",
+      "lastFive": "6125",
+      "runsKnown": 4,
+      "factors": {
+        "form": 0.625,
+        "rating": 0.5,
+        "distance": 0.75,
+        "going": 0.5,
+        "draw": 0.9,
+        "jockey": 0.328,
+        "trainer": 0.496,
+        "weight": 0.5,
+        "headToHead": 0.733,
+        "recencyMargin": 0.623
+      }
+    },
+    {
+      "no": 2,
+      "name": "LOVERS LANE",
+      "rank": 2,
+      "score": 60.1,
+      "rating": 58,
+      "draw": 2,
+      "weight": 57,
+      "odds": "7/1",
+      "marketRank": 5,
+      "marketDisagree": true,
+      "jockey": "G Wright",
+      "trainer": "P D Reeves",
+      "lastFive": "45682",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.554,
+        "rating": 0.31,
+        "distance": 0.871,
+        "going": 0.5,
+        "draw": 0.95,
+        "jockey": 0.438,
+        "trainer": 0.409,
+        "weight": 0.667,
+        "headToHead": 0.76,
+        "recencyMargin": 0.657
+      }
+    },
+    {
+      "no": 6,
+      "name": "OH ISABELLA",
+      "rank": 3,
+      "score": 53.3,
+      "rating": 55,
+      "draw": 6,
+      "weight": 58,
+      "odds": "6/1",
+      "marketRank": 2,
+      "marketDisagree": false,
+      "jockey": "G Lerena",
+      "trainer": "L V Woodruff",
+      "lastFive": "61445",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.56,
+        "rating": 0.207,
+        "distance": 0.739,
+        "going": 0.5,
+        "draw": 0.75,
+        "jockey": 0.67,
+        "trainer": 0.571,
+        "weight": 0.5,
+        "headToHead": 0.52,
+        "recencyMargin": 0.651
+      }
+    },
+    {
+      "no": 8,
+      "name": "NOON DAY GUN",
+      "rank": 4,
+      "score": 51.9,
+      "rating": 54,
+      "draw": 8,
+      "weight": 61,
+      "odds": "7/1",
+      "marketRank": 6,
+      "marketDisagree": false,
+      "jockey": "A Mgudlwa",
+      "trainer": "P D Reeves",
+      "lastFive": "57823",
+      "runsKnown": 9,
+      "factors": {
+        "form": 0.491,
+        "rating": 0.172,
+        "distance": 0.646,
+        "going": 0.5,
+        "draw": 0.65,
+        "jockey": 0.531,
+        "trainer": 0.409,
+        "weight": 0,
+        "headToHead": 1,
+        "recencyMargin": 0.69
+      }
+    },
+    {
+      "no": 10,
+      "name": "HIAWATHA GOLDBERG",
+      "rank": 5,
+      "score": 48.3,
+      "rating": 57,
+      "draw": 10,
+      "weight": 55,
+      "odds": "14/1",
+      "marketRank": 10,
+      "marketDisagree": true,
+      "jockey": "J P v’d Merwe",
+      "trainer": "R J Barrett",
+      "lastFive": "86527",
+      "runsKnown": 6,
+      "factors": {
+        "form": 0.344,
+        "rating": 0.276,
+        "distance": 0.522,
+        "going": 0.5,
+        "draw": 0.55,
+        "jockey": 0.533,
+        "trainer": 0.599,
+        "weight": 1,
+        "headToHead": 0.572,
+        "recencyMargin": 0.478
+      }
+    },
+    {
+      "no": 5,
+      "name": "GRAVITY",
+      "rank": 6,
+      "score": 47.9,
+      "rating": 62,
+      "draw": 5,
+      "weight": 58,
+      "odds": "6/1",
+      "marketRank": 3,
+      "marketDisagree": true,
+      "jockey": "T Godden",
+      "trainer": "P Botha",
+      "lastFive": "67697",
+      "runsKnown": 8,
+      "factors": {
+        "form": 0.303,
+        "rating": 0.448,
+        "distance": 0.396,
+        "going": 0.5,
+        "draw": 0.8,
+        "jockey": 0.599,
+        "trainer": 0.476,
+        "weight": 0.5,
+        "headToHead": 0.544,
+        "recencyMargin": 0.575
+      }
+    },
+    {
+      "no": 9,
+      "name": "DAWN’S EARLY LIGHT",
+      "rank": 7,
+      "score": 47.5,
+      "rating": 72,
+      "draw": 9,
+      "weight": 61,
+      "odds": "7/1",
+      "marketRank": 7,
+      "marketDisagree": false,
+      "jockey": "K de Melo",
+      "trainer": "D A McLachlan",
+      "lastFive": "74797",
+      "runsKnown": 6,
+      "factors": {
+        "form": 0.281,
+        "rating": 0.793,
+        "distance": 0.533,
+        "going": 0.5,
+        "draw": 0.6,
+        "jockey": 0.704,
+        "trainer": 0.465,
+        "weight": 0,
+        "headToHead": 0.353,
+        "recencyMargin": 0.519
+      }
+    },
+    {
+      "no": 7,
+      "name": "MEET THE KING",
+      "rank": 8,
+      "score": 44.8,
+      "rating": 78,
+      "draw": 7,
+      "weight": 61,
+      "odds": "6/1",
+      "marketRank": 4,
+      "marketDisagree": true,
+      "jockey": "A Fortune",
+      "trainer": "J S Snaith",
+      "lastFive": "861035",
+      "runsKnown": 6,
+      "factors": {
+        "form": 0.26,
+        "rating": 1,
+        "distance": 0.457,
+        "going": 0.5,
+        "draw": 0.7,
+        "jockey": 0.703,
+        "trainer": 0.622,
+        "weight": 0,
+        "headToHead": 0,
+        "recencyMargin": 0.365
+      }
+    },
+    {
+      "no": 1,
+      "name": "DISTRICT MASTER",
+      "rank": 9,
+      "score": 44.2,
+      "rating": 49,
+      "draw": 1,
+      "weight": 57,
+      "odds": "8/1",
+      "marketRank": 8,
+      "marketDisagree": false,
+      "jockey": null,
+      "trainer": null,
+      "lastFive": "64993",
+      "runsKnown": 9,
+      "factors": {
+        "form": 0.35,
+        "rating": 0,
+        "distance": 0.502,
+        "going": 0.5,
+        "draw": 1,
+        "jockey": 0.5,
+        "trainer": 0.5,
+        "weight": 0.667,
+        "headToHead": 0.57,
+        "recencyMargin": 0.522
+      }
+    },
+    {
+      "no": 4,
+      "name": "PACIFIC WATERS",
+      "rank": 10,
+      "score": 41.8,
+      "rating": 51,
+      "draw": 4,
+      "weight": 59,
+      "odds": "5/1",
+      "marketRank": 1,
+      "marketDisagree": true,
+      "jockey": null,
+      "trainer": null,
+      "lastFive": "62765",
+      "runsKnown": 9,
+      "factors": {
+        "form": 0.437,
+        "rating": 0.069,
+        "distance": 0.662,
+        "going": 0.5,
+        "draw": 0.85,
+        "jockey": 0.5,
+        "trainer": 0.5,
+        "weight": 0.333,
+        "headToHead": 0.145,
+        "recencyMargin": 0.644
+      }
+    }
+  ],
+  "headToHead": [
+    {
+      "name": "NOON DAY GUN",
+      "key": "NOON DAY GUN",
+      "points": 3.498,
+      "wins": 4,
+      "losses": 1,
+      "meetings": 5,
+      "beats": [
+        "DISTRICT MASTER",
+        "PACIFIC WATERS",
+        "MEET THE KING",
+        "MEET THE KING"
+      ],
+      "losesTo": [
+        "DISTRICT MASTER"
+      ],
+      "record": "4-1",
+      "smallSample": false
+    },
+    {
+      "name": "LOVERS LANE",
+      "key": "LOVERS LANE",
+      "points": 1.748,
+      "wins": 3,
+      "losses": 2,
+      "meetings": 5,
+      "beats": [
+        "PACIFIC WATERS",
+        "DAWN’S EARLY LIGHT",
+        "HIAWATHA GOLDBERG"
+      ],
+      "losesTo": [
+        "DISTRICT MASTER",
+        "HIAWATHA GOLDBERG"
+      ],
+      "record": "3-2",
+      "smallSample": false
+    },
+    {
+      "name": "AYZAL",
+      "key": "AYZAL",
+      "points": 1.553,
+      "wins": 1,
+      "losses": 0,
+      "meetings": 1,
+      "beats": [
+        "MEET THE KING"
+      ],
+      "losesTo": [],
+      "record": "1-0",
+      "smallSample": true
+    },
+    {
+      "name": "HIAWATHA GOLDBERG",
+      "key": "HIAWATHA GOLDBERG",
+      "points": 0.381,
+      "wins": 3,
+      "losses": 2,
+      "meetings": 5,
+      "beats": [
+        "LOVERS LANE",
+        "PACIFIC WATERS",
+        "GRAVITY"
+      ],
+      "losesTo": [
+        "LOVERS LANE",
+        "GRAVITY"
+      ],
+      "record": "3-2",
+      "smallSample": false
+    },
+    {
+      "name": "DISTRICT MASTER",
+      "key": "DISTRICT MASTER",
+      "points": 0.366,
+      "wins": 2,
+      "losses": 1,
+      "meetings": 3,
+      "beats": [
+        "LOVERS LANE",
+        "NOON DAY GUN"
+      ],
+      "losesTo": [
+        "NOON DAY GUN"
+      ],
+      "record": "2-1",
+      "smallSample": true
+    },
+    {
+      "name": "GRAVITY",
+      "key": "GRAVITY",
+      "points": 0.176,
+      "wins": 1,
+      "losses": 1,
+      "meetings": 2,
+      "beats": [
+        "HIAWATHA GOLDBERG"
+      ],
+      "losesTo": [
+        "HIAWATHA GOLDBERG"
+      ],
+      "record": "1-1",
+      "smallSample": true
+    },
+    {
+      "name": "OH ISABELLA",
+      "key": "OH ISABELLA",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "DAWN’S EARLY LIGHT",
+      "key": "DAWNS EARLY LIGHT",
+      "points": -1.211,
+      "wins": 0,
+      "losses": 1,
+      "meetings": 1,
+      "beats": [],
+      "losesTo": [
+        "LOVERS LANE"
+      ],
+      "record": "0-1",
+      "smallSample": true
+    },
+    {
+      "name": "PACIFIC WATERS",
+      "key": "PACIFIC WATERS",
+      "points": -2.728,
+      "wins": 0,
+      "losses": 3,
+      "meetings": 3,
+      "beats": [],
+      "losesTo": [
+        "LOVERS LANE",
+        "NOON DAY GUN",
+        "HIAWATHA GOLDBERG"
+      ],
+      "record": "0-3",
+      "smallSample": true
+    },
+    {
+      "name": "MEET THE KING",
+      "key": "MEET THE KING",
+      "points": -3.782,
+      "wins": 0,
+      "losses": 3,
+      "meetings": 3,
+      "beats": [],
+      "losesTo": [
+        "AYZAL",
+        "NOON DAY GUN",
+        "NOON DAY GUN"
+      ],
+      "record": "0-3",
+      "smallSample": true
+    }
+  ],
+  "strongest": "NOON DAY GUN",
+  "places": 3,
+  "probTemp": 18.26
+}
