@@ -16,15 +16,20 @@ inspectable factors. No hidden model. Weights live in one place
 | 1 | `form` | 18 | Recent finishing positions, recency-weighted (last ~6 runs) |
 | 2 | `rating` | 16 | Merit rating relative to today's field |
 | 3 | `distance` | 10 | Record at ~today's distance (±200m) |
-| 4 | `going` | 8 | Record on today's going/surface |
+| 4 | `going` | 8 | Record on comparable going (firm→heavy bands; exact band counts full, one step either side half; Polytrack separate). Neutral unless today's going is known — pass `--going` to `predict`. |
 | 5 | `draw` | 6 | Barrier draw (mild inside bias for SA turf) |
-| 6 | `jockey` | 3 | Jockey's real strike rate across the DB (shrunk toward the field base-rate while the sample is small). Deliberately light — a supporting signal, not a driver. |
+| 6 | `jockey` | 3 | Jockey's real strike rate across the DB (shrunk toward the field base-rate while the sample is small). Name variants ("C Zackey" / "Craig Zackey") count as one rider. Deliberately light — a supporting signal, not a driver. |
 | 7 | `trainer` | 5 | Trainer's real strike rate across the DB (same shrinkage; trainer cross-filled from the racecard when results omit it) |
 | 8 | `weight` | 6 | Weight carried vs the field |
 | + | **`headToHead`** | 12 | **NEW.** Standing vs the horses *actually in today's field*, recency-weighted, margin-scaled |
 | + | **`recencyMargin`** | 12 | **NEW.** Recency-weighted winning/beaten margins (how far, how recently) |
 
 Final score = weighted sum ÷ total weight × 100.
+
+Win probability = softmax(score / T) across the field, where **T is fitted** from
+logged results (`scripts/calibrate.js`, stored in `data/calibration.json`).
+When racecard odds exist, the model probability is blended 50/50 with the
+market's.
 
 ### Head-to-head weighting (factor 9)
 For every rival **in today's field**, past meetings are pulled from

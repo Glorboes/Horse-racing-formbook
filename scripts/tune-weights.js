@@ -31,7 +31,7 @@ const F = KEYS.length;
 
 const MIN_RUN = 30;    // below this, too noisy to even fit meaningfully
 const MIN_APPLY = 200; // won't write learned weights below this without --force
-const TEMP = 6;        // matches the app's win-probability temperature
+const TEMP = require('./lib/calibration').temperature(); // matches the app's win-probability temperature
 
 // ---- gather training samples from settled races -----------------------------
 function gather(book) {

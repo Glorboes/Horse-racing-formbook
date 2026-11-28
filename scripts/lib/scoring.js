@@ -2,7 +2,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { normalizeName } = require('./names');
+const { normalizeName, sameTrack } = require('./names');
 const { strongestByHeadToHead, comboRecord, lastRunBefore, jockeyRecord, trainerRecord, horseJockeyRecord } = require('./formbook');
 
 const H2H_MIN_SAMPLE = 5; // fewer than this many meetings = "small sample"
@@ -90,13 +90,37 @@ function distanceScore(runs, dist) {
   return 0.35 + 0.65 * avg;
 }
 
+// Going on a firm→heavy scale so "Good to Soft" relates to "Soft" and "Good"
+// (the old first-word match treated Good-to-Soft and Good-to-Firm as the same).
+// All-weather (Polytrack "Standard"/"Slow"/"Fast") is its own surface.
+function goingBand(going) {
+  const g = String(going || '').toLowerCase().replace(/\s*\(.*\)\s*/g, ' ').trim();
+  if (!g) return null;
+  if (/standard|poly|all.?weather|\bslow\b|\bfast\b/.test(g)) return { aw: true, v: 0 };
+  if (/heavy/.test(g)) return { aw: false, v: 6 };
+  if (/good to soft|good-soft|yielding/.test(g)) return { aw: false, v: 4 };
+  if (/good to firm|good-firm/.test(g)) return { aw: false, v: 2 };
+  if (/soft/.test(g)) return { aw: false, v: 5 };
+  if (/firm|hard/.test(g)) return { aw: false, v: 1 };
+  if (/good/.test(g)) return { aw: false, v: 3 };
+  return null;
+}
 function goingScore(runs, going) {
-  if (!going || !runs.length) return 0.5;
-  const g = String(going).toLowerCase();
-  const same = runs.filter((r) => String(r.going || '').toLowerCase().includes(g.split(' ')[0]));
-  if (!same.length) return 0.45;
-  const avg = same.reduce((s, r) => s + clamp01(1 - (r.finish - 1) / Math.max(1, (r.field || 12) - 1)), 0) / same.length;
-  return 0.35 + 0.65 * avg;
+  const today = goingBand(going);
+  if (!today || !runs.length) return 0.5;
+  // runs on comparable going (same surface, within one step), closer = heavier weight
+  let num = 0, den = 0;
+  for (const r of runs) {
+    const b = goingBand(r.going);
+    if (!b || b.aw !== today.aw) continue;
+    const gap = Math.abs(b.v - today.v);
+    if (gap > 1) continue;
+    const w = gap === 0 ? 1 : 0.5;
+    num += w * clamp01(1 - (r.finish - 1) / Math.max(1, (r.field || 12) - 1));
+    den += w;
+  }
+  if (!den) return runs.some((r) => goingBand(r.going)) ? 0.45 : 0.5; // untried on it vs no going data at all
+  return 0.35 + 0.65 * (num / den);
 }
 
 function ratingScore(rating, field) {
@@ -307,7 +331,7 @@ function formNarrative(runs, career, race) {
     if (wins >= 2) lines.push(`In form — ${wins} wins from last ${recent.length}.`);
     else if (recent.length >= 3 && places >= Math.ceil(recent.length * 0.6)) lines.push(`Consistent — placed in ${places} of last ${recent.length}.`);
     if (race.track && race.distance) {
-      const cd = recent.some((r) => r.finish === 1 && r.track === race.track && Math.abs((r.distance || 0) - race.distance) <= 100);
+      const cd = recent.some((r) => r.finish === 1 && sameTrack(r.track, race.track) && Math.abs((r.distance || 0) - race.distance) <= 100);
       if (cd) lines.push(`Course-and-distance winner — has won here over ${race.distance}m.`);
     }
     const bigWin = Math.max(0, ...recent.filter((r) => r.finish === 1 && r.wonBy != null).map((r) => r.wonBy));
@@ -412,4 +436,4 @@ function buildReasoning(s) {
   return notes;
 }
 
-module.exports = { scoreRace, WEIGHTS, DEFAULT_WEIGHTS };
+module.exports = { scoreRace, goingBand, WEIGHTS, DEFAULT_WEIGHTS };

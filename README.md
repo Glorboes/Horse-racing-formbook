@@ -30,9 +30,13 @@ export PATH="$PWD/bin:$PATH" # enables the `predict` command
 # 1) predict a card  (PDF, or .txt/.json fallback — see data/racecards/EXAMPLE.txt)
 predict data/racecards/turffontein-r5.pdf
 
+# 1b) racecards don't print the going — pass the official going when you know it
+predict data/racecards/turffontein-r5.pdf --going "Good to Soft"
+
 # 2) after the races, log results  → updates head-to-head + strike rate
-node scripts/pull-results.js            # scrape Gold Circle + 4Racing, or…
-node scripts/pull-results.js --source inbox   # …consume data/results-inbox/*.json
+node scripts/fetch-results.js           # Sporting Life: everything since the last logged meeting
+node scripts/fetch-results.js --from 2026-08-01 --to 2026-08-31 --track kenilworth
+node scripts/import-results.js grid.txt --date 2026-07-05 --track Kenilworth   # pasted Computaform/Formgrids grid
 
 # manual single result (original workflow, preserved):
 node scripts/log-result.js result.json
@@ -53,16 +57,17 @@ Commit. The **“Predict on racecard upload”** Action
 (`.github/workflows/predict.yml`) runs automatically, generates the prediction,
 and pushes it — the dashboard shows the new race a minute later. No git, no CLI.
 
-**Auto-updating results + the 6-month backfill.** The **“Pull results”** Action
-(`.github/workflows/pull-results.yml`) runs nightly to log results and refresh
-head-to-head. To backfill history, run it manually:
-**Actions tab → “Pull results” → Run workflow → `days` = `180`.**
+**Auto-updating results.** The **“Fetch results”** Action
+(`.github/workflows/fetch-results.yml`) runs nightly (21:17 SAST). It pulls
+official results from **Sporting Life** for every day since the last logged
+meeting, settles your uploaded predictions, and pushes — no phone action
+needed. Run it by hand any time: **Actions tab → “Fetch results” → Run
+workflow** (optional `from` / `to` / `track`).
 
-> ⚠️ The results sites (Gold Circle, 4Racing) are Cloudflare-protected and the
-> scraper's CSS selectors are **unverified against the live pages** — the first
-> real run may log 0 races until the selectors in `scripts/pull-results.js`
-> (`ADAPTERS`) are tuned using the debug HTML the Action uploads as an artifact.
-> The **`data/results-inbox/`** path always works as a fallback.
+> Sporting Life carries the SA meetings broadcast in the UK — usually 1–3 a
+> week, not every meeting. For a meeting it doesn't carry (e.g. Durbanville
+> 26 Sep 2026), paste the Computaform/Formgrids results grid into a `.txt` and
+> run `scripts/import-results.js` — that path always works.
 
 ---
 
@@ -138,14 +143,28 @@ head-to-head map rebuilds itself. Or just start logging from today.
 See **`predict-race.md`**. 8 base factors + head-to-head vs today's field +
 recency-weighted margins. All weights in `scripts/lib/scoring.js`.
 
-## Notes on the results scrapers
-Gold Circle and 4Racing sit behind Cloudflare and may block automated fetches.
-The scraper uses browser-like headers and keeps all CSS selectors in one
-`ADAPTERS` block (`scripts/pull-results.js`) for easy tuning — run with
-`--debug` to dump the fetched HTML. The **results-inbox** path
-(`data/results-inbox/*.json`) always works and is the reliable way to feed
-results if the live scrape is blocked. Unmatched/renamed horses are logged to
-`data/review/` instead of failing silently.
+## Results sources
+- **Sporting Life** (`scripts/fetch-results.js`, adapter in
+  `scripts/lib/sportinglife.js`). Pages embed their data as JSON
+  (`__NEXT_DATA__`), so there are no CSS selectors to break. Gives finishing
+  order, beaten distances, draw, weight, jockey, trainer, SP, distance, going
+  and class. Normalised meetings are cached in `data/results/sportinglife/`.
+  For a meeting **already logged** it only fills gaps (distance, going, SP…);
+  for a **new** meeting it backfills a walk-forward prediction per race
+  (data dated before the race only, no odds fed in) and then settles it.
+- **Pasted grids** (`scripts/import-results.js`) — Computaform (with
+  sectionals), Formgrids, or Raceform text. Same walk-forward backfill.
+- Gold Circle / 4Racing (`scripts/pull-results.js`) are Cloudflare-protected
+  and kept only as a legacy path.
+
+## Win probabilities & calibration
+Scores become win probabilities with a softmax at a **fitted temperature**
+(`data/calibration.json`). `node scripts/calibrate.js` replays every logged race
+walk-forward and reports how well the probabilities explain the real winners;
+`--apply` writes the best temperature (gated: ≥100 races and must beat
+"every runner equal"); `--reannotate` re-expresses stored predictions at it
+(graded picks never change). The history page shows calibration both overall
+and **since the last re-fit** — the out-of-sample check.
 
 ## Tests
 ```bash

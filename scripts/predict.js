@@ -1,7 +1,9 @@
 #!/usr/bin/env node
 'use strict';
 
-// predict <racecard.pdf|.json|.txt> [--no-push]
+// predict <racecard.pdf|.json|.txt> [--going "Good to Soft"] [--no-push]
+// Racecards don't print the going; pass the official going (announced on race
+// day) with --going so the going factor can work. Otherwise it stays neutral.
 // Outputs ranked picks with reasoning + comparison table + head-to-head
 // strongest ranking, and writes data/predictions/<id>.json for the dashboard.
 
@@ -17,9 +19,11 @@ const { autoPush } = require('./lib/autopush');
 async function main() {
   const args = process.argv.slice(2);
   const noPush = args.includes('--no-push');
-  const file = args.find((a) => !a.startsWith('--'));
+  const gi = args.indexOf('--going');
+  const going = gi >= 0 ? args[gi + 1] : null;
+  const file = args.find((a, i) => !a.startsWith('--') && !(gi >= 0 && i === gi + 1));
   if (!file) {
-    console.error('Usage: predict <racecard.pdf|.json|.txt> [--no-push]');
+    console.error('Usage: predict <racecard.pdf|.json|.txt> [--going "Good to Soft"] [--no-push]');
     process.exit(1);
   }
   if (!fs.existsSync(file)) { console.error(`File not found: ${file}`); process.exit(1); }
@@ -28,6 +32,7 @@ async function main() {
   const { races, review } = await parseRacecard(file);
   if (review) console.log(`ℹ parsed ${races.length} race(s); review copy at ${path.relative(process.cwd(), review)}\n`);
   if (!races.length) { console.error('No races parsed.'); process.exit(1); }
+  if (going) for (const r of races) if (!r.going) r.going = going;
 
   fs.mkdirSync(path.join(fb.ROOT, 'data', 'predictions'), { recursive: true });
   const written = [];

@@ -2,7 +2,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { normalizeName, pairKey } = require('./names');
+const { normalizeName, pairKey, personKey } = require('./names');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const FORMBOOK_PATH = path.join(ROOT, 'data', 'formbook.json');
@@ -100,6 +100,7 @@ function logResult(fb, result) {
       jockey,
       trainer,
       draw: f.draw ?? null,
+      rating: f.rating ?? null,    // merit rating carried INTO this race (for as-of views)
       sp: f.sp ?? null,
       oddsDecimal: f.oddsDecimal ?? null,
       time: f.time ?? null,        // finishing time (s)
@@ -168,33 +169,73 @@ function logResult(fb, result) {
   // probability implied by its actual starting price (the "closing line"), the
   // sharpest read the market ever offers. Runs whenever we have both a priced
   // result and the prediction file — including on re-import — so it backfills.
-  if (pred && predFile && predFile.ranked && predFile.ranked.length) {
-    const priced = enriched.filter((f) => f.oddsDecimal > 0);
-    const rawSum = priced.reduce((s, f) => s + 1 / (f.oddsDecimal + 1), 0);
-    if (priced.length >= 4 && rawSum > 0) {
-      const closeByKey = {};
-      for (const f of priced) closeByKey[normalizeName(f.name)] = (1 / (f.oddsDecimal + 1)) / rawSum; // overround removed
-      const value = [];
-      for (const r of predFile.ranked) {
-        const k = normalizeName(r.name);
-        const pc = closeByKey[k];
-        if (pc == null || r.pWin == null) continue;
-        const fin = enriched.find((f) => normalizeName(f.name) === k);
-        value.push({
-          name: r.name,
-          pModel: +(+r.pWin).toFixed(4),
-          pClose: +pc.toFixed(4),
-          edge: +(r.pWin - pc).toFixed(4),
-          odds: fin && fin.oddsDecimal > 1 ? fin.oddsDecimal : null, // raw SP decimal, for realized ROI
-          won: fin ? fin.finish === 1 : false,
-          placed: fin ? fin.finish <= 3 : false,
-        });
-      }
-      if (value.length) { pred.result = pred.result || {}; pred.result.value = value; }
-    }
+  if (pred && predFile) {
+    const value = closingValueRows(predFile, enriched);
+    if (value) { pred.result = pred.result || {}; pred.result.value = value; }
   }
 
   return { pairsAdded, finishers: enriched.length };
+}
+
+// Market-implied win probability from a results SP. `oddsDecimal` on a RESULT
+// is true decimal odds INCLUDING the stake (5/1 -> 6.0), so implied = 1/odds.
+// (Racecard odds are stored as the fractional value a/b instead — see
+// multibet.marketProbs — don't mix the two.) Overround removed by normalising.
+function closeProbs(finishers) {
+  const priced = finishers.filter((f) => f.oddsDecimal > 1);
+  const rawSum = priced.reduce((s, f) => s + 1 / f.oddsDecimal, 0);
+  if (priced.length < 4 || rawSum <= 0) return null;
+  const out = {};
+  for (const f of priced) out[normalizeName(f.name)] = (1 / f.oddsDecimal) / rawSum;
+  return out;
+}
+
+// Per-runner model-vs-closing-price rows for one settled race (or null).
+function closingValueRows(predFile, finishers) {
+  if (!predFile || !predFile.ranked || !predFile.ranked.length) return null;
+  const closeByKey = closeProbs(finishers);
+  if (!closeByKey) return null;
+  const value = [];
+  for (const r of predFile.ranked) {
+    const k = normalizeName(r.name);
+    const pc = closeByKey[k];
+    if (pc == null || r.pWin == null) continue;
+    const fin = finishers.find((f) => normalizeName(f.name) === k);
+    value.push({
+      name: r.name,
+      pModel: +(+r.pWin).toFixed(4),
+      pClose: +pc.toFixed(4),
+      edge: +(r.pWin - pc).toFixed(4),
+      odds: fin && fin.oddsDecimal > 1 ? fin.oddsDecimal : null, // raw SP decimal, for realized ROI
+      won: fin ? fin.finish === 1 : false,
+      placed: fin ? fin.finish <= 3 : false,
+    });
+  }
+  return value.length ? value : null;
+}
+
+// Rebuild the closing-line rows of every settled prediction from the logged
+// runs (SP lives on each run). Idempotent; used after fixing how SP converts
+// to probability so the history page reflects the corrected numbers.
+function recomputeClosingValues(fb) {
+  const byRace = {};
+  for (const h of Object.values(fb.horses)) {
+    for (const r of h.runs || []) {
+      const id = makePredId(r.date, r.track, r.race);
+      (byRace[id] = byRace[id] || []).push({ name: h.name, finish: r.finish, oddsDecimal: r.oddsDecimal });
+    }
+  }
+  let updated = 0;
+  for (const p of fb.predictionsLog) {
+    if (!p.settled || !p.result) continue;
+    const fins = byRace[p.id];
+    const pf = path.join(ROOT, 'data', 'predictions', `${p.id}.json`);
+    if (!fins || !fs.existsSync(pf)) continue;
+    let predFile; try { predFile = JSON.parse(fs.readFileSync(pf, 'utf8')); } catch { continue; }
+    const value = closingValueRows(predFile, fins);
+    if (value) { p.result.value = value; updated++; } else delete p.result.value;
+  }
+  return updated;
 }
 
 function makePredId(date, track, race) {
@@ -210,7 +251,14 @@ function bookAsOf(fb, date) {
   if (!date) return fb;
   const horses = {};
   for (const [k, h] of Object.entries(fb.horses)) {
-    horses[k] = { ...h, runs: (h.runs || []).filter((r) => (r.date || '') < date) };
+    const runs = (h.runs || []).filter((r) => (r.date || '') < date);
+    // The stored rating is the LATEST one — possibly set by a later race. Use
+    // the rating carried into the most recent visible run instead; if no run
+    // recorded one, drop it rather than leak a future rating.
+    const rated = runs.filter((r) => r.rating != null).sort((a, b) => (a.date || '').localeCompare(b.date || ''));
+    const later = (h.runs || []).some((r) => (r.date || '') >= date);
+    const rating = rated.length ? rated[rated.length - 1].rating : (later ? null : h.rating ?? null);
+    horses[k] = { ...h, runs, rating };
   }
   const headToHead = {};
   for (const [k, arr] of Object.entries(fb.headToHead)) {
@@ -322,11 +370,11 @@ function strikeRate(fb) {
 // ---------------------------------------------------------------------------
 function comboRecord(fb, jockey, trainer) {
   if (!jockey || !trainer) return null;
-  const j = String(jockey).trim().toLowerCase(), t = String(trainer).trim().toLowerCase();
+  const j = personKey(jockey), t = personKey(trainer);
   let starts = 0, wins = 0, places = 0;
   for (const h of Object.values(fb.horses)) {
     for (const r of h.runs || []) {
-      if ((r.jockey || '').trim().toLowerCase() === j && (r.trainer || '').trim().toLowerCase() === t) {
+      if (r.jockey && r.trainer && personKey(r.jockey) === j && personKey(r.trainer) === t) {
         starts++; if (r.finish === 1) wins++; if (r.finish <= 3) places++;
       }
     }
@@ -338,11 +386,11 @@ function comboRecord(fb, jockey, trainer) {
 // Strike rate for a jockey across every logged run.
 function jockeyRecord(fb, jockey) {
   if (!jockey) return null;
-  const j = String(jockey).trim().toLowerCase();
+  const j = personKey(jockey);
   let starts = 0, wins = 0, places = 0;
   for (const h of Object.values(fb.horses)) {
     for (const r of h.runs || []) {
-      if ((r.jockey || '').trim().toLowerCase() === j) { starts++; if (r.finish === 1) wins++; if (r.finish <= 3) places++; }
+      if (r.jockey && personKey(r.jockey) === j) { starts++; if (r.finish === 1) wins++; if (r.finish <= 3) places++; }
     }
   }
   if (!starts) return null;
@@ -352,11 +400,11 @@ function jockeyRecord(fb, jockey) {
 // Strike rate for a trainer across every logged run.
 function trainerRecord(fb, trainer) {
   if (!trainer) return null;
-  const t = String(trainer).trim().toLowerCase();
+  const t = personKey(trainer);
   let starts = 0, wins = 0, places = 0;
   for (const h of Object.values(fb.horses)) {
     for (const r of h.runs || []) {
-      if ((r.trainer || '').trim().toLowerCase() === t) { starts++; if (r.finish === 1) wins++; if (r.finish <= 3) places++; }
+      if (r.trainer && personKey(r.trainer) === t) { starts++; if (r.finish === 1) wins++; if (r.finish <= 3) places++; }
     }
   }
   if (!starts) return null;
@@ -366,8 +414,8 @@ function trainerRecord(fb, trainer) {
 // This horse's record specifically when ridden by this jockey (the partnership).
 function horseJockeyRecord(fb, horseKey, jockey) {
   if (!jockey || !fb.horses[horseKey]) return null;
-  const j = String(jockey).trim().toLowerCase();
-  const runs = (fb.horses[horseKey].runs || []).filter((r) => (r.jockey || '').trim().toLowerCase() === j);
+  const j = personKey(jockey);
+  const runs = (fb.horses[horseKey].runs || []).filter((r) => r.jockey && personKey(r.jockey) === j);
   if (!runs.length) return { starts: 0, wins: 0, places: 0, newPartnership: true };
   const wins = runs.filter((r) => r.finish === 1).length;
   const places = runs.filter((r) => r.finish <= 3).length;
@@ -388,7 +436,9 @@ function lastRunBefore(fb, horseKey, beforeDate) {
 // Probability calibration: group the graded pick by its stated win probability,
 // then compare the AVERAGE predicted probability (expected) to the ACTUAL win
 // rate. A well-calibrated model has expected ≈ actual in every band.
-function calibration(fb) {
+// opts.from: only races dated on/after this (e.g. since the probabilities were
+// last re-fitted — a genuine out-of-sample check).
+function calibration(fb, opts = {}) {
   const tiers = [
     { label: '40%+', min: 0.40, max: Infinity },
     { label: '25–40%', min: 0.25, max: 0.40 },
@@ -397,6 +447,7 @@ function calibration(fb) {
   ].map((t) => ({ ...t, n: 0, wins: 0, sumP: 0 }));
   for (const p of fb.predictionsLog) {
     if (!p.settled || !p.result || p.result.topPickScratched) continue;
+    if (opts.from && (p.date || '') < opts.from) continue;
     const pw = p.result.pickPWin;
     if (pw == null) continue;
     const tier = tiers.find((t) => pw >= t.min && pw < t.max);
@@ -534,7 +585,7 @@ function bettingReadiness(fb, opts = {}) {
 module.exports = {
   FORMBOOK_PATH, ROOT,
   load, save, ensureHorse,
-  logResult, makePredId, bookAsOf,
+  logResult, makePredId, bookAsOf, closeProbs, closingValueRows, recomputeClosingValues,
   headToHeadBetween, strongestByHeadToHead,
   strikeRate, comboRecord, jockeyRecord, trainerRecord, horseJockeyRecord, lastRunBefore, calibration,
   closingLineValue, bettingReadiness,

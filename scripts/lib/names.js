@@ -75,4 +75,48 @@ function circuitOf(track) {
   return 'Other';
 }
 
-module.exports = { normalizeName, pairKey, levenshtein, bestMatch, circuitOf, CIRCUITS };
+// ---------------------------------------------------------------------------
+// People (jockeys / trainers). Sources spell the same person differently:
+// "Juan Paul V'D Merwe" / "J P v'd Merwe" / "J V'd Merwe", "Craig Zackey" /
+// "C Zackey", "Piet/Elbert Steyn" / "Piet / Steyn", apprentice markers like
+// "* S Bungane -2.5 kg". Match on first initial + surname so strike rates
+// aren't split across spellings. Display names are left untouched.
+// ---------------------------------------------------------------------------
+const _personCache = new Map();
+function personKey(raw) {
+  if (!raw) return '';
+  const hit = _personCache.get(raw);
+  if (hit !== undefined) return hit;
+  const k = personKeyRaw(raw);
+  _personCache.set(raw, k);
+  return k;
+}
+function personKeyRaw(raw) {
+  const s = String(raw)
+    .replace(/[-+]\s*\d+(?:\.\d+)?\s*kg/gi, ' ')   // apprentice allowance "-2.5 kg"
+    .replace(/^[#*+\s]+/, '')                         // apprentice / claim markers
+    .replace(/\([^)]*\)/g, ' ')                       // "(SAF)" etc.
+    .toLowerCase()
+    .replace(/[’'`.]/g, '')
+    .replace(/[^a-z/ ]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (!s) return '';
+  const first = s.split('/')[0].trim().split(' ')[0];   // first given name of first partner
+  const toks = s.replace(/\//g, ' ').split(' ').filter(Boolean);
+  const surname = toks[toks.length - 1];
+  return toks.length > 1 ? `${first[0]} ${surname}` : surname;
+}
+function samePerson(a, b) { return !!a && !!b && personKey(a) === personKey(b); }
+
+// ---------------------------------------------------------------------------
+// Tracks. The same course appears as "Kenilworth", "HOLLYWOODBETS KENILWORTH",
+// "Hollywoodbets Durbanville"... canonicalTrack() gives one comparable name.
+// ---------------------------------------------------------------------------
+function canonicalTrack(raw) {
+  const t = normalizeName(raw).replace(/\bHOLLYWOODBETS\b/g, '').replace(/\bPOLYTRACK\b|\bPOLY\b|\bINSIDE\b|\bSTANDSIDE\b/g, '').replace(/\s+/g, ' ').trim();
+  return t.toLowerCase().replace(/\b\w/g, (c) => c.toUpperCase());
+}
+function sameTrack(a, b) { return !!a && !!b && canonicalTrack(a) === canonicalTrack(b); }
+
+module.exports = { normalizeName, pairKey, levenshtein, bestMatch, circuitOf, CIRCUITS, personKey, samePerson, canonicalTrack, sameTrack };

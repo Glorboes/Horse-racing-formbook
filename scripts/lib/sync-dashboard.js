@@ -5,6 +5,7 @@ const path = require('path');
 const { load, strikeRate, calibration, closingLineValue, bettingReadiness } = require('./formbook');
 const { normalizeName, circuitOf } = require('./names');
 const { buildDayMultis } = require('./multibet');
+const { load: loadCalibration } = require('./calibration');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const PRED_SRC = path.join(ROOT, 'data', 'predictions');
@@ -66,6 +67,15 @@ function syncDashboard() {
 
   const sr = strikeRate(fb);
   sr.calibration = calibration(fb);
+  // Probability model + out-of-sample calibration: races AFTER the window the
+  // temperature was fitted on are the honest test of the stated probabilities.
+  const calInfo = loadCalibration();
+  if (calInfo && calInfo.to) {
+    const nextDay = new Date(`${calInfo.to}T12:00:00Z`); nextDay.setUTCDate(nextDay.getUTCDate() + 1);
+    const since = nextDay.toISOString().slice(0, 10);
+    sr.probModel = { temp: calInfo.temp, fittedRaces: calInfo.races, fittedFrom: calInfo.from, fittedTo: calInfo.to, since };
+    sr.calibrationOOS = calibration(fb, { from: since });
+  }
   sr.clv = closingLineValue(fb);
   sr.readiness = bettingReadiness(fb);
   const horses = buildHorses(fb);

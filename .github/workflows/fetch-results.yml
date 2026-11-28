@@ -1,0 +1,57 @@
+name: Fetch results
+
+# Nightly: pull official SA results from Sporting Life for every day since the
+# last logged meeting, settle predictions, update form / head-to-head / strike
+# rate, and push so the dashboard refreshes. Also runnable by hand from the
+# Actions tab (optionally with a date range, e.g. to re-check a past week).
+
+on:
+  schedule:
+    - cron: '17 19 * * *'   # 21:17 SAST, after the day's racing
+  workflow_dispatch:
+    inputs:
+      from:
+        description: 'From date (YYYY-MM-DD). Blank = day after the last logged meeting'
+        required: false
+      to:
+        description: 'To date (YYYY-MM-DD). Blank = today'
+        required: false
+      track:
+        description: 'Only these tracks, comma-separated (e.g. kenilworth,durbanville). Blank = all SA'
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: formbook-write
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Fetch + log results
+        env:
+          FROM: ${{ github.event.inputs.from }}
+          TO: ${{ github.event.inputs.to }}
+          TRACK: ${{ github.event.inputs.track }}
+        run: |
+          ARGS="--no-push"
+          [ -n "$FROM" ] && ARGS="$ARGS --from $FROM"
+          [ -n "$TO" ] && ARGS="$ARGS --to $TO"
+          [ -n "$TRACK" ] && ARGS="$ARGS --track $TRACK"
+          node scripts/fetch-results.js $ARGS
+
+      - name: Commit + push
+        run: |
+          git config user.name 'formbook-bot'
+          git config user.email 'actions@github.com'
+          git add data docs
+          git commit -m 'Fetch results [skip ci]' || { echo 'nothing new'; exit 0; }
+          git push

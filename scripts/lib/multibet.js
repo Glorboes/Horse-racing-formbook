@@ -4,6 +4,8 @@
 // Everything here is expressed as PROBABILITY / CONFIDENCE — no stakes,
 // no payouts, no returns (keeps the "no ROI tracking" rule).
 
+const { temperature } = require('./calibration');
+
 // ---- per-race probabilities -------------------------------------------------
 
 function softmax(scores, temp) {
@@ -13,8 +15,9 @@ function softmax(scores, temp) {
   return ex.map((e) => e / sum);
 }
 
-// Market-implied win prob from fractional odds value (a/b). decimal incl. stake
-// = a/b + 1, implied = 1/that. Overround removed by normalising across priced runners.
+// Market-implied win prob from a RACECARD price, stored as the fractional value
+// a/b (5/1 -> 5). Decimal incl. stake = a/b + 1, implied = 1/that. (Results SPs
+// are stored as true decimal instead — see formbook.closeProbs.) Overround removed by normalising across priced runners.
 function marketProbs(oddsDecimals) {
   const raw = oddsDecimals.map((d) => (d != null ? 1 / (d + 1) : null));
   const sum = raw.reduce((a, b) => a + (b || 0), 0);
@@ -50,9 +53,10 @@ function topMInclusion(p, m) {
 }
 
 // Blend model (softmax over scores) with market (odds), then derive place probs.
-// opts: { temp, marketWeight }
+// opts: { temp, marketWeight }. temp defaults to the fitted calibration
+// (data/calibration.json, see scripts/calibrate.js).
 function computeRaceProbs(ranked, opts = {}) {
-  const temp = opts.temp || 6;
+  const temp = opts.temp || temperature();
   const wMkt = opts.marketWeight != null ? opts.marketWeight : 0.5;
   const field = ranked.length;
   const scores = ranked.map((r) => r.score);
@@ -90,6 +94,7 @@ function annotatePrediction(prediction, opts) {
     if (p) { r.pWin = p.pWin; r.pPlace = p.pPlace; r.pMarket = p.pMarket; r.edge = p.edge; }
   });
   prediction.places = placeCount(prediction.ranked.length);
+  prediction.probTemp = opts && opts.temp ? opts.temp : temperature();
   return prediction;
 }
 

@@ -120,19 +120,27 @@ function dots(h){
 }
 
 // CONFIDENCE CALIBRATION — predicted win% (expected) vs actual win rate
-function calibrationCard(sr){
-  const cal=sr.calibration||[];
-  const any=cal.some(c=>c.n>0);
-  const rows=cal.map(c=>{
+function calRows(cal){
+  return cal.map(c=>{
     const w=c.winPct==null?0:c.winPct;
     return `<div class="calrow">
       <div class="lbl">${esc(c.tier)}</div>
-      <div class="track"><div class="fill" style="width:${Math.max(w,c.n?6:0)}%">${c.winPct==null?'':'actual '+c.winPct+'%'}</div></div>
+      <div class="track"><div class="fill" style="width:${Math.max(w,c.n?6:0)}%"></div>${c.winPct==null?'':'<span class="v">actual '+c.winPct+'%</span>'}</div>
       <div class="n">${c.expectedPct!=null?'exp '+c.expectedPct+'% · ':''}${c.n} race${c.n===1?'':'s'}</div>
     </div>`;
   }).join('');
+}
+function calibrationCard(sr){
+  const cal=sr.calibration||[];
+  const any=cal.some(c=>c.n>0);
+  const rows=calRows(cal);
+  const pm=sr.probModel, oos=(sr.calibrationOOS||[]);
+  const oosN=oos.reduce((s,c)=>s+c.n,0);
+  const oosBlock = pm ? `<h3 style="margin:14px 0 6px;font-size:.95rem">Since the last re-fit <small style="opacity:.7">(${esc(pm.since)} on — out-of-sample)</small></h3>
+    ${oosN?calRows(oos):'<div class="foot" style="text-align:left">No settled races since the re-fit yet.</div>'}
+    <div class="foot" style="text-align:left;margin-top:6px">Probabilities = softmax of the model score at temperature <b>${pm.temp}</b>, fitted walk-forward on ${pm.fittedRaces} races (${esc(pm.fittedFrom)} → ${esc(pm.fittedTo)}). Re-fit with <code>node scripts/calibrate.js --apply</code>.</div>` : '';
   return `<section class="card"><h2>🎯 Confidence calibration</h2>
-    ${any?rows+`<div class="foot" style="text-align:left;margin-top:8px">Picks grouped by the <b>win probability</b> we gave them. <b>exp</b> = average probability we predicted; the bar = the <b>actual</b> win rate. Well-calibrated = actual ≈ expected in each band (e.g. picks we call 40%+ should win ~40% of the time). Updates as more races settle.</div>`
+    ${any?`<h3 style="margin:0 0 6px;font-size:.95rem">All settled races</h3>`+rows+oosBlock+`<div class="foot" style="text-align:left;margin-top:8px">Picks grouped by the <b>win probability</b> we gave them. <b>exp</b> = average probability we predicted; the bar = the <b>actual</b> win rate. Well-calibrated = actual ≈ expected in each band (e.g. picks we call 40%+ should win ~40% of the time). Updates as more races settle.</div>`
         :'<div class="empty">Needs settled races. Once outcomes are logged, this checks whether our stated win probabilities match reality.</div>'}
   </section>`;
 }
@@ -147,7 +155,7 @@ function clvCard(sr){
     const w=b.winPct==null?0:b.winPct;
     return `<div class="calrow">
       <div class="lbl">${esc(b.label)}</div>
-      <div class="track"><div class="fill" style="width:${Math.max(w,b.n?6:0)}%">${b.winPct==null?'':'won '+b.winPct+'%'}</div></div>
+      <div class="track"><div class="fill" style="width:${Math.max(w,b.n?6:0)}%"></div>${b.winPct==null?'':'<span class="v">won '+b.winPct+'%</span>'}</div>
       <div class="n">exp ${b.avgModelPct}% · mkt ${b.avgClosePct}% · ${b.n}</div>
     </div>`;
   }).join('');
