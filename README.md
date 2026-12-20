@@ -160,6 +160,13 @@ recency-weighted margins. All weights in `scripts/lib/scoring.js`.
   It also **crawls for hidden meetings**: Sporting Life lists only some SA
   meetings in its daily index, but every runner links to its previous races,
   so the fetcher follows those links to find the rest (`--no-discover` to skip).
+- **Horise** (`scripts/import-horise.js --date YYYY-MM-DD --track kenilworth`,
+  adapter in `scripts/lib/horise.js`). Robots.txt allows crawling and results
+  are offered as free public information: full finishing order, margins,
+  jockeys, SP, distance and going. Settles your uploaded cards by runner
+  overlap and backfills a walk-forward prediction for any race without one.
+  Coverage of SA meetings is partial (e.g. it had 29 Nov but no December
+  Kenilworth meetings).
 - **Pasted grids** (`scripts/import-results.js`) — Computaform (with
   sectionals), Formgrids, or Raceform text. Same walk-forward backfill.
 - Gold Circle / 4Racing (`scripts/pull-results.js`) are Cloudflare-protected
