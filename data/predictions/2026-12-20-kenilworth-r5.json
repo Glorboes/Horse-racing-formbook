@@ -1,0 +1,1332 @@
+{
+  "id": "2026-12-20-kenilworth-r5",
+  "date": "2026-12-20",
+  "track": "Kenilworth",
+  "race": 5,
+  "time": "15:30",
+  "distance": 2200,
+  "going": null,
+  "surface": "Turf",
+  "classLabel": "Stakes",
+  "generated": "2026-12-20T07:04:46.732Z",
+  "settled": false,
+  "marketPriced": true,
+  "ranked": [
+    {
+      "name": "PHANTOM MAN",
+      "key": "PHANTOM MAN",
+      "draw": 8,
+      "rating": 71,
+      "jockey": "K de Melo",
+      "trainer": "W A Nel",
+      "weight": 55.5,
+      "odds": "5/1",
+      "oddsDecimal": 5,
+      "score": 68.7,
+      "factors": {
+        "form": 0.688,
+        "rating": 0.559,
+        "distance": 0.847,
+        "going": 0.5,
+        "draw": 0.563,
+        "jockey": 0.609,
+        "trainer": 0.537,
+        "weight": 0.6,
+        "headToHead": 1,
+        "recencyMargin": 0.725
+      },
+      "contrib": {
+        "form": 12.39,
+        "rating": 8.94,
+        "distance": 8.47,
+        "going": 4,
+        "draw": 3.38,
+        "jockey": 1.83,
+        "trainer": 2.68,
+        "weight": 3.6,
+        "headToHead": 12,
+        "recencyMargin": 8.7
+      },
+      "knownRuns": 7,
+      "career": null,
+      "h2h": {
+        "record": "4-2",
+        "wins": 4,
+        "losses": 2,
+        "meetings": 6,
+        "smallSample": false,
+        "beats": [
+          "MASTER COINER",
+          "MASTER COINER",
+          "GOLD INDEX",
+          "ONE MORE STAR"
+        ],
+        "losesTo": [
+          "MASTER COINER",
+          "GOLD INDEX"
+        ]
+      },
+      "recentForm": [
+        "5th of 10 last start.",
+        "In form — 2 wins from last 6."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 219,
+        "wins": 43,
+        "places": 114,
+        "winPct": 20,
+        "placePct": 52,
+        "record": "43-219"
+      },
+      "trainerRec": {
+        "starts": 93,
+        "wins": 14,
+        "places": 38,
+        "winPct": 15,
+        "record": "14-93"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 1,
+        "places": 1,
+        "newPartnership": false,
+        "record": "1-1"
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "5th of 10 last start.",
+        "In form — 2 wins from last 6.",
+        "Why it can win: has beaten MASTER COINER, GOLD INDEX; well-rated (MR 71); suited to this distance.",
+        "Jockey K de Melo in form (20% strike).",
+        "Has beaten MASTER COINER, GOLD INDEX, ONE MORE STAR before (H2H 4-2).",
+        "Model/market disagree: model rank 1 vs market rank 4 (5/1)."
+      ],
+      "_strengths": [
+        "headToHead",
+        "rating",
+        "distance"
+      ],
+      "_concerns": [],
+      "_strReasons": [
+        "has beaten MASTER COINER, GOLD INDEX",
+        "well-rated (MR 71)",
+        "suited to this distance"
+      ],
+      "_conReasons": [],
+      "marketRank": 4,
+      "rank": 1,
+      "marketDisagree": true,
+      "pWin": 0.1793,
+      "pPlace": 0.5077,
+      "pMarket": 0.1393,
+      "edge": 0.0799
+    },
+    {
+      "name": "GOLD INDEX",
+      "key": "GOLD INDEX",
+      "draw": 2,
+      "rating": 54,
+      "jockey": "S Bungane",
+      "trainer": "R J Barrett",
+      "weight": 51.5,
+      "odds": "5/1",
+      "oddsDecimal": 5,
+      "score": 63.1,
+      "factors": {
+        "form": 0.692,
+        "rating": 0.059,
+        "distance": 0.892,
+        "going": 0.5,
+        "draw": 0.938,
+        "jockey": 0.434,
+        "trainer": 0.545,
+        "weight": 1,
+        "headToHead": 0.783,
+        "recencyMargin": 0.771
+      },
+      "contrib": {
+        "form": 12.46,
+        "rating": 0.94,
+        "distance": 8.92,
+        "going": 4,
+        "draw": 5.63,
+        "jockey": 1.3,
+        "trainer": 2.72,
+        "weight": 6,
+        "headToHead": 9.4,
+        "recencyMargin": 9.25
+      },
+      "knownRuns": 7,
+      "career": null,
+      "h2h": {
+        "record": "2-1",
+        "wins": 2,
+        "losses": 1,
+        "meetings": 3,
+        "smallSample": true,
+        "beats": [
+          "MASTER COINER",
+          "PHANTOM MAN"
+        ],
+        "losesTo": [
+          "PHANTOM MAN"
+        ]
+      },
+      "recentForm": [
+        "5th of 8 last start.",
+        "In form — 3 wins from last 6."
+      ],
+      "combo": {
+        "starts": 2,
+        "wins": 1,
+        "places": 1,
+        "winPct": 50,
+        "record": "1-2"
+      },
+      "jockeyRec": {
+        "starts": 184,
+        "wins": 15,
+        "places": 53,
+        "winPct": 8,
+        "placePct": 29,
+        "record": "15-184"
+      },
+      "trainerRec": {
+        "starts": 57,
+        "wins": 9,
+        "places": 22,
+        "winPct": 16,
+        "record": "9-57"
+      },
+      "partnership": {
+        "starts": 2,
+        "wins": 1,
+        "places": 1,
+        "newPartnership": false,
+        "record": "1-2"
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "5th of 8 last start.",
+        "In form — 3 wins from last 6.",
+        "Why it can win: suited to this distance; well-in at the weights (51.5kg); drawn 2 — a handy low draw.",
+        "Against it: lightly-supported jockey booking; lower-rated (MR 54).",
+        "Winning partnership: S Bungane 1-2 on this horse.",
+        "Has beaten MASTER COINER, PHANTOM MAN before (H2H 2-1 ⚠ small sample).",
+        "Model/market disagree: model rank 2 vs market rank 5 (5/1)."
+      ],
+      "_strengths": [
+        "distance",
+        "weight",
+        "draw"
+      ],
+      "_concerns": [
+        "jockey",
+        "rating"
+      ],
+      "_strReasons": [
+        "suited to this distance",
+        "well-in at the weights (51.5kg)",
+        "drawn 2 — a handy low draw"
+      ],
+      "_conReasons": [
+        "lightly-supported jockey booking",
+        "lower-rated (MR 54)"
+      ],
+      "marketRank": 5,
+      "rank": 2,
+      "marketDisagree": true,
+      "pWin": 0.1503,
+      "pPlace": 0.4448,
+      "pMarket": 0.1393,
+      "edge": 0.0219
+    },
+    {
+      "name": "BONELLI",
+      "key": "BONELLI",
+      "draw": 6,
+      "rating": 86,
+      "jockey": "A Domeyer",
+      "trainer": "C Bass",
+      "weight": 61.5,
+      "odds": "4/1",
+      "oddsDecimal": 4,
+      "score": 60,
+      "factors": {
+        "form": 0.477,
+        "rating": 1,
+        "distance": 0.4,
+        "going": 0.5,
+        "draw": 0.688,
+        "jockey": 0.75,
+        "trainer": 0.564,
+        "weight": 0,
+        "headToHead": 0.666,
+        "recencyMargin": 0.653
+      },
+      "contrib": {
+        "form": 8.58,
+        "rating": 16,
+        "distance": 4,
+        "going": 4,
+        "draw": 4.13,
+        "jockey": 2.25,
+        "trainer": 2.82,
+        "weight": 0,
+        "headToHead": 7.99,
+        "recencyMargin": 7.83
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "6th of 9 last start."
+      ],
+      "combo": {
+        "starts": 115,
+        "wins": 35,
+        "places": 69,
+        "winPct": 30,
+        "record": "35-115"
+      },
+      "jockeyRec": {
+        "starts": 151,
+        "wins": 44,
+        "places": 83,
+        "winPct": 29,
+        "placePct": 55,
+        "record": "44-151"
+      },
+      "trainerRec": {
+        "starts": 398,
+        "wins": 66,
+        "places": 150,
+        "winPct": 17,
+        "record": "66-398"
+      },
+      "partnership": {
+        "starts": 2,
+        "wins": 1,
+        "places": 1,
+        "newPartnership": false,
+        "record": "1-2"
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "6th of 9 last start.",
+        "Why it can win: top-rated in the field (MR 86); 29%-strike jockey booked; stable in form (17%).",
+        "Against it: unproven at this trip; top-weight (61.5kg).",
+        "Winning partnership: A Domeyer 1-2 on this horse."
+      ],
+      "_strengths": [
+        "rating",
+        "jockey",
+        "trainer"
+      ],
+      "_concerns": [
+        "distance",
+        "weight"
+      ],
+      "_strReasons": [
+        "top-rated in the field (MR 86)",
+        "29%-strike jockey booked",
+        "stable in form (17%)"
+      ],
+      "_conReasons": [
+        "unproven at this trip",
+        "top-weight (61.5kg)"
+      ],
+      "marketRank": 1,
+      "rank": 3,
+      "marketDisagree": false,
+      "pWin": 0.1516,
+      "pPlace": 0.4478,
+      "pMarket": 0.1672,
+      "edge": -0.0312
+    },
+    {
+      "name": "WHO IS SHE",
+      "key": "WHO IS SHE",
+      "draw": 7,
+      "rating": 59,
+      "jockey": "C Zackey",
+      "trainer": "J Crawford",
+      "weight": 56.5,
+      "odds": "4/1",
+      "oddsDecimal": 4,
+      "score": 59.8,
+      "factors": {
+        "form": 0.786,
+        "rating": 0.206,
+        "distance": 0.4,
+        "going": 0.5,
+        "draw": 0.625,
+        "jockey": 0.601,
+        "trainer": 0.489,
+        "weight": 0.5,
+        "headToHead": 0.984,
+        "recencyMargin": 0.762
+      },
+      "contrib": {
+        "form": 14.14,
+        "rating": 3.29,
+        "distance": 4,
+        "going": 4,
+        "draw": 3.75,
+        "jockey": 1.8,
+        "trainer": 2.44,
+        "weight": 3,
+        "headToHead": 11.81,
+        "recencyMargin": 9.14
+      },
+      "knownRuns": 7,
+      "career": null,
+      "h2h": {
+        "record": "2-0",
+        "wins": 2,
+        "losses": 0,
+        "meetings": 2,
+        "smallSample": true,
+        "beats": [
+          "ONE MORE STAR",
+          "LIEFLING"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "Won last start by 0.75L over 1950m at Kenilworth.",
+        "In form — 2 wins from last 6."
+      ],
+      "combo": {
+        "starts": 8,
+        "wins": 2,
+        "places": 2,
+        "winPct": 25,
+        "record": "2-8"
+      },
+      "jockeyRec": {
+        "starts": 289,
+        "wins": 55,
+        "places": 141,
+        "winPct": 19,
+        "placePct": 49,
+        "record": "55-289"
+      },
+      "trainerRec": {
+        "starts": 238,
+        "wins": 28,
+        "places": 85,
+        "winPct": 12,
+        "record": "28-238"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 1,
+        "places": 1,
+        "newPartnership": false,
+        "record": "1-1"
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "Won last start by 0.75L over 1950m at Kenilworth.",
+        "In form — 2 wins from last 6.",
+        "Why it can win: strong recent form; has beaten ONE MORE STAR, LIEFLING.",
+        "Against it: unproven at this trip; stable out of form.",
+        "Jockey C Zackey in form (19% strike).",
+        "Has beaten ONE MORE STAR, LIEFLING before (H2H 2-0 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "form",
+        "headToHead"
+      ],
+      "_concerns": [
+        "distance",
+        "trainer"
+      ],
+      "_strReasons": [
+        "strong recent form",
+        "has beaten ONE MORE STAR, LIEFLING"
+      ],
+      "_conReasons": [
+        "unproven at this trip",
+        "stable out of form"
+      ],
+      "marketRank": 2,
+      "rank": 4,
+      "marketDisagree": false,
+      "pWin": 0.1509,
+      "pPlace": 0.4461,
+      "pMarket": 0.1672,
+      "edge": -0.0327
+    },
+    {
+      "name": "LIEFLING",
+      "key": "LIEFLING",
+      "draw": 4,
+      "rating": 57,
+      "jockey": "K Matsunyane",
+      "trainer": "J Crawford",
+      "weight": 53.5,
+      "odds": "4/1",
+      "oddsDecimal": 4,
+      "score": 56.9,
+      "factors": {
+        "form": 0.693,
+        "rating": 0.147,
+        "distance": 0.4,
+        "going": 0.5,
+        "draw": 0.813,
+        "jockey": 0.477,
+        "trainer": 0.489,
+        "weight": 0.8,
+        "headToHead": 0.717,
+        "recencyMargin": 0.805
+      },
+      "contrib": {
+        "form": 12.47,
+        "rating": 2.35,
+        "distance": 4,
+        "going": 4,
+        "draw": 4.88,
+        "jockey": 1.43,
+        "trainer": 2.44,
+        "weight": 4.8,
+        "headToHead": 8.61,
+        "recencyMargin": 9.66
+      },
+      "knownRuns": 5,
+      "career": null,
+      "h2h": {
+        "record": "1-1",
+        "wins": 1,
+        "losses": 1,
+        "meetings": 2,
+        "smallSample": true,
+        "beats": [
+          "ONE MORE STAR"
+        ],
+        "losesTo": [
+          "WHO IS SHE"
+        ]
+      },
+      "recentForm": [
+        "Beaten only 0.75L into 2nd last start — right there.",
+        "Consistent — placed in 3 of last 5.",
+        "Won by 2.50L recently — has a telling turn of foot."
+      ],
+      "combo": {
+        "starts": 21,
+        "wins": 0,
+        "places": 3,
+        "winPct": 0,
+        "record": "0-21"
+      },
+      "jockeyRec": {
+        "starts": 146,
+        "wins": 16,
+        "places": 45,
+        "winPct": 11,
+        "placePct": 31,
+        "record": "16-146"
+      },
+      "trainerRec": {
+        "starts": 238,
+        "wins": 28,
+        "places": 85,
+        "winPct": 12,
+        "record": "28-238"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "Beaten only 0.75L into 2nd last start — right there.",
+        "Consistent — placed in 3 of last 5.",
+        "Won by 2.50L recently — has a telling turn of foot.",
+        "Why it can win: hitting the line hard lately; strong recent form; carries 53.5kg.",
+        "Against it: unproven at this trip; lower-rated (MR 57).",
+        "Has beaten ONE MORE STAR before (H2H 1-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "recencyMargin",
+        "form",
+        "weight"
+      ],
+      "_concerns": [
+        "distance",
+        "rating"
+      ],
+      "_strReasons": [
+        "hitting the line hard lately",
+        "strong recent form",
+        "carries 53.5kg"
+      ],
+      "_conReasons": [
+        "unproven at this trip",
+        "lower-rated (MR 57)"
+      ],
+      "marketRank": 3,
+      "rank": 5,
+      "marketDisagree": false,
+      "pWin": 0.141,
+      "pPlace": 0.4229,
+      "pMarket": 0.1672,
+      "edge": -0.0525
+    },
+    {
+      "name": "MASTER COINER",
+      "key": "MASTER COINER",
+      "draw": 1,
+      "rating": 65,
+      "jockey": "M Michel",
+      "trainer": "D A McLachlan",
+      "weight": 52.5,
+      "odds": "33/1",
+      "oddsDecimal": 33,
+      "score": 55.3,
+      "factors": {
+        "form": 0.452,
+        "rating": 0.382,
+        "distance": 0.597,
+        "going": 0.5,
+        "draw": 1,
+        "jockey": 0.445,
+        "trainer": 0.434,
+        "weight": 0.9,
+        "headToHead": 0.513,
+        "recencyMargin": 0.646
+      },
+      "contrib": {
+        "form": 8.14,
+        "rating": 6.12,
+        "distance": 5.97,
+        "going": 4,
+        "draw": 6,
+        "jockey": 1.33,
+        "trainer": 2.17,
+        "weight": 5.4,
+        "headToHead": 6.15,
+        "recencyMargin": 7.76
+      },
+      "knownRuns": 9,
+      "career": null,
+      "h2h": {
+        "record": "2-3",
+        "wins": 2,
+        "losses": 3,
+        "meetings": 5,
+        "smallSample": false,
+        "beats": [
+          "ONE MORE STAR",
+          "PHANTOM MAN"
+        ],
+        "losesTo": [
+          "GOLD INDEX",
+          "PHANTOM MAN",
+          "PHANTOM MAN"
+        ]
+      },
+      "recentForm": [
+        "8th of 10 last start.",
+        "Consistent — placed in 4 of last 6."
+      ],
+      "combo": {
+        "starts": 10,
+        "wins": 1,
+        "places": 2,
+        "winPct": 10,
+        "record": "1-10"
+      },
+      "jockeyRec": {
+        "starts": 70,
+        "wins": 6,
+        "places": 17,
+        "winPct": 9,
+        "placePct": 24,
+        "record": "6-70"
+      },
+      "trainerRec": {
+        "starts": 220,
+        "wins": 18,
+        "places": 59,
+        "winPct": 8,
+        "record": "18-220"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "8th of 10 last start.",
+        "Consistent — placed in 4 of last 6.",
+        "Why it can win: drawn 1 — a handy low draw; well-in at the weights (52.5kg); suited to this distance.",
+        "Against it: patchy recent form; lightly-supported jockey booking.",
+        "Has beaten ONE MORE STAR, PHANTOM MAN before (H2H 2-3)."
+      ],
+      "_strengths": [
+        "draw",
+        "weight",
+        "distance"
+      ],
+      "_concerns": [
+        "form",
+        "jockey"
+      ],
+      "_strReasons": [
+        "drawn 1 — a handy low draw",
+        "well-in at the weights (52.5kg)",
+        "suited to this distance"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "lightly-supported jockey booking"
+      ],
+      "marketRank": 8,
+      "rank": 6,
+      "marketDisagree": false,
+      "pWin": 0.0648,
+      "pPlace": 0.215,
+      "pMarket": 0.0246,
+      "edge": 0.0805
+    },
+    {
+      "name": "CAPTAIN'S ANGEL",
+      "key": "CAPTAINS ANGEL",
+      "draw": 5,
+      "rating": 52,
+      "jockey": "R Fourie",
+      "trainer": "V H Marshall",
+      "weight": 54.5,
+      "odds": "5/1",
+      "oddsDecimal": 5,
+      "score": 53.8,
+      "factors": {
+        "form": 0.733,
+        "rating": 0,
+        "distance": 0.4,
+        "going": 0.5,
+        "draw": 0.75,
+        "jockey": 0.64,
+        "trainer": 0.431,
+        "weight": 0.7,
+        "headToHead": 0.666,
+        "recencyMargin": 0.808
+      },
+      "contrib": {
+        "form": 13.2,
+        "rating": 0,
+        "distance": 4,
+        "going": 4,
+        "draw": 4.5,
+        "jockey": 1.92,
+        "trainer": 2.15,
+        "weight": 4.2,
+        "headToHead": 7.99,
+        "recencyMargin": 9.7
+      },
+      "knownRuns": 6,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "Won last start by half a length over 1600m at Kenilworth.",
+        "Consistent — placed in 4 of last 6."
+      ],
+      "combo": {
+        "starts": 43,
+        "wins": 9,
+        "places": 23,
+        "winPct": 21,
+        "record": "9-43"
+      },
+      "jockeyRec": {
+        "starts": 292,
+        "wins": 63,
+        "places": 164,
+        "winPct": 22,
+        "placePct": 56,
+        "record": "63-292"
+      },
+      "trainerRec": {
+        "starts": 324,
+        "wins": 26,
+        "places": 105,
+        "winPct": 8,
+        "record": "26-324"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Stakes",
+        "direction": "up"
+      },
+      "reasoning": [
+        "Won last start by half a length over 1600m at Kenilworth.",
+        "Consistent — placed in 4 of last 6.",
+        "Why it can win: hitting the line hard lately; strong recent form; 22%-strike jockey booked.",
+        "Against it: lower-rated (MR 52); unproven at this trip.",
+        "Rising in class: Maiden Plate → Stakes since last run.",
+        "Jockey R Fourie in form (22% strike)."
+      ],
+      "_strengths": [
+        "recencyMargin",
+        "form",
+        "jockey"
+      ],
+      "_concerns": [
+        "rating",
+        "distance"
+      ],
+      "_strReasons": [
+        "hitting the line hard lately",
+        "strong recent form",
+        "22%-strike jockey booked"
+      ],
+      "_conReasons": [
+        "lower-rated (MR 52)",
+        "unproven at this trip"
+      ],
+      "marketRank": 6,
+      "rank": 7,
+      "marketDisagree": false,
+      "pWin": 0.118,
+      "pPlace": 0.3658,
+      "pMarket": 0.1393,
+      "edge": -0.0426
+    },
+    {
+      "name": "ONE MORE STAR",
+      "key": "ONE MORE STAR",
+      "draw": 3,
+      "rating": null,
+      "jockey": "A Fortune",
+      "trainer": "A B Fortune",
+      "weight": 58.5,
+      "odds": "14/1",
+      "oddsDecimal": 14,
+      "score": 34,
+      "factors": {
+        "form": 0.084,
+        "rating": 0.5,
+        "distance": 0.422,
+        "going": 0.5,
+        "draw": 0.875,
+        "jockey": 0.596,
+        "trainer": 0.538,
+        "weight": 0.3,
+        "headToHead": 0,
+        "recencyMargin": 0.28
+      },
+      "contrib": {
+        "form": 1.51,
+        "rating": 8,
+        "distance": 4.22,
+        "going": 4,
+        "draw": 5.25,
+        "jockey": 1.79,
+        "trainer": 2.69,
+        "weight": 1.8,
+        "headToHead": 0,
+        "recencyMargin": 3.36
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "0-4",
+        "wins": 0,
+        "losses": 4,
+        "meetings": 4,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "MASTER COINER",
+          "LIEFLING",
+          "WHO IS SHE",
+          "PHANTOM MAN"
+        ]
+      },
+      "recentForm": [
+        "9th of 10 last start."
+      ],
+      "combo": {
+        "starts": 9,
+        "wins": 4,
+        "places": 5,
+        "winPct": 44,
+        "record": "4-9"
+      },
+      "jockeyRec": {
+        "starts": 105,
+        "wins": 20,
+        "places": 50,
+        "winPct": 19,
+        "placePct": 48,
+        "record": "20-105"
+      },
+      "trainerRec": {
+        "starts": 32,
+        "wins": 5,
+        "places": 9,
+        "winPct": 16,
+        "record": "5-32"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "Stakes",
+        "direction": "same"
+      },
+      "reasoning": [
+        "9th of 10 last start.",
+        "Why it can win: higher class; drawn 3 — a handy low draw; stable in form (16%).",
+        "Against it: patchy recent form; beaten by MASTER COINER, LIEFLING before.",
+        "Jockey A Fortune in form (19% strike).",
+        "Beaten by MASTER COINER, LIEFLING, WHO IS SHE, PHANTOM MAN in the past (H2H 0-4 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "rating",
+        "draw",
+        "trainer"
+      ],
+      "_concerns": [
+        "form",
+        "headToHead"
+      ],
+      "_strReasons": [
+        "higher class",
+        "drawn 3 — a handy low draw",
+        "stable in form (16%)"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "beaten by MASTER COINER, LIEFLING before"
+      ],
+      "marketRank": 7,
+      "rank": 8,
+      "marketDisagree": false,
+      "pWin": 0.0442,
+      "pPlace": 0.15,
+      "pMarket": 0.0557,
+      "edge": -0.0231
+    }
+  ],
+  "comparison": [
+    {
+      "no": 8,
+      "name": "PHANTOM MAN",
+      "rank": 1,
+      "score": 68.7,
+      "rating": 71,
+      "draw": 8,
+      "weight": 55.5,
+      "odds": "5/1",
+      "marketRank": 4,
+      "marketDisagree": true,
+      "jockey": "K de Melo",
+      "trainer": "W A Nel",
+      "lastFive": "51475",
+      "runsKnown": 7,
+      "factors": {
+        "form": 0.688,
+        "rating": 0.559,
+        "distance": 0.847,
+        "going": 0.5,
+        "draw": 0.563,
+        "jockey": 0.609,
+        "trainer": 0.537,
+        "weight": 0.6,
+        "headToHead": 1,
+        "recencyMargin": 0.725
+      }
+    },
+    {
+      "no": 2,
+      "name": "GOLD INDEX",
+      "rank": 2,
+      "score": 63.1,
+      "rating": 54,
+      "draw": 2,
+      "weight": 51.5,
+      "odds": "5/1",
+      "marketRank": 5,
+      "marketDisagree": true,
+      "jockey": "S Bungane",
+      "trainer": "R J Barrett",
+      "lastFive": "51315",
+      "runsKnown": 7,
+      "factors": {
+        "form": 0.692,
+        "rating": 0.059,
+        "distance": 0.892,
+        "going": 0.5,
+        "draw": 0.938,
+        "jockey": 0.434,
+        "trainer": 0.545,
+        "weight": 1,
+        "headToHead": 0.783,
+        "recencyMargin": 0.771
+      }
+    },
+    {
+      "no": 6,
+      "name": "BONELLI",
+      "rank": 3,
+      "score": 60,
+      "rating": 86,
+      "draw": 6,
+      "weight": 61.5,
+      "odds": "4/1",
+      "marketRank": 1,
+      "marketDisagree": false,
+      "jockey": "A Domeyer",
+      "trainer": "C Bass",
+      "lastFive": "6851",
+      "runsKnown": 4,
+      "factors": {
+        "form": 0.477,
+        "rating": 1,
+        "distance": 0.4,
+        "going": 0.5,
+        "draw": 0.688,
+        "jockey": 0.75,
+        "trainer": 0.564,
+        "weight": 0,
+        "headToHead": 0.666,
+        "recencyMargin": 0.653
+      }
+    },
+    {
+      "no": 7,
+      "name": "WHO IS SHE",
+      "rank": 4,
+      "score": 59.8,
+      "rating": 59,
+      "draw": 7,
+      "weight": 56.5,
+      "odds": "4/1",
+      "marketRank": 2,
+      "marketDisagree": false,
+      "jockey": "C Zackey",
+      "trainer": "J Crawford",
+      "lastFive": "13332",
+      "runsKnown": 7,
+      "factors": {
+        "form": 0.786,
+        "rating": 0.206,
+        "distance": 0.4,
+        "going": 0.5,
+        "draw": 0.625,
+        "jockey": 0.601,
+        "trainer": 0.489,
+        "weight": 0.5,
+        "headToHead": 0.984,
+        "recencyMargin": 0.762
+      }
+    },
+    {
+      "no": 4,
+      "name": "LIEFLING",
+      "rank": 5,
+      "score": 56.9,
+      "rating": 57,
+      "draw": 4,
+      "weight": 53.5,
+      "odds": "4/1",
+      "marketRank": 3,
+      "marketDisagree": false,
+      "jockey": "K Matsunyane",
+      "trainer": "J Crawford",
+      "lastFive": "24371",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.693,
+        "rating": 0.147,
+        "distance": 0.4,
+        "going": 0.5,
+        "draw": 0.813,
+        "jockey": 0.477,
+        "trainer": 0.489,
+        "weight": 0.8,
+        "headToHead": 0.717,
+        "recencyMargin": 0.805
+      }
+    },
+    {
+      "no": 1,
+      "name": "MASTER COINER",
+      "rank": 6,
+      "score": 55.3,
+      "rating": 65,
+      "draw": 1,
+      "weight": 52.5,
+      "odds": "33/1",
+      "marketRank": 8,
+      "marketDisagree": false,
+      "jockey": "M Michel",
+      "trainer": "D A McLachlan",
+      "lastFive": "88261",
+      "runsKnown": 9,
+      "factors": {
+        "form": 0.452,
+        "rating": 0.382,
+        "distance": 0.597,
+        "going": 0.5,
+        "draw": 1,
+        "jockey": 0.445,
+        "trainer": 0.434,
+        "weight": 0.9,
+        "headToHead": 0.513,
+        "recencyMargin": 0.646
+      }
+    },
+    {
+      "no": 5,
+      "name": "CAPTAIN'S ANGEL",
+      "rank": 7,
+      "score": 53.8,
+      "rating": 52,
+      "draw": 5,
+      "weight": 54.5,
+      "odds": "5/1",
+      "marketRank": 6,
+      "marketDisagree": false,
+      "jockey": "R Fourie",
+      "trainer": "V H Marshall",
+      "lastFive": "24137",
+      "runsKnown": 6,
+      "factors": {
+        "form": 0.733,
+        "rating": 0,
+        "distance": 0.4,
+        "going": 0.5,
+        "draw": 0.75,
+        "jockey": 0.64,
+        "trainer": 0.431,
+        "weight": 0.7,
+        "headToHead": 0.666,
+        "recencyMargin": 0.808
+      }
+    },
+    {
+      "no": 3,
+      "name": "ONE MORE STAR",
+      "rank": 8,
+      "score": 34,
+      "rating": null,
+      "draw": 3,
+      "weight": 58.5,
+      "odds": "14/1",
+      "marketRank": 7,
+      "marketDisagree": false,
+      "jockey": "A Fortune",
+      "trainer": "A B Fortune",
+      "lastFive": "997",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.084,
+        "rating": 0.5,
+        "distance": 0.422,
+        "going": 0.5,
+        "draw": 0.875,
+        "jockey": 0.596,
+        "trainer": 0.538,
+        "weight": 0.3,
+        "headToHead": 0,
+        "recencyMargin": 0.28
+      }
+    }
+  ],
+  "headToHead": [
+    {
+      "name": "PHANTOM MAN",
+      "key": "PHANTOM MAN",
+      "points": 2.617,
+      "wins": 4,
+      "losses": 2,
+      "meetings": 6,
+      "beats": [
+        "MASTER COINER",
+        "MASTER COINER",
+        "GOLD INDEX",
+        "ONE MORE STAR"
+      ],
+      "losesTo": [
+        "MASTER COINER",
+        "GOLD INDEX"
+      ],
+      "record": "4-2",
+      "smallSample": false
+    },
+    {
+      "name": "WHO IS SHE",
+      "key": "WHO IS SHE",
+      "points": 2.494,
+      "wins": 2,
+      "losses": 0,
+      "meetings": 2,
+      "beats": [
+        "ONE MORE STAR",
+        "LIEFLING"
+      ],
+      "losesTo": [],
+      "record": "2-0",
+      "smallSample": true
+    },
+    {
+      "name": "GOLD INDEX",
+      "key": "GOLD INDEX",
+      "points": 0.916,
+      "wins": 2,
+      "losses": 1,
+      "meetings": 3,
+      "beats": [
+        "MASTER COINER",
+        "PHANTOM MAN"
+      ],
+      "losesTo": [
+        "PHANTOM MAN"
+      ],
+      "record": "2-1",
+      "smallSample": true
+    },
+    {
+      "name": "LIEFLING",
+      "key": "LIEFLING",
+      "points": 0.4,
+      "wins": 1,
+      "losses": 1,
+      "meetings": 2,
+      "beats": [
+        "ONE MORE STAR"
+      ],
+      "losesTo": [
+        "WHO IS SHE"
+      ],
+      "record": "1-1",
+      "smallSample": true
+    },
+    {
+      "name": "CAPTAIN'S ANGEL",
+      "key": "CAPTAINS ANGEL",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "BONELLI",
+      "key": "BONELLI",
+      "points": 0,
+      "wins": 0,
+      "losses": 0,
+      "meetings": 0,
+      "beats": [],
+      "losesTo": [],
+      "record": "0-0",
+      "smallSample": false
+    },
+    {
+      "name": "MASTER COINER",
+      "key": "MASTER COINER",
+      "points": -1.204,
+      "wins": 2,
+      "losses": 3,
+      "meetings": 5,
+      "beats": [
+        "ONE MORE STAR",
+        "PHANTOM MAN"
+      ],
+      "losesTo": [
+        "GOLD INDEX",
+        "PHANTOM MAN",
+        "PHANTOM MAN"
+      ],
+      "record": "2-3",
+      "smallSample": false
+    },
+    {
+      "name": "ONE MORE STAR",
+      "key": "ONE MORE STAR",
+      "points": -5.223,
+      "wins": 0,
+      "losses": 4,
+      "meetings": 4,
+      "beats": [],
+      "losesTo": [
+        "MASTER COINER",
+        "LIEFLING",
+        "WHO IS SHE",
+        "PHANTOM MAN"
+      ],
+      "record": "0-4",
+      "smallSample": true
+    }
+  ],
+  "strongest": "PHANTOM MAN",
+  "places": 3,
+  "probTemp": 18.21
+}
