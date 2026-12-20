@@ -358,40 +358,40 @@
     }
   ],
   "probModel": {
-    "temp": 18.21,
-    "fittedRaces": 228,
+    "temp": 15.38,
+    "fittedRaces": 416,
     "fittedFrom": "2026-02-04",
-    "fittedTo": "2026-07-26",
-    "since": "2026-07-27"
+    "fittedTo": "2026-11-29",
+    "since": "2026-11-30"
   },
   "calibrationOOS": [
     {
       "tier": "40%+",
-      "n": 7,
-      "wins": 2,
-      "expectedPct": 43,
-      "winPct": 29
+      "n": 0,
+      "wins": 0,
+      "expectedPct": null,
+      "winPct": null
     },
     {
       "tier": "25–40%",
-      "n": 68,
-      "wins": 23,
-      "expectedPct": 30,
-      "winPct": 34
+      "n": 0,
+      "wins": 0,
+      "expectedPct": null,
+      "winPct": null
     },
     {
       "tier": "15–25%",
-      "n": 96,
-      "wins": 23,
-      "expectedPct": 21,
-      "winPct": 24
+      "n": 0,
+      "wins": 0,
+      "expectedPct": null,
+      "winPct": null
     },
     {
       "tier": "under 15%",
-      "n": 11,
-      "wins": 2,
-      "expectedPct": 13,
-      "winPct": 18
+      "n": 0,
+      "wins": 0,
+      "expectedPct": null,
+      "winPct": null
     }
   ],
   "clv": {

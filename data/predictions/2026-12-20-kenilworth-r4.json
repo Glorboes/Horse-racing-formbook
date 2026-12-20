@@ -8,7 +8,7 @@
   "going": null,
   "surface": "Turf",
   "classLabel": "Stakes",
-  "generated": "2026-12-20T07:04:46.144Z",
+  "generated": "2026-12-20T07:43:00.164Z",
   "settled": false,
   "marketPriced": true,
   "ranked": [
@@ -22,7 +22,7 @@
       "weight": 61.5,
       "odds": "6/1",
       "oddsDecimal": 6,
-      "score": 71,
+      "score": 73.9,
       "factors": {
         "form": 1,
         "rating": 0.5,
@@ -30,22 +30,22 @@
         "going": 0.5,
         "draw": 0.857,
         "jockey": 0.564,
-        "trainer": 0.466,
+        "trainer": 0.463,
         "weight": 0.188,
         "headToHead": 0.49,
         "recencyMargin": 1
       },
       "contrib": {
-        "form": 18,
-        "rating": 8,
-        "distance": 10,
-        "going": 4,
-        "draw": 5.14,
-        "jockey": 1.69,
-        "trainer": 2.33,
-        "weight": 1.13,
-        "headToHead": 5.88,
-        "recencyMargin": 12
+        "form": 16.23,
+        "rating": 3.5,
+        "distance": 9.24,
+        "going": 4.36,
+        "draw": 7.22,
+        "jockey": 11.32,
+        "trainer": 2.4,
+        "weight": 0,
+        "headToHead": 4.29,
+        "recencyMargin": 12.4
       },
       "knownRuns": 1,
       "career": null,
@@ -78,11 +78,11 @@
         "record": "55-289"
       },
       "trainerRec": {
-        "starts": 238,
+        "starts": 242,
         "wins": 28,
-        "places": 85,
+        "places": 86,
         "winPct": 12,
-        "record": "28-238"
+        "record": "28-242"
       },
       "partnership": {
         "starts": 0,
@@ -125,10 +125,126 @@
       "marketRank": 5,
       "rank": 1,
       "marketDisagree": true,
-      "pWin": 0.1853,
-      "pPlace": 0.3641,
+      "pWin": 0.2118,
+      "pPlace": 0.4094,
       "pMarket": 0.1178,
-      "edge": 0.1351
+      "edge": 0.188
+    },
+    {
+      "name": "RATTLESNAKE",
+      "key": "RATTLESNAKE",
+      "draw": 6,
+      "rating": 71,
+      "jockey": "A Domeyer",
+      "trainer": "C Bass",
+      "weight": 61.5,
+      "odds": "3/1",
+      "oddsDecimal": 3,
+      "score": 63.6,
+      "factors": {
+        "form": 0.625,
+        "rating": 0.679,
+        "distance": 0.716,
+        "going": 0.5,
+        "draw": 0.643,
+        "jockey": 0.694,
+        "trainer": 0.531,
+        "weight": 0.188,
+        "headToHead": 0.47,
+        "recencyMargin": 0.726
+      },
+      "contrib": {
+        "form": 10.14,
+        "rating": 4.76,
+        "distance": 6.61,
+        "going": 4.36,
+        "draw": 5.41,
+        "jockey": 13.93,
+        "trainer": 2.74,
+        "weight": 0,
+        "headToHead": 4.11,
+        "recencyMargin": 9
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "1-1",
+        "wins": 1,
+        "losses": 1,
+        "meetings": 2,
+        "smallSample": true,
+        "beats": [
+          "MOODY BLUE"
+        ],
+        "losesTo": [
+          "OCTOBER STORM"
+        ]
+      },
+      "recentForm": [
+        "8th of 9 last start.",
+        "Course-and-distance winner — has won here over 1000m.",
+        "Won by 2.50L recently — has a telling turn of foot."
+      ],
+      "combo": {
+        "starts": 119,
+        "wins": 36,
+        "places": 71,
+        "winPct": 30,
+        "record": "36-119"
+      },
+      "jockeyRec": {
+        "starts": 155,
+        "wins": 45,
+        "places": 85,
+        "winPct": 29,
+        "placePct": 55,
+        "record": "45-155"
+      },
+      "trainerRec": {
+        "starts": 405,
+        "wins": 67,
+        "places": 152,
+        "winPct": 17,
+        "record": "67-405"
+      },
+      "partnership": {
+        "starts": 2,
+        "wins": 1,
+        "places": 1,
+        "newPartnership": false,
+        "record": "1-2"
+      },
+      "classMove": null,
+      "reasoning": [
+        "8th of 9 last start.",
+        "Course-and-distance winner — has won here over 1000m.",
+        "Won by 2.50L recently — has a telling turn of foot.",
+        "Why it can win: 29%-strike jockey booked; well-rated (MR 71).",
+        "Against it: beaten by OCTOBER STORM before.",
+        "Winning partnership: A Domeyer 1-2 on this horse.",
+        "Has beaten MOODY BLUE before (H2H 1-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "jockey",
+        "rating"
+      ],
+      "_concerns": [
+        "headToHead"
+      ],
+      "_strReasons": [
+        "29%-strike jockey booked",
+        "well-rated (MR 71)"
+      ],
+      "_conReasons": [
+        "beaten by OCTOBER STORM before"
+      ],
+      "marketRank": 2,
+      "rank": 2,
+      "marketDisagree": false,
+      "pWin": 0.1813,
+      "pPlace": 0.359,
+      "pMarket": 0.2061,
+      "edge": -0.0495
     },
     {
       "name": "OCTOBER STORM",
@@ -140,7 +256,7 @@
       "weight": 62.5,
       "odds": "2/1",
       "oddsDecimal": 2,
-      "score": 62,
+      "score": 62.1,
       "factors": {
         "form": 0.548,
         "rating": 0.566,
@@ -148,22 +264,22 @@
         "going": 0.5,
         "draw": 0.786,
         "jockey": 0.455,
-        "trainer": 0.415,
+        "trainer": 0.414,
         "weight": 0.063,
         "headToHead": 1,
         "recencyMargin": 0.662
       },
       "contrib": {
-        "form": 9.86,
-        "rating": 9.06,
-        "distance": 8.15,
-        "going": 4,
-        "draw": 4.71,
-        "jockey": 1.36,
-        "trainer": 2.07,
-        "weight": 0.38,
-        "headToHead": 12,
-        "recencyMargin": 7.94
+        "form": 8.89,
+        "rating": 3.97,
+        "distance": 7.53,
+        "going": 4.36,
+        "draw": 6.62,
+        "jockey": 9.13,
+        "trainer": 2.14,
+        "weight": 0,
+        "headToHead": 8.75,
+        "recencyMargin": 8.21
       },
       "knownRuns": 4,
       "career": null,
@@ -198,11 +314,11 @@
         "record": "21-193"
       },
       "trainerRec": {
-        "starts": 324,
+        "starts": 326,
         "wins": 26,
         "places": 105,
         "winPct": 8,
-        "record": "26-324"
+        "record": "26-326"
       },
       "partnership": {
         "starts": 1,
@@ -237,12 +353,12 @@
         "top-weight (62.5kg)"
       ],
       "marketRank": 1,
-      "rank": 2,
+      "rank": 3,
       "marketDisagree": false,
-      "pWin": 0.2145,
-      "pPlace": 0.4117,
+      "pWin": 0.2084,
+      "pPlace": 0.4039,
       "pMarket": 0.2748,
-      "edge": -0.1205
+      "edge": -0.1328
     },
     {
       "name": "PEACH COBBLER",
@@ -254,30 +370,30 @@
       "weight": 55,
       "odds": "5/1",
       "oddsDecimal": 5,
-      "score": 61.5,
+      "score": 61.4,
       "factors": {
         "form": 0.781,
         "rating": 0,
         "distance": 0.973,
         "going": 0.5,
         "draw": 1,
-        "jockey": 0.379,
+        "jockey": 0.377,
         "trainer": 0.531,
         "weight": 1,
         "headToHead": 0.49,
         "recencyMargin": 0.801
       },
       "contrib": {
-        "form": 14.05,
+        "form": 12.67,
         "rating": 0,
-        "distance": 9.73,
-        "going": 4,
-        "draw": 6,
-        "jockey": 1.14,
-        "trainer": 2.66,
-        "weight": 6,
-        "headToHead": 5.88,
-        "recencyMargin": 9.61
+        "distance": 8.99,
+        "going": 4.36,
+        "draw": 8.42,
+        "jockey": 7.56,
+        "trainer": 2.74,
+        "weight": 0,
+        "headToHead": 4.29,
+        "recencyMargin": 9.93
       },
       "knownRuns": 6,
       "career": null,
@@ -303,19 +419,19 @@
         "record": "0-3"
       },
       "jockeyRec": {
-        "starts": 157,
+        "starts": 162,
         "wins": 8,
-        "places": 40,
+        "places": 41,
         "winPct": 5,
         "placePct": 25,
-        "record": "8-157"
+        "record": "8-162"
       },
       "trainerRec": {
-        "starts": 398,
-        "wins": 66,
-        "places": 150,
+        "starts": 405,
+        "wins": 67,
+        "places": 152,
         "winPct": 17,
-        "record": "66-398"
+        "record": "67-405"
       },
       "partnership": {
         "starts": 0,
@@ -355,12 +471,12 @@
         "lightly-supported jockey booking"
       ],
       "marketRank": 4,
-      "rank": 3,
+      "rank": 4,
       "marketDisagree": false,
-      "pWin": 0.1437,
-      "pPlace": 0.291,
+      "pWin": 0.1365,
+      "pPlace": 0.279,
       "pMarket": 0.1374,
-      "edge": 0.0127
+      "edge": -0.0017
     },
     {
       "name": "WINTER PIRATE",
@@ -372,30 +488,30 @@
       "weight": 57,
       "odds": "33/1",
       "oddsDecimal": 33,
-      "score": 59.9,
+      "score": 56.5,
       "factors": {
         "form": 0.464,
         "rating": 1,
         "distance": 0.547,
         "going": 0.5,
         "draw": 0.929,
-        "jockey": 0.572,
-        "trainer": 0.5,
+        "jockey": 0.575,
+        "trainer": 0.583,
         "weight": 0.75,
         "headToHead": 0.49,
         "recencyMargin": 0.292
       },
       "contrib": {
-        "form": 8.36,
-        "rating": 16,
-        "distance": 5.47,
-        "going": 4,
-        "draw": 5.57,
-        "jockey": 1.71,
-        "trainer": 2.5,
-        "weight": 4.5,
-        "headToHead": 5.88,
-        "recencyMargin": 3.5
+        "form": 7.54,
+        "rating": 7.01,
+        "distance": 5.05,
+        "going": 4.36,
+        "draw": 7.82,
+        "jockey": 11.55,
+        "trainer": 3.02,
+        "weight": 0,
+        "headToHead": 4.29,
+        "recencyMargin": 3.62
       },
       "knownRuns": 6,
       "career": null,
@@ -412,16 +528,28 @@
         "7th of 8 last start.",
         "Won by 5.50L recently — has a telling turn of foot."
       ],
-      "combo": null,
-      "jockeyRec": {
-        "starts": 219,
-        "wins": 43,
-        "places": 114,
-        "winPct": 20,
-        "placePct": 52,
-        "record": "43-219"
+      "combo": {
+        "starts": 2,
+        "wins": 1,
+        "places": 2,
+        "winPct": 50,
+        "record": "1-2"
       },
-      "trainerRec": null,
+      "jockeyRec": {
+        "starts": 226,
+        "wins": 45,
+        "places": 120,
+        "winPct": 20,
+        "placePct": 53,
+        "record": "45-226"
+      },
+      "trainerRec": {
+        "starts": 2,
+        "wins": 1,
+        "places": 2,
+        "winPct": 50,
+        "record": "1-2"
+      },
       "partnership": {
         "starts": 3,
         "wins": 1,
@@ -433,15 +561,14 @@
       "reasoning": [
         "7th of 8 last start.",
         "Won by 5.50L recently — has a telling turn of foot.",
-        "Why it can win: top-rated in the field (MR 88); drawn 2 — a handy low draw; carries 57kg.",
+        "Why it can win: top-rated in the field (MR 88); in-form stable; drawn 2 — a handy low draw.",
         "Against it: well beaten lately; patchy recent form.",
-        "Winning partnership: K de Melo 1-3 on this horse.",
-        "Model/market disagree: model rank 4 vs market rank 7 (33/1)."
+        "Winning partnership: K de Melo 1-3 on this horse."
       ],
       "_strengths": [
         "rating",
-        "draw",
-        "weight"
+        "trainer",
+        "draw"
       ],
       "_concerns": [
         "recencyMargin",
@@ -449,139 +576,20 @@
       ],
       "_strReasons": [
         "top-rated in the field (MR 88)",
-        "drawn 2 — a handy low draw",
-        "carries 57kg"
+        "in-form stable",
+        "drawn 2 — a handy low draw"
       ],
       "_conReasons": [
         "well beaten lately",
         "patchy recent form"
       ],
       "marketRank": 7,
-      "rank": 4,
-      "marketDisagree": true,
-      "pWin": 0.0809,
-      "pPlace": 0.1701,
-      "pMarket": 0.0242,
-      "edge": 0.1132
-    },
-    {
-      "name": "RATTLESNAKE",
-      "key": "RATTLESNAKE",
-      "draw": 6,
-      "rating": 71,
-      "jockey": "A Domeyer",
-      "trainer": "C Bass",
-      "weight": 61.5,
-      "odds": "3/1",
-      "oddsDecimal": 3,
-      "score": 59.7,
-      "factors": {
-        "form": 0.625,
-        "rating": 0.679,
-        "distance": 0.716,
-        "going": 0.5,
-        "draw": 0.643,
-        "jockey": 0.695,
-        "trainer": 0.531,
-        "weight": 0.188,
-        "headToHead": 0.47,
-        "recencyMargin": 0.726
-      },
-      "contrib": {
-        "form": 11.25,
-        "rating": 10.87,
-        "distance": 7.16,
-        "going": 4,
-        "draw": 3.86,
-        "jockey": 2.09,
-        "trainer": 2.66,
-        "weight": 1.13,
-        "headToHead": 5.64,
-        "recencyMargin": 8.71
-      },
-      "knownRuns": 2,
-      "career": null,
-      "h2h": {
-        "record": "1-1",
-        "wins": 1,
-        "losses": 1,
-        "meetings": 2,
-        "smallSample": true,
-        "beats": [
-          "MOODY BLUE"
-        ],
-        "losesTo": [
-          "OCTOBER STORM"
-        ]
-      },
-      "recentForm": [
-        "8th of 9 last start.",
-        "Course-and-distance winner — has won here over 1000m.",
-        "Won by 2.50L recently — has a telling turn of foot."
-      ],
-      "combo": {
-        "starts": 115,
-        "wins": 35,
-        "places": 69,
-        "winPct": 30,
-        "record": "35-115"
-      },
-      "jockeyRec": {
-        "starts": 151,
-        "wins": 44,
-        "places": 83,
-        "winPct": 29,
-        "placePct": 55,
-        "record": "44-151"
-      },
-      "trainerRec": {
-        "starts": 398,
-        "wins": 66,
-        "places": 150,
-        "winPct": 17,
-        "record": "66-398"
-      },
-      "partnership": {
-        "starts": 2,
-        "wins": 1,
-        "places": 1,
-        "newPartnership": false,
-        "record": "1-2"
-      },
-      "classMove": null,
-      "reasoning": [
-        "8th of 9 last start.",
-        "Course-and-distance winner — has won here over 1000m.",
-        "Won by 2.50L recently — has a telling turn of foot.",
-        "Why it can win: 29%-strike jockey booked; well-rated (MR 71); stable in form (17%).",
-        "Against it: beaten by OCTOBER STORM before.",
-        "Winning partnership: A Domeyer 1-2 on this horse.",
-        "Has beaten MOODY BLUE before (H2H 1-1 ⚠ small sample).",
-        "Model/market disagree: model rank 5 vs market rank 2 (3/1)."
-      ],
-      "_strengths": [
-        "jockey",
-        "rating",
-        "trainer"
-      ],
-      "_concerns": [
-        "headToHead"
-      ],
-      "_strReasons": [
-        "29%-strike jockey booked",
-        "well-rated (MR 71)",
-        "stable in form (17%)"
-      ],
-      "_conReasons": [
-        "beaten by OCTOBER STORM before"
-      ],
-      "marketRank": 2,
       "rank": 5,
-      "marketDisagree": true,
-      "pWin": 0.171,
-      "pPlace": 0.3396,
-      "pMarket": 0.2061,
-      "edge": -0.0701
+      "marketDisagree": false,
+      "pWin": 0.0614,
+      "pPlace": 0.1313,
+      "pMarket": 0.0242,
+      "edge": 0.0744
     },
     {
       "name": "MOODY BLUE",
@@ -593,7 +601,7 @@
       "weight": 60,
       "odds": "4/1",
       "oddsDecimal": 4,
-      "score": 51.9,
+      "score": 54.7,
       "factors": {
         "form": 0.588,
         "rating": 0.642,
@@ -607,16 +615,16 @@
         "recencyMargin": 0.681
       },
       "contrib": {
-        "form": 10.58,
-        "rating": 10.26,
-        "distance": 6.81,
-        "going": 4,
-        "draw": 3.43,
-        "jockey": 1.8,
-        "trainer": 2.5,
-        "weight": 2.25,
+        "form": 9.54,
+        "rating": 4.5,
+        "distance": 6.29,
+        "going": 4.36,
+        "draw": 4.81,
+        "jockey": 12.02,
+        "trainer": 2.58,
+        "weight": 0,
         "headToHead": 0,
-        "recencyMargin": 8.17
+        "recencyMargin": 8.44
       },
       "knownRuns": 9,
       "career": null,
@@ -680,10 +688,10 @@
       "marketRank": 3,
       "rank": 6,
       "marketDisagree": true,
-      "pWin": 0.1267,
-      "pPlace": 0.2594,
+      "pWin": 0.1263,
+      "pPlace": 0.2598,
       "pMarket": 0.1649,
-      "edge": -0.0763
+      "edge": -0.0771
     },
     {
       "name": "MUSIC OF THE NIGHT",
@@ -695,30 +703,30 @@
       "weight": 63,
       "odds": "10/1",
       "oddsDecimal": 10,
-      "score": 50.2,
+      "score": 52,
       "factors": {
         "form": 0.447,
         "rating": 0.604,
         "distance": 0.451,
         "going": 0.5,
         "draw": 0.714,
-        "jockey": 0.43,
-        "trainer": 0.523,
+        "jockey": 0.436,
+        "trainer": 0.526,
         "weight": 0,
         "headToHead": 0.49,
         "recencyMargin": 0.659
       },
       "contrib": {
-        "form": 8.04,
-        "rating": 9.66,
-        "distance": 4.51,
-        "going": 4,
-        "draw": 4.29,
-        "jockey": 1.29,
-        "trainer": 2.62,
+        "form": 7.25,
+        "rating": 4.23,
+        "distance": 4.16,
+        "going": 4.36,
+        "draw": 6.01,
+        "jockey": 8.74,
+        "trainer": 2.72,
         "weight": 0,
-        "headToHead": 5.88,
-        "recencyMargin": 7.91
+        "headToHead": 4.29,
+        "recencyMargin": 8.18
       },
       "knownRuns": 6,
       "career": null,
@@ -736,26 +744,26 @@
         "Won by 2.50L recently — has a telling turn of foot."
       ],
       "combo": {
-        "starts": 15,
-        "wins": 1,
-        "places": 4,
-        "winPct": 7,
-        "record": "1-15"
+        "starts": 21,
+        "wins": 2,
+        "places": 5,
+        "winPct": 10,
+        "record": "2-21"
       },
       "jockeyRec": {
-        "starts": 70,
-        "wins": 6,
-        "places": 17,
+        "starts": 77,
+        "wins": 7,
+        "places": 19,
         "winPct": 9,
-        "placePct": 24,
-        "record": "6-70"
+        "placePct": 25,
+        "record": "7-77"
       },
       "trainerRec": {
-        "starts": 645,
-        "wins": 103,
-        "places": 274,
+        "starts": 663,
+        "wins": 107,
+        "places": 278,
         "winPct": 16,
-        "record": "103-645"
+        "record": "107-663"
       },
       "partnership": {
         "starts": 0,
@@ -787,10 +795,10 @@
       "marketRank": 6,
       "rank": 7,
       "marketDisagree": false,
-      "pWin": 0.0778,
-      "pPlace": 0.164,
+      "pWin": 0.0743,
+      "pPlace": 0.1576,
       "pMarket": 0.0749,
-      "edge": 0.0058
+      "edge": -0.0013
     }
   ],
   "comparison": [
@@ -798,7 +806,7 @@
       "no": 3,
       "name": "DIFFERENT WORLD",
       "rank": 1,
-      "score": 71,
+      "score": 73.9,
       "rating": null,
       "draw": 3,
       "weight": 61.5,
@@ -816,17 +824,45 @@
         "going": 0.5,
         "draw": 0.857,
         "jockey": 0.564,
-        "trainer": 0.466,
+        "trainer": 0.463,
         "weight": 0.188,
         "headToHead": 0.49,
         "recencyMargin": 1
       }
     },
     {
+      "no": 6,
+      "name": "RATTLESNAKE",
+      "rank": 2,
+      "score": 63.6,
+      "rating": 71,
+      "draw": 6,
+      "weight": 61.5,
+      "odds": "3/1",
+      "marketRank": 2,
+      "marketDisagree": false,
+      "jockey": "A Domeyer",
+      "trainer": "C Bass",
+      "lastFive": "18",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.625,
+        "rating": 0.679,
+        "distance": 0.716,
+        "going": 0.5,
+        "draw": 0.643,
+        "jockey": 0.694,
+        "trainer": 0.531,
+        "weight": 0.188,
+        "headToHead": 0.47,
+        "recencyMargin": 0.726
+      }
+    },
+    {
       "no": 4,
       "name": "OCTOBER STORM",
-      "rank": 2,
-      "score": 62,
+      "rank": 3,
+      "score": 62.1,
       "rating": 65,
       "draw": 4,
       "weight": 62.5,
@@ -844,7 +880,7 @@
         "going": 0.5,
         "draw": 0.786,
         "jockey": 0.455,
-        "trainer": 0.415,
+        "trainer": 0.414,
         "weight": 0.063,
         "headToHead": 1,
         "recencyMargin": 0.662
@@ -853,8 +889,8 @@
     {
       "no": 1,
       "name": "PEACH COBBLER",
-      "rank": 3,
-      "score": 61.5,
+      "rank": 4,
+      "score": 61.4,
       "rating": 35,
       "draw": 1,
       "weight": 55,
@@ -871,7 +907,7 @@
         "distance": 0.973,
         "going": 0.5,
         "draw": 1,
-        "jockey": 0.379,
+        "jockey": 0.377,
         "trainer": 0.531,
         "weight": 1,
         "headToHead": 0.49,
@@ -881,14 +917,14 @@
     {
       "no": 2,
       "name": "WINTER PIRATE",
-      "rank": 4,
-      "score": 59.9,
+      "rank": 5,
+      "score": 56.5,
       "rating": 88,
       "draw": 2,
       "weight": 57,
       "odds": "33/1",
       "marketRank": 7,
-      "marketDisagree": true,
+      "marketDisagree": false,
       "jockey": "K de Melo",
       "trainer": "A E Sands",
       "lastFive": "77123",
@@ -899,46 +935,18 @@
         "distance": 0.547,
         "going": 0.5,
         "draw": 0.929,
-        "jockey": 0.572,
-        "trainer": 0.5,
+        "jockey": 0.575,
+        "trainer": 0.583,
         "weight": 0.75,
         "headToHead": 0.49,
         "recencyMargin": 0.292
       }
     },
     {
-      "no": 6,
-      "name": "RATTLESNAKE",
-      "rank": 5,
-      "score": 59.7,
-      "rating": 71,
-      "draw": 6,
-      "weight": 61.5,
-      "odds": "3/1",
-      "marketRank": 2,
-      "marketDisagree": true,
-      "jockey": "A Domeyer",
-      "trainer": "C Bass",
-      "lastFive": "18",
-      "runsKnown": 2,
-      "factors": {
-        "form": 0.625,
-        "rating": 0.679,
-        "distance": 0.716,
-        "going": 0.5,
-        "draw": 0.643,
-        "jockey": 0.695,
-        "trainer": 0.531,
-        "weight": 0.188,
-        "headToHead": 0.47,
-        "recencyMargin": 0.726
-      }
-    },
-    {
       "no": 7,
       "name": "MOODY BLUE",
       "rank": 6,
-      "score": 51.9,
+      "score": 54.7,
       "rating": 69,
       "draw": 7,
       "weight": 60,
@@ -966,7 +974,7 @@
       "no": 5,
       "name": "MUSIC OF THE NIGHT",
       "rank": 7,
-      "score": 50.2,
+      "score": 52,
       "rating": 67,
       "draw": 5,
       "weight": 63,
@@ -983,8 +991,8 @@
         "distance": 0.451,
         "going": 0.5,
         "draw": 0.714,
-        "jockey": 0.43,
-        "trainer": 0.523,
+        "jockey": 0.436,
+        "trainer": 0.526,
         "weight": 0,
         "headToHead": 0.49,
         "recencyMargin": 0.659
@@ -1089,5 +1097,5 @@
   ],
   "strongest": "OCTOBER STORM",
   "places": 2,
-  "probTemp": 18.21
+  "probTemp": 15.38
 }

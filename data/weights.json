@@ -1,0 +1,26 @@
+{
+  "generated": "2026-12-20T07:42:16.328Z",
+  "method": "conditional logit fitted on walk-forward replay of every Cape race (current engine), non-negative, L2 0.02",
+  "trainedOn": 416,
+  "from": "2026-02-04",
+  "to": "2026-11-29",
+  "validation": {
+    "method": "rolling-origin: 4 folds, fit on earlier races, test on the next 15%",
+    "testRaces": 250,
+    "defaultLogLoss": 2.0326,
+    "tunedLogLoss": 1.9972,
+    "foldsImproved": "4 of 4"
+  },
+  "weights": {
+    "form": 16.23,
+    "rating": 7.01,
+    "distance": 9.24,
+    "going": 8.72,
+    "draw": 8.42,
+    "jockey": 20.07,
+    "trainer": 5.17,
+    "weight": 0,
+    "headToHead": 8.75,
+    "recencyMargin": 12.4
+  }
+}

@@ -8,7 +8,7 @@
   "going": null,
   "surface": "Turf",
   "classLabel": "Maiden Plate",
-  "generated": "2026-12-20T07:04:44.336Z",
+  "generated": "2026-12-20T07:42:57.311Z",
   "settled": false,
   "marketPriced": true,
   "ranked": [
@@ -22,7 +22,7 @@
       "weight": 60,
       "odds": "5/2",
       "oddsDecimal": 2.5,
-      "score": 74.4,
+      "score": 82.6,
       "factors": {
         "form": 0.786,
         "rating": 0.75,
@@ -30,22 +30,22 @@
         "going": 0.5,
         "draw": 0.846,
         "jockey": 1,
-        "trainer": 0.622,
+        "trainer": 0.619,
         "weight": 0,
         "headToHead": 1,
         "recencyMargin": 0.786
       },
       "contrib": {
-        "form": 14.14,
-        "rating": 12,
-        "distance": 8.7,
-        "going": 4,
-        "draw": 5.08,
-        "jockey": 3,
-        "trainer": 3.11,
+        "form": 12.75,
+        "rating": 5.26,
+        "distance": 8.04,
+        "going": 4.36,
+        "draw": 7.12,
+        "jockey": 20.07,
+        "trainer": 3.2,
         "weight": 0,
-        "headToHead": 12,
-        "recencyMargin": 9.43
+        "headToHead": 8.75,
+        "recencyMargin": 9.74
       },
       "knownRuns": 2,
       "career": null,
@@ -73,19 +73,19 @@
         "record": "2-5"
       },
       "jockeyRec": {
-        "starts": 151,
-        "wins": 44,
-        "places": 83,
+        "starts": 155,
+        "wins": 45,
+        "places": 85,
         "winPct": 29,
         "placePct": 55,
-        "record": "44-151"
+        "record": "45-155"
       },
       "trainerRec": {
-        "starts": 190,
+        "starts": 192,
         "wins": 24,
-        "places": 64,
+        "places": 66,
         "winPct": 13,
-        "record": "24-190"
+        "record": "24-192"
       },
       "partnership": {
         "starts": 0,
@@ -124,10 +124,10 @@
       "marketRank": 1,
       "rank": 1,
       "marketDisagree": false,
-      "pWin": 0.2081,
-      "pPlace": 0.5482,
+      "pWin": 0.2416,
+      "pPlace": 0.6109,
       "pMarket": 0.1811,
-      "edge": 0.0539
+      "edge": 0.121
     },
     {
       "name": "FINAL SAY",
@@ -139,7 +139,7 @@
       "weight": 60,
       "odds": "5/2",
       "oddsDecimal": 2.5,
-      "score": 69.3,
+      "score": 74.4,
       "factors": {
         "form": 0.639,
         "rating": 1,
@@ -147,22 +147,22 @@
         "going": 0.5,
         "draw": 0.923,
         "jockey": 0.849,
-        "trainer": 0.712,
+        "trainer": 0.716,
         "weight": 0,
         "headToHead": 0.606,
         "recencyMargin": 0.76
       },
       "contrib": {
-        "form": 11.51,
-        "rating": 16,
-        "distance": 6.95,
-        "going": 4,
-        "draw": 5.54,
-        "jockey": 2.55,
-        "trainer": 3.56,
+        "form": 10.37,
+        "rating": 7.01,
+        "distance": 6.43,
+        "going": 4.36,
+        "draw": 7.77,
+        "jockey": 17.04,
+        "trainer": 3.7,
         "weight": 0,
-        "headToHead": 7.27,
-        "recencyMargin": 9.12
+        "headToHead": 5.3,
+        "recencyMargin": 9.43
       },
       "knownRuns": 5,
       "career": null,
@@ -195,11 +195,11 @@
         "record": "63-292"
       },
       "trainerRec": {
-        "starts": 645,
-        "wins": 103,
-        "places": 274,
+        "starts": 663,
+        "wins": 107,
+        "places": 278,
         "winPct": 16,
-        "record": "103-645"
+        "record": "107-663"
       },
       "partnership": {
         "starts": 4,
@@ -240,10 +240,127 @@
       "marketRank": 2,
       "rank": 2,
       "marketDisagree": false,
-      "pWin": 0.1794,
-      "pPlace": 0.4945,
+      "pWin": 0.1792,
+      "pPlace": 0.5015,
       "pMarket": 0.1811,
-      "edge": -0.0035
+      "edge": -0.0039
+    },
+    {
+      "name": "EVA'S DIGNITY",
+      "key": "EVAS DIGNITY",
+      "draw": 6,
+      "rating": null,
+      "jockey": "A Fortune",
+      "trainer": "P P Kruyer",
+      "weight": 60,
+      "odds": "10/1",
+      "oddsDecimal": 10,
+      "score": 62.3,
+      "factors": {
+        "form": 0.405,
+        "rating": 0.5,
+        "distance": 0.621,
+        "going": 0.5,
+        "draw": 0.808,
+        "jockey": 0.807,
+        "trainer": 0.626,
+        "weight": 0,
+        "headToHead": 0.699,
+        "recencyMargin": 0.586
+      },
+      "contrib": {
+        "form": 6.57,
+        "rating": 3.5,
+        "distance": 5.74,
+        "going": 4.36,
+        "draw": 6.8,
+        "jockey": 16.19,
+        "trainer": 3.23,
+        "weight": 0,
+        "headToHead": 6.11,
+        "recencyMargin": 7.26
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "1-0",
+        "wins": 1,
+        "losses": 0,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [
+          "SENORITA LOLITA"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "7th of 10 last start."
+      ],
+      "combo": {
+        "starts": 9,
+        "wins": 1,
+        "places": 2,
+        "winPct": 11,
+        "record": "1-9"
+      },
+      "jockeyRec": {
+        "starts": 112,
+        "wins": 23,
+        "places": 53,
+        "winPct": 21,
+        "placePct": 47,
+        "record": "23-112"
+      },
+      "trainerRec": {
+        "starts": 68,
+        "wins": 9,
+        "places": 27,
+        "winPct": 13,
+        "record": "9-68"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "7th of 10 last start.",
+        "Why it can win: 21%-strike jockey booked; stable in form (13%).",
+        "Against it: top-weight (60kg); up in class.",
+        "Jockey A Fortune in form (21% strike).",
+        "Has beaten SENORITA LOLITA before (H2H 1-0 ⚠ small sample).",
+        "Model/market disagree: model rank 3 vs market rank 7 (10/1)."
+      ],
+      "_strengths": [
+        "jockey",
+        "trainer"
+      ],
+      "_concerns": [
+        "weight",
+        "rating"
+      ],
+      "_strReasons": [
+        "21%-strike jockey booked",
+        "stable in form (13%)"
+      ],
+      "_conReasons": [
+        "top-weight (60kg)",
+        "up in class"
+      ],
+      "marketRank": 7,
+      "rank": 3,
+      "marketDisagree": true,
+      "pWin": 0.0692,
+      "pPlace": 0.2259,
+      "pMarket": 0.0576,
+      "edge": 0.0231
     },
     {
       "name": "SNOWBIRD",
@@ -255,7 +372,7 @@
       "weight": 60,
       "odds": "5/1",
       "oddsDecimal": 5,
-      "score": 57.3,
+      "score": 61.5,
       "factors": {
         "form": 0.811,
         "rating": 0.5,
@@ -263,22 +380,22 @@
         "going": 0.5,
         "draw": 0.692,
         "jockey": 0.579,
-        "trainer": 0.508,
+        "trainer": 0.507,
         "weight": 0,
         "headToHead": 0.606,
         "recencyMargin": 0.722
       },
       "contrib": {
-        "form": 14.6,
-        "rating": 8,
-        "distance": 4,
-        "going": 4,
-        "draw": 4.15,
-        "jockey": 1.74,
-        "trainer": 2.54,
+        "form": 13.17,
+        "rating": 3.5,
+        "distance": 3.7,
+        "going": 4.36,
+        "draw": 5.83,
+        "jockey": 11.63,
+        "trainer": 2.62,
         "weight": 0,
-        "headToHead": 7.27,
-        "recencyMargin": 8.67
+        "headToHead": 5.3,
+        "recencyMargin": 8.95
       },
       "knownRuns": 2,
       "career": null,
@@ -310,11 +427,11 @@
         "record": "16-146"
       },
       "trainerRec": {
-        "starts": 324,
+        "starts": 326,
         "wins": 26,
         "places": 105,
         "winPct": 8,
-        "record": "26-324"
+        "record": "26-326"
       },
       "partnership": {
         "starts": 0,
@@ -345,12 +462,12 @@
         "top-weight (60kg)"
       ],
       "marketRank": 3,
-      "rank": 3,
+      "rank": 4,
       "marketDisagree": false,
-      "pWin": 0.0988,
-      "pPlace": 0.3057,
+      "pWin": 0.0911,
+      "pPlace": 0.2896,
       "pMarket": 0.1057,
-      "edge": -0.0138
+      "edge": -0.029
     },
     {
       "name": "REI OF LIGHT",
@@ -362,30 +479,30 @@
       "weight": 60,
       "odds": "5/1",
       "oddsDecimal": 5,
-      "score": 55,
+      "score": 59.3,
       "factors": {
         "form": 0.514,
         "rating": 0.5,
         "distance": 0.675,
         "going": 0.5,
         "draw": 0.615,
-        "jockey": 0.606,
-        "trainer": 0.602,
+        "jockey": 0.598,
+        "trainer": 0.597,
         "weight": 0,
         "headToHead": 0.715,
         "recencyMargin": 0.638
       },
       "contrib": {
-        "form": 9.26,
-        "rating": 8,
-        "distance": 6.75,
-        "going": 4,
-        "draw": 3.69,
-        "jockey": 1.82,
-        "trainer": 3.01,
+        "form": 8.35,
+        "rating": 3.5,
+        "distance": 6.24,
+        "going": 4.36,
+        "draw": 5.18,
+        "jockey": 12,
+        "trainer": 3.09,
         "weight": 0,
-        "headToHead": 8.58,
-        "recencyMargin": 7.66
+        "headToHead": 6.26,
+        "recencyMargin": 7.91
       },
       "knownRuns": 2,
       "career": null,
@@ -404,26 +521,26 @@
         "7th of 16 last start."
       ],
       "combo": {
-        "starts": 28,
+        "starts": 30,
         "wins": 3,
         "places": 8,
-        "winPct": 11,
-        "record": "3-28"
+        "winPct": 10,
+        "record": "3-30"
       },
       "jockeyRec": {
-        "starts": 294,
+        "starts": 302,
         "wins": 35,
         "places": 109,
         "winPct": 12,
-        "placePct": 37,
-        "record": "35-294"
+        "placePct": 36,
+        "record": "35-302"
       },
       "trainerRec": {
-        "starts": 238,
+        "starts": 242,
         "wins": 28,
-        "places": 85,
+        "places": 86,
         "winPct": 12,
-        "record": "28-238"
+        "record": "28-242"
       },
       "partnership": {
         "starts": 0,
@@ -459,12 +576,131 @@
         "up in class"
       ],
       "marketRank": 4,
-      "rank": 4,
+      "rank": 5,
       "marketDisagree": false,
-      "pWin": 0.0933,
-      "pPlace": 0.2908,
+      "pWin": 0.086,
+      "pPlace": 0.2752,
       "pMarket": 0.1057,
-      "edge": -0.0247
+      "edge": -0.0393
+    },
+    {
+      "name": "QILIN",
+      "key": "QILIN",
+      "draw": 4,
+      "rating": null,
+      "jockey": "G van Niekerk",
+      "trainer": "D A McLachlan",
+      "weight": 60,
+      "odds": "10/1",
+      "oddsDecimal": 10,
+      "score": 58.7,
+      "factors": {
+        "form": 0.371,
+        "rating": 0.5,
+        "distance": 0.58,
+        "going": 0.5,
+        "draw": 0.885,
+        "jockey": 0.828,
+        "trainer": 0.509,
+        "weight": 0,
+        "headToHead": 0.68,
+        "recencyMargin": 0.363
+      },
+      "contrib": {
+        "form": 6.02,
+        "rating": 3.5,
+        "distance": 5.36,
+        "going": 4.36,
+        "draw": 7.45,
+        "jockey": 16.62,
+        "trainer": 2.63,
+        "weight": 0,
+        "headToHead": 5.95,
+        "recencyMargin": 4.5
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "2-1",
+        "wins": 2,
+        "losses": 1,
+        "meetings": 3,
+        "smallSample": true,
+        "beats": [
+          "SENORITA LOLITA",
+          "EYE OPENER"
+        ],
+        "losesTo": [
+          "WINTER BLOSSOM"
+        ]
+      },
+      "recentForm": [
+        "9th of 12 last start."
+      ],
+      "combo": {
+        "starts": 22,
+        "wins": 9,
+        "places": 15,
+        "winPct": 41,
+        "record": "9-22"
+      },
+      "jockeyRec": {
+        "starts": 43,
+        "wins": 10,
+        "places": 21,
+        "winPct": 23,
+        "placePct": 49,
+        "record": "10-43"
+      },
+      "trainerRec": {
+        "starts": 224,
+        "wins": 18,
+        "places": 61,
+        "winPct": 8,
+        "record": "18-224"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "9th of 12 last start.",
+        "Why it can win: 23%-strike jockey booked; drawn 4 — a handy low draw.",
+        "Against it: top-weight (60kg); up in class.",
+        "Jockey G van Niekerk in form (23% strike).",
+        "Has beaten SENORITA LOLITA, EYE OPENER before (H2H 2-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "jockey",
+        "draw"
+      ],
+      "_concerns": [
+        "weight",
+        "rating"
+      ],
+      "_strReasons": [
+        "23%-strike jockey booked",
+        "drawn 4 — a handy low draw"
+      ],
+      "_conReasons": [
+        "top-weight (60kg)",
+        "up in class"
+      ],
+      "marketRank": 8,
+      "rank": 6,
+      "marketDisagree": false,
+      "pWin": 0.0608,
+      "pPlace": 0.2004,
+      "pMarket": 0.0576,
+      "edge": 0.0062
     },
     {
       "name": "HLEKANI",
@@ -476,7 +712,7 @@
       "weight": 60,
       "odds": "5/1",
       "oddsDecimal": 5,
-      "score": 54.5,
+      "score": 58.6,
       "factors": {
         "form": 0.727,
         "rating": 0.375,
@@ -484,22 +720,22 @@
         "going": 0.5,
         "draw": 0.577,
         "jockey": 0.579,
-        "trainer": 0.602,
+        "trainer": 0.597,
         "weight": 0,
         "headToHead": 0.793,
         "recencyMargin": 0.271
       },
       "contrib": {
-        "form": 13.09,
-        "rating": 6,
-        "distance": 8.23,
-        "going": 4,
-        "draw": 3.46,
-        "jockey": 1.74,
-        "trainer": 3.01,
+        "form": 11.8,
+        "rating": 2.63,
+        "distance": 7.6,
+        "going": 4.36,
+        "draw": 4.86,
+        "jockey": 11.62,
+        "trainer": 3.09,
         "weight": 0,
-        "headToHead": 9.51,
-        "recencyMargin": 3.25
+        "headToHead": 6.94,
+        "recencyMargin": 3.36
       },
       "knownRuns": 1,
       "career": null,
@@ -533,11 +769,11 @@
         "record": "21-193"
       },
       "trainerRec": {
-        "starts": 238,
+        "starts": 242,
         "wins": 28,
-        "places": 85,
+        "places": 86,
         "winPct": 12,
-        "record": "28-238"
+        "record": "28-242"
       },
       "partnership": {
         "starts": 1,
@@ -576,245 +812,12 @@
         "lower-rated (MR 29)"
       ],
       "marketRank": 5,
-      "rank": 5,
-      "marketDisagree": false,
-      "pWin": 0.0922,
-      "pPlace": 0.2878,
-      "pMarket": 0.1057,
-      "edge": -0.0269
-    },
-    {
-      "name": "EVA'S DIGNITY",
-      "key": "EVAS DIGNITY",
-      "draw": 6,
-      "rating": null,
-      "jockey": "A Fortune",
-      "trainer": "P P Kruyer",
-      "weight": 60,
-      "odds": "10/1",
-      "oddsDecimal": 10,
-      "score": 53.3,
-      "factors": {
-        "form": 0.405,
-        "rating": 0.5,
-        "distance": 0.621,
-        "going": 0.5,
-        "draw": 0.808,
-        "jockey": 0.77,
-        "trainer": 0.626,
-        "weight": 0,
-        "headToHead": 0.699,
-        "recencyMargin": 0.586
-      },
-      "contrib": {
-        "form": 7.29,
-        "rating": 8,
-        "distance": 6.21,
-        "going": 4,
-        "draw": 4.85,
-        "jockey": 2.31,
-        "trainer": 3.13,
-        "weight": 0,
-        "headToHead": 8.39,
-        "recencyMargin": 7.03
-      },
-      "knownRuns": 2,
-      "career": null,
-      "h2h": {
-        "record": "1-0",
-        "wins": 1,
-        "losses": 0,
-        "meetings": 1,
-        "smallSample": true,
-        "beats": [
-          "SENORITA LOLITA"
-        ],
-        "losesTo": []
-      },
-      "recentForm": [
-        "7th of 10 last start."
-      ],
-      "combo": {
-        "starts": 9,
-        "wins": 1,
-        "places": 2,
-        "winPct": 11,
-        "record": "1-9"
-      },
-      "jockeyRec": {
-        "starts": 105,
-        "wins": 20,
-        "places": 50,
-        "winPct": 19,
-        "placePct": 48,
-        "record": "20-105"
-      },
-      "trainerRec": {
-        "starts": 68,
-        "wins": 9,
-        "places": 27,
-        "winPct": 13,
-        "record": "9-68"
-      },
-      "partnership": {
-        "starts": 1,
-        "wins": 0,
-        "places": 0,
-        "newPartnership": false,
-        "record": "0-1"
-      },
-      "classMove": {
-        "from": "Maiden Plate",
-        "to": "Maiden Plate",
-        "direction": "same"
-      },
-      "reasoning": [
-        "7th of 10 last start.",
-        "Why it can win: stable in form (13%).",
-        "Against it: top-weight (60kg); up in class.",
-        "Jockey A Fortune in form (19% strike).",
-        "Has beaten SENORITA LOLITA before (H2H 1-0 ⚠ small sample)."
-      ],
-      "_strengths": [
-        "trainer"
-      ],
-      "_concerns": [
-        "weight",
-        "rating"
-      ],
-      "_strReasons": [
-        "stable in form (13%)"
-      ],
-      "_conReasons": [
-        "top-weight (60kg)",
-        "up in class"
-      ],
-      "marketRank": 7,
-      "rank": 6,
-      "marketDisagree": false,
-      "pWin": 0.0657,
-      "pPlace": 0.2119,
-      "pMarket": 0.0576,
-      "edge": 0.0161
-    },
-    {
-      "name": "QILIN",
-      "key": "QILIN",
-      "draw": 4,
-      "rating": null,
-      "jockey": "G van Niekerk",
-      "trainer": "D A McLachlan",
-      "weight": 60,
-      "odds": "10/1",
-      "oddsDecimal": 10,
-      "score": 49.3,
-      "factors": {
-        "form": 0.371,
-        "rating": 0.5,
-        "distance": 0.58,
-        "going": 0.5,
-        "draw": 0.885,
-        "jockey": 0.828,
-        "trainer": 0.512,
-        "weight": 0,
-        "headToHead": 0.68,
-        "recencyMargin": 0.363
-      },
-      "contrib": {
-        "form": 6.68,
-        "rating": 8,
-        "distance": 5.8,
-        "going": 4,
-        "draw": 5.31,
-        "jockey": 2.48,
-        "trainer": 2.56,
-        "weight": 0,
-        "headToHead": 8.16,
-        "recencyMargin": 4.36
-      },
-      "knownRuns": 4,
-      "career": null,
-      "h2h": {
-        "record": "2-1",
-        "wins": 2,
-        "losses": 1,
-        "meetings": 3,
-        "smallSample": true,
-        "beats": [
-          "SENORITA LOLITA",
-          "EYE OPENER"
-        ],
-        "losesTo": [
-          "WINTER BLOSSOM"
-        ]
-      },
-      "recentForm": [
-        "9th of 12 last start."
-      ],
-      "combo": {
-        "starts": 22,
-        "wins": 9,
-        "places": 15,
-        "winPct": 41,
-        "record": "9-22"
-      },
-      "jockeyRec": {
-        "starts": 43,
-        "wins": 10,
-        "places": 21,
-        "winPct": 23,
-        "placePct": 49,
-        "record": "10-43"
-      },
-      "trainerRec": {
-        "starts": 220,
-        "wins": 18,
-        "places": 59,
-        "winPct": 8,
-        "record": "18-220"
-      },
-      "partnership": {
-        "starts": 1,
-        "wins": 0,
-        "places": 0,
-        "newPartnership": false,
-        "record": "0-1"
-      },
-      "classMove": {
-        "from": "Maiden Plate",
-        "to": "Maiden Plate",
-        "direction": "same"
-      },
-      "reasoning": [
-        "9th of 12 last start.",
-        "Why it can win: 23%-strike jockey booked; drawn 4 — a handy low draw.",
-        "Against it: top-weight (60kg); up in class.",
-        "Jockey G van Niekerk in form (23% strike).",
-        "Has beaten SENORITA LOLITA, EYE OPENER before (H2H 2-1 ⚠ small sample)."
-      ],
-      "_strengths": [
-        "jockey",
-        "draw"
-      ],
-      "_concerns": [
-        "weight",
-        "rating"
-      ],
-      "_strReasons": [
-        "23%-strike jockey booked",
-        "drawn 4 — a handy low draw"
-      ],
-      "_conReasons": [
-        "top-weight (60kg)",
-        "up in class"
-      ],
-      "marketRank": 8,
       "rank": 7,
       "marketDisagree": false,
-      "pWin": 0.0584,
-      "pPlace": 0.19,
-      "pMarket": 0.0576,
-      "edge": 0.0016
+      "pWin": 0.0846,
+      "pPlace": 0.271,
+      "pMarket": 0.1057,
+      "edge": -0.0422
     },
     {
       "name": "PRINCESS WARRIOR",
@@ -826,30 +829,30 @@
       "weight": 60,
       "odds": "5/1",
       "oddsDecimal": 5,
-      "score": 44.9,
+      "score": 54.6,
       "factors": {
         "form": 0.462,
         "rating": 0.5,
         "distance": 0.657,
         "going": 0.5,
         "draw": 0.769,
-        "jockey": 0.797,
-        "trainer": 0.712,
+        "jockey": 0.804,
+        "trainer": 0.716,
         "weight": 0,
         "headToHead": 0.31,
         "recencyMargin": 0.158
       },
       "contrib": {
-        "form": 8.32,
-        "rating": 8,
-        "distance": 6.57,
-        "going": 4,
-        "draw": 4.62,
-        "jockey": 2.39,
-        "trainer": 3.56,
+        "form": 7.5,
+        "rating": 3.5,
+        "distance": 6.07,
+        "going": 4.36,
+        "draw": 6.48,
+        "jockey": 16.14,
+        "trainer": 3.7,
         "weight": 0,
-        "headToHead": 3.71,
-        "recencyMargin": 1.89
+        "headToHead": 2.71,
+        "recencyMargin": 1.96
       },
       "knownRuns": 2,
       "career": null,
@@ -869,26 +872,26 @@
         "6th of 12 last start."
       ],
       "combo": {
-        "starts": 47,
-        "wins": 12,
-        "places": 29,
-        "winPct": 26,
-        "record": "12-47"
+        "starts": 48,
+        "wins": 13,
+        "places": 30,
+        "winPct": 27,
+        "record": "13-48"
       },
       "jockeyRec": {
-        "starts": 219,
-        "wins": 43,
-        "places": 114,
+        "starts": 226,
+        "wins": 45,
+        "places": 120,
         "winPct": 20,
-        "placePct": 52,
-        "record": "43-219"
+        "placePct": 53,
+        "record": "45-226"
       },
       "trainerRec": {
-        "starts": 645,
-        "wins": 103,
-        "places": 274,
+        "starts": 663,
+        "wins": 107,
+        "places": 278,
         "winPct": 16,
-        "record": "103-645"
+        "record": "107-663"
       },
       "partnership": {
         "starts": 0,
@@ -903,22 +906,20 @@
       },
       "reasoning": [
         "6th of 12 last start.",
-        "Why it can win: stable in form (16%); 20%-strike jockey booked.",
+        "Why it can win: stable in form (16%).",
         "Against it: top-weight (60kg); beaten by REI OF LIGHT, HLEKANI before.",
         "Jockey K de Melo in form (20% strike).",
         "Beaten by REI OF LIGHT, HLEKANI in the past (H2H 0-2 ⚠ small sample)."
       ],
       "_strengths": [
-        "trainer",
-        "jockey"
+        "trainer"
       ],
       "_concerns": [
         "weight",
         "headToHead"
       ],
       "_strReasons": [
-        "stable in form (16%)",
-        "20%-strike jockey booked"
+        "stable in form (16%)"
       ],
       "_conReasons": [
         "top-weight (60kg)",
@@ -927,10 +928,10 @@
       "marketRank": 6,
       "rank": 8,
       "marketDisagree": false,
-      "pWin": 0.0761,
-      "pPlace": 0.2423,
+      "pWin": 0.0773,
+      "pPlace": 0.2499,
       "pMarket": 0.1057,
-      "edge": -0.0592
+      "edge": -0.0567
     },
     {
       "name": "SENORITA LOLITA",
@@ -942,30 +943,30 @@
       "weight": 60,
       "odds": "10/1",
       "oddsDecimal": 10,
-      "score": 42.1,
+      "score": 51.5,
       "factors": {
         "form": 0.464,
         "rating": 0,
         "distance": 0.684,
         "going": 0.5,
         "draw": 0.731,
-        "jockey": 0.454,
-        "trainer": 0.622,
+        "jockey": 0.556,
+        "trainer": 0.619,
         "weight": 0,
         "headToHead": 0.561,
         "recencyMargin": 0.471
       },
       "contrib": {
-        "form": 8.36,
+        "form": 7.54,
         "rating": 0,
-        "distance": 6.84,
-        "going": 4,
-        "draw": 4.38,
-        "jockey": 1.36,
-        "trainer": 3.11,
+        "distance": 6.32,
+        "going": 4.36,
+        "draw": 6.15,
+        "jockey": 11.15,
+        "trainer": 3.2,
         "weight": 0,
-        "headToHead": 6.73,
-        "recencyMargin": 5.66
+        "headToHead": 4.91,
+        "recencyMargin": 5.84
       },
       "knownRuns": 6,
       "career": null,
@@ -988,19 +989,19 @@
       ],
       "combo": null,
       "jockeyRec": {
-        "starts": 3,
-        "wins": 0,
-        "places": 1,
-        "winPct": 0,
-        "placePct": 33,
-        "record": "0-3"
+        "starts": 8,
+        "wins": 1,
+        "places": 3,
+        "winPct": 13,
+        "placePct": 38,
+        "record": "1-8"
       },
       "trainerRec": {
-        "starts": 190,
+        "starts": 192,
         "wins": 24,
-        "places": 64,
+        "places": 66,
         "winPct": 13,
-        "record": "24-190"
+        "record": "24-192"
       },
       "partnership": {
         "starts": 0,
@@ -1037,9 +1038,9 @@
       "rank": 9,
       "marketDisagree": false,
       "pWin": 0.0488,
-      "pPlace": 0.1604,
+      "pPlace": 0.1633,
       "pMarket": 0.0576,
-      "edge": -0.0178
+      "edge": -0.0176
     },
     {
       "name": "MARCOLOGYS GIRL",
@@ -1051,7 +1052,7 @@
       "weight": 60,
       "odds": "33/1",
       "oddsDecimal": 33,
-      "score": 41.2,
+      "score": 49.5,
       "factors": {
         "form": 0.106,
         "rating": 0.5,
@@ -1059,22 +1060,22 @@
         "going": 0.5,
         "draw": 0.654,
         "jockey": 0.785,
-        "trainer": 0.755,
+        "trainer": 0.769,
         "weight": 0,
         "headToHead": 0.807,
         "recencyMargin": 0.139
       },
       "contrib": {
-        "form": 1.9,
-        "rating": 8,
-        "distance": 4.2,
-        "going": 4,
-        "draw": 3.92,
-        "jockey": 2.35,
-        "trainer": 3.77,
+        "form": 1.71,
+        "rating": 3.5,
+        "distance": 3.88,
+        "going": 4.36,
+        "draw": 5.51,
+        "jockey": 15.75,
+        "trainer": 3.97,
         "weight": 0,
-        "headToHead": 9.69,
-        "recencyMargin": 1.67
+        "headToHead": 7.07,
+        "recencyMargin": 1.72
       },
       "knownRuns": 2,
       "career": null,
@@ -1109,11 +1110,11 @@
         "record": "55-289"
       },
       "trainerRec": {
-        "starts": 143,
-        "wins": 26,
-        "places": 62,
-        "winPct": 18,
-        "record": "26-143"
+        "starts": 144,
+        "wins": 27,
+        "places": 63,
+        "winPct": 19,
+        "record": "27-144"
       },
       "partnership": {
         "starts": 0,
@@ -1128,7 +1129,7 @@
       },
       "reasoning": [
         "11th of 12 last start.",
-        "Why it can win: stable in form (18%); has beaten AQUA STORM, EYE OPENER.",
+        "Why it can win: stable in form (19%); has beaten AQUA STORM, EYE OPENER.",
         "Against it: top-weight (60kg); up in class.",
         "Jockey C Zackey in form (19% strike).",
         "Has beaten AQUA STORM, EYE OPENER before (H2H 2-0 ⚠ small sample)."
@@ -1142,7 +1143,7 @@
         "rating"
       ],
       "_strReasons": [
-        "stable in form (18%)",
+        "stable in form (19%)",
         "has beaten AQUA STORM, EYE OPENER"
       ],
       "_conReasons": [
@@ -1152,10 +1153,10 @@
       "marketRank": 10,
       "rank": 10,
       "marketDisagree": false,
-      "pWin": 0.0283,
-      "pPlace": 0.0952,
+      "pWin": 0.0269,
+      "pPlace": 0.0921,
       "pMarket": 0.0186,
-      "edge": 0.0193
+      "edge": 0.0165
     },
     {
       "name": "AQUA STORM",
@@ -1167,30 +1168,30 @@
       "weight": 56,
       "odds": "80/1",
       "oddsDecimal": 80,
-      "score": 39.9,
+      "score": 38.9,
       "factors": {
         "form": 0.033,
         "rating": 0.5,
         "distance": 0.375,
         "going": 0.5,
         "draw": 0.962,
-        "jockey": 0.444,
-        "trainer": 0.508,
+        "jockey": 0.5,
+        "trainer": 0.507,
         "weight": 1,
         "headToHead": 0.494,
         "recencyMargin": 0.036
       },
       "contrib": {
-        "form": 0.59,
-        "rating": 8,
-        "distance": 3.75,
-        "going": 4,
-        "draw": 5.77,
-        "jockey": 1.33,
-        "trainer": 2.54,
-        "weight": 6,
-        "headToHead": 5.92,
-        "recencyMargin": 0.43
+        "form": 0.54,
+        "rating": 3.5,
+        "distance": 3.46,
+        "going": 4.36,
+        "draw": 8.1,
+        "jockey": 10.04,
+        "trainer": 2.62,
+        "weight": 0,
+        "headToHead": 4.32,
+        "recencyMargin": 0.45
       },
       "knownRuns": 2,
       "career": null,
@@ -1216,19 +1217,19 @@
         "record": "1-11"
       },
       "jockeyRec": {
-        "starts": 22,
-        "wins": 1,
-        "places": 7,
-        "winPct": 5,
-        "placePct": 32,
-        "record": "1-22"
+        "starts": 26,
+        "wins": 2,
+        "places": 9,
+        "winPct": 8,
+        "placePct": 35,
+        "record": "2-26"
       },
       "trainerRec": {
-        "starts": 324,
+        "starts": 326,
         "wins": 26,
         "places": 105,
         "winPct": 8,
-        "record": "26-324"
+        "record": "26-326"
       },
       "partnership": {
         "starts": 1,
@@ -1267,10 +1268,10 @@
       "marketRank": 11,
       "rank": 11,
       "marketDisagree": false,
-      "pWin": 0.0216,
-      "pPlace": 0.0731,
+      "pWin": 0.0127,
+      "pPlace": 0.0443,
       "pMarket": 0.0078,
-      "edge": 0.0275
+      "edge": 0.0098
     },
     {
       "name": "ONE POWER",
@@ -1282,7 +1283,7 @@
       "weight": 60,
       "odds": "80/1",
       "oddsDecimal": 80,
-      "score": 34.5,
+      "score": 37.6,
       "factors": {
         "form": 0,
         "rating": 0.5,
@@ -1290,21 +1291,21 @@
         "going": 0.5,
         "draw": 1,
         "jockey": 0.404,
-        "trainer": 0.536,
+        "trainer": 0.527,
         "weight": 0,
         "headToHead": 0.606,
         "recencyMargin": 0
       },
       "contrib": {
         "form": 0,
-        "rating": 8,
-        "distance": 4,
-        "going": 4,
-        "draw": 6,
-        "jockey": 1.21,
-        "trainer": 2.68,
+        "rating": 3.5,
+        "distance": 3.7,
+        "going": 4.36,
+        "draw": 8.42,
+        "jockey": 8.11,
+        "trainer": 2.72,
         "weight": 0,
-        "headToHead": 7.27,
+        "headToHead": 5.3,
         "recencyMargin": 0
       },
       "knownRuns": 1,
@@ -1337,11 +1338,11 @@
         "record": "4-109"
       },
       "trainerRec": {
-        "starts": 164,
+        "starts": 171,
         "wins": 15,
-        "places": 46,
+        "places": 47,
         "winPct": 9,
-        "record": "15-164"
+        "record": "15-171"
       },
       "partnership": {
         "starts": 0,
@@ -1377,10 +1378,10 @@
       "marketRank": 12,
       "rank": 12,
       "marketDisagree": false,
-      "pWin": 0.0171,
-      "pPlace": 0.0581,
+      "pWin": 0.012,
+      "pPlace": 0.0418,
       "pMarket": 0.0078,
-      "edge": 0.0184
+      "edge": 0.0084
     },
     {
       "name": "EYE OPENER",
@@ -1392,30 +1393,30 @@
       "weight": 60,
       "odds": "80/1",
       "oddsDecimal": 80,
-      "score": 26.3,
+      "score": 32.6,
       "factors": {
         "form": 0.04,
         "rating": 0.5,
         "distance": 0.38,
         "going": 0.5,
         "draw": 0.538,
-        "jockey": 0.52,
-        "trainer": 0.512,
+        "jockey": 0.532,
+        "trainer": 0.509,
         "weight": 0,
         "headToHead": 0,
         "recencyMargin": 0.111
       },
       "contrib": {
-        "form": 0.73,
-        "rating": 8,
-        "distance": 3.8,
-        "going": 4,
-        "draw": 3.23,
-        "jockey": 1.56,
-        "trainer": 2.56,
+        "form": 0.65,
+        "rating": 3.5,
+        "distance": 3.51,
+        "going": 4.36,
+        "draw": 4.53,
+        "jockey": 10.68,
+        "trainer": 2.63,
         "weight": 0,
         "headToHead": 0,
-        "recencyMargin": 1.34
+        "recencyMargin": 1.38
       },
       "knownRuns": 4,
       "career": null,
@@ -1445,19 +1446,19 @@
         "record": "1-10"
       },
       "jockeyRec": {
-        "starts": 70,
-        "wins": 6,
-        "places": 17,
+        "starts": 77,
+        "wins": 7,
+        "places": 19,
         "winPct": 9,
-        "placePct": 24,
-        "record": "6-70"
+        "placePct": 25,
+        "record": "7-77"
       },
       "trainerRec": {
-        "starts": 220,
+        "starts": 224,
         "wins": 18,
-        "places": 59,
+        "places": 61,
         "winPct": 8,
-        "record": "18-220"
+        "record": "18-224"
       },
       "partnership": {
         "starts": 0,
@@ -1488,10 +1489,10 @@
       "marketRank": 13,
       "rank": 13,
       "marketDisagree": false,
-      "pWin": 0.0123,
-      "pPlace": 0.042,
+      "pWin": 0.0098,
+      "pPlace": 0.0341,
       "pMarket": 0.0078,
-      "edge": 0.0089
+      "edge": 0.0039
     }
   ],
   "comparison": [
@@ -1499,7 +1500,7 @@
       "no": 5,
       "name": "WINTER BLOSSOM",
       "rank": 1,
-      "score": 74.4,
+      "score": 82.6,
       "rating": 32,
       "draw": 5,
       "weight": 60,
@@ -1517,7 +1518,7 @@
         "going": 0.5,
         "draw": 0.846,
         "jockey": 1,
-        "trainer": 0.622,
+        "trainer": 0.619,
         "weight": 0,
         "headToHead": 1,
         "recencyMargin": 0.786
@@ -1527,7 +1528,7 @@
       "no": 3,
       "name": "FINAL SAY",
       "rank": 2,
-      "score": 69.3,
+      "score": 74.4,
       "rating": 34,
       "draw": 3,
       "weight": 60,
@@ -1545,17 +1546,45 @@
         "going": 0.5,
         "draw": 0.923,
         "jockey": 0.849,
-        "trainer": 0.712,
+        "trainer": 0.716,
         "weight": 0,
         "headToHead": 0.606,
         "recencyMargin": 0.76
       }
     },
     {
+      "no": 6,
+      "name": "EVA'S DIGNITY",
+      "rank": 3,
+      "score": 62.3,
+      "rating": null,
+      "draw": 6,
+      "weight": 60,
+      "odds": "10/1",
+      "marketRank": 7,
+      "marketDisagree": true,
+      "jockey": "A Fortune",
+      "trainer": "P P Kruyer",
+      "lastFive": "75",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0.405,
+        "rating": 0.5,
+        "distance": 0.621,
+        "going": 0.5,
+        "draw": 0.808,
+        "jockey": 0.807,
+        "trainer": 0.626,
+        "weight": 0,
+        "headToHead": 0.699,
+        "recencyMargin": 0.586
+      }
+    },
+    {
       "no": 9,
       "name": "SNOWBIRD",
-      "rank": 3,
-      "score": 57.3,
+      "rank": 4,
+      "score": 61.5,
       "rating": null,
       "draw": 9,
       "weight": 60,
@@ -1573,7 +1602,7 @@
         "going": 0.5,
         "draw": 0.692,
         "jockey": 0.579,
-        "trainer": 0.508,
+        "trainer": 0.507,
         "weight": 0,
         "headToHead": 0.606,
         "recencyMargin": 0.722
@@ -1582,8 +1611,8 @@
     {
       "no": 11,
       "name": "REI OF LIGHT",
-      "rank": 4,
-      "score": 55,
+      "rank": 5,
+      "score": 59.3,
       "rating": null,
       "draw": 11,
       "weight": 60,
@@ -1600,74 +1629,18 @@
         "distance": 0.675,
         "going": 0.5,
         "draw": 0.615,
-        "jockey": 0.606,
-        "trainer": 0.602,
+        "jockey": 0.598,
+        "trainer": 0.597,
         "weight": 0,
         "headToHead": 0.715,
         "recencyMargin": 0.638
       }
     },
     {
-      "no": 12,
-      "name": "HLEKANI",
-      "rank": 5,
-      "score": 54.5,
-      "rating": 29,
-      "draw": 12,
-      "weight": 60,
-      "odds": "5/1",
-      "marketRank": 5,
-      "marketDisagree": false,
-      "jockey": "S Veale",
-      "trainer": "J Crawford",
-      "lastFive": "4",
-      "runsKnown": 1,
-      "factors": {
-        "form": 0.727,
-        "rating": 0.375,
-        "distance": 0.823,
-        "going": 0.5,
-        "draw": 0.577,
-        "jockey": 0.579,
-        "trainer": 0.602,
-        "weight": 0,
-        "headToHead": 0.793,
-        "recencyMargin": 0.271
-      }
-    },
-    {
-      "no": 6,
-      "name": "EVA'S DIGNITY",
-      "rank": 6,
-      "score": 53.3,
-      "rating": null,
-      "draw": 6,
-      "weight": 60,
-      "odds": "10/1",
-      "marketRank": 7,
-      "marketDisagree": false,
-      "jockey": "A Fortune",
-      "trainer": "P P Kruyer",
-      "lastFive": "75",
-      "runsKnown": 2,
-      "factors": {
-        "form": 0.405,
-        "rating": 0.5,
-        "distance": 0.621,
-        "going": 0.5,
-        "draw": 0.808,
-        "jockey": 0.77,
-        "trainer": 0.626,
-        "weight": 0,
-        "headToHead": 0.699,
-        "recencyMargin": 0.586
-      }
-    },
-    {
       "no": 4,
       "name": "QILIN",
-      "rank": 7,
-      "score": 49.3,
+      "rank": 6,
+      "score": 58.7,
       "rating": null,
       "draw": 4,
       "weight": 60,
@@ -1685,17 +1658,45 @@
         "going": 0.5,
         "draw": 0.885,
         "jockey": 0.828,
-        "trainer": 0.512,
+        "trainer": 0.509,
         "weight": 0,
         "headToHead": 0.68,
         "recencyMargin": 0.363
       }
     },
     {
+      "no": 12,
+      "name": "HLEKANI",
+      "rank": 7,
+      "score": 58.6,
+      "rating": 29,
+      "draw": 12,
+      "weight": 60,
+      "odds": "5/1",
+      "marketRank": 5,
+      "marketDisagree": false,
+      "jockey": "S Veale",
+      "trainer": "J Crawford",
+      "lastFive": "4",
+      "runsKnown": 1,
+      "factors": {
+        "form": 0.727,
+        "rating": 0.375,
+        "distance": 0.823,
+        "going": 0.5,
+        "draw": 0.577,
+        "jockey": 0.579,
+        "trainer": 0.597,
+        "weight": 0,
+        "headToHead": 0.793,
+        "recencyMargin": 0.271
+      }
+    },
+    {
       "no": 7,
       "name": "PRINCESS WARRIOR",
       "rank": 8,
-      "score": 44.9,
+      "score": 54.6,
       "rating": null,
       "draw": 7,
       "weight": 60,
@@ -1712,8 +1713,8 @@
         "distance": 0.657,
         "going": 0.5,
         "draw": 0.769,
-        "jockey": 0.797,
-        "trainer": 0.712,
+        "jockey": 0.804,
+        "trainer": 0.716,
         "weight": 0,
         "headToHead": 0.31,
         "recencyMargin": 0.158
@@ -1723,7 +1724,7 @@
       "no": 8,
       "name": "SENORITA LOLITA",
       "rank": 9,
-      "score": 42.1,
+      "score": 51.5,
       "rating": 26,
       "draw": 8,
       "weight": 60,
@@ -1740,8 +1741,8 @@
         "distance": 0.684,
         "going": 0.5,
         "draw": 0.731,
-        "jockey": 0.454,
-        "trainer": 0.622,
+        "jockey": 0.556,
+        "trainer": 0.619,
         "weight": 0,
         "headToHead": 0.561,
         "recencyMargin": 0.471
@@ -1751,7 +1752,7 @@
       "no": 10,
       "name": "MARCOLOGYS GIRL",
       "rank": 10,
-      "score": 41.2,
+      "score": 49.5,
       "rating": null,
       "draw": 10,
       "weight": 60,
@@ -1769,7 +1770,7 @@
         "going": 0.5,
         "draw": 0.654,
         "jockey": 0.785,
-        "trainer": 0.755,
+        "trainer": 0.769,
         "weight": 0,
         "headToHead": 0.807,
         "recencyMargin": 0.139
@@ -1779,7 +1780,7 @@
       "no": 2,
       "name": "AQUA STORM",
       "rank": 11,
-      "score": 39.9,
+      "score": 38.9,
       "rating": null,
       "draw": 2,
       "weight": 56,
@@ -1796,8 +1797,8 @@
         "distance": 0.375,
         "going": 0.5,
         "draw": 0.962,
-        "jockey": 0.444,
-        "trainer": 0.508,
+        "jockey": 0.5,
+        "trainer": 0.507,
         "weight": 1,
         "headToHead": 0.494,
         "recencyMargin": 0.036
@@ -1807,7 +1808,7 @@
       "no": 1,
       "name": "ONE POWER",
       "rank": 12,
-      "score": 34.5,
+      "score": 37.6,
       "rating": null,
       "draw": 1,
       "weight": 60,
@@ -1825,7 +1826,7 @@
         "going": 0.5,
         "draw": 1,
         "jockey": 0.404,
-        "trainer": 0.536,
+        "trainer": 0.527,
         "weight": 0,
         "headToHead": 0.606,
         "recencyMargin": 0
@@ -1835,7 +1836,7 @@
       "no": 13,
       "name": "EYE OPENER",
       "rank": 13,
-      "score": 26.3,
+      "score": 32.6,
       "rating": null,
       "draw": 13,
       "weight": 60,
@@ -1852,8 +1853,8 @@
         "distance": 0.38,
         "going": 0.5,
         "draw": 0.538,
-        "jockey": 0.52,
-        "trainer": 0.512,
+        "jockey": 0.532,
+        "trainer": 0.509,
         "weight": 0,
         "headToHead": 0,
         "recencyMargin": 0.111
@@ -2054,5 +2055,5 @@
   ],
   "strongest": "WINTER BLOSSOM",
   "places": 3,
-  "probTemp": 18.21
+  "probTemp": 15.38
 }

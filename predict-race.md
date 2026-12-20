@@ -26,6 +26,16 @@ inspectable factors. No hidden model. Weights live in one place
 
 Final score = weighted sum ÷ total weight × 100.
 
+**Learned weights (Dec 2026).** `data/weights.json` now overrides the table
+above: fitted on a walk-forward replay of all 416 Cape races with the current
+engine, and accepted only because it beat the defaults out-of-sample in all 4
+rolling time folds (pooled test log-loss 2.033 → 1.997 over 250 races).
+Biggest shifts: jockey 3 → 20, draw 6 → 8.4, rating 16 → 7, weight carried
+6 → 0 (in handicaps the top weights are the best horses, so "lighter is
+better" pointed the wrong way). Top-pick hit rate is about the same; the gain
+is in better-calibrated win probabilities. Undo with
+`node scripts/tune-weights.js --reset`.
+
 Win probability = softmax(score / T) across the field, where **T is fitted** from
 logged results (`scripts/calibrate.js`, stored in `data/calibration.json`).
 When racecard odds exist, the model probability is blended 50/50 with the

@@ -8,7 +8,7 @@
   "going": null,
   "surface": "Turf",
   "classLabel": "MR 74 Handicap",
-  "generated": "2026-12-20T07:04:48.515Z",
+  "generated": "2026-12-20T07:43:03.765Z",
   "settled": false,
   "marketPriced": true,
   "ranked": [
@@ -22,30 +22,30 @@
       "weight": 60,
       "odds": "5/1",
       "oddsDecimal": 5,
-      "score": 73,
+      "score": 75.3,
       "factors": {
         "form": 0.831,
         "rating": 0.5,
         "distance": 0.918,
         "going": 0.5,
         "draw": 0.889,
-        "jockey": 0.804,
-        "trainer": 0.596,
+        "jockey": 0.803,
+        "trainer": 0.595,
         "weight": 0.231,
-        "headToHead": 0.99,
+        "headToHead": 0.63,
         "recencyMargin": 0.827
       },
       "contrib": {
-        "form": 14.95,
-        "rating": 8,
-        "distance": 9.18,
-        "going": 4,
-        "draw": 5.33,
-        "jockey": 2.41,
-        "trainer": 2.98,
-        "weight": 1.38,
-        "headToHead": 11.88,
-        "recencyMargin": 9.92
+        "form": 13.48,
+        "rating": 3.5,
+        "distance": 8.49,
+        "going": 4.36,
+        "draw": 7.48,
+        "jockey": 16.12,
+        "trainer": 3.08,
+        "weight": 0,
+        "headToHead": 5.51,
+        "recencyMargin": 10.25
       },
       "knownRuns": 4,
       "career": null,
@@ -65,26 +65,26 @@
         "Consistent — placed in 3 of last 4."
       ],
       "combo": {
-        "starts": 115,
-        "wins": 35,
-        "places": 69,
+        "starts": 119,
+        "wins": 36,
+        "places": 71,
         "winPct": 30,
-        "record": "35-115"
+        "record": "36-119"
       },
       "jockeyRec": {
-        "starts": 151,
-        "wins": 44,
-        "places": 83,
+        "starts": 155,
+        "wins": 45,
+        "places": 85,
         "winPct": 29,
         "placePct": 55,
-        "record": "44-151"
+        "record": "45-155"
       },
       "trainerRec": {
-        "starts": 398,
-        "wins": 66,
-        "places": 150,
+        "starts": 405,
+        "wins": 67,
+        "places": 152,
         "winPct": 17,
-        "record": "66-398"
+        "record": "67-405"
       },
       "partnership": {
         "starts": 2,
@@ -122,10 +122,10 @@
       "marketRank": 4,
       "rank": 1,
       "marketDisagree": true,
-      "pWin": 0.2048,
-      "pPlace": 0.5465,
+      "pWin": 0.2284,
+      "pPlace": 0.5955,
       "pMarket": 0.1394,
-      "edge": 0.1307
+      "edge": 0.178
     },
     {
       "name": "JET A ONE",
@@ -137,7 +137,7 @@
       "weight": 57,
       "odds": "10/1",
       "oddsDecimal": 10,
-      "score": 63.9,
+      "score": 64.2,
       "factors": {
         "form": 0.555,
         "rating": 0.65,
@@ -145,22 +145,22 @@
         "going": 0.5,
         "draw": 0.944,
         "jockey": 0.677,
-        "trainer": 0.45,
+        "trainer": 0.447,
         "weight": 0.692,
-        "headToHead": 0.5,
+        "headToHead": 0.365,
         "recencyMargin": 0.788
       },
       "contrib": {
-        "form": 9.99,
-        "rating": 10.4,
-        "distance": 7.41,
-        "going": 4,
-        "draw": 5.67,
-        "jockey": 2.03,
-        "trainer": 2.25,
-        "weight": 4.15,
-        "headToHead": 6,
-        "recencyMargin": 9.46
+        "form": 9.01,
+        "rating": 4.56,
+        "distance": 6.85,
+        "going": 4.36,
+        "draw": 7.95,
+        "jockey": 13.59,
+        "trainer": 2.31,
+        "weight": 0,
+        "headToHead": 3.19,
+        "recencyMargin": 9.78
       },
       "knownRuns": 8,
       "career": null,
@@ -192,11 +192,11 @@
         "record": "10-43"
       },
       "trainerRec": {
-        "starts": 220,
+        "starts": 224,
         "wins": 18,
-        "places": 59,
+        "places": 61,
         "winPct": 8,
-        "record": "18-220"
+        "record": "18-224"
       },
       "partnership": {
         "starts": 0,
@@ -211,8 +211,8 @@
       },
       "reasoning": [
         "8th of 11 last start.",
-        "Why it can win: drawn 2 — a handy low draw; well-rated (MR 66); 23%-strike jockey booked.",
-        "Against it: stable out of form; outclassed by this field.",
+        "Why it can win: drawn 2 — a handy low draw; well-rated (MR 66); placed at this trip before.",
+        "Against it: stable out of form.",
         "Moving in class: Stakes → MR 74 Handicap since last run.",
         "Jockey G van Niekerk in form (23% strike).",
         "Model/market disagree: model rank 2 vs market rank 6 (10/1)."
@@ -220,65 +220,184 @@
       "_strengths": [
         "draw",
         "rating",
-        "jockey"
+        "distance"
       ],
       "_concerns": [
-        "trainer",
-        "headToHead"
+        "trainer"
       ],
       "_strReasons": [
         "drawn 2 — a handy low draw",
         "well-rated (MR 66)",
-        "23%-strike jockey booked"
+        "placed at this trip before"
       ],
       "_conReasons": [
-        "stable out of form",
-        "outclassed by this field"
+        "stable out of form"
       ],
       "marketRank": 6,
       "rank": 2,
       "marketDisagree": true,
-      "pWin": 0.12,
-      "pPlace": 0.3635,
+      "pWin": 0.1152,
+      "pPlace": 0.3574,
       "pMarket": 0.0761,
-      "edge": 0.0878
+      "edge": 0.0782
     },
     {
-      "name": "AYZAL",
-      "key": "AYZAL",
-      "draw": 6,
-      "rating": null,
-      "jockey": "S Cormack",
-      "trainer": "G S Kotzen",
-      "weight": 55,
-      "odds": "20/1",
-      "oddsDecimal": 20,
-      "score": 60.7,
+      "name": "WORKINGCLASSHERO",
+      "key": "WORKINGCLASSHERO",
+      "draw": 7,
+      "rating": 53,
+      "jockey": "A Fortune",
+      "trainer": "P P Kruyer",
+      "weight": 60.5,
+      "odds": "6/1",
+      "oddsDecimal": 6,
+      "score": 59.2,
       "factors": {
-        "form": 0.625,
-        "rating": 0.5,
-        "distance": 0.75,
+        "form": 0.747,
+        "rating": 0,
+        "distance": 0.816,
         "going": 0.5,
-        "draw": 0.722,
-        "jockey": 0.454,
-        "trainer": 0.467,
-        "weight": 1,
-        "headToHead": 0.5,
-        "recencyMargin": 0.623
+        "draw": 0.667,
+        "jockey": 0.656,
+        "trainer": 0.533,
+        "weight": 0.154,
+        "headToHead": 0.1,
+        "recencyMargin": 0.835
       },
       "contrib": {
-        "form": 11.25,
-        "rating": 8,
-        "distance": 7.5,
-        "going": 4,
-        "draw": 4.33,
-        "jockey": 1.36,
-        "trainer": 2.33,
-        "weight": 6,
-        "headToHead": 6,
-        "recencyMargin": 7.48
+        "form": 12.13,
+        "rating": 0,
+        "distance": 7.54,
+        "going": 4.36,
+        "draw": 5.61,
+        "jockey": 13.16,
+        "trainer": 2.76,
+        "weight": 0,
+        "headToHead": 0.87,
+        "recencyMargin": 10.36
       },
-      "knownRuns": 4,
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "0-1",
+        "wins": 0,
+        "losses": 1,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "SNOW SNIPER"
+        ]
+      },
+      "recentForm": [
+        "Beaten only half a length into 2nd last start — right there.",
+        "Consistent — placed in 2 of last 3."
+      ],
+      "combo": {
+        "starts": 9,
+        "wins": 1,
+        "places": 2,
+        "winPct": 11,
+        "record": "1-9"
+      },
+      "jockeyRec": {
+        "starts": 112,
+        "wins": 23,
+        "places": 53,
+        "winPct": 21,
+        "placePct": 47,
+        "record": "23-112"
+      },
+      "trainerRec": {
+        "starts": 68,
+        "wins": 9,
+        "places": 27,
+        "winPct": 13,
+        "record": "9-68"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "MR 74 Handicap",
+        "direction": "change"
+      },
+      "reasoning": [
+        "Beaten only half a length into 2nd last start — right there.",
+        "Consistent — placed in 2 of last 3.",
+        "Why it can win: hitting the line hard lately; strong recent form; suited to this distance.",
+        "Against it: lower-rated (MR 53); top-weight (60.5kg).",
+        "Moving in class: Maiden Plate → MR 74 Handicap since last run.",
+        "Jockey A Fortune in form (21% strike).",
+        "Beaten by SNOW SNIPER in the past (H2H 0-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "recencyMargin",
+        "form",
+        "distance"
+      ],
+      "_concerns": [
+        "rating",
+        "weight"
+      ],
+      "_strReasons": [
+        "hitting the line hard lately",
+        "strong recent form",
+        "suited to this distance"
+      ],
+      "_conReasons": [
+        "lower-rated (MR 53)",
+        "top-weight (60.5kg)"
+      ],
+      "marketRank": 5,
+      "rank": 3,
+      "marketDisagree": false,
+      "pWin": 0.1155,
+      "pPlace": 0.3583,
+      "pMarket": 0.1195,
+      "edge": -0.0081
+    },
+    {
+      "name": "GALLIC CHARM",
+      "key": "GALLIC CHARM",
+      "draw": 9,
+      "rating": 54,
+      "jockey": "R Fourie",
+      "trainer": "J S Snaith",
+      "weight": 60.5,
+      "odds": "3/1",
+      "oddsDecimal": 3,
+      "score": 57.2,
+      "factors": {
+        "form": 0.614,
+        "rating": 0.05,
+        "distance": 0.708,
+        "going": 0.5,
+        "draw": 0.556,
+        "jockey": 0.682,
+        "trainer": 0.589,
+        "weight": 0.154,
+        "headToHead": 0.365,
+        "recencyMargin": 0.734
+      },
+      "contrib": {
+        "form": 9.97,
+        "rating": 0.35,
+        "distance": 6.54,
+        "going": 4.36,
+        "draw": 4.68,
+        "jockey": 13.69,
+        "trainer": 3.05,
+        "weight": 0,
+        "headToHead": 3.19,
+        "recencyMargin": 9.11
+      },
+      "knownRuns": 2,
       "career": null,
       "h2h": {
         "record": "0-0",
@@ -290,23 +409,30 @@
         "losesTo": []
       },
       "recentForm": [
-        "6th of 9 last start."
+        "Won last start by a head over 1200m at Kenilworth.",
+        "Course-and-distance winner — has won here over 1200m."
       ],
-      "combo": null,
+      "combo": {
+        "starts": 117,
+        "wins": 27,
+        "places": 68,
+        "winPct": 23,
+        "record": "27-117"
+      },
       "jockeyRec": {
-        "starts": 3,
-        "wins": 0,
-        "places": 1,
-        "winPct": 0,
-        "placePct": 33,
-        "record": "0-3"
+        "starts": 292,
+        "wins": 63,
+        "places": 164,
+        "winPct": 22,
+        "placePct": 56,
+        "record": "63-292"
       },
       "trainerRec": {
-        "starts": 164,
-        "wins": 15,
-        "places": 46,
-        "winPct": 9,
-        "record": "15-164"
+        "starts": 663,
+        "wins": 107,
+        "places": 278,
+        "winPct": 16,
+        "record": "107-663"
       },
       "partnership": {
         "starts": 0,
@@ -315,42 +441,264 @@
         "newPartnership": true
       },
       "classMove": {
-        "from": "Handicap",
+        "from": "Maiden Plate",
         "to": "MR 74 Handicap",
         "direction": "change"
       },
       "reasoning": [
-        "6th of 9 last start.",
-        "Why it can win: well-in at the weights (55kg); strong recent form; has won at 1200m.",
-        "Against it: lightly-supported jockey booking; outclassed by this field.",
-        "Moving in class: Handicap → MR 74 Handicap since last run.",
-        "Model/market disagree: model rank 3 vs market rank 8 (20/1)."
+        "Won last start by a head over 1200m at Kenilworth.",
+        "Course-and-distance winner — has won here over 1200m.",
+        "Why it can win: 22%-strike jockey booked; strong recent form; stable in form (16%).",
+        "Against it: lower-rated (MR 54); top-weight (60.5kg).",
+        "Moving in class: Maiden Plate → MR 74 Handicap since last run.",
+        "Jockey R Fourie in form (22% strike).",
+        "Model/market disagree: model rank 4 vs market rank 1 (3/1)."
       ],
       "_strengths": [
-        "weight",
+        "jockey",
         "form",
-        "distance"
+        "trainer"
+      ],
+      "_concerns": [
+        "rating",
+        "weight"
+      ],
+      "_strReasons": [
+        "22%-strike jockey booked",
+        "strong recent form",
+        "stable in form (16%)"
+      ],
+      "_conReasons": [
+        "lower-rated (MR 54)",
+        "top-weight (60.5kg)"
+      ],
+      "marketRank": 1,
+      "rank": 4,
+      "marketDisagree": true,
+      "pWin": 0.1535,
+      "pPlace": 0.4509,
+      "pMarket": 0.2092,
+      "edge": -0.1113
+    },
+    {
+      "name": "TRAILFINDER",
+      "key": "TRAILFINDER",
+      "draw": 4,
+      "rating": 57,
+      "jockey": "P Porffy",
+      "trainer": "V H Marshall",
+      "weight": 56.5,
+      "odds": "4/1",
+      "oddsDecimal": 4,
+      "score": 56.6,
+      "factors": {
+        "form": 0.486,
+        "rating": 0.2,
+        "distance": 0.631,
+        "going": 0.5,
+        "draw": 0.833,
+        "jockey": 0.456,
+        "trainer": 0.445,
+        "weight": 0.769,
+        "headToHead": 1,
+        "recencyMargin": 0.62
+      },
+      "contrib": {
+        "form": 7.89,
+        "rating": 1.4,
+        "distance": 5.83,
+        "going": 4.36,
+        "draw": 7.02,
+        "jockey": 9.14,
+        "trainer": 2.3,
+        "weight": 0,
+        "headToHead": 8.75,
+        "recencyMargin": 7.68
+      },
+      "knownRuns": 6,
+      "career": null,
+      "h2h": {
+        "record": "2-0",
+        "wins": 2,
+        "losses": 0,
+        "meetings": 2,
+        "smallSample": true,
+        "beats": [
+          "GIMMEATHRILL",
+          "PARATROOPER"
+        ],
+        "losesTo": []
+      },
+      "recentForm": [
+        "Beaten only 0.75L into 2nd last start — right there."
+      ],
+      "combo": {
+        "starts": 11,
+        "wins": 1,
+        "places": 4,
+        "winPct": 9,
+        "record": "1-11"
+      },
+      "jockeyRec": {
+        "starts": 26,
+        "wins": 2,
+        "places": 9,
+        "winPct": 8,
+        "placePct": 35,
+        "record": "2-26"
+      },
+      "trainerRec": {
+        "starts": 326,
+        "wins": 26,
+        "places": 105,
+        "winPct": 8,
+        "record": "26-326"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "MR 84 Handicap",
+        "to": "MR 74 Handicap",
+        "direction": "down"
+      },
+      "reasoning": [
+        "Beaten only 0.75L into 2nd last start — right there.",
+        "Why it can win: has beaten GIMMEATHRILL, PARATROOPER; carries 56.5kg.",
+        "Against it: lightly-supported jockey booking; stable out of form.",
+        "Dropping in class: MR 84 Handicap → MR 74 Handicap since last run.",
+        "Has beaten GIMMEATHRILL, PARATROOPER before (H2H 2-0 ⚠ small sample).",
+        "Model/market disagree: model rank 5 vs market rank 2 (4/1)."
+      ],
+      "_strengths": [
+        "headToHead",
+        "weight"
       ],
       "_concerns": [
         "jockey",
-        "headToHead"
+        "trainer"
       ],
       "_strReasons": [
-        "well-in at the weights (55kg)",
-        "strong recent form",
-        "has won at 1200m"
+        "has beaten GIMMEATHRILL, PARATROOPER",
+        "carries 56.5kg"
       ],
       "_conReasons": [
         "lightly-supported jockey booking",
-        "outclassed by this field"
+        "stable out of form"
+      ],
+      "marketRank": 2,
+      "rank": 5,
+      "marketDisagree": true,
+      "pWin": 0.1307,
+      "pPlace": 0.397,
+      "pMarket": 0.1673,
+      "edge": -0.0732
+    },
+    {
+      "name": "AYZAL",
+      "key": "AYZAL",
+      "draw": 6,
+      "rating": null,
+      "jockey": "S Cormack",
+      "trainer": "G S Kotzen",
+      "weight": 55,
+      "odds": "20/1",
+      "oddsDecimal": 20,
+      "score": 51,
+      "factors": {
+        "form": 0.42,
+        "rating": 0.5,
+        "distance": 0.67,
+        "going": 0.5,
+        "draw": 0.722,
+        "jockey": 0.511,
+        "trainer": 0.46,
+        "weight": 1,
+        "headToHead": 0.365,
+        "recencyMargin": 0.499
+      },
+      "contrib": {
+        "form": 6.82,
+        "rating": 3.5,
+        "distance": 6.19,
+        "going": 4.36,
+        "draw": 6.08,
+        "jockey": 10.26,
+        "trainer": 2.38,
+        "weight": 0,
+        "headToHead": 3.19,
+        "recencyMargin": 6.18
+      },
+      "knownRuns": 5,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "9th of 9 last start."
+      ],
+      "combo": null,
+      "jockeyRec": {
+        "starts": 8,
+        "wins": 1,
+        "places": 3,
+        "winPct": 13,
+        "placePct": 38,
+        "record": "1-8"
+      },
+      "trainerRec": {
+        "starts": 171,
+        "wins": 15,
+        "places": 47,
+        "winPct": 9,
+        "record": "15-171"
+      },
+      "partnership": {
+        "starts": 0,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": true
+      },
+      "classMove": {
+        "from": "Stakes",
+        "to": "MR 74 Handicap",
+        "direction": "change"
+      },
+      "reasoning": [
+        "9th of 9 last start.",
+        "Why it can win: well-in at the weights (55kg).",
+        "Against it: well beaten lately.",
+        "Moving in class: Stakes → MR 74 Handicap since last run."
+      ],
+      "_strengths": [
+        "weight"
+      ],
+      "_concerns": [
+        "recencyMargin"
+      ],
+      "_strReasons": [
+        "well-in at the weights (55kg)"
+      ],
+      "_conReasons": [
+        "well beaten lately"
       ],
       "marketRank": 8,
-      "rank": 3,
-      "marketDisagree": true,
-      "pWin": 0.0887,
-      "pPlace": 0.28,
+      "rank": 6,
+      "marketDisagree": false,
+      "pWin": 0.0526,
+      "pPlace": 0.1767,
       "pMarket": 0.0398,
-      "edge": 0.0976
+      "edge": 0.0255
     },
     {
       "name": "PARATROOPER",
@@ -362,7 +710,7 @@
       "weight": 57.5,
       "odds": "12/1",
       "oddsDecimal": 12,
-      "score": 52.3,
+      "score": 50.4,
       "factors": {
         "form": 0.318,
         "rating": 1,
@@ -370,22 +718,22 @@
         "going": 0.5,
         "draw": 0.778,
         "jockey": 0.496,
-        "trainer": 0.446,
+        "trainer": 0.445,
         "weight": 0.615,
-        "headToHead": 0,
+        "headToHead": 0.095,
         "recencyMargin": 0.549
       },
       "contrib": {
-        "form": 5.72,
-        "rating": 16,
-        "distance": 5.84,
-        "going": 4,
-        "draw": 4.67,
-        "jockey": 1.49,
-        "trainer": 2.23,
-        "weight": 3.69,
-        "headToHead": 0,
-        "recencyMargin": 6.59
+        "form": 5.15,
+        "rating": 7.01,
+        "distance": 5.4,
+        "going": 4.36,
+        "draw": 6.55,
+        "jockey": 9.96,
+        "trainer": 2.3,
+        "weight": 0,
+        "headToHead": 0.83,
+        "recencyMargin": 6.81
       },
       "knownRuns": 5,
       "career": null,
@@ -419,11 +767,11 @@
         "record": "21-193"
       },
       "trainerRec": {
-        "starts": 324,
+        "starts": 326,
         "wins": 26,
         "places": 105,
         "winPct": 8,
-        "record": "26-324"
+        "record": "26-326"
       },
       "partnership": {
         "starts": 1,
@@ -440,493 +788,30 @@
       "reasoning": [
         "4th of 7 last start.",
         "Why it can win: top-rated in the field (MR 73).",
-        "Against it: stable out of form; beaten by TRAILFINDER before.",
-        "Beaten by TRAILFINDER in the past (H2H 0-1 ⚠ small sample).",
-        "Model/market disagree: model rank 4 vs market rank 7 (12/1)."
+        "Against it: stable out of form; patchy recent form.",
+        "Beaten by TRAILFINDER in the past (H2H 0-1 ⚠ small sample)."
       ],
       "_strengths": [
         "rating"
       ],
       "_concerns": [
         "trainer",
-        "headToHead"
+        "form"
       ],
       "_strReasons": [
         "top-rated in the field (MR 73)"
       ],
       "_conReasons": [
         "stable out of form",
-        "beaten by TRAILFINDER before"
+        "patchy recent form"
       ],
       "marketRank": 7,
-      "rank": 4,
-      "marketDisagree": true,
-      "pWin": 0.0755,
-      "pPlace": 0.2424,
-      "pMarket": 0.0644,
-      "edge": 0.0223
-    },
-    {
-      "name": "TRAILFINDER",
-      "key": "TRAILFINDER",
-      "draw": 4,
-      "rating": 57,
-      "jockey": "P Porffy",
-      "trainer": "V H Marshall",
-      "weight": 56.5,
-      "odds": "4/1",
-      "oddsDecimal": 4,
-      "score": 51.7,
-      "factors": {
-        "form": 0.324,
-        "rating": 0.2,
-        "distance": 0.54,
-        "going": 0.5,
-        "draw": 0.833,
-        "jockey": 0.419,
-        "trainer": 0.446,
-        "weight": 0.769,
-        "headToHead": 1,
-        "recencyMargin": 0.511
-      },
-      "contrib": {
-        "form": 5.84,
-        "rating": 3.2,
-        "distance": 5.4,
-        "going": 4,
-        "draw": 5,
-        "jockey": 1.26,
-        "trainer": 2.23,
-        "weight": 4.62,
-        "headToHead": 12,
-        "recencyMargin": 6.14
-      },
-      "knownRuns": 5,
-      "career": null,
-      "h2h": {
-        "record": "1-0",
-        "wins": 1,
-        "losses": 0,
-        "meetings": 1,
-        "smallSample": true,
-        "beats": [
-          "PARATROOPER"
-        ],
-        "losesTo": []
-      },
-      "recentForm": [
-        "12th of 12 last start."
-      ],
-      "combo": {
-        "starts": 11,
-        "wins": 1,
-        "places": 4,
-        "winPct": 9,
-        "record": "1-11"
-      },
-      "jockeyRec": {
-        "starts": 22,
-        "wins": 1,
-        "places": 7,
-        "winPct": 5,
-        "placePct": 32,
-        "record": "1-22"
-      },
-      "trainerRec": {
-        "starts": 324,
-        "wins": 26,
-        "places": 105,
-        "winPct": 8,
-        "record": "26-324"
-      },
-      "partnership": {
-        "starts": 0,
-        "wins": 0,
-        "places": 0,
-        "newPartnership": true
-      },
-      "classMove": {
-        "from": "Stakes",
-        "to": "MR 74 Handicap",
-        "direction": "change"
-      },
-      "reasoning": [
-        "12th of 12 last start.",
-        "Why it can win: has beaten PARATROOPER; carries 56.5kg.",
-        "Against it: lightly-supported jockey booking; stable out of form.",
-        "Moving in class: Stakes → MR 74 Handicap since last run.",
-        "Has beaten PARATROOPER before (H2H 1-0 ⚠ small sample).",
-        "Model/market disagree: model rank 5 vs market rank 2 (4/1)."
-      ],
-      "_strengths": [
-        "headToHead",
-        "weight"
-      ],
-      "_concerns": [
-        "jockey",
-        "trainer"
-      ],
-      "_strReasons": [
-        "has beaten PARATROOPER",
-        "carries 56.5kg"
-      ],
-      "_conReasons": [
-        "lightly-supported jockey booking",
-        "stable out of form"
-      ],
-      "marketRank": 2,
-      "rank": 5,
-      "marketDisagree": true,
-      "pWin": 0.1256,
-      "pPlace": 0.3776,
-      "pMarket": 0.1673,
-      "edge": -0.0835
-    },
-    {
-      "name": "GIMMEATHRILL",
-      "key": "GIMMEATHRILL",
-      "draw": 1,
-      "rating": 73,
-      "jockey": "J P v d Merwe",
-      "trainer": "J Crawford",
-      "weight": 58,
-      "odds": "25/1",
-      "oddsDecimal": 25,
-      "score": 50.8,
-      "factors": {
-        "form": 0.107,
-        "rating": 1,
-        "distance": 0.512,
-        "going": 0.5,
-        "draw": 1,
-        "jockey": 0.514,
-        "trainer": 0.511,
-        "weight": 0.538,
-        "headToHead": 0.5,
-        "recencyMargin": 0.202
-      },
-      "contrib": {
-        "form": 1.93,
-        "rating": 16,
-        "distance": 5.13,
-        "going": 4,
-        "draw": 6,
-        "jockey": 1.54,
-        "trainer": 2.56,
-        "weight": 3.23,
-        "headToHead": 6,
-        "recencyMargin": 2.42
-      },
-      "knownRuns": 2,
-      "career": null,
-      "h2h": {
-        "record": "0-0",
-        "wins": 0,
-        "losses": 0,
-        "meetings": 0,
-        "smallSample": false,
-        "beats": [],
-        "losesTo": []
-      },
-      "recentForm": [
-        "10th of 10 last start."
-      ],
-      "combo": {
-        "starts": 28,
-        "wins": 3,
-        "places": 8,
-        "winPct": 11,
-        "record": "3-28"
-      },
-      "jockeyRec": {
-        "starts": 294,
-        "wins": 35,
-        "places": 109,
-        "winPct": 12,
-        "placePct": 37,
-        "record": "35-294"
-      },
-      "trainerRec": {
-        "starts": 238,
-        "wins": 28,
-        "places": 85,
-        "winPct": 12,
-        "record": "28-238"
-      },
-      "partnership": {
-        "starts": 0,
-        "wins": 0,
-        "places": 0,
-        "newPartnership": true
-      },
-      "classMove": null,
-      "reasoning": [
-        "10th of 10 last start.",
-        "Why it can win: drawn 1 — a handy low draw; top-rated in the field (MR 73).",
-        "Against it: patchy recent form; well beaten lately.",
-        "Model/market disagree: model rank 6 vs market rank 9 (25/1)."
-      ],
-      "_strengths": [
-        "draw",
-        "rating"
-      ],
-      "_concerns": [
-        "form",
-        "recencyMargin"
-      ],
-      "_strReasons": [
-        "drawn 1 — a handy low draw",
-        "top-rated in the field (MR 73)"
-      ],
-      "_conReasons": [
-        "patchy recent form",
-        "well beaten lately"
-      ],
-      "marketRank": 9,
-      "rank": 6,
-      "marketDisagree": true,
-      "pWin": 0.056,
-      "pPlace": 0.184,
-      "pMarket": 0.0322,
-      "edge": 0.0476
-    },
-    {
-      "name": "GALLIC CHARM",
-      "key": "GALLIC CHARM",
-      "draw": 9,
-      "rating": 54,
-      "jockey": "R Fourie",
-      "trainer": "J S Snaith",
-      "weight": 60.5,
-      "odds": "3/1",
-      "oddsDecimal": 3,
-      "score": 48.9,
-      "factors": {
-        "form": 0.614,
-        "rating": 0.05,
-        "distance": 0.708,
-        "going": 0.5,
-        "draw": 0.556,
-        "jockey": 0.682,
-        "trainer": 0.586,
-        "weight": 0.154,
-        "headToHead": 0.5,
-        "recencyMargin": 0.734
-      },
-      "contrib": {
-        "form": 11.06,
-        "rating": 0.8,
-        "distance": 7.08,
-        "going": 4,
-        "draw": 3.33,
-        "jockey": 2.05,
-        "trainer": 2.93,
-        "weight": 0.92,
-        "headToHead": 6,
-        "recencyMargin": 8.81
-      },
-      "knownRuns": 2,
-      "career": null,
-      "h2h": {
-        "record": "0-0",
-        "wins": 0,
-        "losses": 0,
-        "meetings": 0,
-        "smallSample": false,
-        "beats": [],
-        "losesTo": []
-      },
-      "recentForm": [
-        "Won last start by a head over 1200m at Kenilworth.",
-        "Course-and-distance winner — has won here over 1200m."
-      ],
-      "combo": {
-        "starts": 117,
-        "wins": 27,
-        "places": 68,
-        "winPct": 23,
-        "record": "27-117"
-      },
-      "jockeyRec": {
-        "starts": 292,
-        "wins": 63,
-        "places": 164,
-        "winPct": 22,
-        "placePct": 56,
-        "record": "63-292"
-      },
-      "trainerRec": {
-        "starts": 645,
-        "wins": 103,
-        "places": 274,
-        "winPct": 16,
-        "record": "103-645"
-      },
-      "partnership": {
-        "starts": 0,
-        "wins": 0,
-        "places": 0,
-        "newPartnership": true
-      },
-      "classMove": {
-        "from": "Maiden Plate",
-        "to": "MR 74 Handicap",
-        "direction": "change"
-      },
-      "reasoning": [
-        "Won last start by a head over 1200m at Kenilworth.",
-        "Course-and-distance winner — has won here over 1200m.",
-        "Why it can win: 22%-strike jockey booked; stable in form (16%).",
-        "Against it: lower-rated (MR 54); top-weight (60.5kg).",
-        "Moving in class: Maiden Plate → MR 74 Handicap since last run.",
-        "Jockey R Fourie in form (22% strike).",
-        "Model/market disagree: model rank 7 vs market rank 1 (3/1)."
-      ],
-      "_strengths": [
-        "jockey",
-        "trainer"
-      ],
-      "_concerns": [
-        "rating",
-        "weight"
-      ],
-      "_strReasons": [
-        "22%-strike jockey booked",
-        "stable in form (16%)"
-      ],
-      "_conReasons": [
-        "lower-rated (MR 54)",
-        "top-weight (60.5kg)"
-      ],
-      "marketRank": 1,
       "rank": 7,
-      "marketDisagree": true,
-      "pWin": 0.1405,
-      "pPlace": 0.4137,
-      "pMarket": 0.2092,
-      "edge": -0.1372
-    },
-    {
-      "name": "WORKINGCLASSHERO",
-      "key": "WORKINGCLASSHERO",
-      "draw": 7,
-      "rating": 53,
-      "jockey": "A Fortune",
-      "trainer": "P P Kruyer",
-      "weight": 60.5,
-      "odds": "6/1",
-      "oddsDecimal": 6,
-      "score": 47.1,
-      "factors": {
-        "form": 0.747,
-        "rating": 0,
-        "distance": 0.816,
-        "going": 0.5,
-        "draw": 0.667,
-        "jockey": 0.63,
-        "trainer": 0.533,
-        "weight": 0.154,
-        "headToHead": 0.01,
-        "recencyMargin": 0.835
-      },
-      "contrib": {
-        "form": 13.45,
-        "rating": 0,
-        "distance": 8.16,
-        "going": 4,
-        "draw": 4,
-        "jockey": 1.89,
-        "trainer": 2.67,
-        "weight": 0.92,
-        "headToHead": 0.12,
-        "recencyMargin": 10.02
-      },
-      "knownRuns": 3,
-      "career": null,
-      "h2h": {
-        "record": "0-1",
-        "wins": 0,
-        "losses": 1,
-        "meetings": 1,
-        "smallSample": true,
-        "beats": [],
-        "losesTo": [
-          "SNOW SNIPER"
-        ]
-      },
-      "recentForm": [
-        "Beaten only half a length into 2nd last start — right there.",
-        "Consistent — placed in 2 of last 3."
-      ],
-      "combo": {
-        "starts": 9,
-        "wins": 1,
-        "places": 2,
-        "winPct": 11,
-        "record": "1-9"
-      },
-      "jockeyRec": {
-        "starts": 105,
-        "wins": 20,
-        "places": 50,
-        "winPct": 19,
-        "placePct": 48,
-        "record": "20-105"
-      },
-      "trainerRec": {
-        "starts": 68,
-        "wins": 9,
-        "places": 27,
-        "winPct": 13,
-        "record": "9-68"
-      },
-      "partnership": {
-        "starts": 1,
-        "wins": 0,
-        "places": 0,
-        "newPartnership": false,
-        "record": "0-1"
-      },
-      "classMove": {
-        "from": "Maiden Plate",
-        "to": "MR 74 Handicap",
-        "direction": "change"
-      },
-      "reasoning": [
-        "Beaten only half a length into 2nd last start — right there.",
-        "Consistent — placed in 2 of last 3.",
-        "Why it can win: hitting the line hard lately; strong recent form; suited to this distance.",
-        "Against it: lower-rated (MR 53); top-weight (60.5kg).",
-        "Moving in class: Maiden Plate → MR 74 Handicap since last run.",
-        "Jockey A Fortune in form (19% strike).",
-        "Beaten by SNOW SNIPER in the past (H2H 0-1 ⚠ small sample).",
-        "Model/market disagree: model rank 8 vs market rank 5 (6/1)."
-      ],
-      "_strengths": [
-        "recencyMargin",
-        "form",
-        "distance"
-      ],
-      "_concerns": [
-        "rating",
-        "weight"
-      ],
-      "_strReasons": [
-        "hitting the line hard lately",
-        "strong recent form",
-        "suited to this distance"
-      ],
-      "_conReasons": [
-        "lower-rated (MR 53)",
-        "top-weight (60.5kg)"
-      ],
-      "marketRank": 5,
-      "rank": 8,
-      "marketDisagree": true,
-      "pWin": 0.0923,
-      "pPlace": 0.2902,
-      "pMarket": 0.1195,
-      "edge": -0.0544
+      "marketDisagree": false,
+      "pWin": 0.0636,
+      "pPlace": 0.2109,
+      "pMarket": 0.0644,
+      "edge": -0.0015
     },
     {
       "name": "MATINEE",
@@ -938,30 +823,30 @@
       "weight": 61.5,
       "odds": "9/2",
       "oddsDecimal": 4.5,
-      "score": 38.7,
+      "score": 47.5,
       "factors": {
         "form": 0.4,
         "rating": 0.1,
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.611,
-        "jockey": 0.647,
-        "trainer": 0.596,
+        "jockey": 0.652,
+        "trainer": 0.595,
         "weight": 0,
-        "headToHead": 0.5,
+        "headToHead": 0.365,
         "recencyMargin": 0.4
       },
       "contrib": {
-        "form": 7.2,
-        "rating": 1.6,
-        "distance": 5,
-        "going": 4,
-        "draw": 3.67,
-        "jockey": 1.94,
-        "trainer": 2.98,
+        "form": 6.49,
+        "rating": 0.7,
+        "distance": 4.62,
+        "going": 4.36,
+        "draw": 5.15,
+        "jockey": 13.08,
+        "trainer": 3.08,
         "weight": 0,
-        "headToHead": 6,
-        "recencyMargin": 4.8
+        "headToHead": 3.19,
+        "recencyMargin": 4.96
       },
       "knownRuns": 0,
       "career": null,
@@ -983,50 +868,166 @@
         "record": "4-9"
       },
       "jockeyRec": {
-        "starts": 219,
-        "wins": 43,
-        "places": 114,
+        "starts": 226,
+        "wins": 45,
+        "places": 120,
         "winPct": 20,
-        "placePct": 52,
-        "record": "43-219"
+        "placePct": 53,
+        "record": "45-226"
       },
       "trainerRec": {
-        "starts": 398,
-        "wins": 66,
-        "places": 150,
+        "starts": 405,
+        "wins": 67,
+        "places": 152,
         "winPct": 17,
-        "record": "66-398"
+        "record": "67-405"
       },
       "partnership": null,
       "classMove": null,
       "reasoning": [
         "Why it can win: stable in form (17%).",
-        "Against it: unproven at this trip; top-weight (61.5kg).",
+        "Against it: top-weight (61.5kg); well beaten lately.",
         "Jockey K de Melo in form (20% strike).",
-        "Model/market disagree: model rank 9 vs market rank 3 (9/2).",
+        "Model/market disagree: model rank 8 vs market rank 3 (9/2).",
         "No form data — scored on today's racecard only."
       ],
       "_strengths": [
         "trainer"
       ],
       "_concerns": [
-        "distance",
-        "weight"
+        "weight",
+        "recencyMargin"
       ],
       "_strReasons": [
         "stable in form (17%)"
       ],
       "_conReasons": [
-        "unproven at this trip",
-        "top-weight (61.5kg)"
+        "top-weight (61.5kg)",
+        "well beaten lately"
       ],
       "marketRank": 3,
-      "rank": 9,
+      "rank": 8,
       "marketDisagree": true,
-      "pWin": 0.0966,
-      "pPlace": 0.302,
+      "pWin": 0.1021,
+      "pPlace": 0.3225,
       "pMarket": 0.1521,
-      "edge": -0.111
+      "edge": -0.1
+    },
+    {
+      "name": "GIMMEATHRILL",
+      "key": "GIMMEATHRILL",
+      "draw": 1,
+      "rating": 73,
+      "jockey": "J P v d Merwe",
+      "trainer": "J Crawford",
+      "weight": 58,
+      "odds": "25/1",
+      "oddsDecimal": 25,
+      "score": 45.1,
+      "factors": {
+        "form": 0.061,
+        "rating": 1,
+        "distance": 0.431,
+        "going": 0.5,
+        "draw": 1,
+        "jockey": 0.508,
+        "trainer": 0.508,
+        "weight": 0.538,
+        "headToHead": 0,
+        "recencyMargin": 0.463
+      },
+      "contrib": {
+        "form": 0.99,
+        "rating": 7.01,
+        "distance": 3.98,
+        "going": 4.36,
+        "draw": 8.42,
+        "jockey": 10.2,
+        "trainer": 2.63,
+        "weight": 0,
+        "headToHead": 0,
+        "recencyMargin": 5.74
+      },
+      "knownRuns": 3,
+      "career": null,
+      "h2h": {
+        "record": "0-1",
+        "wins": 0,
+        "losses": 1,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "TRAILFINDER"
+        ]
+      },
+      "recentForm": [
+        "8th of 8 last start."
+      ],
+      "combo": {
+        "starts": 30,
+        "wins": 3,
+        "places": 8,
+        "winPct": 10,
+        "record": "3-30"
+      },
+      "jockeyRec": {
+        "starts": 302,
+        "wins": 35,
+        "places": 109,
+        "winPct": 12,
+        "placePct": 36,
+        "record": "35-302"
+      },
+      "trainerRec": {
+        "starts": 242,
+        "wins": 28,
+        "places": 86,
+        "winPct": 12,
+        "record": "28-242"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "MR 84 Handicap",
+        "to": "MR 74 Handicap",
+        "direction": "down"
+      },
+      "reasoning": [
+        "8th of 8 last start.",
+        "Why it can win: drawn 1 — a handy low draw; top-rated in the field (MR 73).",
+        "Against it: patchy recent form; unproven at this trip.",
+        "Dropping in class: MR 84 Handicap → MR 74 Handicap since last run.",
+        "Beaten by TRAILFINDER in the past (H2H 0-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "draw",
+        "rating"
+      ],
+      "_concerns": [
+        "form",
+        "distance"
+      ],
+      "_strReasons": [
+        "drawn 1 — a handy low draw",
+        "top-rated in the field (MR 73)"
+      ],
+      "_conReasons": [
+        "patchy recent form",
+        "unproven at this trip"
+      ],
+      "marketRank": 9,
+      "rank": 9,
+      "marketDisagree": false,
+      "pWin": 0.0384,
+      "pPlace": 0.1309,
+      "pMarket": 0.0322,
+      "edge": 0.0124
     }
   ],
   "comparison": [
@@ -1034,7 +1035,7 @@
       "no": 3,
       "name": "SNOW SNIPER",
       "rank": 1,
-      "score": 73,
+      "score": 75.3,
       "rating": null,
       "draw": 3,
       "weight": 60,
@@ -1051,10 +1052,10 @@
         "distance": 0.918,
         "going": 0.5,
         "draw": 0.889,
-        "jockey": 0.804,
-        "trainer": 0.596,
+        "jockey": 0.803,
+        "trainer": 0.595,
         "weight": 0.231,
-        "headToHead": 0.99,
+        "headToHead": 0.63,
         "recencyMargin": 0.827
       }
     },
@@ -1062,7 +1063,7 @@
       "no": 2,
       "name": "JET A ONE",
       "rank": 2,
-      "score": 63.9,
+      "score": 64.2,
       "rating": 66,
       "draw": 2,
       "weight": 57,
@@ -1080,129 +1081,45 @@
         "going": 0.5,
         "draw": 0.944,
         "jockey": 0.677,
-        "trainer": 0.45,
+        "trainer": 0.447,
         "weight": 0.692,
-        "headToHead": 0.5,
+        "headToHead": 0.365,
         "recencyMargin": 0.788
       }
     },
     {
-      "no": 6,
-      "name": "AYZAL",
+      "no": 7,
+      "name": "WORKINGCLASSHERO",
       "rank": 3,
-      "score": 60.7,
-      "rating": null,
-      "draw": 6,
-      "weight": 55,
-      "odds": "20/1",
-      "marketRank": 8,
-      "marketDisagree": true,
-      "jockey": "S Cormack",
-      "trainer": "G S Kotzen",
-      "lastFive": "6125",
-      "runsKnown": 4,
+      "score": 59.2,
+      "rating": 53,
+      "draw": 7,
+      "weight": 60.5,
+      "odds": "6/1",
+      "marketRank": 5,
+      "marketDisagree": false,
+      "jockey": "A Fortune",
+      "trainer": "P P Kruyer",
+      "lastFive": "235",
+      "runsKnown": 3,
       "factors": {
-        "form": 0.625,
-        "rating": 0.5,
-        "distance": 0.75,
+        "form": 0.747,
+        "rating": 0,
+        "distance": 0.816,
         "going": 0.5,
-        "draw": 0.722,
-        "jockey": 0.454,
-        "trainer": 0.467,
-        "weight": 1,
-        "headToHead": 0.5,
-        "recencyMargin": 0.623
-      }
-    },
-    {
-      "no": 5,
-      "name": "PARATROOPER",
-      "rank": 4,
-      "score": 52.3,
-      "rating": 73,
-      "draw": 5,
-      "weight": 57.5,
-      "odds": "12/1",
-      "marketRank": 7,
-      "marketDisagree": true,
-      "jockey": "S Veale",
-      "trainer": "V H Marshall",
-      "lastFive": "478213",
-      "runsKnown": 5,
-      "factors": {
-        "form": 0.318,
-        "rating": 1,
-        "distance": 0.584,
-        "going": 0.5,
-        "draw": 0.778,
-        "jockey": 0.496,
-        "trainer": 0.446,
-        "weight": 0.615,
-        "headToHead": 0,
-        "recencyMargin": 0.549
-      }
-    },
-    {
-      "no": 4,
-      "name": "TRAILFINDER",
-      "rank": 5,
-      "score": 51.7,
-      "rating": 57,
-      "draw": 4,
-      "weight": 56.5,
-      "odds": "4/1",
-      "marketRank": 2,
-      "marketDisagree": true,
-      "jockey": "P Porffy",
-      "trainer": "V H Marshall",
-      "lastFive": "123798",
-      "runsKnown": 5,
-      "factors": {
-        "form": 0.324,
-        "rating": 0.2,
-        "distance": 0.54,
-        "going": 0.5,
-        "draw": 0.833,
-        "jockey": 0.419,
-        "trainer": 0.446,
-        "weight": 0.769,
-        "headToHead": 1,
-        "recencyMargin": 0.511
-      }
-    },
-    {
-      "no": 1,
-      "name": "GIMMEATHRILL",
-      "rank": 6,
-      "score": 50.8,
-      "rating": 73,
-      "draw": 1,
-      "weight": 58,
-      "odds": "25/1",
-      "marketRank": 9,
-      "marketDisagree": true,
-      "jockey": "J P v d Merwe",
-      "trainer": "J Crawford",
-      "lastFive": "107",
-      "runsKnown": 2,
-      "factors": {
-        "form": 0.107,
-        "rating": 1,
-        "distance": 0.512,
-        "going": 0.5,
-        "draw": 1,
-        "jockey": 0.514,
-        "trainer": 0.511,
-        "weight": 0.538,
-        "headToHead": 0.5,
-        "recencyMargin": 0.202
+        "draw": 0.667,
+        "jockey": 0.656,
+        "trainer": 0.533,
+        "weight": 0.154,
+        "headToHead": 0.1,
+        "recencyMargin": 0.835
       }
     },
     {
       "no": 9,
       "name": "GALLIC CHARM",
-      "rank": 7,
-      "score": 48.9,
+      "rank": 4,
+      "score": 57.2,
       "rating": 54,
       "draw": 9,
       "weight": 60.5,
@@ -1220,45 +1137,101 @@
         "going": 0.5,
         "draw": 0.556,
         "jockey": 0.682,
-        "trainer": 0.586,
+        "trainer": 0.589,
         "weight": 0.154,
-        "headToHead": 0.5,
+        "headToHead": 0.365,
         "recencyMargin": 0.734
       }
     },
     {
-      "no": 7,
-      "name": "WORKINGCLASSHERO",
-      "rank": 8,
-      "score": 47.1,
-      "rating": 53,
-      "draw": 7,
-      "weight": 60.5,
-      "odds": "6/1",
-      "marketRank": 5,
+      "no": 4,
+      "name": "TRAILFINDER",
+      "rank": 5,
+      "score": 56.6,
+      "rating": 57,
+      "draw": 4,
+      "weight": 56.5,
+      "odds": "4/1",
+      "marketRank": 2,
       "marketDisagree": true,
-      "jockey": "A Fortune",
-      "trainer": "P P Kruyer",
-      "lastFive": "235",
-      "runsKnown": 3,
+      "jockey": "P Porffy",
+      "trainer": "V H Marshall",
+      "lastFive": "212379",
+      "runsKnown": 6,
       "factors": {
-        "form": 0.747,
-        "rating": 0,
-        "distance": 0.816,
+        "form": 0.486,
+        "rating": 0.2,
+        "distance": 0.631,
         "going": 0.5,
-        "draw": 0.667,
-        "jockey": 0.63,
-        "trainer": 0.533,
-        "weight": 0.154,
-        "headToHead": 0.01,
-        "recencyMargin": 0.835
+        "draw": 0.833,
+        "jockey": 0.456,
+        "trainer": 0.445,
+        "weight": 0.769,
+        "headToHead": 1,
+        "recencyMargin": 0.62
+      }
+    },
+    {
+      "no": 6,
+      "name": "AYZAL",
+      "rank": 6,
+      "score": 51,
+      "rating": null,
+      "draw": 6,
+      "weight": 55,
+      "odds": "20/1",
+      "marketRank": 8,
+      "marketDisagree": false,
+      "jockey": "S Cormack",
+      "trainer": "G S Kotzen",
+      "lastFive": "96125",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.42,
+        "rating": 0.5,
+        "distance": 0.67,
+        "going": 0.5,
+        "draw": 0.722,
+        "jockey": 0.511,
+        "trainer": 0.46,
+        "weight": 1,
+        "headToHead": 0.365,
+        "recencyMargin": 0.499
+      }
+    },
+    {
+      "no": 5,
+      "name": "PARATROOPER",
+      "rank": 7,
+      "score": 50.4,
+      "rating": 73,
+      "draw": 5,
+      "weight": 57.5,
+      "odds": "12/1",
+      "marketRank": 7,
+      "marketDisagree": false,
+      "jockey": "S Veale",
+      "trainer": "V H Marshall",
+      "lastFive": "478213",
+      "runsKnown": 5,
+      "factors": {
+        "form": 0.318,
+        "rating": 1,
+        "distance": 0.584,
+        "going": 0.5,
+        "draw": 0.778,
+        "jockey": 0.496,
+        "trainer": 0.445,
+        "weight": 0.615,
+        "headToHead": 0.095,
+        "recencyMargin": 0.549
       }
     },
     {
       "no": 8,
       "name": "MATINEE",
-      "rank": 9,
-      "score": 38.7,
+      "rank": 8,
+      "score": 47.5,
       "rating": 55,
       "draw": 8,
       "weight": 61.5,
@@ -1275,11 +1248,39 @@
         "distance": 0.5,
         "going": 0.5,
         "draw": 0.611,
-        "jockey": 0.647,
-        "trainer": 0.596,
+        "jockey": 0.652,
+        "trainer": 0.595,
         "weight": 0,
-        "headToHead": 0.5,
+        "headToHead": 0.365,
         "recencyMargin": 0.4
+      }
+    },
+    {
+      "no": 1,
+      "name": "GIMMEATHRILL",
+      "rank": 9,
+      "score": 45.1,
+      "rating": 73,
+      "draw": 1,
+      "weight": 58,
+      "odds": "25/1",
+      "marketRank": 9,
+      "marketDisagree": false,
+      "jockey": "J P v d Merwe",
+      "trainer": "J Crawford",
+      "lastFive": "8107",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.061,
+        "rating": 1,
+        "distance": 0.431,
+        "going": 0.5,
+        "draw": 1,
+        "jockey": 0.508,
+        "trainer": 0.508,
+        "weight": 0.538,
+        "headToHead": 0,
+        "recencyMargin": 0.463
       }
     }
   ],
@@ -1287,15 +1288,16 @@
     {
       "name": "TRAILFINDER",
       "key": "TRAILFINDER",
-      "points": 0.954,
-      "wins": 1,
+      "points": 2.242,
+      "wins": 2,
       "losses": 0,
-      "meetings": 1,
+      "meetings": 2,
       "beats": [
+        "GIMMEATHRILL",
         "PARATROOPER"
       ],
       "losesTo": [],
-      "record": "1-0",
+      "record": "2-0",
       "smallSample": true
     },
     {
@@ -1311,18 +1313,6 @@
       "losesTo": [],
       "record": "1-0",
       "smallSample": true
-    },
-    {
-      "name": "GIMMEATHRILL",
-      "key": "GIMMEATHRILL",
-      "points": 0,
-      "wins": 0,
-      "losses": 0,
-      "meetings": 0,
-      "beats": [],
-      "losesTo": [],
-      "record": "0-0",
-      "smallSample": false
     },
     {
       "name": "JET A ONE",
@@ -1399,9 +1389,23 @@
       ],
       "record": "0-1",
       "smallSample": true
+    },
+    {
+      "name": "GIMMEATHRILL",
+      "key": "GIMMEATHRILL",
+      "points": -1.288,
+      "wins": 0,
+      "losses": 1,
+      "meetings": 1,
+      "beats": [],
+      "losesTo": [
+        "TRAILFINDER"
+      ],
+      "record": "0-1",
+      "smallSample": true
     }
   ],
   "strongest": "TRAILFINDER",
   "places": 3,
-  "probTemp": 18.21
+  "probTemp": 15.38
 }

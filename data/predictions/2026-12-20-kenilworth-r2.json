@@ -8,89 +8,86 @@
   "going": null,
   "surface": "Turf",
   "classLabel": "Maiden Plate",
-  "generated": "2026-12-20T07:04:44.961Z",
+  "generated": "2026-12-20T07:42:58.231Z",
   "settled": false,
   "marketPriced": true,
   "ranked": [
     {
-      "name": "ONE SPIRIT",
-      "key": "ONE SPIRIT",
-      "draw": 7,
-      "rating": 34,
-      "jockey": "S Veale",
-      "trainer": "V H Marshall",
+      "name": "UP THE LADDER",
+      "key": "UP THE LADDER",
+      "draw": 3,
+      "rating": 32,
+      "jockey": "G van Niekerk",
+      "trainer": "D A McLachlan",
       "weight": 60,
-      "odds": "5/1",
-      "oddsDecimal": 5,
-      "score": 64.3,
+      "odds": "4/1",
+      "oddsDecimal": 4,
+      "score": 72.1,
       "factors": {
-        "form": 0.676,
-        "rating": 1,
-        "distance": 0.801,
+        "form": 0.818,
+        "rating": 0.667,
+        "distance": 0.882,
         "going": 0.5,
-        "draw": 0.75,
-        "jockey": 0.558,
+        "draw": 0.917,
+        "jockey": 0.791,
         "trainer": 0.493,
         "weight": 0,
-        "headToHead": 0.346,
-        "recencyMargin": 0.73
+        "headToHead": 0.5,
+        "recencyMargin": 0.667
       },
       "contrib": {
-        "form": 12.17,
-        "rating": 16,
-        "distance": 8.01,
-        "going": 4,
-        "draw": 4.5,
-        "jockey": 1.67,
-        "trainer": 2.46,
+        "form": 13.28,
+        "rating": 4.67,
+        "distance": 8.15,
+        "going": 4.36,
+        "draw": 7.72,
+        "jockey": 15.87,
+        "trainer": 2.55,
         "weight": 0,
-        "headToHead": 4.15,
-        "recencyMargin": 8.76
+        "headToHead": 4.38,
+        "recencyMargin": 8.27
       },
-      "knownRuns": 4,
+      "knownRuns": 1,
       "career": null,
       "h2h": {
-        "record": "0-1",
+        "record": "0-0",
         "wins": 0,
-        "losses": 1,
-        "meetings": 1,
-        "smallSample": true,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
         "beats": [],
-        "losesTo": [
-          "MAN OF THE MOMENT"
-        ]
+        "losesTo": []
       },
       "recentForm": [
-        "7th of 12 last start."
+        "3rd of 12 last start."
       ],
       "combo": {
-        "starts": 85,
-        "wins": 6,
-        "places": 27,
-        "winPct": 7,
-        "record": "6-85"
+        "starts": 22,
+        "wins": 9,
+        "places": 15,
+        "winPct": 41,
+        "record": "9-22"
       },
       "jockeyRec": {
-        "starts": 193,
-        "wins": 21,
-        "places": 72,
-        "winPct": 11,
-        "placePct": 37,
-        "record": "21-193"
+        "starts": 43,
+        "wins": 10,
+        "places": 21,
+        "winPct": 23,
+        "placePct": 49,
+        "record": "10-43"
       },
       "trainerRec": {
-        "starts": 324,
-        "wins": 26,
-        "places": 105,
+        "starts": 224,
+        "wins": 18,
+        "places": 61,
         "winPct": 8,
-        "record": "26-324"
+        "record": "18-224"
       },
       "partnership": {
-        "starts": 2,
+        "starts": 0,
         "wins": 0,
-        "places": 1,
-        "newPartnership": false,
-        "record": "0-2"
+        "places": 0,
+        "newPartnership": true
       },
       "classMove": {
         "from": "Maiden Plate",
@@ -98,37 +95,36 @@
         "direction": "same"
       },
       "reasoning": [
-        "7th of 12 last start.",
-        "Why it can win: top-rated in the field (MR 34); hitting the line hard lately; strong recent form.",
+        "3rd of 12 last start.",
+        "Why it can win: strong recent form; placed at this trip before; well-rated (MR 32).",
         "Against it: top-weight (60kg); stable out of form.",
-        "Beaten by MAN OF THE MOMENT in the past (H2H 0-1 ⚠ small sample).",
-        "Model/market disagree: model rank 1 vs market rank 4 (5/1)."
+        "Jockey G van Niekerk in form (23% strike)."
       ],
       "_strengths": [
-        "rating",
-        "recencyMargin",
-        "form"
+        "form",
+        "distance",
+        "rating"
       ],
       "_concerns": [
         "weight",
         "trainer"
       ],
       "_strReasons": [
-        "top-rated in the field (MR 34)",
-        "hitting the line hard lately",
-        "strong recent form"
+        "strong recent form",
+        "placed at this trip before",
+        "well-rated (MR 32)"
       ],
       "_conReasons": [
         "top-weight (60kg)",
         "stable out of form"
       ],
-      "marketRank": 4,
+      "marketRank": 3,
       "rank": 1,
-      "marketDisagree": true,
-      "pWin": 0.1599,
-      "pPlace": 0.4538,
-      "pMarket": 0.1358,
-      "edge": 0.0481
+      "marketDisagree": false,
+      "pWin": 0.1887,
+      "pPlace": 0.5247,
+      "pMarket": 0.163,
+      "edge": 0.0515
     },
     {
       "name": "JOHN COLTRANE",
@@ -140,7 +136,7 @@
       "weight": 60,
       "odds": "5/2",
       "oddsDecimal": 2.5,
-      "score": 57.1,
+      "score": 68.8,
       "factors": {
         "form": 0.74,
         "rating": 0,
@@ -148,22 +144,22 @@
         "going": 0.5,
         "draw": 0.792,
         "jockey": 0.807,
-        "trainer": 0.68,
+        "trainer": 0.685,
         "weight": 0,
         "headToHead": 1,
         "recencyMargin": 0.552
       },
       "contrib": {
-        "form": 13.33,
+        "form": 12.02,
         "rating": 0,
-        "distance": 8.32,
-        "going": 4,
-        "draw": 4.75,
-        "jockey": 2.42,
-        "trainer": 3.4,
+        "distance": 7.69,
+        "going": 4.36,
+        "draw": 6.67,
+        "jockey": 16.2,
+        "trainer": 3.54,
         "weight": 0,
-        "headToHead": 12,
-        "recencyMargin": 6.62
+        "headToHead": 8.75,
+        "recencyMargin": 6.84
       },
       "knownRuns": 2,
       "career": null,
@@ -198,11 +194,11 @@
         "record": "63-292"
       },
       "trainerRec": {
-        "starts": 645,
-        "wins": 103,
-        "places": 274,
+        "starts": 663,
+        "wins": 107,
+        "places": 278,
         "winPct": 16,
-        "record": "103-645"
+        "record": "107-663"
       },
       "partnership": {
         "starts": 1,
@@ -218,24 +214,24 @@
       },
       "reasoning": [
         "4th of 13 last start.",
-        "Why it can win: strong recent form; suited to this distance; 22%-strike jockey booked.",
+        "Why it can win: 22%-strike jockey booked; has beaten MOUNTAIN MUSIC, LINE THEM UP; strong recent form.",
         "Against it: lower-rated (MR 28); top-weight (60kg).",
         "Jockey R Fourie in form (22% strike).",
         "Has beaten MOUNTAIN MUSIC, LINE THEM UP before (H2H 2-0 ⚠ small sample)."
       ],
       "_strengths": [
-        "form",
-        "distance",
-        "jockey"
+        "jockey",
+        "headToHead",
+        "form"
       ],
       "_concerns": [
         "rating",
         "weight"
       ],
       "_strReasons": [
-        "strong recent form",
-        "suited to this distance",
-        "22%-strike jockey booked"
+        "22%-strike jockey booked",
+        "has beaten MOUNTAIN MUSIC, LINE THEM UP",
+        "strong recent form"
       ],
       "_conReasons": [
         "lower-rated (MR 28)",
@@ -244,10 +240,244 @@
       "marketRank": 1,
       "rank": 2,
       "marketDisagree": false,
-      "pWin": 0.1784,
-      "pPlace": 0.4923,
+      "pWin": 0.2029,
+      "pPlace": 0.5515,
       "pMarket": 0.2328,
-      "edge": -0.109
+      "edge": -0.0598
+    },
+    {
+      "name": "YOU MADE ME LOOK",
+      "key": "YOU MADE ME LOOK",
+      "draw": 9,
+      "rating": 30,
+      "jockey": "A Fortune",
+      "trainer": "J S Snaith",
+      "weight": 60,
+      "odds": "33/10",
+      "oddsDecimal": 3.3,
+      "score": 64.7,
+      "factors": {
+        "form": 0.641,
+        "rating": 0.333,
+        "distance": 0.768,
+        "going": 0.5,
+        "draw": 0.667,
+        "jockey": 0.769,
+        "trainer": 0.685,
+        "weight": 0,
+        "headToHead": 0.5,
+        "recencyMargin": 0.72
+      },
+      "contrib": {
+        "form": 10.41,
+        "rating": 2.34,
+        "distance": 7.1,
+        "going": 4.36,
+        "draw": 5.61,
+        "jockey": 15.43,
+        "trainer": 3.54,
+        "weight": 0,
+        "headToHead": 4.38,
+        "recencyMargin": 8.93
+      },
+      "knownRuns": 5,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "3rd of 12 last start.",
+        "Consistent — placed in 3 of last 5."
+      ],
+      "combo": {
+        "starts": 39,
+        "wins": 8,
+        "places": 16,
+        "winPct": 21,
+        "record": "8-39"
+      },
+      "jockeyRec": {
+        "starts": 112,
+        "wins": 23,
+        "places": 53,
+        "winPct": 21,
+        "placePct": 47,
+        "record": "23-112"
+      },
+      "trainerRec": {
+        "starts": 663,
+        "wins": 107,
+        "places": 278,
+        "winPct": 16,
+        "record": "107-663"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "3rd of 12 last start.",
+        "Consistent — placed in 3 of last 5.",
+        "Why it can win: hitting the line hard lately; 21%-strike jockey booked; strong recent form.",
+        "Against it: top-weight (60kg); lower-rated (MR 30).",
+        "Jockey A Fortune in form (21% strike)."
+      ],
+      "_strengths": [
+        "recencyMargin",
+        "jockey",
+        "form"
+      ],
+      "_concerns": [
+        "weight",
+        "rating"
+      ],
+      "_strReasons": [
+        "hitting the line hard lately",
+        "21%-strike jockey booked",
+        "strong recent form"
+      ],
+      "_conReasons": [
+        "top-weight (60kg)",
+        "lower-rated (MR 30)"
+      ],
+      "marketRank": 2,
+      "rank": 3,
+      "marketDisagree": false,
+      "pWin": 0.161,
+      "pPlace": 0.4676,
+      "pMarket": 0.1895,
+      "edge": -0.057
+    },
+    {
+      "name": "ONE SPIRIT",
+      "key": "ONE SPIRIT",
+      "draw": 7,
+      "rating": 34,
+      "jockey": "S Veale",
+      "trainer": "V H Marshall",
+      "weight": 60,
+      "odds": "5/1",
+      "oddsDecimal": 5,
+      "score": 64.5,
+      "factors": {
+        "form": 0.676,
+        "rating": 1,
+        "distance": 0.801,
+        "going": 0.5,
+        "draw": 0.75,
+        "jockey": 0.558,
+        "trainer": 0.492,
+        "weight": 0,
+        "headToHead": 0.346,
+        "recencyMargin": 0.73
+      },
+      "contrib": {
+        "form": 10.98,
+        "rating": 7.01,
+        "distance": 7.4,
+        "going": 4.36,
+        "draw": 6.31,
+        "jockey": 11.2,
+        "trainer": 2.54,
+        "weight": 0,
+        "headToHead": 3.03,
+        "recencyMargin": 9.06
+      },
+      "knownRuns": 4,
+      "career": null,
+      "h2h": {
+        "record": "0-1",
+        "wins": 0,
+        "losses": 1,
+        "meetings": 1,
+        "smallSample": true,
+        "beats": [],
+        "losesTo": [
+          "MAN OF THE MOMENT"
+        ]
+      },
+      "recentForm": [
+        "7th of 12 last start."
+      ],
+      "combo": {
+        "starts": 85,
+        "wins": 6,
+        "places": 27,
+        "winPct": 7,
+        "record": "6-85"
+      },
+      "jockeyRec": {
+        "starts": 193,
+        "wins": 21,
+        "places": 72,
+        "winPct": 11,
+        "placePct": 37,
+        "record": "21-193"
+      },
+      "trainerRec": {
+        "starts": 326,
+        "wins": 26,
+        "places": 105,
+        "winPct": 8,
+        "record": "26-326"
+      },
+      "partnership": {
+        "starts": 2,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-2"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "7th of 12 last start.",
+        "Why it can win: top-rated in the field (MR 34); hitting the line hard lately; strong recent form.",
+        "Against it: top-weight (60kg); stable out of form.",
+        "Beaten by MAN OF THE MOMENT in the past (H2H 0-1 ⚠ small sample)."
+      ],
+      "_strengths": [
+        "rating",
+        "recencyMargin",
+        "form"
+      ],
+      "_concerns": [
+        "weight",
+        "trainer"
+      ],
+      "_strReasons": [
+        "top-rated in the field (MR 34)",
+        "hitting the line hard lately",
+        "strong recent form"
+      ],
+      "_conReasons": [
+        "top-weight (60kg)",
+        "stable out of form"
+      ],
+      "marketRank": 4,
+      "rank": 4,
+      "marketDisagree": false,
+      "pWin": 0.1333,
+      "pPlace": 0.4033,
+      "pMarket": 0.1358,
+      "edge": -0.005
     },
     {
       "name": "MAN OF THE MOMENT",
@@ -259,30 +489,30 @@
       "weight": 60,
       "odds": "7/1",
       "oddsDecimal": 7,
-      "score": 55.5,
+      "score": 56.7,
       "factors": {
         "form": 0.553,
         "rating": 0.5,
         "distance": 0.709,
         "going": 0.5,
         "draw": 0.875,
-        "jockey": 0.427,
-        "trainer": 0.474,
+        "jockey": 0.423,
+        "trainer": 0.47,
         "weight": 0,
         "headToHead": 0.825,
         "recencyMargin": 0.45
       },
       "contrib": {
-        "form": 9.95,
-        "rating": 8,
-        "distance": 7.09,
-        "going": 4,
-        "draw": 5.25,
-        "jockey": 1.28,
-        "trainer": 2.37,
+        "form": 8.98,
+        "rating": 3.5,
+        "distance": 6.55,
+        "going": 4.36,
+        "draw": 7.37,
+        "jockey": 8.49,
+        "trainer": 2.43,
         "weight": 0,
-        "headToHead": 9.9,
-        "recencyMargin": 5.4
+        "headToHead": 7.22,
+        "recencyMargin": 5.59
       },
       "knownRuns": 3,
       "career": null,
@@ -302,26 +532,26 @@
         "3rd of 12 last start."
       ],
       "combo": {
-        "starts": 36,
+        "starts": 38,
         "wins": 4,
-        "places": 12,
+        "places": 13,
         "winPct": 11,
-        "record": "4-36"
+        "record": "4-38"
       },
       "jockeyRec": {
-        "starts": 157,
+        "starts": 162,
         "wins": 8,
-        "places": 40,
+        "places": 41,
         "winPct": 5,
         "placePct": 25,
-        "record": "8-157"
+        "record": "8-162"
       },
       "trainerRec": {
-        "starts": 167,
+        "starts": 171,
         "wins": 12,
-        "places": 54,
+        "places": 55,
         "winPct": 7,
-        "record": "12-167"
+        "record": "12-171"
       },
       "partnership": {
         "starts": 0,
@@ -357,242 +587,12 @@
         "top-weight (60kg)"
       ],
       "marketRank": 5,
-      "rank": 3,
-      "marketDisagree": false,
-      "pWin": 0.1077,
-      "pPlace": 0.329,
-      "pMarket": 0.1019,
-      "edge": 0.0116
-    },
-    {
-      "name": "YOU MADE ME LOOK",
-      "key": "YOU MADE ME LOOK",
-      "draw": 9,
-      "rating": 30,
-      "jockey": "A Fortune",
-      "trainer": "J S Snaith",
-      "weight": 60,
-      "odds": "33/10",
-      "oddsDecimal": 3.3,
-      "score": 55,
-      "factors": {
-        "form": 0.641,
-        "rating": 0.333,
-        "distance": 0.768,
-        "going": 0.5,
-        "draw": 0.667,
-        "jockey": 0.735,
-        "trainer": 0.68,
-        "weight": 0,
-        "headToHead": 0.5,
-        "recencyMargin": 0.72
-      },
-      "contrib": {
-        "form": 11.54,
-        "rating": 5.33,
-        "distance": 7.68,
-        "going": 4,
-        "draw": 4,
-        "jockey": 2.2,
-        "trainer": 3.4,
-        "weight": 0,
-        "headToHead": 6,
-        "recencyMargin": 8.64
-      },
-      "knownRuns": 5,
-      "career": null,
-      "h2h": {
-        "record": "0-0",
-        "wins": 0,
-        "losses": 0,
-        "meetings": 0,
-        "smallSample": false,
-        "beats": [],
-        "losesTo": []
-      },
-      "recentForm": [
-        "3rd of 12 last start.",
-        "Consistent — placed in 3 of last 5."
-      ],
-      "combo": {
-        "starts": 35,
-        "wins": 6,
-        "places": 14,
-        "winPct": 17,
-        "record": "6-35"
-      },
-      "jockeyRec": {
-        "starts": 105,
-        "wins": 20,
-        "places": 50,
-        "winPct": 19,
-        "placePct": 48,
-        "record": "20-105"
-      },
-      "trainerRec": {
-        "starts": 645,
-        "wins": 103,
-        "places": 274,
-        "winPct": 16,
-        "record": "103-645"
-      },
-      "partnership": {
-        "starts": 1,
-        "wins": 0,
-        "places": 0,
-        "newPartnership": false,
-        "record": "0-1"
-      },
-      "classMove": {
-        "from": "Maiden Plate",
-        "to": "Maiden Plate",
-        "direction": "same"
-      },
-      "reasoning": [
-        "3rd of 12 last start.",
-        "Consistent — placed in 3 of last 5.",
-        "Why it can win: hitting the line hard lately; strong recent form; suited to this distance.",
-        "Against it: top-weight (60kg); lower-rated (MR 30).",
-        "Jockey A Fortune in form (19% strike)."
-      ],
-      "_strengths": [
-        "recencyMargin",
-        "form",
-        "distance"
-      ],
-      "_concerns": [
-        "weight",
-        "rating"
-      ],
-      "_strReasons": [
-        "hitting the line hard lately",
-        "strong recent form",
-        "suited to this distance"
-      ],
-      "_conReasons": [
-        "top-weight (60kg)",
-        "lower-rated (MR 30)"
-      ],
-      "marketRank": 2,
-      "rank": 4,
-      "marketDisagree": false,
-      "pWin": 0.1499,
-      "pPlace": 0.4319,
-      "pMarket": 0.1895,
-      "edge": -0.0792
-    },
-    {
-      "name": "WEST MONROE",
-      "key": "WEST MONROE",
-      "draw": 11,
-      "rating": null,
-      "jockey": "S Bungane",
-      "trainer": "C Bass",
-      "weight": 57.5,
-      "odds": "33/1",
-      "oddsDecimal": 33,
-      "score": 53.2,
-      "factors": {
-        "form": 0.43,
-        "rating": 0.5,
-        "distance": 0.667,
-        "going": 0.5,
-        "draw": 0.583,
-        "jockey": 0.496,
-        "trainer": 0.693,
-        "weight": 1,
-        "headToHead": 0.5,
-        "recencyMargin": 0.353
-      },
-      "contrib": {
-        "form": 7.73,
-        "rating": 8,
-        "distance": 6.67,
-        "going": 4,
-        "draw": 3.5,
-        "jockey": 1.49,
-        "trainer": 3.47,
-        "weight": 6,
-        "headToHead": 6,
-        "recencyMargin": 4.24
-      },
-      "knownRuns": 2,
-      "career": null,
-      "h2h": {
-        "record": "0-0",
-        "wins": 0,
-        "losses": 0,
-        "meetings": 0,
-        "smallSample": false,
-        "beats": [],
-        "losesTo": []
-      },
-      "recentForm": [
-        "13th of 14 last start."
-      ],
-      "combo": {
-        "starts": 38,
-        "wins": 2,
-        "places": 11,
-        "winPct": 5,
-        "record": "2-38"
-      },
-      "jockeyRec": {
-        "starts": 184,
-        "wins": 15,
-        "places": 53,
-        "winPct": 8,
-        "placePct": 29,
-        "record": "15-184"
-      },
-      "trainerRec": {
-        "starts": 398,
-        "wins": 66,
-        "places": 150,
-        "winPct": 17,
-        "record": "66-398"
-      },
-      "partnership": {
-        "starts": 1,
-        "wins": 0,
-        "places": 1,
-        "newPartnership": false,
-        "record": "0-1"
-      },
-      "classMove": {
-        "from": "Maiden Plate",
-        "to": "Maiden Plate",
-        "direction": "same"
-      },
-      "reasoning": [
-        "13th of 14 last start.",
-        "Why it can win: stable in form (17%); well-in at the weights (57.5kg).",
-        "Against it: up in class; lightly-supported jockey booking.",
-        "Model/market disagree: model rank 5 vs market rank 10 (33/1)."
-      ],
-      "_strengths": [
-        "trainer",
-        "weight"
-      ],
-      "_concerns": [
-        "rating",
-        "jockey"
-      ],
-      "_strReasons": [
-        "stable in form (17%)",
-        "well-in at the weights (57.5kg)"
-      ],
-      "_conReasons": [
-        "up in class",
-        "lightly-supported jockey booking"
-      ],
-      "marketRank": 10,
       "rank": 5,
-      "marketDisagree": true,
-      "pWin": 0.062,
-      "pPlace": 0.2005,
-      "pMarket": 0.024,
-      "edge": 0.076
+      "marketDisagree": false,
+      "pWin": 0.0903,
+      "pPlace": 0.2896,
+      "pMarket": 0.1019,
+      "edge": -0.0231
     },
     {
       "name": "DOUBLY SURE",
@@ -604,30 +604,30 @@
       "weight": 60,
       "odds": "20/1",
       "oddsDecimal": 20,
-      "score": 50.8,
+      "score": 54.8,
       "factors": {
         "form": 0.556,
         "rating": 0.5,
         "distance": 0.711,
         "going": 0.5,
         "draw": 0.958,
-        "jockey": 0.505,
-        "trainer": 0.68,
+        "jockey": 0.504,
+        "trainer": 0.685,
         "weight": 0,
         "headToHead": 0.5,
         "recencyMargin": 0.25
       },
       "contrib": {
-        "form": 10,
-        "rating": 8,
-        "distance": 7.11,
-        "going": 4,
-        "draw": 5.75,
-        "jockey": 1.51,
-        "trainer": 3.4,
+        "form": 9.02,
+        "rating": 3.5,
+        "distance": 6.57,
+        "going": 4.36,
+        "draw": 8.07,
+        "jockey": 10.11,
+        "trainer": 3.54,
         "weight": 0,
-        "headToHead": 6,
-        "recencyMargin": 3
+        "headToHead": 4.38,
+        "recencyMargin": 3.1
       },
       "knownRuns": 1,
       "career": null,
@@ -651,19 +651,19 @@
         "record": "3-35"
       },
       "jockeyRec": {
-        "starts": 152,
+        "starts": 153,
         "wins": 13,
         "places": 54,
-        "winPct": 9,
-        "placePct": 36,
-        "record": "13-152"
+        "winPct": 8,
+        "placePct": 35,
+        "record": "13-153"
       },
       "trainerRec": {
-        "starts": 645,
-        "wins": 103,
-        "places": 274,
+        "starts": 663,
+        "wins": 107,
+        "places": 278,
         "winPct": 16,
-        "record": "103-645"
+        "record": "107-663"
       },
       "partnership": {
         "starts": 1,
@@ -679,22 +679,18 @@
       },
       "reasoning": [
         "5th of 10 last start.",
-        "Why it can win: drawn 2 — a handy low draw; strong recent form; suited to this distance.",
+        "Why it can win: drawn 2 — a handy low draw.",
         "Against it: top-weight (60kg); up in class."
       ],
       "_strengths": [
-        "draw",
-        "form",
-        "distance"
+        "draw"
       ],
       "_concerns": [
         "weight",
         "rating"
       ],
       "_strReasons": [
-        "drawn 2 — a handy low draw",
-        "strong recent form",
-        "suited to this distance"
+        "drawn 2 — a handy low draw"
       ],
       "_conReasons": [
         "top-weight (60kg)",
@@ -703,47 +699,47 @@
       "marketRank": 6,
       "rank": 6,
       "marketDisagree": false,
-      "pWin": 0.0632,
-      "pPlace": 0.2042,
+      "pWin": 0.0542,
+      "pPlace": 0.1816,
       "pMarket": 0.0388,
-      "edge": 0.0488
+      "edge": 0.0308
     },
     {
-      "name": "UP THE LADDER",
-      "key": "UP THE LADDER",
-      "draw": 3,
-      "rating": 32,
-      "jockey": "G van Niekerk",
-      "trainer": "D A McLachlan",
-      "weight": 60,
-      "odds": "4/1",
-      "oddsDecimal": 4,
-      "score": 50,
+      "name": "WEST MONROE",
+      "key": "WEST MONROE",
+      "draw": 11,
+      "rating": null,
+      "jockey": "S Bungane",
+      "trainer": "C Bass",
+      "weight": 57.5,
+      "odds": "33/1",
+      "oddsDecimal": 33,
+      "score": 50.1,
       "factors": {
-        "form": 0.4,
-        "rating": 0.667,
-        "distance": 0.5,
+        "form": 0.43,
+        "rating": 0.5,
+        "distance": 0.667,
         "going": 0.5,
-        "draw": 0.917,
-        "jockey": 0.791,
-        "trainer": 0.497,
-        "weight": 0,
+        "draw": 0.583,
+        "jockey": 0.493,
+        "trainer": 0.692,
+        "weight": 1,
         "headToHead": 0.5,
-        "recencyMargin": 0.4
+        "recencyMargin": 0.353
       },
       "contrib": {
-        "form": 7.2,
-        "rating": 10.67,
-        "distance": 5,
-        "going": 4,
-        "draw": 5.5,
-        "jockey": 2.37,
-        "trainer": 2.48,
+        "form": 6.97,
+        "rating": 3.5,
+        "distance": 6.17,
+        "going": 4.36,
+        "draw": 4.91,
+        "jockey": 9.89,
+        "trainer": 3.58,
         "weight": 0,
-        "headToHead": 6,
-        "recencyMargin": 4.8
+        "headToHead": 4.38,
+        "recencyMargin": 4.38
       },
-      "knownRuns": 0,
+      "knownRuns": 2,
       "career": null,
       "h2h": {
         "record": "0-0",
@@ -754,63 +750,72 @@
         "beats": [],
         "losesTo": []
       },
-      "recentForm": [],
+      "recentForm": [
+        "13th of 14 last start."
+      ],
       "combo": {
-        "starts": 22,
-        "wins": 9,
-        "places": 15,
-        "winPct": 41,
-        "record": "9-22"
+        "starts": 38,
+        "wins": 2,
+        "places": 11,
+        "winPct": 5,
+        "record": "2-38"
       },
       "jockeyRec": {
-        "starts": 43,
-        "wins": 10,
-        "places": 21,
-        "winPct": 23,
-        "placePct": 49,
-        "record": "10-43"
+        "starts": 187,
+        "wins": 15,
+        "places": 54,
+        "winPct": 8,
+        "placePct": 29,
+        "record": "15-187"
       },
       "trainerRec": {
-        "starts": 220,
-        "wins": 18,
-        "places": 59,
-        "winPct": 8,
-        "record": "18-220"
+        "starts": 405,
+        "wins": 67,
+        "places": 152,
+        "winPct": 17,
+        "record": "67-405"
       },
-      "partnership": null,
-      "classMove": null,
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 1,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
       "reasoning": [
-        "Why it can win: well-rated (MR 32); 23%-strike jockey booked; drawn 3 — a handy low draw.",
-        "Against it: top-weight (60kg); stable out of form.",
-        "Jockey G van Niekerk in form (23% strike).",
-        "Model/market disagree: model rank 7 vs market rank 3 (4/1).",
-        "No form data — scored on today's racecard only."
+        "13th of 14 last start.",
+        "Why it can win: stable in form (17%); well-in at the weights (57.5kg).",
+        "Against it: up in class; lightly-supported jockey booking.",
+        "Model/market disagree: model rank 7 vs market rank 10 (33/1)."
       ],
       "_strengths": [
-        "rating",
-        "jockey",
-        "draw"
+        "trainer",
+        "weight"
       ],
       "_concerns": [
-        "weight",
-        "trainer"
+        "rating",
+        "jockey"
       ],
       "_strReasons": [
-        "well-rated (MR 32)",
-        "23%-strike jockey booked",
-        "drawn 3 — a handy low draw"
+        "stable in form (17%)",
+        "well-in at the weights (57.5kg)"
       ],
       "_conReasons": [
-        "top-weight (60kg)",
-        "stable out of form"
+        "up in class",
+        "lightly-supported jockey booking"
       ],
-      "marketRank": 3,
+      "marketRank": 10,
       "rank": 7,
       "marketDisagree": true,
-      "pWin": 0.1234,
-      "pPlace": 0.3692,
-      "pMarket": 0.163,
-      "edge": -0.0791
+      "pWin": 0.0376,
+      "pPlace": 0.1285,
+      "pMarket": 0.024,
+      "edge": 0.0273
     },
     {
       "name": "LINE THEM UP",
@@ -822,29 +827,29 @@
       "weight": 60,
       "odds": "25/1",
       "oddsDecimal": 25,
-      "score": 44,
+      "score": 48.5,
       "factors": {
         "form": 0.5,
         "rating": 0.5,
         "distance": 0.675,
         "going": 0.5,
         "draw": 0.625,
-        "jockey": 0.583,
+        "jockey": 0.576,
         "trainer": 0.603,
         "weight": 0,
         "headToHead": 0.5,
         "recencyMargin": 0
       },
       "contrib": {
-        "form": 9,
-        "rating": 8,
-        "distance": 6.75,
-        "going": 4,
-        "draw": 3.75,
-        "jockey": 1.75,
-        "trainer": 3.01,
+        "form": 8.12,
+        "rating": 3.5,
+        "distance": 6.24,
+        "going": 4.36,
+        "draw": 5.26,
+        "jockey": 11.55,
+        "trainer": 3.12,
         "weight": 0,
-        "headToHead": 6,
+        "headToHead": 4.38,
         "recencyMargin": 0
       },
       "knownRuns": 1,
@@ -873,12 +878,12 @@
         "record": "4-19"
       },
       "jockeyRec": {
-        "starts": 294,
+        "starts": 302,
         "wins": 35,
         "places": 109,
         "winPct": 12,
-        "placePct": 37,
-        "record": "35-294"
+        "placePct": 36,
+        "record": "35-302"
       },
       "trainerRec": {
         "starts": 68,
@@ -916,10 +921,10 @@
       "marketRank": 7,
       "rank": 8,
       "marketDisagree": false,
-      "pWin": 0.0458,
-      "pPlace": 0.1511,
+      "pWin": 0.0388,
+      "pPlace": 0.1322,
       "pMarket": 0.0313,
-      "edge": 0.029
+      "edge": 0.0149
     },
     {
       "name": "RAISE A HOOF",
@@ -931,7 +936,7 @@
       "weight": 60,
       "odds": "25/1",
       "oddsDecimal": 25,
-      "score": 37,
+      "score": 45.8,
       "factors": {
         "form": 0.127,
         "rating": 0.5,
@@ -939,22 +944,22 @@
         "going": 0.5,
         "draw": 0.542,
         "jockey": 0.748,
-        "trainer": 0.579,
+        "trainer": 0.575,
         "weight": 0,
         "headToHead": 0.33,
         "recencyMargin": 0.33
       },
       "contrib": {
-        "form": 2.29,
-        "rating": 8,
-        "distance": 4.94,
-        "going": 4,
-        "draw": 3.25,
-        "jockey": 2.24,
-        "trainer": 2.9,
+        "form": 2.06,
+        "rating": 3.5,
+        "distance": 4.57,
+        "going": 4.36,
+        "draw": 4.56,
+        "jockey": 15.02,
+        "trainer": 2.97,
         "weight": 0,
-        "headToHead": 3.96,
-        "recencyMargin": 3.96
+        "headToHead": 2.88,
+        "recencyMargin": 4.09
       },
       "knownRuns": 2,
       "career": null,
@@ -988,11 +993,11 @@
         "record": "55-289"
       },
       "trainerRec": {
-        "starts": 238,
+        "starts": 242,
         "wins": 28,
-        "places": 85,
+        "places": 86,
         "winPct": 12,
-        "record": "28-238"
+        "record": "28-242"
       },
       "partnership": {
         "starts": 0,
@@ -1029,10 +1034,10 @@
       "marketRank": 8,
       "rank": 9,
       "marketDisagree": false,
-      "pWin": 0.0362,
-      "pPlace": 0.1206,
+      "pWin": 0.0351,
+      "pPlace": 0.12,
       "pMarket": 0.0313,
-      "edge": 0.0097
+      "edge": 0.0074
     },
     {
       "name": "IN THE HIGHEST",
@@ -1044,30 +1049,30 @@
       "weight": 60,
       "odds": "25/1",
       "oddsDecimal": 25,
-      "score": 36.4,
+      "score": 41.4,
       "factors": {
         "form": 0.107,
         "rating": 0.5,
         "distance": 0.418,
         "going": 0.5,
         "draw": 0.833,
-        "jockey": 0.505,
-        "trainer": 0.68,
+        "jockey": 0.516,
+        "trainer": 0.685,
         "weight": 0,
         "headToHead": 0.5,
         "recencyMargin": 0.078
       },
       "contrib": {
-        "form": 1.93,
-        "rating": 8,
-        "distance": 4.18,
-        "going": 4,
-        "draw": 5,
-        "jockey": 1.52,
-        "trainer": 3.4,
+        "form": 1.74,
+        "rating": 3.5,
+        "distance": 3.86,
+        "going": 4.36,
+        "draw": 7.02,
+        "jockey": 10.36,
+        "trainer": 3.54,
         "weight": 0,
-        "headToHead": 6,
-        "recencyMargin": 0.94
+        "headToHead": 4.38,
+        "recencyMargin": 0.97
       },
       "knownRuns": 2,
       "career": null,
@@ -1084,26 +1089,26 @@
         "12th of 13 last start."
       ],
       "combo": {
-        "starts": 15,
-        "wins": 1,
-        "places": 4,
-        "winPct": 7,
-        "record": "1-15"
+        "starts": 21,
+        "wins": 2,
+        "places": 5,
+        "winPct": 10,
+        "record": "2-21"
       },
       "jockeyRec": {
-        "starts": 70,
-        "wins": 6,
-        "places": 17,
+        "starts": 77,
+        "wins": 7,
+        "places": 19,
         "winPct": 9,
-        "placePct": 24,
-        "record": "6-70"
+        "placePct": 25,
+        "record": "7-77"
       },
       "trainerRec": {
-        "starts": 645,
-        "wins": 103,
-        "places": 274,
+        "starts": 663,
+        "wins": 107,
+        "places": 278,
         "winPct": 16,
-        "record": "103-645"
+        "record": "107-663"
       },
       "partnership": {
         "starts": 1,
@@ -1134,115 +1139,10 @@
       "marketRank": 9,
       "rank": 10,
       "marketDisagree": false,
-      "pWin": 0.0355,
-      "pPlace": 0.1185,
+      "pWin": 0.0302,
+      "pPlace": 0.1041,
       "pMarket": 0.0313,
-      "edge": 0.0084
-    },
-    {
-      "name": "LITTLE TALKS",
-      "key": "LITTLE TALKS",
-      "draw": 8,
-      "rating": null,
-      "jockey": "B Plaatjies",
-      "trainer": "G W Ennion",
-      "weight": 60,
-      "odds": "80/1",
-      "oddsDecimal": 80,
-      "score": 30.7,
-      "factors": {
-        "form": 0,
-        "rating": 0.5,
-        "distance": 0.35,
-        "going": 0.5,
-        "draw": 0.708,
-        "jockey": 0.397,
-        "trainer": 0.507,
-        "weight": 0,
-        "headToHead": 0.5,
-        "recencyMargin": 0
-      },
-      "contrib": {
-        "form": 0,
-        "rating": 8,
-        "distance": 3.5,
-        "going": 4,
-        "draw": 4.25,
-        "jockey": 1.19,
-        "trainer": 2.53,
-        "weight": 0,
-        "headToHead": 6,
-        "recencyMargin": 0
-      },
-      "knownRuns": 2,
-      "career": null,
-      "h2h": {
-        "record": "0-0",
-        "wins": 0,
-        "losses": 0,
-        "meetings": 0,
-        "smallSample": false,
-        "beats": [],
-        "losesTo": []
-      },
-      "recentForm": [
-        "10th of 10 last start."
-      ],
-      "combo": {
-        "starts": 22,
-        "wins": 1,
-        "places": 4,
-        "winPct": 5,
-        "record": "1-22"
-      },
-      "jockeyRec": {
-        "starts": 109,
-        "wins": 4,
-        "places": 19,
-        "winPct": 4,
-        "placePct": 17,
-        "record": "4-109"
-      },
-      "trainerRec": {
-        "starts": 197,
-        "wins": 17,
-        "places": 58,
-        "winPct": 9,
-        "record": "17-197"
-      },
-      "partnership": {
-        "starts": 1,
-        "wins": 0,
-        "places": 0,
-        "newPartnership": false,
-        "record": "0-1"
-      },
-      "classMove": {
-        "from": "Maiden Plate",
-        "to": "Maiden Plate",
-        "direction": "same"
-      },
-      "reasoning": [
-        "10th of 10 last start.",
-        "Against it: patchy recent form; unproven at this trip."
-      ],
-      "_strengths": [],
-      "_concerns": [
-        "form",
-        "distance"
-      ],
-      "_strReasons": [],
-      "_conReasons": [
-        "patchy recent form",
-        "unproven at this trip"
-      ],
-      "marketRank": 11,
-      "rank": 11,
-      "marketDisagree": false,
-      "pWin": 0.0196,
-      "pPlace": 0.0663,
-      "pMarket": 0.0101,
-      "edge": 0.019
+      "edge": -0.0022
     },
     {
       "name": "MOUNTAIN MUSIC",
@@ -1254,7 +1154,7 @@
       "weight": 60,
       "odds": "80/1",
       "oddsDecimal": 80,
-      "score": 29.2,
+      "score": 33.9,
       "factors": {
         "form": 0.036,
         "rating": 0.5,
@@ -1262,22 +1162,22 @@
         "going": 0.5,
         "draw": 1,
         "jockey": 0.379,
-        "trainer": 0.68,
+        "trainer": 0.685,
         "weight": 0,
         "headToHead": 0,
         "recencyMargin": 0.086
       },
       "contrib": {
-        "form": 0.64,
-        "rating": 8,
-        "distance": 3.77,
-        "going": 4,
-        "draw": 6,
-        "jockey": 1.14,
-        "trainer": 3.4,
+        "form": 0.58,
+        "rating": 3.5,
+        "distance": 3.48,
+        "going": 4.36,
+        "draw": 8.42,
+        "jockey": 7.62,
+        "trainer": 3.54,
         "weight": 0,
         "headToHead": 0,
-        "recencyMargin": 1.03
+        "recencyMargin": 1.07
       },
       "knownRuns": 2,
       "career": null,
@@ -1312,11 +1212,11 @@
         "record": "4-136"
       },
       "trainerRec": {
-        "starts": 645,
-        "wins": 103,
-        "places": 274,
+        "starts": 663,
+        "wins": 107,
+        "places": 278,
         "winPct": 16,
-        "record": "103-645"
+        "record": "107-663"
       },
       "partnership": {
         "starts": 0,
@@ -1349,49 +1249,154 @@
         "lightly-supported jockey booking",
         "top-weight (60kg)"
       ],
+      "marketRank": 11,
+      "rank": 11,
+      "marketDisagree": false,
+      "pWin": 0.014,
+      "pPlace": 0.0489,
+      "pMarket": 0.0101,
+      "edge": 0.0078
+    },
+    {
+      "name": "LITTLE TALKS",
+      "key": "LITTLE TALKS",
+      "draw": 8,
+      "rating": null,
+      "jockey": "B Plaatjies",
+      "trainer": "G W Ennion",
+      "weight": 60,
+      "odds": "80/1",
+      "oddsDecimal": 80,
+      "score": 33.4,
+      "factors": {
+        "form": 0,
+        "rating": 0.5,
+        "distance": 0.35,
+        "going": 0.5,
+        "draw": 0.708,
+        "jockey": 0.397,
+        "trainer": 0.506,
+        "weight": 0,
+        "headToHead": 0.5,
+        "recencyMargin": 0
+      },
+      "contrib": {
+        "form": 0,
+        "rating": 3.5,
+        "distance": 3.23,
+        "going": 4.36,
+        "draw": 5.96,
+        "jockey": 7.98,
+        "trainer": 2.61,
+        "weight": 0,
+        "headToHead": 4.38,
+        "recencyMargin": 0
+      },
+      "knownRuns": 2,
+      "career": null,
+      "h2h": {
+        "record": "0-0",
+        "wins": 0,
+        "losses": 0,
+        "meetings": 0,
+        "smallSample": false,
+        "beats": [],
+        "losesTo": []
+      },
+      "recentForm": [
+        "10th of 10 last start."
+      ],
+      "combo": {
+        "starts": 22,
+        "wins": 1,
+        "places": 4,
+        "winPct": 5,
+        "record": "1-22"
+      },
+      "jockeyRec": {
+        "starts": 109,
+        "wins": 4,
+        "places": 19,
+        "winPct": 4,
+        "placePct": 17,
+        "record": "4-109"
+      },
+      "trainerRec": {
+        "starts": 198,
+        "wins": 17,
+        "places": 58,
+        "winPct": 9,
+        "record": "17-198"
+      },
+      "partnership": {
+        "starts": 1,
+        "wins": 0,
+        "places": 0,
+        "newPartnership": false,
+        "record": "0-1"
+      },
+      "classMove": {
+        "from": "Maiden Plate",
+        "to": "Maiden Plate",
+        "direction": "same"
+      },
+      "reasoning": [
+        "10th of 10 last start.",
+        "Against it: patchy recent form; unproven at this trip."
+      ],
+      "_strengths": [],
+      "_concerns": [
+        "form",
+        "distance"
+      ],
+      "_strReasons": [],
+      "_conReasons": [
+        "patchy recent form",
+        "unproven at this trip"
+      ],
       "marketRank": 12,
       "rank": 12,
       "marketDisagree": false,
-      "pWin": 0.0184,
-      "pPlace": 0.0625,
+      "pWin": 0.0137,
+      "pPlace": 0.0479,
       "pMarket": 0.0101,
-      "edge": 0.0167
+      "edge": 0.0073
     }
   ],
   "comparison": [
     {
-      "no": 7,
-      "name": "ONE SPIRIT",
+      "no": 3,
+      "name": "UP THE LADDER",
       "rank": 1,
-      "score": 64.3,
-      "rating": 34,
-      "draw": 7,
+      "score": 72.1,
+      "rating": 32,
+      "draw": 3,
       "weight": 60,
-      "odds": "5/1",
-      "marketRank": 4,
-      "marketDisagree": true,
-      "jockey": "S Veale",
-      "trainer": "V H Marshall",
-      "lastFive": "7243",
-      "runsKnown": 4,
+      "odds": "4/1",
+      "marketRank": 3,
+      "marketDisagree": false,
+      "jockey": "G van Niekerk",
+      "trainer": "D A McLachlan",
+      "lastFive": "3",
+      "runsKnown": 1,
       "factors": {
-        "form": 0.676,
-        "rating": 1,
-        "distance": 0.801,
+        "form": 0.818,
+        "rating": 0.667,
+        "distance": 0.882,
         "going": 0.5,
-        "draw": 0.75,
-        "jockey": 0.558,
+        "draw": 0.917,
+        "jockey": 0.791,
         "trainer": 0.493,
         "weight": 0,
-        "headToHead": 0.346,
-        "recencyMargin": 0.73
+        "headToHead": 0.5,
+        "recencyMargin": 0.667
       }
     },
     {
       "no": 6,
       "name": "JOHN COLTRANE",
       "rank": 2,
-      "score": 57.1,
+      "score": 68.8,
       "rating": 28,
       "draw": 6,
       "weight": 60,
@@ -1409,45 +1414,17 @@
         "going": 0.5,
         "draw": 0.792,
         "jockey": 0.807,
-        "trainer": 0.68,
+        "trainer": 0.685,
         "weight": 0,
         "headToHead": 1,
         "recencyMargin": 0.552
       }
     },
     {
-      "no": 4,
-      "name": "MAN OF THE MOMENT",
-      "rank": 3,
-      "score": 55.5,
-      "rating": null,
-      "draw": 4,
-      "weight": 60,
-      "odds": "7/1",
-      "marketRank": 5,
-      "marketDisagree": false,
-      "jockey": "G Wright",
-      "trainer": "M Rix",
-      "lastFive": "376",
-      "runsKnown": 3,
-      "factors": {
-        "form": 0.553,
-        "rating": 0.5,
-        "distance": 0.709,
-        "going": 0.5,
-        "draw": 0.875,
-        "jockey": 0.427,
-        "trainer": 0.474,
-        "weight": 0,
-        "headToHead": 0.825,
-        "recencyMargin": 0.45
-      }
-    },
-    {
       "no": 9,
       "name": "YOU MADE ME LOOK",
-      "rank": 4,
-      "score": 55,
+      "rank": 3,
+      "score": 64.7,
       "rating": 30,
       "draw": 9,
       "weight": 60,
@@ -1464,46 +1441,74 @@
         "distance": 0.768,
         "going": 0.5,
         "draw": 0.667,
-        "jockey": 0.735,
-        "trainer": 0.68,
+        "jockey": 0.769,
+        "trainer": 0.685,
         "weight": 0,
         "headToHead": 0.5,
         "recencyMargin": 0.72
       }
     },
     {
-      "no": 11,
-      "name": "WEST MONROE",
-      "rank": 5,
-      "score": 53.2,
-      "rating": null,
-      "draw": 11,
-      "weight": 57.5,
-      "odds": "33/1",
-      "marketRank": 10,
-      "marketDisagree": true,
-      "jockey": "S Bungane",
-      "trainer": "C Bass",
-      "lastFive": "132",
-      "runsKnown": 2,
+      "no": 7,
+      "name": "ONE SPIRIT",
+      "rank": 4,
+      "score": 64.5,
+      "rating": 34,
+      "draw": 7,
+      "weight": 60,
+      "odds": "5/1",
+      "marketRank": 4,
+      "marketDisagree": false,
+      "jockey": "S Veale",
+      "trainer": "V H Marshall",
+      "lastFive": "7243",
+      "runsKnown": 4,
       "factors": {
-        "form": 0.43,
-        "rating": 0.5,
-        "distance": 0.667,
+        "form": 0.676,
+        "rating": 1,
+        "distance": 0.801,
         "going": 0.5,
-        "draw": 0.583,
-        "jockey": 0.496,
-        "trainer": 0.693,
-        "weight": 1,
-        "headToHead": 0.5,
-        "recencyMargin": 0.353
+        "draw": 0.75,
+        "jockey": 0.558,
+        "trainer": 0.492,
+        "weight": 0,
+        "headToHead": 0.346,
+        "recencyMargin": 0.73
+      }
+    },
+    {
+      "no": 4,
+      "name": "MAN OF THE MOMENT",
+      "rank": 5,
+      "score": 56.7,
+      "rating": null,
+      "draw": 4,
+      "weight": 60,
+      "odds": "7/1",
+      "marketRank": 5,
+      "marketDisagree": false,
+      "jockey": "G Wright",
+      "trainer": "M Rix",
+      "lastFive": "376",
+      "runsKnown": 3,
+      "factors": {
+        "form": 0.553,
+        "rating": 0.5,
+        "distance": 0.709,
+        "going": 0.5,
+        "draw": 0.875,
+        "jockey": 0.423,
+        "trainer": 0.47,
+        "weight": 0,
+        "headToHead": 0.825,
+        "recencyMargin": 0.45
       }
     },
     {
       "no": 2,
       "name": "DOUBLY SURE",
       "rank": 6,
-      "score": 50.8,
+      "score": 54.8,
       "rating": null,
       "draw": 2,
       "weight": 60,
@@ -1520,46 +1525,46 @@
         "distance": 0.711,
         "going": 0.5,
         "draw": 0.958,
-        "jockey": 0.505,
-        "trainer": 0.68,
+        "jockey": 0.504,
+        "trainer": 0.685,
         "weight": 0,
         "headToHead": 0.5,
         "recencyMargin": 0.25
       }
     },
     {
-      "no": 3,
-      "name": "UP THE LADDER",
+      "no": 11,
+      "name": "WEST MONROE",
       "rank": 7,
-      "score": 50,
-      "rating": 32,
-      "draw": 3,
-      "weight": 60,
-      "odds": "4/1",
-      "marketRank": 3,
+      "score": 50.1,
+      "rating": null,
+      "draw": 11,
+      "weight": 57.5,
+      "odds": "33/1",
+      "marketRank": 10,
       "marketDisagree": true,
-      "jockey": "G van Niekerk",
-      "trainer": "D A McLachlan",
-      "lastFive": "—",
-      "runsKnown": 0,
+      "jockey": "S Bungane",
+      "trainer": "C Bass",
+      "lastFive": "132",
+      "runsKnown": 2,
       "factors": {
-        "form": 0.4,
-        "rating": 0.667,
-        "distance": 0.5,
+        "form": 0.43,
+        "rating": 0.5,
+        "distance": 0.667,
         "going": 0.5,
-        "draw": 0.917,
-        "jockey": 0.791,
-        "trainer": 0.497,
-        "weight": 0,
+        "draw": 0.583,
+        "jockey": 0.493,
+        "trainer": 0.692,
+        "weight": 1,
         "headToHead": 0.5,
-        "recencyMargin": 0.4
+        "recencyMargin": 0.353
       }
     },
     {
       "no": 10,
       "name": "LINE THEM UP",
       "rank": 8,
-      "score": 44,
+      "score": 48.5,
       "rating": null,
       "draw": 10,
       "weight": 60,
@@ -1576,7 +1581,7 @@
         "distance": 0.675,
         "going": 0.5,
         "draw": 0.625,
-        "jockey": 0.583,
+        "jockey": 0.576,
         "trainer": 0.603,
         "weight": 0,
         "headToHead": 0.5,
@@ -1587,7 +1592,7 @@
       "no": 12,
       "name": "RAISE A HOOF",
       "rank": 9,
-      "score": 37,
+      "score": 45.8,
       "rating": null,
       "draw": 12,
       "weight": 60,
@@ -1605,7 +1610,7 @@
         "going": 0.5,
         "draw": 0.542,
         "jockey": 0.748,
-        "trainer": 0.579,
+        "trainer": 0.575,
         "weight": 0,
         "headToHead": 0.33,
         "recencyMargin": 0.33
@@ -1615,7 +1620,7 @@
       "no": 5,
       "name": "IN THE HIGHEST",
       "rank": 10,
-      "score": 36.4,
+      "score": 41.4,
       "rating": null,
       "draw": 5,
       "weight": 60,
@@ -1632,51 +1637,23 @@
         "distance": 0.418,
         "going": 0.5,
         "draw": 0.833,
-        "jockey": 0.505,
-        "trainer": 0.68,
+        "jockey": 0.516,
+        "trainer": 0.685,
         "weight": 0,
         "headToHead": 0.5,
         "recencyMargin": 0.078
       }
     },
     {
-      "no": 8,
-      "name": "LITTLE TALKS",
-      "rank": 11,
-      "score": 30.7,
-      "rating": null,
-      "draw": 8,
-      "weight": 60,
-      "odds": "80/1",
-      "marketRank": 11,
-      "marketDisagree": false,
-      "jockey": "B Plaatjies",
-      "trainer": "G W Ennion",
-      "lastFive": "107",
-      "runsKnown": 2,
-      "factors": {
-        "form": 0,
-        "rating": 0.5,
-        "distance": 0.35,
-        "going": 0.5,
-        "draw": 0.708,
-        "jockey": 0.397,
-        "trainer": 0.507,
-        "weight": 0,
-        "headToHead": 0.5,
-        "recencyMargin": 0
-      }
-    },
-    {
       "no": 1,
       "name": "MOUNTAIN MUSIC",
-      "rank": 12,
-      "score": 29.2,
+      "rank": 11,
+      "score": 33.9,
       "rating": null,
       "draw": 1,
       "weight": 60,
       "odds": "80/1",
-      "marketRank": 12,
+      "marketRank": 11,
       "marketDisagree": false,
       "jockey": "O Noach",
       "trainer": "J S Snaith",
@@ -1689,10 +1666,38 @@
         "going": 0.5,
         "draw": 1,
         "jockey": 0.379,
-        "trainer": 0.68,
+        "trainer": 0.685,
         "weight": 0,
         "headToHead": 0,
         "recencyMargin": 0.086
+      }
+    },
+    {
+      "no": 8,
+      "name": "LITTLE TALKS",
+      "rank": 12,
+      "score": 33.4,
+      "rating": null,
+      "draw": 8,
+      "weight": 60,
+      "odds": "80/1",
+      "marketRank": 12,
+      "marketDisagree": false,
+      "jockey": "B Plaatjies",
+      "trainer": "G W Ennion",
+      "lastFive": "107",
+      "runsKnown": 2,
+      "factors": {
+        "form": 0,
+        "rating": 0.5,
+        "distance": 0.35,
+        "going": 0.5,
+        "draw": 0.708,
+        "jockey": 0.397,
+        "trainer": 0.506,
+        "weight": 0,
+        "headToHead": 0.5,
+        "recencyMargin": 0
       }
     }
   ],
@@ -1861,5 +1866,5 @@
   ],
   "strongest": "JOHN COLTRANE",
   "places": 3,
-  "probTemp": 18.21
+  "probTemp": 15.38
 }
